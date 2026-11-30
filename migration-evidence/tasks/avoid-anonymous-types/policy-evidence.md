@@ -4,7 +4,7 @@
 
 ## Assessed implementation and contract
 
-The proposed implementation is [Azure/typespec-azure@af1c08da26fdbd4c9932b56124de0e11e896dccc](https://github.com/Azure/typespec-azure/commit/af1c08da26fdbd4c9932b56124de0e11e896dccc), following `a00f22c7592f5ecfb009b783c4e367ee34a39959`. It checks actual HTTP response payloads with the existing Core `no-unnamed-types` rule; it does not introduce a separate opt-in rule or alter request/property naming checks.
+The frozen assessed implementation is [Azure/typespec-azure@af1c08da26fdbd4c9932b56124de0e11e896dccc](https://github.com/Azure/typespec-azure/commit/af1c08da26fdbd4c9932b56124de0e11e896dccc), following `a00f22c7592f5ecfb009b783c4e367ee34a39959`. It checks actual HTTP response payloads with the existing Core `no-unnamed-types` rule; it does not introduce a separate opt-in rule or alter request/property naming checks. The naming-rule source and documentation are unchanged at latest PR head `cb32eb3608481a478aba2c29ddb50f01b09c2472`; that head has a newer compiler/dependency context. Its completed CI and companion proposal are documented separately in [compatibility.md](compatibility.md), not represented as a fresh execution of this frozen comparison.
 
 The tested five-file diff SHA-256 is `ae058cb9ee6cc18d61a3362a08c8d9546ec2939cdc54ba22e472337bc6aaea98`. Publication verified the committed diff and every raw file against the tested snapshot. Source rule SHA-256 is `7c173b49ed4769eb152c1324e59f37e877715ce961f15bbb2e6d4cb8b502dab1`; built and installed rule SHA-256 is `27648c370ca01abd95dfa849180b7643fc06e5c825b882a8088214dc4b16a9e4`. The compiler is pinned to `8574d5453f7bf9a07dc09bd41edac579af71d94b`.
 
@@ -73,7 +73,9 @@ In the frozen `2026-03-01` `virtualWan.json`, the advertised-routes POST 200 res
 }
 ```
 
-Both actual dictionary response contexts still warn. The total is 20 Swagger observations versus 2 TypeSpec diagnostics. Eighteen observations have `input-fallback` attribution and no original source-document identity. Their original emission/input origins remain unknown; do not label them verified duplicate defects. The next investigation is producer attribution, not suppressing the two real dictionary warnings. Exact schema and pointer evidence: [gap-example-schemas.json](runs/20261118-standard-models-af1c08da26/gap-example-schemas.json).
+Both actual dictionary response contexts still warn. The total remains **20 raw Swagger observations versus 2 TypeSpec diagnostics**. A [follow-up attribution audit](network-response-attribution.json) inspected all 19 retained Network Swagger documents and reconciled all 21 Network raw findings with the published observations, preserving multiplicity. Twenty findings concern exactly two original response schemas in `virtualWan.json`, advertised routes and learned routes; the separate `firewall.json` property finding remains correctly grouped elsewhere.
+
+Nine validator inputs report these response schemas. Eight inputs contribute two findings each; `networkGateway.json` contributes four, reporting each schema twice. Consequently there are **20 raw reports / 18 distinct input-target identities / 2 unique original source-schema targets**. The 18 original `input-fallback` records lack a source array; the audit reconstructs their owner using unique retained JSON paths, exact signatures/ranges and reported anchors, and transitive reference chains. It does not rewrite those original receipts or discard observations. The validator's internal reason for the extra `networkGateway.json` emission is not recorded, but the emitted multiplicity and schema ownership are established. No additional missing response group was found. Exact schema and pointer evidence remains in [gap-example-schemas.json](runs/20261118-standard-models-af1c08da26/gap-example-schemas.json).
 
 ### Nested dictionary-valued properties
 
@@ -154,7 +156,7 @@ The SDK override at `client.tsp:158` includes an authored anonymous return alter
 | Azure.ResourceManager.CommonTypes.ErrorResponse;
 ```
 
-The raw TypeSpec warning remains. The override is absent from the selected Swagger service graph, so it is excluded from that comparison, not erased, suppressed, or described as fixed. The prior-outlier correspondence receipt preserves the source and graph attribution.
+The raw TypeSpec warning remains in the frozen comparison. The override is absent from its selected Swagger service graph, so it is excluded from that comparison, not erased, suppressed in those inputs, or described as fixed. The prior-outlier correspondence receipt preserves the source and graph attribution. The separate current-consumer suppression proposal is described below; it does not rewrite these frozen results.
 
 ## Validation and preserved failures
 
@@ -168,7 +170,9 @@ Artifact compatibility inspection found only key-order changes in the fresh Core
 
 All 487 installed Core entrypoint hashes matched the packed artifact. Runtime provenance records Node `26.5.0`, the exact analyzer/tooling revision, installed packages, controls, and source binding. The installed specs environment also contains frozen OpenAPI 3/portal dependencies; this is not represented as a hermetic 15-package dependency closure.
 
-### Final-head CI and review
+### Assessed-source CI and review
+
+This subsection preserves historical CI for the frozen assessed source; see [latest-head CI and refreshed companion](#latest-head-ci-and-refreshed-companion) for the current public proposal.
 
 Final-head workflows completed for source `af1c08da26fdbd4c9932b56124de0e11e896dccc`. [Repository CI 44258427999](https://github.com/Azure/typespec-azure/actions/runs/44258427999) passed all six Windows/Ubuntu and Node 22/24/26 matrix jobs, Website, and E2E. [External Integration 44258427992](https://github.com/Azure/typespec-azure/actions/runs/44258427992) failed: **595 projects passed, 10 failed, out of 605**. The [terminal workflow receipt](runs/20261118-standard-models-af1c08da26/final-head-ci.json) and [complete diagnostic/project extraction](runs/20261118-standard-models-af1c08da26/external-integration-analysis.json) preserve the assessed results.
 
@@ -184,7 +188,15 @@ The failed project entries are Purview Data Map; two Network entrypoints; HDInsi
 
 The existing Balanced review's anonymous-body envelope finding is implemented with `@body` and `@bodyRoot` regressions and [replied to with the published fix](https://github.com/Azure/typespec-azure/pull/5551#discussion_r4610489005); the thread was not resolved. Its two rollout/compatibility concerns remain valid and open because of the completed downstream failures, with [compatibility](https://github.com/Azure/typespec-azure/pull/5551#discussion_r4610745991) and [rollout](https://github.com/Azure/typespec-azure/pull/5551#discussion_r4610746006) replies recording that disposition. Accepting standard-library models or changing release-note classification does not resolve consumer migration readiness. No new review is requested while admitted valid requirements remain undisposed.
 
-The PR remains draft. Existing [suppression proposal #48088](https://github.com/Azure/azure-rest-api-specs/pull/48088) is historical and has not been refreshed for this head. Neither release readiness nor permission to merge is asserted.
+These historical failures and review dispositions are preserved rather than relabeled as current-head results. Neither release readiness nor permission to merge is asserted.
+
+### Latest-head CI and refreshed companion
+
+At current PR head `cb32eb3608481a478aba2c29ddb50f01b09c2472`, with compiler `0cd81c809eafeba001f15cb34a0d1dcf8f15bb37`, repository CI and Integration passed. Public External Integration completed with **601 passing / 9 failing / 610 projects** and **24 naming diagnostics**: 14 dictionary instances, 9 project-pageable instances, and 1 anonymous CustomLocations response. Unlike the older CI population, the latest job reports Network once, with two diagnostics. It still has 24 distinct diagnostic identities at 23 authored locations, including two different Purview instantiation messages at one template declaration.
+
+The explicitly requested refresh rebuilt the same draft [suppression PR #48088](https://github.com/Azure/azure-rest-api-specs/pull/48088) from current consumer base `64e690ae1b1d48a9f0084290f3fda4bb6f579682`, publishing head `7b13805fedd2ac205bad530be3c4f7a7af80224b`. The [current report](compatibility.md), [machine-readable attribution](compatibility.json), and [complete sanitized diagnostic excerpt](ci-excerpt.txt) bind the latest completed CI to 23 regenerated rule-specific annotations in 17 files. They disclose the two operation-template suppression scopes and the unlogged exact CI consumer SHA. Base/source text reconciliation is not whole-checkout equivalence or compilation proof.
+
+No local consumer validation or suppression-CI requests, reruns, waits, or merges were performed. The linter PR is currently open and non-draft, but this refreshed proposal does not resolve the failed external gate or establish green consumer CI. The frozen 487-project ARM comparison, its 32/5 included counts, source/artifacts, and local validation remain unchanged.
 
 ## Recovery and reproduction
 
@@ -198,4 +210,4 @@ For saved-observation recovery, check out the published evidence commit in a fre
 
 A new native execution requires the pinned baseline, source/compiler and analyzer identities, package injection and installed controls, matching comparison scope, and the supported analyzer's frozen-baseline mode. Preserve the final source/package hashes and all mandatory source/copy/final inventories. Do not regenerate Swagger, substitute a different project population, or treat changed installed dependency metadata as equivalent without inspection. The recorded execution used 15 package artifacts and target-only native coverage; reproduction limits and exact arguments are preserved in the run's provenance and plan.
 
-Current functional evidence supports the stated response source-naming policy. It does not establish complete Swagger-predicate equivalence, distinct-defect cardinality for unattributed Network observations, property-owner coverage, or data-plane corpus coverage.
+Current functional evidence supports the stated response source-naming policy. The follow-up Network audit establishes original schema ownership and repeated reporting without changing raw counts. The evidence does not establish complete Swagger-predicate equivalence, exact property-owner diagnostic coverage, a paired data-plane corpus comparison, or green CI for the suppression proposal.

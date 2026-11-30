@@ -1,32 +1,50 @@
-Source: https://github.com/Azure/typespec-azure/actions/runs/42774292159/job/129689064694
+Source: https://github.com/Azure/typespec-azure/actions/runs/46368305362/job/141679035189
 Run attempt: 1
-Linter head: 3a08c00ff9daca0ed6eb44ce043d424a90d78ab9
-Compiler submodule: 8574d5453f7bf9a07dc09bd41edac579af71d94b
-Sanitization: selected checkout/failure/summary records; removed ANSI color and GitHub CLI step/timestamp prefixes. No diagnostic occurrences removed from the failed-project output.
-Full captured UTF-8 CLI log SHA-256: 1308aadd111135888d814b21a915b20727a4833f5e4625519025d744f710a998
+Linter head: cb32eb3608481a478aba2c29ddb50f01b09c2472
+Compiler submodule: 0cd81c809eafeba001f15cb34a0d1dcf8f15bb37
+Sanitization: all failed-project TypeSpec diagnostics; removed ANSI and CLI step/timestamp prefixes, runner paths, and unrelated setup/environment output.
+Full captured UTF-8 CLI log SHA-256: 72029344011c4e20abb6a29de73d1cf3a4d33f59166f2effaef7e91843e74a12
 
-Checkout configuration:
-  repo: https://github.com/Azure/azure-rest-api-specs
-  branch: typespec-next
-  checkout started 2026-11-10T07:21:56Z
-  checkout finished 2026-11-10T07:22:30Z
-  consumer checkout SHA: not printed by harness
+Checkout repository: Azure/azure-rest-api-specs
+Checkout branch: typespec-next
+Consumer checkout SHA: not printed by harness; proposal base is pinned separately
+Proposal base: 64e690ae1b1d48a9f0084290f3fda4bb6f579682
 
-Failed-project output:
-fail specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations
-TypeSpec compiler v1.17.0
-Diagnostics were reported during compilation:
+Failed-project diagnostics (all 24 occurrences):
+specification/purview/data-plane/datamap/routes.tsp:1132:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/purview/data-plane/datamap/routes.tsp:28:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/purview/data-plane/datamap/routes.tsp:1376:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/purview/data-plane/datamap/routes.tsp:28:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/purview/data-plane/datamap/client.tsp:88:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/purview/data-plane/datamap/client.tsp:99:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp:100:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp:115:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.
+specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp:136:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName.
 specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp:158:5 - error @azure-tools/typespec-azure-core/no-unnamed-types: Anonymous model should be defined as a named model declaration.
-> 158 |   | {
-> 159 |       statusCode: 200;
-> 160 |       body: Microsoft.ExtendedLocation.resourceSyncRule;
-> 161 |       azureAsyncOperation: string;
-> 162 |       retryAfter: int32;
-> 163 |     }
-Found 1 error.
+specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp:24:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName.
+specification/cosmos-db/data-plane/Tables/routes.tsp:197:8 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.
+specification/cosmos-db/data-plane/Tables/routes.tsp:23:6 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.
+specification/cosmos-db/data-plane/Tables/routes.tsp:399:8 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.
+specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp:27:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName.
+specification/cognitiveservices/data-plane/OpenAIInference/client.tsp:82:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName.
+specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp:255:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp:43:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<Assistant>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp:51:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<ThreadMessage>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp:58:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<ThreadRun>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp:52:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<RunStep>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp:24:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<VectorStore>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp:23:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.
+specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp:82:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.
 
-Summary:
-604 passed | 1 failed (605)
+Summary: 601 passed | 9 failed (610)
 Failed folders:
+  - specification/purview/data-plane/datamap
+  - specification/network/resource-manager/Microsoft.Network/Network
+  - specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight
   - specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations
+  - specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub
+  - specification/cosmos-db/data-plane/Tables
+  - specification/cognitiveservices/data-plane/OpenAIInference
+  - specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement
+  - specification/ai/data-plane/OpenAIAssistants
 Process completed with exit code 1.

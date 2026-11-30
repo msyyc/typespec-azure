@@ -1,69 +1,67 @@
-# CustomLocations compatibility proposal
+# Public response-naming compatibility proposal
 
-## Completed CI evidence
+## Latest completed CI
 
-[External Integration / Azure REST API Specs](https://github.com/Azure/typespec-azure/actions/runs/42774292159/job/129689064694) completed with **failure** on November 10, 2026. It exercised linter head [`3a08c00ff9daca0ed6eb44ce043d424a90d78ab9`](https://github.com/Azure/typespec-azure/commit/3a08c00ff9daca0ed6eb44ce043d424a90d78ab9), with compiler submodule `8574d5453f7bf9a07dc09bd41edac579af71d94b`. The validation summary was **604 passing / one failing project out of 605**. The failed project reported exactly one diagnostic occurrence:
+[External Integration / Azure REST API Specs](https://github.com/Azure/typespec-azure/actions/runs/46368305362/job/141679035189) completed with **failure** on November 30, 2026, at linter head [`cb32eb3608481a478aba2c29ddb50f01b09c2472`](https://github.com/Azure/typespec-azure/commit/cb32eb3608481a478aba2c29ddb50f01b09c2472). Its compiler submodule is `0cd81c809eafeba001f15cb34a0d1dcf8f15bb37`. Repository [CI](https://github.com/Azure/typespec-azure/actions/runs/46368305456) and [Integration](https://github.com/Azure/typespec-azure/actions/runs/46368305389) passed at the same head.
 
-`@azure-tools/typespec-azure-core/no-unnamed-types`: `Anonymous model should be defined as a named model declaration.`
+The public consumer validation reported **601 passing / 9 failing / 610 projects**, with **24 diagnostic occurrences**, all from `@azure-tools/typespec-azure-core/no-unnamed-types`. Fourteen concern `Record<T>`, nine concern `OpenAIPageableListOf<T>`, and one concerns the CustomLocations anonymous response. See [every diagnostic and its authored target](compatibility.json) and the [sanitized CI excerpt](ci-excerpt.txt). All 24 occurrences have distinct file/location/rule/message identities; two Purview messages share one template declaration, leaving **23 suppression targets across 17 files**.
 
-Its source target was `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp:158:5`, the anonymous response of `resourceSyncRulesUpdate`. See the [sanitized CI excerpt](ci-excerpt.txt) and [machine-readable attribution](compatibility.json). The full captured CLI log is retained locally with SHA-256 `1308aadd111135888d814b21a915b20727a4833f5e4625519025d744f710a998`; it is not republished because it contains runner paths and unrelated setup output.
+The complete captured UTF-8 CLI log is retained locally, not republished. Its SHA-256 is recorded in the machine-readable receipt. The excerpt removes ANSI colors, runner paths, setup/environment output, and CLI step/timestamp prefixes without removing any failed-project TypeSpec diagnostic.
 
-The [suite configuration](https://github.com/Azure/typespec-azure/blob/3a08c00ff9daca0ed6eb44ce043d424a90d78ab9/.typespec-integration/config.yaml) selects `Azure/azure-rest-api-specs:typespec-next`, discovers `specification/**/tspconfig.yaml`, excludes `specification/ai-foundry/data-plane/Foundry/**`, and runs `client.tsp --no-emit` before `main.tsp` when present. The [runner](https://github.com/microsoft/typespec/blob/8574d5453f7bf9a07dc09bd41edac579af71d94b/packages/tsp-integration/src/validate.ts) stops a project at its first failing entrypoint. The [compile command](https://github.com/microsoft/typespec/blob/8574d5453f7bf9a07dc09bd41edac579af71d94b/packages/tsp-integration/src/package-manager.ts) supplies `--warn-as-error`, which promotes this warning to an error. For the failed service, the reported `client.tsp` target and entrypoint order identify the client compile as the failing entrypoint; no successful `main.tsp` run for that service is inferred.
+The [suite configuration](https://github.com/Azure/typespec-azure/blob/cb32eb3608481a478aba2c29ddb50f01b09c2472/.typespec-integration/config.yaml) selects public `Azure/azure-rest-api-specs:typespec-next`, discovers `specification/**/tspconfig.yaml`, excludes Foundry, and tries `client.tsp --no-emit` before `main.tsp`. The [runner](https://github.com/microsoft/typespec/blob/0cd81c809eafeba001f15cb34a0d1dcf8f15bb37/packages/tsp-integration/src/validate.ts) stops a project at the first failing entrypoint. Its [compile command](https://github.com/microsoft/typespec/blob/0cd81c809eafeba001f15cb34a0d1dcf8f15bb37/packages/tsp-integration/src/package-manager.ts) supplies `--warn-as-error`, promoting the naming warning to an error. Successful later entrypoints in those failed projects are not inferred.
 
-## Consumer revision and source reconciliation
+## Consumer source reconciliation
 
-The integration checkout log records `typespec-next` checkout from `07:21:56Z` to `07:22:30Z`, **but does not print the consumer checkout SHA**. There are no retained run artifacts containing that checkout identity. Therefore the exact tested consumer commit is **not independently recorded**, and this report does not substitute today's branch tip for it.
+The full checkout step records the consumer repository and `typespec-next` branch, **not its checkout SHA**. The exact CI-tested consumer commit is therefore not independently established. The proposal base is pinned separately to freshly fetched [`64e690ae1b1d48a9f0084290f3fda4bb6f579682`](https://github.com/Azure/azure-rest-api-specs/commit/64e690ae1b1d48a9f0084290f3fda4bb6f579682); it is not relabeled as the logged CI checkout.
 
-The consumer proposal is pinned separately to fetched base [`06472951865696fb06a0e36ece718d62bf4edc33`](https://github.com/Azure/azure-rest-api-specs/commit/06472951865696fb06a0e36ece718d62bf4edc33). That was the observed `typespec-next` head before the monitored job completed, and the commit-history query bounded to the checkout end also returns it (commit time `00:15:58Z`). These are corroborating branch-history observations, not proof emitted by the CI checkout.
+All 24 reported locations reconcile to current declarations and their response payloads at that base. The receipt retains each file's base Git blob, source excerpt, diagnostic message, declaration name, and proposed annotation location. CustomLocations' entire diagnosed expression matches the CI excerpt. Generic template targets are reconciled to their actual operation declarations, not to a namespace or an imagined separate instance declaration.
 
-The diagnostic target itself is reconciled directly: the complete model text printed at CI lines 158-163 matches the same lines in [the fetched base's client file](https://github.com/Azure/azure-rest-api-specs/blob/06472951865696fb06a0e36ece718d62bf4edc33/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L133-L164). Its base Git blob is `b4ccfba338d15b4e98ce7f056e25001c7df74275`. The operation name, JavaScript override binding, parameter context and existing suppressions are present at that base. No source drift or pre-existing naming suppression was found at this target. The proposal does not claim whole-checkout identity or replay verification.
+This is targeted source reconciliation, not proof of identical whole checkouts, a local replay, or exhaustive downstream diagnostics. The runner's first-failure behavior also limits claims about unexecuted entrypoints.
 
-## Why this warning is caused by PR #5551
+## Why these findings are PR-caused
 
-Compared with main [`4184cf254ea0420446ebe9bc3b978b2da342ca76`](https://github.com/Azure/typespec-azure/commit/4184cf254ea0420446ebe9bc3b978b2da342ca76), the [changed rule](https://github.com/Azure/typespec-azure/blob/3a08c00ff9daca0ed6eb44ce043d424a90d78ab9/packages/typespec-azure-core/src/rules/no-unnamed-types.ts#L99-L133) adds the implicit-response traversal. Existing property/request checks, the diagnostic code/message and ruleset activation remain unchanged.
+Compare the current linter head with its merged canonical-main parent [`66a6bb59c32d807c7da39cef75dfb3ee6e6f7f62`](https://github.com/Azure/typespec-azure/commit/66a6bb59c32d807c7da39cef75dfb3ee6e6f7f62). PR #5551 adds actual HTTP-response traversal, concrete generic response naming, and authored-target recovery in [the existing rule](https://github.com/Azure/typespec-azure/blob/cb32eb3608481a478aba2c29ddb50f01b09c2472/packages/typespec-azure-core/src/rules/no-unnamed-types.ts). Existing request/property checks and rule activation are unchanged. The new generic-response message occurs only on the added response path; the shared anonymous-model message is attributed by its source semantics, not merely by its diagnostic code.
 
-The client operation's return union contains:
+| Response family                                            | Confirmed source path and policy                                                                                                                                                                                                                                                                                                                                                                                              |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Purview, Network, HDInsight, Developer Hub, API Management | Direct or aliased `Record<T>` responses, sometimes behind `OkResponse`/`ArmResponse` or a named asynchronous envelope. The actual dictionary payload lacks a concrete model declaration or resolved friendly name. HDInsight's `ClusterConfiguration` is an alias of `Record<string>`.                                                                                                                                        |
+| Cosmos DB Tables                                           | `TableEntityProperties` aliases `Record<unknown>`. Both `queryEntityWithPartitionAndRowKey` and `InsertEntityEchoResponse` expose it with `@body`; `insertEntity` returns the latter. A named envelope does not name its dictionary payload. The instantiated `TablesJsonOperation` also has an authored template-node diagnostic.                                                                                            |
+| OpenAI Inference and OpenAI Assistants                     | Their own `OpenAIPageableListOf<T>` declarations have payload properties and no friendly name. They are project generics, not declarations owned by the trusted Azure Core/ARM packages; an Azure-looking namespace does not grant that exception.                                                                                                                                                                            |
+| CustomLocations                                            | The JavaScript `resourceSyncRulesUpdate` override contains an anonymous return alternative whose `statusCode`, `body`, `azureAsyncOperation`, and `retryAfter` properties have no HTTP decorators. HTTP semantics therefore treat it as an implicit payload; the added response traversal diagnoses it. Its property types are named/scalar and the unchanged operation check did not inspect that model in the return union. |
 
-```typespec
-{
-  statusCode: 200;
-  body: Microsoft.ExtendedLocation.resourceSyncRule;
-  azureAsyncOperation: string;
-  retryAfter: int32;
-}
-```
+The retained `Record<T>` warnings match the chosen naming policy: an SDK dictionary is representable but is not a separately named response model. For Network, the original Swagger validator also reports the inline outer dictionary despite its named `PeerRoute` item reference. No dictionary exemption or API/model restructuring is proposed.
 
-None of these properties has `@statusCode`, `@body` or `@header`, so HTTP semantics treat the expression as a nonempty implicit payload. Its property types are named/scalar, not anonymous property models diagnosed by the unchanged path. The old operation visitor excluded the top-level return union from union warnings but did not check this model. The new response path recovers the original anonymous declaration and adds it to `invalidModels`. This establishes causality for the captured warning rather than inferring it from a reused diagnostic code.
+## Accounting and proposed declaration scope
 
-The service's [configuration](https://github.com/Azure/azure-rest-api-specs/blob/06472951865696fb06a0e36ece718d62bf4edc33/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/tspconfig.yaml) extends the resource-manager and client-sdk presets. The existing naming rule is enabled; no service-level disabling of it was found. The SDK override is deliberately not excluded by the compiler/HTTP naming rule. This is a confirmed compatibility diagnostic, not a demonstrated false positive requiring a linter fix.
+| Project           | Diagnostic occurrences | Suppressions |
+| ----------------- | ---------------------: | -----------: |
+| Purview Data Map  |                      6 |            5 |
+| Network           |                      2 |            2 |
+| HDInsight         |                      1 |            1 |
+| CustomLocations   |                      1 |            1 |
+| Developer Hub     |                      1 |            1 |
+| Cosmos DB Tables  |                      3 |            3 |
+| OpenAI Inference  |                      2 |            2 |
+| API Management    |                      1 |            1 |
+| OpenAI Assistants |                      7 |            7 |
+| **Total**         |                 **24** |       **23** |
 
-## Attribution and edit count
+All 24 are classified as confirmed PR-caused compatibility diagnostics. The failed-project output contains zero unrelated/pre-existing TypeSpec diagnostic occurrences, zero confirmed native false positives, and zero stale or unresolved targets. The missing whole-checkout SHA remains a separate, explicit provenance limitation.
 
-| Classification                                                                      | Raw diagnostic occurrences | Unique source targets | Proposed edits |
-| ----------------------------------------------------------------------------------- | -------------------------: | --------------------: | -------------: |
-| Confirmed PR-caused compatibility warning                                           |                          1 |                     1 |              1 |
-| Unrelated/pre-existing compile/lint diagnostic occurrences in failed-project output |                          0 |                     0 |              0 |
-| Confirmed linter false positives                                                    |                          0 |                     0 |              0 |
-| Stale or unresolved diagnostic targets                                              |                          0 |                     0 |              0 |
+Diagnostic identity includes source file, reported location, rule, and message. Edit identity is the supported authored declaration plus rule. Purview `AtlasOperation` has two different dictionary-instantiation messages at `routes.tsp:28`; neither is discarded, but one rule-specific annotation covers that declaration. Cosmos `TablesJsonOperation` is likewise an actual template declaration target. These **two template-level annotations apply to instances of those declarations**, not only to the particular observed instantiations. Their scope is broader than a single concrete operation and is disclosed explicitly; neither disables the rule on a namespace, interface, or project.
 
-Deduplication identity is source file + original model target + diagnostic code + message. The one occurrence requires one authored suppression, not one annotation per entrypoint or property. The missing full consumer checkout SHA remains a provenance limitation; it is not hidden in the zero unresolved-target count. Runner/action deprecation warnings are infrastructure annotations and are not candidates for TypeSpec suppression.
+The other 21 annotations attach to the individual diagnosed operations, including client aliases and the CustomLocations enclosing operation. The [compiler suppression traversal](https://github.com/microsoft/typespec/blob/0cd81c809eafeba001f15cb34a0d1dcf8f15bb37/packages/compiler/src/core/suppression-tracking.ts) walks from a diagnosed node through its parents. The enclosing operation is the supported narrow declaration for CustomLocations' anonymous expression.
 
-## Suppression scope
+Each annotation identifies only `@azure-tools/typespec-azure-core/no-unnamed-types` and explains preservation of the existing response contract for backward compatibility. All existing annotations, model/operation declarations, API/SDK contracts, dependencies, common types, generated Swagger, and CI settings are preserved.
 
-Add exactly this directive to the existing suppression group immediately before `op resourceSyncRulesUpdate`:
+## Refreshed proposal and readiness
 
-```typespec
-#suppress "@azure-tools/typespec-azure-core/no-unnamed-types" "Preserve the existing JavaScript resourceSyncRulesUpdate response shape for backward compatibility."
-```
+The existing Azure-hosted draft [Azure/azure-rest-api-specs#48088](https://github.com/Azure/azure-rest-api-specs/pull/48088) was explicitly refreshed, retaining its PR number and source branch `users/msyyc/suppress-pr5551-no-unnamed-types`.
 
-The [compiler's suppression traversal](https://github.com/microsoft/typespec/blob/8574d5453f7bf9a07dc09bd41edac579af71d94b/packages/compiler/src/core/suppression-tracking.ts#L199-L216) walks from the diagnosed model through its ancestors; the [suppression code fix](https://github.com/microsoft/typespec/blob/8574d5453f7bf9a07dc09bd41edac579af71d94b/packages/compiler/src/core/compiler-code-fixes/suppress.codefix.ts#L117-L143) likewise selects a supported enclosing declaration for model/union/signature expressions. Thus operation scope is the supported narrow declaration scope for this model expression, not a namespace-wide bypass.
+The branch was recreated from base `64e690ae1b1d48a9f0084290f3fda4bb6f579682`, not incrementally patched from the previous proposal. Its rebuilt head is [`7b13805fedd2ac205bad530be3c4f7a7af80224b`](https://github.com/Azure/azure-rest-api-specs/commit/7b13805fedd2ac205bad530be3c4f7a7af80224b). The previous head `fbe0be8f26e7848a86b0938cb2cb6ab9f71c24e5`, patch, and historical report were retained; publication used that captured SHA as a fixed expected-SHA lease on the suppression source ref only. No old proposal commit or patch was carried over; the still-justified CustomLocations annotation was regenerated from current evidence.
 
-Preserve all existing suppressions and every API/SDK declaration. Do not name/restructure the model, add HTTP decorators, change common types, dependencies, lockfiles, generated Swagger or CI configuration. Only this confirmed target is proposed; no new warnings are extrapolated from source inspection.
+The complete base-to-head diff contains **23 added suppression lines in 17 TypeSpec files, zero deletions, and no other changes**. Removing those new lines reproduces each base file's original text. Every addition maps to a confirmed authored target in the receipt.
 
-## Validation and readiness
+**No local consumer compilation, build, tests, lint, formatting, integration, emission, or dependency installation was run.** This is an inspection-only, CI-derived proposal, not compilation proof. No suppression-CI run was requested, awaited, rerun, or repaired, and neither PR was merged.
 
-This is a **CI-derived, suppression-only proposal**, not a green-CI or landing outcome. No local consumer compilation, build, tests, lint, formatting, integration, emission or dependency installation was run. Inspection is limited to the captured CI evidence, pinned source/configuration, compiler suppression semantics and the complete one-line diff.
-
-Published proposal: [Azure/azure-rest-api-specs#48088](https://github.com/Azure/azure-rest-api-specs/pull/48088), an Azure-hosted draft with base `typespec-next` at `06472951865696fb06a0e36ece718d62bf4edc33` and source head `a748cc6d168a7948cb3bb115fc22978d99ebd762`. The verified PR diff is one addition in `client.tsp`, with no deletions or other files.
-
-The original linter CI remains failed until independently addressed. Publishing a companion does not validate it or establish rollout readiness. No CI rerun, additional CI monitoring, automatic merge or linter implementation change is part of this proposal.
+The linter's external CI remains failed. Publishing this proposal does not prove green consumer CI or resolve rollout readiness. The frozen 487-project paired Swagger comparison remains separate at **32 Swagger / 5 included TypeSpec diagnostics**; this mixed 610-project latest-head CI is not a replacement native coverage run. Private diagnostic acquisition and private companion changes were not requested by this public refresh.

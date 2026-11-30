@@ -33,7 +33,13 @@
       "typeSpecDiagnostics": 2,
       "observationsWithoutOriginalSourceDocumentAttribution": 18,
       "equivalentDefectDeduplicationEstablished": false,
-      "recommendedAction": "Investigate producer attribution without discarding raw observations or suppressing the two real dictionary warnings."
+      "followUpAttributionAudit": "network-response-attribution.json",
+      "reconstructedOriginalSourceOwners": 18,
+      "distinctValidatorInputs": 9,
+      "distinctInputAndSchemaTargets": 18,
+      "distinctOriginalResponseSchemas": 2,
+      "rawObservationsPreserved": true,
+      "recommendedAction": "Retain all 20 raw reports, explain repetition across nine inputs and the additional networkGateway emissions, and retain the two real dictionary warnings. Source-schema ownership is established; the internal extra-emission cause is not recorded."
     },
     "nestedDictionaryProperties": {
       "swaggerObservations": 4,
@@ -108,11 +114,34 @@
       "openAiPageableInstanceErrors": 9,
       "anonymousModelErrors": 1,
       "populationIsFrozenSwaggerComparison": false
+    },
+    "latestHeadCompanionCi": {
+      "linterHead": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
+      "compilerCommit": "0cd81c809eafeba001f15cb34a0d1dcf8f15bb37",
+      "repositoryCiRun": 46368305456,
+      "repositoryCiConclusion": "success",
+      "integrationRun": 46368305389,
+      "integrationConclusion": "success",
+      "externalIntegrationRun": 46368305362,
+      "externalIntegrationConclusion": "failure",
+      "projects": 610,
+      "passed": 601,
+      "failed": 9,
+      "reportedNamingErrors": 24,
+      "distinctDiagnosticIdentities": 24,
+      "distinctAuthoredTargets": 23,
+      "recordInstanceErrors": 14,
+      "openAiPageableInstanceErrors": 9,
+      "anonymousModelErrors": 1,
+      "populationIsFrozenSwaggerComparison": false,
+      "isNewNativeCoverageRun": false,
+      "report": "compatibility.md",
+      "diagnosticReceipt": "compatibility.json"
     }
   },
   "review": {
     "anonymousEnvelopeFinding": "implemented in current source with focused regressions",
-    "compatibilityAndRolloutFindings": "valid and open: completed final-head External Integration fails ten projects; consumer migration or staged rollout still needed",
+    "compatibilityAndRolloutFindings": "valid and open: historical assessed-source External Integration failed ten projects; latest-head External Integration fails nine. Publishing the refreshed suppression proposal does not establish green consumer CI or rollout readiness.",
     "cleanFinalHeadReviewClaimed": false,
     "newReviewRequested": false
   },
@@ -130,7 +159,11 @@
       "verifiedValidationLogs": 23
     },
     "suppressionCompanion": "https://github.com/Azure/azure-rest-api-specs/pull/48088",
-    "suppressionCompanionRefreshed": false,
+    "suppressionCompanionRefreshed": true,
+    "suppressionCompanionLinterHead": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
+    "suppressionCompanionBase": "64e690ae1b1d48a9f0084290f3fda4bb6f579682",
+    "suppressionCompanionHead": "7b13805fedd2ac205bad530be3c4f7a7af80224b",
+    "suppressionCompanionStatus": "refreshed-draft-proposal; source/diff inspected, no local consumer validation or suppression-CI requests",
     "releaseReadyClaimed": false
   }
 }

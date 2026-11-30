@@ -1,0 +1,627 @@
+{
+  "createdAt": "2026-11-18T08:46:02.962358+00:00",
+  "baselineIdentity": "aceebb4ebf1ae78205105a94337046d18e583472bd1ebf782effca1e24a75995",
+  "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+  "networkSwaggerDocumentsInspected": 19,
+  "allNetworkRawFindings": 21,
+  "responseRawFindings": 20,
+  "distinctResponseValidatorInputs": 9,
+  "distinctInputAndResponseTargets": 18,
+  "distinctOriginalResponseTargets": 2,
+  "rawMultiplicityBeyondOriginalTargets": 18,
+  "findingsPerInput": {
+    "applicationGateway.json": 2,
+    "expressRoute.json": 2,
+    "loadBalancer.json": 2,
+    "networkGateway.json": 4,
+    "networkWatcher.json": 2,
+    "serviceGateway.json": 2,
+    "virtualNetwork.json": 2,
+    "virtualNetworkAppliance.json": 2,
+    "virtualWan.json": 2
+  },
+  "separatePropertyFinding": {
+    "observationId": "swagger:12",
+    "input": "firewall.json",
+    "jsonPath": [
+      "definitions",
+      "AzureFirewallPropertiesFormat",
+      "properties",
+      "additionalProperties"
+    ]
+  },
+  "rawFilesSha256": {
+    "applicationGateway.jsonl": "446e9a5ab55e3b66c1ad0e0492b09403fc655a9dfb7ca1373d5ff29d6eb7985d",
+    "expressRoute.jsonl": "60335c43b41cebc9a389ed14e7a05deed25a1fb8e3ef8990ba1e58f81e169df0",
+    "firewall.jsonl": "58ae39074f772a5fa246c90aa8ee4a417d4ff1020565ef90638c6a8fcf1df987",
+    "loadBalancer.jsonl": "20b97d7bebaa1b60103554d53b6d15f862ec05ecbf15f4ca927c0cbef82164d6",
+    "networkGateway.jsonl": "fd5b47e4ee581d4119adbe7feece1e16105281f67cbeda9690b113d3ac8ecc98",
+    "networkWatcher.jsonl": "3683814694d7457b7607c042213d6280f4d80c0192f1e3717c720c7896397ff9",
+    "serviceGateway.jsonl": "0bcc4f5997f80d9fecac16159e59365ee1405d2c70aa78a3909f209785d0098a",
+    "virtualNetwork.jsonl": "72994f6c1762f227e786e5113f94de300f9035d8b308c782dd2354722b1a124e",
+    "virtualNetworkAppliance.jsonl": "b108b43b980d65871262d72b0d72b8b6092621b06f0d83a1cc2b64bbdee6863e",
+    "virtualWan.jsonl": "1f87c9432e3d26ba3432775d05e7bf1ca04c908f3be35dacb78c860ef710a31e"
+  },
+  "swaggerFilesSha256": {
+    "applicationGateway.json": "366636bc267801cf2e28b61286a46819beba7e0487b3bfa169e85505671b4144",
+    "authenticationPolicy.json": "fd4bd9b865f05741e5cf9bf768f303c2a7c05120be93b0034239854ce146001c",
+    "azureWebCategory.json": "a21673f3abde036e34089f10162b1b6ca37f576d3f87a9e99a4bfc71cde0b879",
+    "common.json": "26098763fc0039511d2714ab1449028edf527d66ccf170a5b0880c90b23bcfd7",
+    "expressRoute.json": "b1f3d6d163bbc53caf6e1a347fc970db1888d4e0cfe07b3dd1adbfe21daae3f0",
+    "firewall.json": "a91acd1e4531a278d126a2d7fdac6d4e53553ce3942b37e269589dd6f9dba255",
+    "firewallPolicy.json": "cf1e6f6b3e0a42e83507c5a6f51def7c86cb72a05ad57f076f2a84add17837b0",
+    "firstPartyServiceTag.json": "687417f6ab8b79f6786ed94f2ba6a4fd5e3bee9e503a98fefccdd9f5c80c01cc",
+    "interconnectGroup.json": "3165d380e9dbad5413df82f2b918ea585d0ab2a07445b14d4baf0e4fdf15702b",
+    "loadBalancer.json": "1de971db48db8192fe5634b8d2be6ce9a15fc0a9ff635ad9e51190683550f9cf",
+    "networkGateway.json": "704a1f4ae297adf02086dd0a34e4bb365c9c0fa133395e99317d3089a9798dec",
+    "networkingOperations.json": "dfc82c570c3e51c23060fe596290bdb31c2901be58f807c4956f1a08131a7790",
+    "networkManager.json": "dd29c5c8f9c2c6cbd263365a6030e33e3525d9df64340bacd395b89d04ec074e",
+    "networkSecurityPerimeter.json": "b5176067342d193ee7b02ccc1580c254869534653e5dc4e9702806b1388121bf",
+    "networkWatcher.json": "4d75ea526083f63a2a8f9c57174dfb16cd94fd7f903f5229e0fc1ce298fcc370",
+    "serviceGateway.json": "165b00d8a06d398dd00a8c8cf11fd9dc7c977fa90ba8d56bc6bf9d47ef163c8b",
+    "virtualNetwork.json": "f28630fb2f34665e6664672f222cc27a6a95e4eb362574d1b00663a4eb03bc01",
+    "virtualNetworkAppliance.json": "f9fad459358a5348e9e9b84ea645057eee53c736196c71cb3c2d2b791d8a2399",
+    "virtualWan.json": "042c986c5623748fa2badb570260ac2e674859893c7a7888e49e52c0f65c7695"
+  },
+  "checks": {
+    "allNetworkRawRecordsMatchPublishedObservationsWithMultiplicity": true,
+    "allNetworkObservationsAssignedExactlyOnce": true,
+    "eachResponseHasUniqueRetainedOwnerAndExactReportedAnchorSignature": true,
+    "everyInputReferencesOwnerTransitivelyOrIsOwner": true,
+    "ambiguousAndMissingOwnerControlsRejectAttribution": true,
+    "distinctHttpMethodIdentityControl": true
+  },
+  "limitation": "The original 18 source arrays are empty; origin is reconstructed from unique retained JSON paths, exact reported signatures/ranges, and reference chains. The logs prove networkGateway emitted each result twice, but do not identify the internal reason for that repeated emission. No corpus-wide normalization or raw-count replacement is authorized by this scoped audit.",
+  "responses": [
+    {
+      "observationId": "swagger:8",
+      "validatorInput": "applicationGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "applicationGateway.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:9",
+      "validatorInput": "applicationGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "applicationGateway.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:10",
+      "validatorInput": "expressRoute.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": ["expressRoute.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:11",
+      "validatorInput": "expressRoute.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": ["expressRoute.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:13",
+      "validatorInput": "loadBalancer.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "loadBalancer.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:14",
+      "validatorInput": "loadBalancer.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "loadBalancer.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:15",
+      "validatorInput": "networkGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": ["networkGateway.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:16",
+      "validatorInput": "networkGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": ["networkGateway.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:17",
+      "validatorInput": "networkGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": ["networkGateway.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:18",
+      "validatorInput": "networkGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": ["networkGateway.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:19",
+      "validatorInput": "networkWatcher.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "networkWatcher.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:20",
+      "validatorInput": "networkWatcher.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "networkWatcher.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:21",
+      "validatorInput": "serviceGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "serviceGateway.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:22",
+      "validatorInput": "serviceGateway.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "serviceGateway.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:23",
+      "validatorInput": "virtualNetwork.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": ["virtualNetwork.json", "expressRoute.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:24",
+      "validatorInput": "virtualNetwork.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": ["virtualNetwork.json", "expressRoute.json", "virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:25",
+      "validatorInput": "virtualNetworkAppliance.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "virtualNetworkAppliance.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:26",
+      "validatorInput": "virtualNetworkAppliance.json",
+      "originalAttribution": "input-fallback",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": [
+        "virtualNetworkAppliance.json",
+        "virtualNetwork.json",
+        "expressRoute.json",
+        "virtualWan.json"
+      ]
+    },
+    {
+      "observationId": "swagger:27",
+      "validatorInput": "virtualWan.json",
+      "originalAttribution": "reported",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2723,
+          "column": 21
+        },
+        "end": {
+          "line": 2729,
+          "column": 31
+        }
+      },
+      "referenceChain": ["virtualWan.json"]
+    },
+    {
+      "observationId": "swagger:28",
+      "validatorInput": "virtualWan.json",
+      "originalAttribution": "reported",
+      "reconstructedOwner": "virtualWan.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "post",
+        "responses",
+        "200",
+        "schema"
+      ],
+      "range": {
+        "start": {
+          "line": 2798,
+          "column": 21
+        },
+        "end": {
+          "line": 2804,
+          "column": 31
+        }
+      },
+      "referenceChain": ["virtualWan.json"]
+    }
+  ]
+}
