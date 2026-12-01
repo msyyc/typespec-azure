@@ -1,0 +1,3772 @@
+{
+  "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'Secret'.",
+      "sourceFile": "models.tsp",
+      "line": 2365,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'Secret'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2365,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Vault.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "Vault.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1417,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.VaultPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Vault.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.VaultProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1417,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1427,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.uuid",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1063,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.uuid",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1427,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1432,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.Sku",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1068,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.Sku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1432,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1176,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.SkuFamily",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1176,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.SkuFamily",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1176,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1181,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.SkuName",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1181,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.SkuName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1181,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "accessPolicies"
+      ],
+      "name": "accessPolicies",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.accessPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1438,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.AccessPolicyEntry[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.accessPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1074,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.AccessPolicyEntry[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1438,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enabledForDeployment"
+      ],
+      "name": "enabledForDeployment",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enabledForDeployment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1443,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enabledForDeployment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1090,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1443,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enabledForDiskEncryption"
+      ],
+      "name": "enabledForDiskEncryption",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enabledForDiskEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1448,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enabledForDiskEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1095,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1448,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enabledForTemplateDeployment"
+      ],
+      "name": "enabledForTemplateDeployment",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enabledForTemplateDeployment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1453,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enabledForTemplateDeployment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1453,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableSoftDelete"
+      ],
+      "name": "enableSoftDelete",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enableSoftDelete",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1458,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enableSoftDelete",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1458,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableRbacAuthorization"
+      ],
+      "name": "enableRbacAuthorization",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enableRbacAuthorization",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1463,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enableRbacAuthorization",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1126,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1463,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "softDeleteRetentionInDays"
+      ],
+      "name": "softDeleteRetentionInDays",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.softDeleteRetentionInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1468,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.softDeleteRetentionInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1110,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1468,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "createMode"
+      ],
+      "name": "createMode",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1473,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.CreateMode",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1132,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.CreateMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1473,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enablePurgeProtection"
+      ],
+      "name": "enablePurgeProtection",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.enablePurgeProtection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1478,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.enablePurgeProtection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1137,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1478,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls"
+      ],
+      "name": "networkAcls",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1483,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.NetworkRuleSet",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1142,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.NetworkRuleSet",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1483,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "bypass"
+      ],
+      "name": "bypass",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.bypass",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.NetworkRuleBypassOptions",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.bypass",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.NetworkRuleBypassOptions",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "defaultAction"
+      ],
+      "name": "defaultAction",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.defaultAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.NetworkRuleAction",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.defaultAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.NetworkRuleAction",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "ipRules"
+      ],
+      "name": "ipRules",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.ipRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.IPRule[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.ipRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.IPRule[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "virtualNetworkRules"
+      ],
+      "name": "virtualNetworkRules",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.virtualNetworkRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1274,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.VirtualNetworkRule[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.NetworkRuleSet.virtualNetworkRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1274,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.VirtualNetworkRule[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1274,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1160,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tokenBindingParameters"
+      ],
+      "name": "tokenBindingParameters",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.VaultPatchProperties.tokenBindingParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.TokenBindingParameters",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.VaultProperties.tokenBindingParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1166,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.TokenBindingParameters",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tokenBindingParameters",
+        "mode"
+      ],
+      "name": "mode",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.TokenBindingMode",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.TokenBindingMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.VaultPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tokenBindingParameters",
+        "minimumTokenBindingStrength"
+      ],
+      "name": "minimumTokenBindingStrength",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters.minimumTokenBindingStrength",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.TokenBindingStrength",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.TokenBindingParameters.minimumTokenBindingStrength",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.TokenBindingStrength",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsm.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.ManagedHsmProperties",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsm.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.ManagedHsmProperties",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1689,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.uuid",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1689,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.uuid",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1689,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "initialAdminObjectIds"
+      ],
+      "name": "initialAdminObjectIds",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.initialAdminObjectIds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1694,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.initialAdminObjectIds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1694,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1694,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableSoftDelete"
+      ],
+      "name": "enableSoftDelete",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.enableSoftDelete",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.enableSoftDelete",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "softDeleteRetentionInDays"
+      ],
+      "name": "softDeleteRetentionInDays",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.softDeleteRetentionInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.softDeleteRetentionInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enablePurgeProtection"
+      ],
+      "name": "enablePurgeProtection",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.enablePurgeProtection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.enablePurgeProtection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "createMode"
+      ],
+      "name": "createMode",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1721,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.CreateMode",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1721,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.CreateMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1721,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls"
+      ],
+      "name": "networkAcls",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1738,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1738,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1738,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "bypass"
+      ],
+      "name": "bypass",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.bypass",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.NetworkRuleBypassOptions",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.bypass",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.NetworkRuleBypassOptions",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "defaultAction"
+      ],
+      "name": "defaultAction",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.defaultAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1783,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.NetworkRuleAction",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.defaultAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1783,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.NetworkRuleAction",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1783,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "ipRules"
+      ],
+      "name": "ipRules",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.ipRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1789,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.MhsmipRule[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.ipRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1789,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.MhsmipRule[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1789,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "serviceTags"
+      ],
+      "name": "serviceTags",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.serviceTags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1795,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.MhsmServiceTagRule[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.serviceTags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1795,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.MhsmServiceTagRule[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1795,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls",
+        "virtualNetworkRules"
+      ],
+      "name": "virtualNetworkRules",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.virtualNetworkRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1800,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.MhsmVirtualNetworkRule[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.MhsmNetworkRuleSet.virtualNetworkRules",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1800,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.MhsmVirtualNetworkRule[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1800,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "regions"
+      ],
+      "name": "regions",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.regions",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.MhsmGeoReplicatedRegion[]",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.regions",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.MhsmGeoReplicatedRegion[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1685,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1755,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.PublicNetworkAccess",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1755,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.PublicNetworkAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1755,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsm.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.ManagedHsmSku",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsm.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.ManagedHsmSku",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1947,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1947,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1951,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.ManagedHsmSkuFamily",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1951,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.ManagedHsmSkuFamily",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1951,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1947,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1947,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1957,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.ManagedHsmSkuNameV2",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsmSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1957,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.ManagedHsmSkuNameV2",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1957,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsm.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsm.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsm.location",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.azureLocation",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsm.location",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.azureLocation",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.ManagedHsms.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}",
+      "resource": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.ManagedHsm",
+        "kind": "Model",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.ManagedHsm.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.ManagedHsm.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "ManagedHsm.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2365,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Secret.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "Secret.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2365,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2370,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.SecretPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Secret.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.SecretProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2370,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "value"
+      ],
+      "name": "value",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2376,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2281,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2380,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.SecretProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2285,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2380,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contentType"
+      ],
+      "name": "contentType",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2376,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2281,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties.contentType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2385,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.SecretProperties.contentType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2290,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2385,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "attributes"
+      ],
+      "name": "attributes",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2376,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2281,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.SecretPatchProperties.attributes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2390,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KeyVault.SecretAttributes",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.SecretProperties.attributes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2295,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KeyVault.SecretAttributes",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2390,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "attributes",
+        "enabled"
+      ],
+      "name": "enabled",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.Attributes.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2324,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Attributes.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2324,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2324,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "attributes",
+        "nbf"
+      ],
+      "name": "nbf",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.Attributes.nbf",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2331,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Attributes.nbf",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2331,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2331,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KeyVault.Secrets.update",
+        "kind": "Operation",
+        "sourceFile": "Secret.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
+      "resource": {
+        "name": "Microsoft.KeyVault.Secret",
+        "kind": "Model",
+        "sourceFile": "Secret.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KeyVault.SecretPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2360,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "attributes",
+        "exp"
+      ],
+      "name": "exp",
+      "patchModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KeyVault.SecretAttributes",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2315,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KeyVault.Attributes.exp",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2338,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.KeyVault.Attributes.exp",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2338,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2338,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

@@ -1,0 +1,5461 @@
+{
+  "project": "specification/vmware/resource-manager/Microsoft.AVS/AVS",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'vmMembers' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 159,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'hostMembers' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 162,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'affinityStrength' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 165,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'azureHybridBenefitType' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 168,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'vmMembers' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 159,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'hostMembers' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 162,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'affinityStrength' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 165,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'azureHybridBenefitType' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 168,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'vmMembers' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "sourceFile": "placementPolicies.tsp",
+      "line": 159,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'hostMembers' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "sourceFile": "placementPolicies.tsp",
+      "line": 162,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'affinityStrength' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "sourceFile": "placementPolicies.tsp",
+      "line": 165,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'azureHybridBenefitType' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "sourceFile": "placementPolicies.tsp",
+      "line": 168,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Hosts.update",
+        "kind": "Operation",
+        "sourceFile": "hosts.tsp",
+        "line": 17,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/hosts/{hostId}",
+      "resource": {
+        "name": "Microsoft.AVS.Host",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.HostUpdate",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 79,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dhcpConfigurations/{dhcpId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkVmGroups.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/vmGroups/{vmGroupId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'vmMembers' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'hostMembers' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'affinityStrength' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 165,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'azureHybridBenefitType' in the PATCH body must be an updatable property of resource 'PlacementPolicy'.",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ClusterUpdate.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 398,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.Sku",
+      "counterpart": {
+        "name": "Microsoft.AVS.Cluster.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "common.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.Sku",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.SkuTier",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.SkuTier",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "size"
+      ],
+      "name": "size",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 111,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 111,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ClusterUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.ClusterUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.Cluster.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.ClusterProperties",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "clusterSize"
+      ],
+      "name": "clusterSize",
+      "patchModel": {
+        "name": "Microsoft.AVS.ClusterUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ClusterUpdateProperties.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.AVS.ClusterProperties.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "clusters.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AVS.Cluster",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 102,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "hosts"
+      ],
+      "name": "hosts",
+      "patchModel": {
+        "name": "Microsoft.AVS.ClusterUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "clusters.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ClusterUpdateProperties.hosts",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.ClusterProperties.hosts",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Hosts.update",
+        "kind": "Operation",
+        "sourceFile": "hosts.tsp",
+        "line": 17,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/hosts/{hostId}",
+      "resource": {
+        "name": "Microsoft.AVS.Host",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.HostUpdate",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 79,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.HostUpdate",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 79,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.Host",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.HostUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "hosts.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.HostUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.Host.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.HostProperties",
+      "target": {
+        "sourceFile": "hosts.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.Hosts.update",
+        "kind": "Operation",
+        "sourceFile": "hosts.tsp",
+        "line": 17,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/hosts/{hostId}",
+      "resource": {
+        "name": "Microsoft.AVS.Host",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.HostUpdate",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 79,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "licenses"
+      ],
+      "name": "licenses",
+      "patchModel": {
+        "name": "Microsoft.AVS.HostUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.HostProperties",
+        "kind": "Model",
+        "sourceFile": "hosts.tsp",
+        "line": 43,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.HostUpdateProperties.licenses",
+        "kind": "ModelProperty",
+        "sourceFile": "hosts.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.HostLicense[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.HostProperties.licenses",
+        "kind": "ModelProperty",
+        "sourceFile": "hosts.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.HostLicense[]",
+      "target": {
+        "sourceFile": "hosts.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.PlacementPolicy.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.PlacementPolicyProperties",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 156,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.PlacementPolicyState",
+      "counterpart": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.PlacementPolicyState",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 156,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "vmMembers"
+      ],
+      "name": "vmMembers",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties.vmMembers",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "hostMembers"
+      ],
+      "name": "hostMembers",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties.hostMembers",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "affinityStrength"
+      ],
+      "name": "affinityStrength",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties.affinityStrength",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 165,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.AffinityStrength",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 165,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PlacementPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/clusters/{clusterName}/placementPolicies/{placementPolicyName}",
+      "resource": {
+        "name": "Microsoft.AVS.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 111,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdate",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 146,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureHybridBenefitType"
+      ],
+      "name": "azureHybridBenefitType",
+      "patchModel": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PlacementPolicyProperties",
+        "kind": "Model",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PlacementPolicyUpdateProperties.azureHybridBenefitType",
+        "kind": "ModelProperty",
+        "sourceFile": "placementPolicies.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.AzureHybridBenefitType",
+      "target": {
+        "sourceFile": "placementPolicies.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 398,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.Sku",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloud.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "common.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.Sku",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.SkuTier",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.SkuTier",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "size"
+      ],
+      "name": "size",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 97,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 111,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 111,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloud.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 35,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 35,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.SystemAssignedServiceIdentityType",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 199,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.PrivateCloudUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloud.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.PrivateCloudProperties",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 199,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managementCluster"
+      ],
+      "name": "managementCluster",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.managementCluster",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.ManagementCluster",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.managementCluster",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 237,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.ManagementCluster",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managementCluster",
+        "clusterSize"
+      ],
+      "name": "clusterSize",
+      "patchModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ManagementCluster.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.AVS.ManagementCluster.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managementCluster",
+        "hosts"
+      ],
+      "name": "hosts",
+      "patchModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ManagementCluster.hosts",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.ManagementCluster.hosts",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managementCluster",
+        "vsanDatastoreName"
+      ],
+      "name": "vsanDatastoreName",
+      "patchModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.ManagementCluster",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 392,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.ManagementCluster.vsanDatastoreName",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.ManagementCluster.vsanDatastoreName",
+        "kind": "ModelProperty",
+        "sourceFile": "clusters.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "clusters.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "internet"
+      ],
+      "name": "internet",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.internet",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 208,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.InternetEnum",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.internet",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 240,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.InternetEnum",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 208,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "identitySources"
+      ],
+      "name": "identitySources",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.identitySources",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 213,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.IdentitySource[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.identitySources",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 245,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.IdentitySource[]",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 213,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption"
+      ],
+      "name": "encryption",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 220,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.Encryption",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 252,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.Encryption",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 220,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.AVS.Encryption",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.Encryption",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.Encryption.status",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 453,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.EncryptionState",
+      "counterpart": {
+        "name": "Microsoft.AVS.Encryption.status",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 453,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.EncryptionState",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 453,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties"
+      ],
+      "name": "keyVaultProperties",
+      "patchModel": {
+        "name": "Microsoft.AVS.Encryption",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.Encryption",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.Encryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 456,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.EncryptionKeyVaultProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.Encryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 456,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.EncryptionKeyVaultProperties",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 456,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties",
+        "keyName"
+      ],
+      "name": "keyName",
+      "patchModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 462,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 462,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 462,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties",
+        "keyVersion"
+      ],
+      "name": "keyVersion",
+      "patchModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 465,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 465,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 465,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties",
+        "keyVaultUrl"
+      ],
+      "name": "keyVaultUrl",
+      "patchModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 460,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyVaultUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 473,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.EncryptionKeyVaultProperties.keyVaultUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 473,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 473,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extendedNetworkBlocks"
+      ],
+      "name": "extendedNetworkBlocks",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.extendedNetworkBlocks",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 228,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.extendedNetworkBlocks",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 260,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 228,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.PrivateClouds.update",
+        "kind": "Operation",
+        "sourceFile": "privateClouds.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}",
+      "resource": {
+        "name": "Microsoft.AVS.PrivateCloud",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 169,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.PrivateCloudUpdate",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 191,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsZoneType"
+      ],
+      "name": "dnsZoneType",
+      "patchModel": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.PrivateCloudProperties",
+        "kind": "Model",
+        "sourceFile": "privateClouds.tsp",
+        "line": 235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.PrivateCloudUpdateProperties.dnsZoneType",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 231,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.DnsZoneType",
+      "counterpart": {
+        "name": "Microsoft.AVS.PrivateCloudProperties.dnsZoneType",
+        "kind": "ModelProperty",
+        "sourceFile": "privateClouds.tsp",
+        "line": 336,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.DnsZoneType",
+      "target": {
+        "sourceFile": "privateClouds.tsp",
+        "line": 231,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dhcpConfigurations/{dhcpId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+      "target": {
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dhcpConfigurations/{dhcpId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dhcpType"
+      ],
+      "name": "dhcpType",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.dhcpType",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.DhcpTypeEnum",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.dhcpType",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.DhcpTypeEnum",
+      "target": {
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dhcpConfigurations/{dhcpId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dhcpConfigurations/{dhcpId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcp",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 68,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 112,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDhcpEntity.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 112,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-dhcpConfigurations.tsp",
+        "line": 112,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsServiceIp"
+      ],
+      "name": "dnsServiceIp",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.dnsServiceIp",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.dnsServiceIp",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "defaultDnsZone"
+      ],
+      "name": "defaultDnsZone",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.defaultDnsZone",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.defaultDnsZone",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "fqdnZones"
+      ],
+      "name": "fqdnZones",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.fqdnZones",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 133,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.fqdnZones",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 133,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 133,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "logLevel"
+      ],
+      "name": "logLevel",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.logLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 136,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.DnsServiceLogLevelEnum",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.logLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 136,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.DnsServiceLogLevelEnum",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 136,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServices.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsServices/{dnsServiceId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsService",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 147,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsServiceProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 147,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsServices.tsp",
+        "line": 147,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domain"
+      ],
+      "name": "domain",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.domain",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.domain",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsServerIps"
+      ],
+      "name": "dnsServerIps",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.dnsServerIps",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.dnsServerIps",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sourceIp"
+      ],
+      "name": "sourceIp",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.sourceIp",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.sourceIp",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsServices"
+      ],
+      "name": "dnsServices",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.dnsServices",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.dnsServices",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZones.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/dnsZones/{dnsZoneId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZone",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkDnsZoneProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-dnsZones.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 115,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 115,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 115,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "direction"
+      ],
+      "name": "direction",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.direction",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 118,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.PortMirroringDirectionEnum",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.direction",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 118,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.PortMirroringDirectionEnum",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 118,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "source"
+      ],
+      "name": "source",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "destination"
+      ],
+      "name": "destination",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.destination",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.destination",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProfiles.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/portMirroringProfiles/{portMirroringId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroring",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 94,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkPortMirroringProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-portMirroringProfiles.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "connectedGateway"
+      ],
+      "name": "connectedGateway",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.connectedGateway",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.connectedGateway",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "subnet"
+      ],
+      "name": "subnet",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.subnet",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.subnet",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "subnet",
+        "dhcpRanges"
+      ],
+      "name": "dhcpRanges",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet.dhcpRanges",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet.dhcpRanges",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "subnet",
+        "gatewayAddress"
+      ],
+      "name": "gatewayAddress",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet.gatewayAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentSubnet.gatewayAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegments.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/segments/{segmentId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegment",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 72,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkSegmentProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-segments.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkVmGroups.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/vmGroups/{vmGroupId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+      "target": {
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkVmGroups.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/vmGroups/{vmGroupId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkVmGroups.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/vmGroups/{vmGroupId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "members"
+      ],
+      "name": "members",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.members",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.members",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AVS.WorkloadNetworkVmGroups.update",
+        "kind": "Operation",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AVS/privateClouds/{privateCloudName}/workloadNetworks/default/vmGroups/{vmGroupId}",
+      "resource": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroup",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties",
+        "kind": "Model",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 98,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.AVS.WorkloadNetworkVMGroupProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "workloadNetworks-vmGroups.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

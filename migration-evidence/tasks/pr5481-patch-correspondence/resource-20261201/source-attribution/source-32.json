@@ -1,0 +1,2720 @@
+{
+  "project": "specification/domainservices/resource-manager/Microsoft.AAD/DomainServices",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'accountName' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "sourceFile": "models.tsp",
+      "line": 1150,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'spn' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "sourceFile": "models.tsp",
+      "line": 1155,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'password' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "sourceFile": "models.tsp",
+      "line": 1161,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "target": {
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "compilerSuppressed": true
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'accountName' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'spn' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1155,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'password' in the PATCH body must be an updatable property of resource 'OuContainer'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1161,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainService.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.DomainServiceProperties",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainService.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.DomainServiceProperties",
+      "target": {
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainName"
+      ],
+      "name": "domainName",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 495,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 495,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 495,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replicaSets"
+      ],
+      "name": "replicaSets",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.replicaSets",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ReplicaSet[]",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.replicaSets",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ReplicaSet[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ldapsSettings"
+      ],
+      "name": "ldapsSettings",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.ldapsSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.LdapsSettings",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.ldapsSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.LdapsSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ldapsSettings",
+        "ldaps"
+      ],
+      "name": "ldaps",
+      "patchModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.LdapsSettings.ldaps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 752,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.Ldaps",
+      "counterpart": {
+        "name": "Microsoft.AAD.LdapsSettings.ldaps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 752,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.Ldaps",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 752,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ldapsSettings",
+        "pfxCertificate"
+      ],
+      "name": "pfxCertificate",
+      "patchModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.LdapsSettings.pfxCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.LdapsSettings.pfxCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ldapsSettings",
+        "pfxCertificatePassword"
+      ],
+      "name": "pfxCertificatePassword",
+      "patchModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.LdapsSettings.pfxCertificatePassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.LdapsSettings.pfxCertificatePassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ldapsSettings",
+        "externalAccess"
+      ],
+      "name": "externalAccess",
+      "patchModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.LdapsSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.LdapsSettings.externalAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 787,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ExternalAccess",
+      "counterpart": {
+        "name": "Microsoft.AAD.LdapsSettings.externalAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 787,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ExternalAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 787,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceForestSettings"
+      ],
+      "name": "resourceForestSettings",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.resourceForestSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ResourceForestSettings",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.resourceForestSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ResourceForestSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceForestSettings",
+        "settings"
+      ],
+      "name": "settings",
+      "patchModel": {
+        "name": "Microsoft.AAD.ResourceForestSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 793,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.ResourceForestSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 793,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ResourceForestSettings.settings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ForestTrust[]",
+      "counterpart": {
+        "name": "Microsoft.AAD.ResourceForestSettings.settings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ForestTrust[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceForestSettings",
+        "resourceForest"
+      ],
+      "name": "resourceForest",
+      "patchModel": {
+        "name": "Microsoft.AAD.ResourceForestSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 793,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.ResourceForestSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 793,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ResourceForestSettings.resourceForest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 803,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.ResourceForestSettings.resourceForest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 803,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 803,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings"
+      ],
+      "name": "domainSecuritySettings",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainSecuritySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.DomainSecuritySettings",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainSecuritySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.DomainSecuritySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "ntlmV1"
+      ],
+      "name": "ntlmV1",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.ntlmV1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 844,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.NtlmV1",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.ntlmV1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 844,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.NtlmV1",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 844,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "tlsV1"
+      ],
+      "name": "tlsV1",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.tlsV1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 849,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.TlsV1",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.tlsV1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 849,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.TlsV1",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 849,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "syncNtlmPasswords"
+      ],
+      "name": "syncNtlmPasswords",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncNtlmPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 854,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.SyncNtlmPasswords",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncNtlmPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 854,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.SyncNtlmPasswords",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 854,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "syncKerberosPasswords"
+      ],
+      "name": "syncKerberosPasswords",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncKerberosPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.SyncKerberosPasswords",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncKerberosPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.SyncKerberosPasswords",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "syncOnPremPasswords"
+      ],
+      "name": "syncOnPremPasswords",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncOnPremPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.SyncOnPremPasswords",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncOnPremPasswords",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.SyncOnPremPasswords",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "kerberosRc4Encryption"
+      ],
+      "name": "kerberosRc4Encryption",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.kerberosRc4Encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.KerberosRc4Encryption",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.kerberosRc4Encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.KerberosRc4Encryption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "kerberosArmoring"
+      ],
+      "name": "kerberosArmoring",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.kerberosArmoring",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.KerberosArmoring",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.kerberosArmoring",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.KerberosArmoring",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "ldapSigning"
+      ],
+      "name": "ldapSigning",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.ldapSigning",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 879,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.LdapSigning",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.ldapSigning",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 879,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.LdapSigning",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 879,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "channelBinding"
+      ],
+      "name": "channelBinding",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.channelBinding",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 884,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ChannelBinding",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.channelBinding",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 884,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ChannelBinding",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 884,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainSecuritySettings",
+        "syncOnPremSamAccountName"
+      ],
+      "name": "syncOnPremSamAccountName",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncOnPremSamAccountName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 889,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.SyncOnPremSamAccountName",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainSecuritySettings.syncOnPremSamAccountName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 889,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.SyncOnPremSamAccountName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 889,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domainConfigurationType"
+      ],
+      "name": "domainConfigurationType",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainConfigurationType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 557,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.domainConfigurationType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 557,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 557,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 562,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 562,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 562,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "filteredSync"
+      ],
+      "name": "filteredSync",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.filteredSync",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.FilteredSync",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.filteredSync",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.FilteredSync",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "syncScope"
+      ],
+      "name": "syncScope",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.syncScope",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 572,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.SyncScope",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.syncScope",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 572,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.SyncScope",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 572,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "notificationSettings"
+      ],
+      "name": "notificationSettings",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.notificationSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 577,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.NotificationSettings",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.notificationSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 577,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.NotificationSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 577,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "notificationSettings",
+        "notifyGlobalAdmins"
+      ],
+      "name": "notifyGlobalAdmins",
+      "patchModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.NotificationSettings.notifyGlobalAdmins",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 899,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.NotifyGlobalAdmins",
+      "counterpart": {
+        "name": "Microsoft.AAD.NotificationSettings.notifyGlobalAdmins",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 899,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.NotifyGlobalAdmins",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 899,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "notificationSettings",
+        "notifyDcAdmins"
+      ],
+      "name": "notifyDcAdmins",
+      "patchModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.NotificationSettings.notifyDcAdmins",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 904,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.NotifyDcAdmins",
+      "counterpart": {
+        "name": "Microsoft.AAD.NotificationSettings.notifyDcAdmins",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 904,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.NotifyDcAdmins",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 904,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "notificationSettings",
+        "additionalRecipients"
+      ],
+      "name": "additionalRecipients",
+      "patchModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.NotificationSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 895,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.NotificationSettings.additionalRecipients",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 909,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.AAD.NotificationSettings.additionalRecipients",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 909,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 909,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "configDiagnostics"
+      ],
+      "name": "configDiagnostics",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainServiceProperties.configDiagnostics",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 595,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ConfigDiagnostics",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainServiceProperties.configDiagnostics",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 595,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ConfigDiagnostics",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 595,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "configDiagnostics",
+        "lastExecuted"
+      ],
+      "name": "lastExecuted",
+      "patchModel": {
+        "name": "Microsoft.AAD.ConfigDiagnostics",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 953,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.ConfigDiagnostics",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 953,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ConfigDiagnostics.lastExecuted",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 959,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.AAD.ConfigDiagnostics.lastExecuted",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 959,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 959,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "configDiagnostics",
+        "validatorResults"
+      ],
+      "name": "validatorResults",
+      "patchModel": {
+        "name": "Microsoft.AAD.ConfigDiagnostics",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 953,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.ConfigDiagnostics",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 953,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ConfigDiagnostics.validatorResults",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 965,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AAD.ConfigDiagnosticsValidatorResult[]",
+      "counterpart": {
+        "name": "Microsoft.AAD.ConfigDiagnostics.validatorResults",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 965,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AAD.ConfigDiagnosticsValidatorResult[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 965,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainService.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainService.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainService.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainService.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "DomainService.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.DomainServices.update",
+        "kind": "Operation",
+        "sourceFile": "DomainService.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}",
+      "resource": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "etag"
+      ],
+      "name": "etag",
+      "patchModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.DomainService",
+        "kind": "Model",
+        "sourceFile": "DomainService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.DomainService.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainService.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AAD.DomainService.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainService.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "DomainService.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "jsonPath": [
+        "accountName"
+      ],
+      "name": "accountName",
+      "patchModel": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ContainerAccount.accountName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "jsonPath": [
+        "spn"
+      ],
+      "name": "spn",
+      "patchModel": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ContainerAccount.spn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1155,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1155,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AAD.OuContainers.update",
+        "kind": "Operation",
+        "sourceFile": "OuContainer.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}",
+      "resource": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "jsonPath": [
+        "password"
+      ],
+      "name": "password",
+      "patchModel": {
+        "name": "Microsoft.AAD.ContainerAccount",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1146,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AAD.OuContainer",
+        "kind": "Model",
+        "sourceFile": "OuContainer.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AAD.ContainerAccount.password",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1161,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1161,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "project": "specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "sourceFile": "AppServiceCertificateOrder.tsp",
+      "line": 60,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "sourceFile": "AppServiceCertificateResource.tsp",
+      "line": 62,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "target": {
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "target": {
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 455,
+        "column": 3
+      },
+      "propertyType": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResourceProperties",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.CertificateRegistration.AppServiceCertificateOrderProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 455,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "certificates"
+      ],
+      "name": "certificates",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 167,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResourceProperties.certificates",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.CertificateRegistration.AppServiceCertificate>",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderProperties.certificates",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 172,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.CertificateRegistration.AppServiceCertificate>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoRenew"
+      ],
+      "name": "autoRenew",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 167,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResourceProperties.autoRenew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 501,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderProperties.autoRenew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 208,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 501,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrders.update",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrderPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 451,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.ProxyOnlyResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 601,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateOrder.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "AppServiceCertificateOrder.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 601,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 625,
+        "column": 3
+      },
+      "propertyType": "Microsoft.CertificateRegistration.AppServiceCertificate",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.CertificateRegistration.AppServiceCertificate",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 625,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultId"
+      ],
+      "name": "keyVaultId",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 292,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 292,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate.keyVaultId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 296,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate.keyVaultId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 296,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 296,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultSecretName"
+      ],
+      "name": "keyVaultSecretName",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 292,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 292,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate.keyVaultSecretName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 301,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificate.keyVaultSecretName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 301,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 301,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResources.updateCertificate",
+        "kind": "Operation",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/certificates/{name}",
+      "resource": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificatePatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 621,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource",
+        "kind": "Model",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.CertificateRegistration.ProxyOnlyResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 601,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.CertificateRegistration.AppServiceCertificateResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "AppServiceCertificateResource.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 601,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

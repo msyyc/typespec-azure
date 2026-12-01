@@ -1,0 +1,767 @@
+{
+  "project": "specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "sourceFile": "Domain.tsp",
+      "line": 63,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifiers.updateOwnershipIdentifier",
+        "kind": "Operation",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/domainOwnershipIdentifiers/{name}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "target": {
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 786,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.Domain.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DomainRegistration.DomainProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 786,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "privacy"
+      ],
+      "name": "privacy",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 792,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 469,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties.privacy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 838,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainProperties.privacy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 515,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 838,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoRenew"
+      ],
+      "name": "autoRenew",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 792,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 469,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties.autoRenew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainProperties.autoRenew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 541,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsType"
+      ],
+      "name": "dnsType",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 792,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 469,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties.dnsType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 894,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DomainRegistration.DnsType",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainProperties.dnsType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 571,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DomainRegistration.DnsType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 894,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsZoneId"
+      ],
+      "name": "dnsZoneId",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 792,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 469,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties.dnsZoneId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 899,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainProperties.dnsZoneId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 576,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 899,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "targetDnsType"
+      ],
+      "name": "targetDnsType",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 792,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 469,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResourceProperties.targetDnsType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 904,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DomainRegistration.DnsType",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainProperties.targetDnsType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 581,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DomainRegistration.DnsType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 904,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.Domains.update",
+        "kind": "Operation",
+        "sourceFile": "Domain.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 782,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.Domain",
+        "kind": "Model",
+        "sourceFile": "Domain.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.ProxyOnlyResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 932,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.Domain.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "Domain.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 932,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifiers.updateOwnershipIdentifier",
+        "kind": "Operation",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/domainOwnershipIdentifiers/{name}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties",
+      "target": {
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifiers.updateOwnershipIdentifier",
+        "kind": "Operation",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/domainOwnershipIdentifiers/{name}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ownershipId"
+      ],
+      "name": "ownershipId",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties.ownershipId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 955,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifierProperties.ownershipId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 955,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 955,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifiers.updateOwnershipIdentifier",
+        "kind": "Operation",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/domainOwnershipIdentifiers/{name}",
+      "resource": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier",
+        "kind": "Model",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DomainRegistration.DomainOwnershipIdentifier.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "DomainOwnershipIdentifier.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

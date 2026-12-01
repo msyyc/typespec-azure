@@ -1,0 +1,1446 @@
+{
+  "project": "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'useIdentity' in the PATCH body must be an updatable property of resource 'StorageSyncService'.",
+      "sourceFile": "models.tsp",
+      "line": 723,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'identity' in the PATCH body must be an updatable property of resource 'RegisteredServer'.",
+      "sourceFile": "models.tsp",
+      "line": 2578,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.CloudEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/cloudEndpoints/{cloudEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.CloudEndpoint",
+        "kind": "Model",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1092,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.RegisteredServers.update",
+        "kind": "Operation",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}",
+      "resource": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'useIdentity' in the PATCH body must be an updatable property of resource 'StorageSyncService'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.RegisteredServers.update",
+        "kind": "Operation",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}",
+      "resource": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'identity' in the PATCH body must be an updatable property of resource 'RegisteredServer'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2578,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.StorageSyncService.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.StorageSyncServiceUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.StorageSyncService.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.StorageSyncServiceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "incomingTrafficPolicy"
+      ],
+      "name": "incomingTrafficPolicy",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 714,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 639,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateProperties.incomingTrafficPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 718,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.IncomingTrafficPolicy",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceProperties.incomingTrafficPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 643,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.IncomingTrafficPolicy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 718,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.StorageSyncServices.update",
+        "kind": "Operation",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.StorageSyncService",
+        "kind": "Model",
+        "sourceFile": "StorageSyncService.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "useIdentity"
+      ],
+      "name": "useIdentity",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 714,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 639,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceUpdateProperties.useIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.StorageSyncServiceProperties.useIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 668,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.CloudEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/cloudEndpoints/{cloudEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.CloudEndpoint",
+        "kind": "Model",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1092,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1092,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.CloudEndpoint",
+        "kind": "Model",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1096,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.CloudEndpointUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.CloudEndpoint.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.CloudEndpointProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1096,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.CloudEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/cloudEndpoints/{cloudEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.CloudEndpoint",
+        "kind": "Model",
+        "sourceFile": "CloudEndpoint.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1092,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "changeEnumerationIntervalDays"
+      ],
+      "name": "changeEnumerationIntervalDays",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1103,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.CloudEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.CloudEndpointUpdateProperties.changeEnumerationIntervalDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1109,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.CloudEndpointProperties.changeEnumerationIntervalDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 901,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1109,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2245,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpoint.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.ServerEndpointProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2245,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cloudTiering"
+      ],
+      "name": "cloudTiering",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.cloudTiering",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2255,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.FeatureStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.cloudTiering",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1382,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.FeatureStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2255,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "volumeFreeSpacePercent"
+      ],
+      "name": "volumeFreeSpacePercent",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.volumeFreeSpacePercent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2262,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.volumeFreeSpacePercent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tierFilesOlderThanDays"
+      ],
+      "name": "tierFilesOlderThanDays",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.tierFilesOlderThanDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2269,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.tierFilesOlderThanDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1396,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2269,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "offlineDataTransfer"
+      ],
+      "name": "offlineDataTransfer",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.offlineDataTransfer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2274,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.FeatureStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.offlineDataTransfer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1436,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.FeatureStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2274,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "offlineDataTransferShareName"
+      ],
+      "name": "offlineDataTransferShareName",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.offlineDataTransferShareName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2279,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.offlineDataTransferShareName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1453,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2279,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.ServerEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}",
+      "resource": {
+        "name": "Microsoft.StorageSync.ServerEndpoint",
+        "kind": "Model",
+        "sourceFile": "ServerEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2241,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "localCacheMode"
+      ],
+      "name": "localCacheMode",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2251,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.ServerEndpointUpdateProperties.localCacheMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2284,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.LocalCacheMode",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.ServerEndpointProperties.localCacheMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1475,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.LocalCacheMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2284,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.RegisteredServers.update",
+        "kind": "Operation",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}",
+      "resource": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2568,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageSync.RegisteredServerUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.RegisteredServer.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageSync.RegisteredServerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2568,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.RegisteredServers.update",
+        "kind": "Operation",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}",
+      "resource": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2574,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.RegisteredServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2341,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateProperties.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2578,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.RegisteredServerProperties.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2472,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2578,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageSync.RegisteredServers.update",
+        "kind": "Operation",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}",
+      "resource": {
+        "name": "Microsoft.StorageSync.RegisteredServer",
+        "kind": "Model",
+        "sourceFile": "RegisteredServer.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2563,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "applicationId"
+      ],
+      "name": "applicationId",
+      "patchModel": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2574,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageSync.RegisteredServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2341,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageSync.RegisteredServerUpdateProperties.applicationId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2583,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageSync.RegisteredServerProperties.applicationId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2466,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2583,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

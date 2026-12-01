@@ -1,0 +1,763 @@
+{
+  "project": "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'NewRelicMonitorResource'.",
+      "sourceFile": "models.tsp",
+      "line": 774,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'TagRule'.",
+      "sourceFile": "models.tsp",
+      "line": 1207,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.TagRules.update",
+        "kind": "Operation",
+        "sourceFile": "TagRule.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/tagRules/{ruleSetName}",
+      "resource": {
+        "name": "NewRelic.Observability.TagRule",
+        "kind": "Model",
+        "sourceFile": "TagRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.TagRuleUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1203,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'NewRelicMonitorResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 774,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.TagRules.update",
+        "kind": "Operation",
+        "sourceFile": "TagRule.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/tagRules/{ruleSetName}",
+      "resource": {
+        "name": "NewRelic.Observability.TagRule",
+        "kind": "Model",
+        "sourceFile": "TagRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.TagRuleUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1203,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'TagRule'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1207,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 769,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 769,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.NewRelicMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 759,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource",
+        "kind": "Model",
+        "sourceFile": "NewRelicMonitorResource.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.NewRelicMonitorResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 774,
+        "column": 3
+      },
+      "propertyType": "NewRelic.Observability.NewRelicMonitorResourceUpdateProperties",
+      "counterpart": {
+        "name": "NewRelic.Observability.NewRelicMonitorResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "NewRelic.Observability.MonitorProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 774,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.TagRules.update",
+        "kind": "Operation",
+        "sourceFile": "TagRule.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/tagRules/{ruleSetName}",
+      "resource": {
+        "name": "NewRelic.Observability.TagRule",
+        "kind": "Model",
+        "sourceFile": "TagRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.TagRuleUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1203,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "NewRelic.Observability.TagRuleUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1203,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.TagRule",
+        "kind": "Model",
+        "sourceFile": "TagRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.TagRuleUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1207,
+        "column": 3
+      },
+      "propertyType": "NewRelic.Observability.TagRuleUpdateProperties",
+      "counterpart": {
+        "name": "NewRelic.Observability.TagRule.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "NewRelic.Observability.MonitoringTagRulesProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1207,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "NewRelic.Observability.SubscriptionList",
+      "counterpart": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "NewRelic.Observability.SubscriptionList",
+      "target": {
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "patchOperation"
+      ],
+      "name": "patchOperation",
+      "patchModel": {
+        "name": "NewRelic.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1232,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1232,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.SubscriptionList.patchOperation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1237,
+        "column": 3
+      },
+      "propertyType": "NewRelic.Observability.PatchOperation",
+      "counterpart": {
+        "name": "NewRelic.Observability.SubscriptionList.patchOperation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1237,
+        "column": 3
+      },
+      "counterpartType": "NewRelic.Observability.PatchOperation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1237,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "NewRelic.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/NewRelic.Observability/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "NewRelic.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoredSubscriptionList"
+      ],
+      "name": "monitoredSubscriptionList",
+      "patchModel": {
+        "name": "NewRelic.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1232,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "NewRelic.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1232,
+        "column": 7
+      },
+      "property": {
+        "name": "NewRelic.Observability.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1243,
+        "column": 3
+      },
+      "propertyType": "NewRelic.Observability.MonitoredSubscription[]",
+      "counterpart": {
+        "name": "NewRelic.Observability.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1243,
+        "column": 3
+      },
+      "counterpartType": "NewRelic.Observability.MonitoredSubscription[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1243,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

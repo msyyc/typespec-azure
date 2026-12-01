@@ -1,0 +1,819 @@
+{
+  "project": "specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'prefixConfigurations' must be compatible with the resource property.",
+      "sourceFile": "workspace.tsp",
+      "line": 94,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'prefixConfigurations' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 118,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 118,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 22,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.StorageDiscoverySku",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 22,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.StorageDiscoverySku",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 22,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate.description",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "workspaceRoots"
+      ],
+      "name": "workspaceRoots",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate.workspaceRoots",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier[]",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties.workspaceRoots",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier[]",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "scopes"
+      ],
+      "name": "scopes",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate.scopes",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.StorageDiscoveryScope[]",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties.scopes",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.StorageDiscoveryScope[]",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capabilities"
+      ],
+      "name": "capabilities",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspacePropertiesUpdate.capabilities",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilitiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceProperties.capabilities",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilities",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capabilities",
+        "azureBlobStorage"
+      ],
+      "name": "azureBlobStorage",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilitiesUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 75,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilities",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 144,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilitiesUpdate.azureBlobStorage",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.AzureBlobStorageCapabilityUpdate",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryCapabilities.azureBlobStorage",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.AzureBlobStorageCapability",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capabilities",
+        "azureBlobStorage",
+        "capacityDetails"
+      ],
+      "name": "capacityDetails",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapabilityUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 88,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapability",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapabilityUpdate.capacityDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.CapacityDetailsUpdate",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapability.capacityDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.CapacityDetails",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capabilities",
+        "azureBlobStorage",
+        "capacityDetails",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.CapacityDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.CapacityDetails",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 170,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.CapacityDetailsUpdate.status",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.CapabilityStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.CapacityDetails.status",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 172,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.CapabilityStatus",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaces.update",
+        "kind": "Operation",
+        "sourceFile": "workspace.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/{storageDiscoveryWorkspaceName}",
+      "resource": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspace",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageDiscovery.StorageDiscoveryWorkspaceUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capabilities",
+        "azureBlobStorage",
+        "prefixConfigurations"
+      ],
+      "name": "prefixConfigurations",
+      "patchModel": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapabilityUpdate",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 88,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapability",
+        "kind": "Model",
+        "sourceFile": "workspace.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapabilityUpdate.prefixConfigurations",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageDiscovery.PrefixConfigurationUpdate[]",
+      "counterpart": {
+        "name": "Microsoft.StorageDiscovery.AzureBlobStorageCapability.prefixConfigurations",
+        "kind": "ModelProperty",
+        "sourceFile": "workspace.tsp",
+        "line": 163,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageDiscovery.PrefixConfiguration[]",
+      "target": {
+        "sourceFile": "workspace.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    }
+  ]
+}

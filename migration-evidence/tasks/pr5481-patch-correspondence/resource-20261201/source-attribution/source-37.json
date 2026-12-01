@@ -1,0 +1,2999 @@
+{
+  "project": "specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'baseSizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "sourceFile": "models.tsp",
+      "line": 707,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'extendedCapacitySizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "sourceFile": "models.tsp",
+      "line": 713,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'totalIops' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "sourceFile": "models.tsp",
+      "line": 730,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'totalMBps' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "sourceFile": "models.tsp",
+      "line": 738,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'totalSizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "sourceFile": "models.tsp",
+      "line": 745,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'networkAcls' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 1033,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'reservedIops' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 1046,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'reservedMBps' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 1055,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'baseSizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 707,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'extendedCapacitySizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'totalIops' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 730,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'totalMBps' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'totalSizeTiB' in the PATCH body must be an updatable property of resource 'ElasticSan'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'networkAcls' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1033,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'reservedIops' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1046,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'reservedMBps' in the PATCH body must be an updatable property of resource 'VolumeGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1055,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSan.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.ElasticSanProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "baseSizeTiB"
+      ],
+      "name": "baseSizeTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.baseSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 707,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.baseSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 459,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 707,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extendedCapacitySizeTiB"
+      ],
+      "name": "extendedCapacitySizeTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.extendedCapacitySizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.extendedCapacitySizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 718,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.PublicNetworkAccess",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 536,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.PublicNetworkAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 718,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties"
+      ],
+      "name": "autoScaleProperties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.autoScaleProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.AutoScaleProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.autoScaleProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 541,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.AutoScaleProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties",
+        "scaleUpProperties"
+      ],
+      "name": "scaleUpProperties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.AutoScaleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 650,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.AutoScaleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 650,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.AutoScaleProperties.scaleUpProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 654,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.ScaleUpProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.AutoScaleProperties.scaleUpProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 654,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.ScaleUpProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 654,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties",
+        "scaleUpProperties",
+        "unusedSizeTiB"
+      ],
+      "name": "unusedSizeTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.unusedSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 664,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.unusedSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 664,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 664,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties",
+        "scaleUpProperties",
+        "increaseCapacityUnitByTiB"
+      ],
+      "name": "increaseCapacityUnitByTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.increaseCapacityUnitByTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 669,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.increaseCapacityUnitByTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 669,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 669,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties",
+        "scaleUpProperties",
+        "capacityUnitScaleUpLimitTiB"
+      ],
+      "name": "capacityUnitScaleUpLimitTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.capacityUnitScaleUpLimitTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 674,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.capacityUnitScaleUpLimitTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 674,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 674,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "autoScaleProperties",
+        "scaleUpProperties",
+        "autoScalePolicyEnforcement"
+      ],
+      "name": "autoScalePolicyEnforcement",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 660,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.autoScalePolicyEnforcement",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 679,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.AutoScalePolicyEnforcement",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ScaleUpProperties.autoScalePolicyEnforcement",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 679,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.AutoScalePolicyEnforcement",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 679,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "totalIops"
+      ],
+      "name": "totalIops",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.totalIops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 730,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.totalIops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 493,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 730,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "totalMBps"
+      ],
+      "name": "totalMBps",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.totalMBps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.totalMBps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 510,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "totalSizeTiB"
+      ],
+      "name": "totalSizeTiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdateProperties.totalSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ElasticSanProperties.totalSizeTiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 525,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.ElasticSans.update",
+        "kind": "Operation",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 685,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ElasticSan",
+        "kind": "Model",
+        "sourceFile": "ElasticSan.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ElasticSanUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 696,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 696,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.VolumeUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.Volume.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.VolumeProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sizeGiB"
+      ],
+      "name": "sizeGiB",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties.sizeGiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeProperties.sizeGiB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1082,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "oldManagedBy"
+      ],
+      "name": "oldManagedBy",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties.oldManagedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1219,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.ManagedByInfo",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeProperties.oldManagedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1095,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.ManagedByInfo",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1219,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "oldManagedBy",
+        "resourceId"
+      ],
+      "name": "resourceId",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.ManagedByInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1165,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.ManagedByInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1165,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.ManagedByInfo.resourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1169,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.ManagedByInfo.resourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1169,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1169,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "Volume.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.Volume",
+        "kind": "Model",
+        "sourceFile": "Volume.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1197,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedBy"
+      ],
+      "name": "managedBy",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeUpdateProperties.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1227,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.ManagedByResources[]",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeProperties.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1103,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.ManagedByResources[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1227,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1001,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.Identity",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroup.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.Identity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1001,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 756,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 756,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 772,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.IdentityType",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 772,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.IdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 772,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 756,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 756,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 778,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.ElasticSan.UserAssignedIdentity>",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 778,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.ElasticSan.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 778,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1007,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroup.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.VolumeGroupProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1007,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "protocolType"
+      ],
+      "name": "protocolType",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.protocolType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1017,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.StorageTargetType",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.protocolType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 823,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.StorageTargetType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1017,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption"
+      ],
+      "name": "encryption",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1022,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.EncryptionType",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 828,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.EncryptionType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1022,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties"
+      ],
+      "name": "encryptionProperties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.encryptionProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.EncryptionProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.encryptionProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 833,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.EncryptionProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "keyVaultProperties"
+      ],
+      "name": "keyVaultProperties",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 892,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 892,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.KeyVaultProperties",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.KeyVaultProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "keyVaultProperties",
+        "keyName"
+      ],
+      "name": "keyName",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 911,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 911,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 911,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "keyVaultProperties",
+        "keyVersion"
+      ],
+      "name": "keyVersion",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 916,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 916,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 916,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "keyVaultProperties",
+        "keyVaultUri"
+      ],
+      "name": "keyVaultUri",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyVaultUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 921,
+        "column": 3
+      },
+      "propertyType": "url",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.KeyVaultProperties.keyVaultUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 921,
+        "column": 3
+      },
+      "counterpartType": "url",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 921,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 892,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 892,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 901,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.EncryptionIdentity",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.EncryptionProperties.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 901,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.EncryptionIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 901,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionProperties",
+        "identity",
+        "userAssignedIdentity"
+      ],
+      "name": "userAssignedIdentity",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.EncryptionIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 947,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.EncryptionIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 947,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.EncryptionIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.EncryptionIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkAcls"
+      ],
+      "name": "networkAcls",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1033,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.NetworkRuleSet",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.networkAcls",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 839,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.NetworkRuleSet",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1033,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enforceDataIntegrityCheckForIscsi"
+      ],
+      "name": "enforceDataIntegrityCheckForIscsi",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.enforceDataIntegrityCheckForIscsi",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1038,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.enforceDataIntegrityCheckForIscsi",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 850,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1038,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "reservedIops"
+      ],
+      "name": "reservedIops",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.reservedIops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1046,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.reservedIops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1046,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "reservedMBps"
+      ],
+      "name": "reservedMBps",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.reservedMBps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1055,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.reservedMBps",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 873,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1055,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deleteRetentionPolicy"
+      ],
+      "name": "deleteRetentionPolicy",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 813,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdateProperties.deleteRetentionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1061,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.VolumeGroupProperties.deleteRetentionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 886,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1061,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deleteRetentionPolicy",
+        "policyState"
+      ],
+      "name": "policyState",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 983,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 983,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy.policyState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 985,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ElasticSan.PolicyState",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy.policyState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 985,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ElasticSan.PolicyState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 985,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ElasticSan.VolumeGroups.update",
+        "kind": "Operation",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ElasticSan/elasticSans/{elasticSanName}/volumegroups/{volumeGroupName}",
+      "resource": {
+        "name": "Microsoft.ElasticSan.VolumeGroup",
+        "kind": "Model",
+        "sourceFile": "VolumeGroup.tsp",
+        "line": 25,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ElasticSan.VolumeGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 997,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deleteRetentionPolicy",
+        "retentionPeriodDays"
+      ],
+      "name": "retentionPeriodDays",
+      "patchModel": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 983,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 983,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy.retentionPeriodDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 991,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ElasticSan.DeleteRetentionPolicy.retentionPeriodDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 991,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 991,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

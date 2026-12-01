@@ -1,0 +1,4318 @@
+{
+  "project": "specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'Vault'.",
+      "sourceFile": "models.tsp",
+      "line": 1516,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'Vault'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchVault.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1495,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.VaultProperties",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Vault.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.VaultProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1495,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "upgradeDetails"
+      ],
+      "name": "upgradeDetails",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.upgradeDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 846,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.UpgradeDetails",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.upgradeDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 846,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.UpgradeDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 846,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption"
+      ],
+      "name": "encryption",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 869,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties"
+      ],
+      "name": "keyVaultProperties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1109,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CmkKeyVaultProperties",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1109,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CmkKeyVaultProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1109,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties",
+        "keyUri"
+      ],
+      "name": "keyUri",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.CmkKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1125,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.CmkKeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1125,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.CmkKeyVaultProperties.keyUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.CmkKeyVaultProperties.keyUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "kekIdentity"
+      ],
+      "name": "kekIdentity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.kekIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1114,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CmkKekIdentity",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.kekIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1114,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CmkKekIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1114,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "kekIdentity",
+        "useSystemAssignedIdentity"
+      ],
+      "name": "useSystemAssignedIdentity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity.useSystemAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1139,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity.useSystemAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1139,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1139,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "kekIdentity",
+        "userAssignedIdentity"
+      ],
+      "name": "userAssignedIdentity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.CmkKekIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "infrastructureEncryption"
+      ],
+      "name": "infrastructureEncryption",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.infrastructureEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1119,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.InfrastructureEncryptionState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesEncryption.infrastructureEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1119,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.InfrastructureEncryptionState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1119,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "moveDetails"
+      ],
+      "name": "moveDetails",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.moveDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.VaultPropertiesMoveDetails",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.moveDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.VaultPropertiesMoveDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 874,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 891,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.PublicNetworkAccess",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 891,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.PublicNetworkAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 891,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings"
+      ],
+      "name": "monitoringSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.monitoringSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.MonitoringSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.monitoringSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.MonitoringSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 896,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "azureMonitorAlertSettings"
+      ],
+      "name": "azureMonitorAlertSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1187,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1187,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings.azureMonitorAlertSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1191,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings.azureMonitorAlertSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1191,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1191,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "azureMonitorAlertSettings",
+        "alertsForAllJobFailures"
+      ],
+      "name": "alertsForAllJobFailures",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllJobFailures",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1204,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AlertsState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllJobFailures",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1204,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AlertsState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1204,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "azureMonitorAlertSettings",
+        "alertsForAllReplicationIssues"
+      ],
+      "name": "alertsForAllReplicationIssues",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllReplicationIssues",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AlertsState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllReplicationIssues",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AlertsState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "azureMonitorAlertSettings",
+        "alertsForAllFailoverIssues"
+      ],
+      "name": "alertsForAllFailoverIssues",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1202,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllFailoverIssues",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AlertsState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.AzureMonitorAlertSettings.alertsForAllFailoverIssues",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AlertsState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1208,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "classicAlertSettings"
+      ],
+      "name": "classicAlertSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1187,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1187,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings.classicAlertSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1196,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ClassicAlertSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.MonitoringSettings.classicAlertSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1196,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ClassicAlertSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1196,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "classicAlertSettings",
+        "alertsForCriticalOperations"
+      ],
+      "name": "alertsForCriticalOperations",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1214,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1214,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings.alertsForCriticalOperations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1216,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AlertsState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings.alertsForCriticalOperations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1216,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AlertsState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1216,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringSettings",
+        "classicAlertSettings",
+        "emailNotificationsForSiteRecovery"
+      ],
+      "name": "emailNotificationsForSiteRecovery",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1214,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1214,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings.emailNotificationsForSiteRecovery",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1218,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AlertsState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ClassicAlertSettings.emailNotificationsForSiteRecovery",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1218,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AlertsState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1218,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "costManagementSettings"
+      ],
+      "name": "costManagementSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.costManagementSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 902,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CostManagementSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.costManagementSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 902,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CostManagementSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 902,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "costManagementSettings",
+        "granularityLevel"
+      ],
+      "name": "granularityLevel",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.CostManagementSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1225,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.CostManagementSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1225,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.CostManagementSettings.granularityLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1229,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.GranularityLevel",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.CostManagementSettings.granularityLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1229,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.GranularityLevel",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1229,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "restoreSettings"
+      ],
+      "name": "restoreSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.restoreSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.RestoreSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.restoreSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.RestoreSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 907,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "restoreSettings",
+        "crossSubscriptionRestoreSettings"
+      ],
+      "name": "crossSubscriptionRestoreSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.RestoreSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1235,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.RestoreSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1235,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.RestoreSettings.crossSubscriptionRestoreSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1239,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.RestoreSettings.crossSubscriptionRestoreSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1239,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1239,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "restoreSettings",
+        "crossSubscriptionRestoreSettings",
+        "crossSubscriptionRestoreState"
+      ],
+      "name": "crossSubscriptionRestoreState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1245,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1245,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings.crossSubscriptionRestoreState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CrossSubscriptionRestoreState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.CrossSubscriptionRestoreSettings.crossSubscriptionRestoreState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CrossSubscriptionRestoreState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "redundancySettings"
+      ],
+      "name": "redundancySettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.redundancySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 912,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.redundancySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 912,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 912,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "redundancySettings",
+        "standardTierStorageRedundancy"
+      ],
+      "name": "standardTierStorageRedundancy",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings.standardTierStorageRedundancy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StandardTierStorageRedundancy",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings.standardTierStorageRedundancy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StandardTierStorageRedundancy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1257,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "redundancySettings",
+        "crossRegionRestore"
+      ],
+      "name": "crossRegionRestore",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1253,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings.crossRegionRestore",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.CrossRegionRestore",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultPropertiesRedundancySettings.crossRegionRestore",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.CrossRegionRestore",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings"
+      ],
+      "name": "securitySettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.securitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 917,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SecuritySettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.securitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 917,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SecuritySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 917,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "immutabilitySettings"
+      ],
+      "name": "immutabilitySettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.immutabilitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1272,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ImmutabilitySettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.immutabilitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1272,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ImmutabilitySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1272,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "immutabilitySettings",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1294,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1294,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1296,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ImmutabilityState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1296,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ImmutabilityState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1296,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "immutabilitySettings",
+        "configuration"
+      ],
+      "name": "configuration",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1294,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1294,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings.configuration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1304,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ImmutabilitySettings.configuration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1304,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1304,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "immutabilitySettings",
+        "configuration",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1313,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ImmutabilityType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1313,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ImmutabilityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1313,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "immutabilitySettings",
+        "configuration",
+        "durationInDays"
+      ],
+      "name": "durationInDays",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration.durationInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1320,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.ImmutabilityConfiguration.durationInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1320,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1320,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "softDeleteSettings"
+      ],
+      "name": "softDeleteSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.softDeleteSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1277,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SoftDeleteSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.softDeleteSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1277,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SoftDeleteSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1277,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "softDeleteSettings",
+        "softDeleteState"
+      ],
+      "name": "softDeleteState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.softDeleteState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1328,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SoftDeleteState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.softDeleteState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1328,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SoftDeleteState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1328,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "softDeleteSettings",
+        "softDeleteRetentionPeriodInDays"
+      ],
+      "name": "softDeleteRetentionPeriodInDays",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.softDeleteRetentionPeriodInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1333,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.softDeleteRetentionPeriodInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1333,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1333,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "softDeleteSettings",
+        "enhancedSecurityState"
+      ],
+      "name": "enhancedSecurityState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.enhancedSecurityState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1336,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.EnhancedSecurityState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SoftDeleteSettings.enhancedSecurityState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1336,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.EnhancedSecurityState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1336,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "sourceScanConfiguration"
+      ],
+      "name": "sourceScanConfiguration",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1268,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.sourceScanConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1288,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SourceScanConfiguration",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SecuritySettings.sourceScanConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1288,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SourceScanConfiguration",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1288,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "sourceScanConfiguration",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1342,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1342,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1344,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.State",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1344,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.State",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1344,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "sourceScanConfiguration",
+        "sourceScanIdentity"
+      ],
+      "name": "sourceScanIdentity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1342,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1342,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration.sourceScanIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1349,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.AssociatedIdentity",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.SourceScanConfiguration.sourceScanIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1349,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.AssociatedIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1349,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "sourceScanConfiguration",
+        "sourceScanIdentity",
+        "operationIdentityType"
+      ],
+      "name": "operationIdentityType",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1355,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1355,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity.operationIdentityType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1359,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.IdentityType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity.operationIdentityType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1359,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.IdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1359,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "sourceScanConfiguration",
+        "sourceScanIdentity",
+        "userAssignedIdentity"
+      ],
+      "name": "userAssignedIdentity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1355,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1355,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1364,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.AssociatedIdentity.userAssignedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1364,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1364,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceGuardOperationRequests"
+      ],
+      "name": "resourceGuardOperationRequests",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.resourceGuardOperationRequests",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 934,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.resourceGuardOperationRequests",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 934,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 934,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "regionOfChoiceSettings"
+      ],
+      "name": "regionOfChoiceSettings",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.regionOfChoiceSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 940,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.RegionOfChoiceSettings",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultProperties.regionOfChoiceSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 940,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.RegionOfChoiceSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 940,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "regionOfChoiceSettings",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.RegionOfChoiceSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1845,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.RegionOfChoiceSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1845,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.RegionOfChoiceSettings.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1849,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.State",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.RegionOfChoiceSettings.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1849,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.State",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1849,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchVault.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1500,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.Sku",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Vault.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "Vault.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.Sku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1500,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SkuName",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SkuName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1379,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1379,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1379,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "size"
+      ],
+      "name": "size",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1394,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1394,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1394,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchVault.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1505,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.IdentityData",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Vault.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Vault.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.IdentityData",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1505,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.IdentityData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 790,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.IdentityData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 790,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.IdentityData.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.ResourceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.IdentityData.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.ResourceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.IdentityData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 790,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.IdentityData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 790,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.IdentityData.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.RecoveryServices.UserIdentity>",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.IdentityData.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.RecoveryServices.UserIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchTrackedResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.azureLocation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchTrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1522,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1522,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.Vaults.update",
+        "kind": "Operation",
+        "sourceFile": "Vault.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "jsonPath": [
+        "etag"
+      ],
+      "name": "etag",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.Vault",
+        "kind": "Model",
+        "sourceFile": "Vault.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchTrackedResource.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1527,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.Vault.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "Vault.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1527,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.VaultExtendedInfo",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.VaultExtendedInfo",
+      "target": {
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "integrityKey"
+      ],
+      "name": "integrityKey",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.integrityKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1539,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.integrityKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1539,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1539,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionKey"
+      ],
+      "name": "encryptionKey",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.encryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1545,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.encryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1545,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1545,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionKeyThumbprint"
+      ],
+      "name": "encryptionKeyThumbprint",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.encryptionKeyThumbprint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1550,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.encryptionKeyThumbprint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1550,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1550,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "algorithm"
+      ],
+      "name": "algorithm",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1534,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.algorithm",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1555,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfo.algorithm",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1555,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1555,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResources.update",
+        "kind": "Operation",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/extendedInformation/vaultExtendedInfo",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "etag"
+      ],
+      "name": "etag",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource",
+        "kind": "Model",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.VaultExtendedInfoResource.etag",
+        "kind": "ModelProperty",
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "VaultExtendedInfoResource.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

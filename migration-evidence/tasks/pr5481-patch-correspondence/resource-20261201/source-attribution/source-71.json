@@ -1,0 +1,889 @@
+{
+  "project": "specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'deviceGroupId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 795,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'deviceGroupId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 795,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'deviceGroupId' in the PATCH body must be an updatable property of resource 'Device'.",
+      "sourceFile": "models.tsp",
+      "line": 795,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Catalogs.update",
+        "kind": "Operation",
+        "sourceFile": "catalog.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Catalog",
+        "kind": "Model",
+        "sourceFile": "catalog.tsp",
+        "line": 13,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.CatalogUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 341,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Products.update",
+        "kind": "Operation",
+        "sourceFile": "product.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Product",
+        "kind": "Model",
+        "sourceFile": "product.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.ProductUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 705,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Devices.update",
+        "kind": "Operation",
+        "sourceFile": "device.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}/devices/{deviceName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Device",
+        "kind": "Model",
+        "sourceFile": "device.tsp",
+        "line": 12,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Devices.update",
+        "kind": "Operation",
+        "sourceFile": "device.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}/devices/{deviceName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Device",
+        "kind": "Model",
+        "sourceFile": "device.tsp",
+        "line": 12,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'deviceGroupId' in the PATCH body must be an updatable property of resource 'Device'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 795,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Catalogs.update",
+        "kind": "Operation",
+        "sourceFile": "catalog.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Catalog",
+        "kind": "Model",
+        "sourceFile": "catalog.tsp",
+        "line": 13,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.CatalogUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 341,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.CatalogUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 341,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.Catalog",
+        "kind": "Model",
+        "sourceFile": "catalog.tsp",
+        "line": 13,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.CatalogUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 346,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 346,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Products.update",
+        "kind": "Operation",
+        "sourceFile": "product.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Product",
+        "kind": "Model",
+        "sourceFile": "product.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.ProductUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 705,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.ProductUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 705,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.Product",
+        "kind": "Model",
+        "sourceFile": "product.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.ProductUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 711,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.ProductUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.Product.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.ProductProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 711,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Products.update",
+        "kind": "Operation",
+        "sourceFile": "product.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Product",
+        "kind": "Model",
+        "sourceFile": "product.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.ProductUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 705,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.ProductUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 717,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.ProductProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.ProductUpdateProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 721,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.ProductProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 721,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroup.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.DeviceGroupProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 739,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 546,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 550,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "osFeedType"
+      ],
+      "name": "osFeedType",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 739,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 546,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties.osFeedType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.OSFeedType",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties.osFeedType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 555,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.OSFeedType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "updatePolicy"
+      ],
+      "name": "updatePolicy",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 739,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 546,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties.updatePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 753,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.UpdatePolicy",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties.updatePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 560,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.UpdatePolicy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 753,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "allowCrashDumpsCollection"
+      ],
+      "name": "allowCrashDumpsCollection",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 739,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 546,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties.allowCrashDumpsCollection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 758,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.AllowCrashDumpCollection",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties.allowCrashDumpsCollection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 565,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.AllowCrashDumpCollection",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 758,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.DeviceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.DeviceGroup",
+        "kind": "Model",
+        "sourceFile": "deviceGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "regionalDataBoundary"
+      ],
+      "name": "regionalDataBoundary",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 739,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 546,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceGroupUpdateProperties.regionalDataBoundary",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.RegionalDataBoundary",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.DeviceGroupProperties.regionalDataBoundary",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 570,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.RegionalDataBoundary",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Devices.update",
+        "kind": "Operation",
+        "sourceFile": "device.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}/devices/{deviceName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Device",
+        "kind": "Model",
+        "sourceFile": "device.tsp",
+        "line": 12,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.Device",
+        "kind": "Model",
+        "sourceFile": "device.tsp",
+        "line": 12,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureSphere.DeviceUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureSphere.Device.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureSphere.DeviceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureSphere.Devices.update",
+        "kind": "Operation",
+        "sourceFile": "device.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureSphere/catalogs/{catalogName}/products/{productName}/deviceGroups/{deviceGroupName}/devices/{deviceName}",
+      "resource": {
+        "name": "Microsoft.AzureSphere.Device",
+        "kind": "Model",
+        "sourceFile": "device.tsp",
+        "line": 12,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureSphere.DeviceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deviceGroupId"
+      ],
+      "name": "deviceGroupId",
+      "patchModel": {
+        "name": "Microsoft.AzureSphere.DeviceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureSphere.DeviceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 640,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureSphere.DeviceUpdateProperties.deviceGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 795,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 795,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

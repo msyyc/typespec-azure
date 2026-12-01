@@ -1,0 +1,1110 @@
+[
+  {
+    "case": "resource-unknown-property",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { extra?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\resource-unknown-property",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\resource-unknown-property",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "compatible-resource-subset",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { value?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\compatible-resource-subset",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\compatible-resource-subset",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "incompatible-property-type",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { value?: int32; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\incompatible-property-type",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\incompatible-property-type",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The type of PATCH property 'value' must be compatible with the resource property.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The type of PATCH property 'value' must be compatible with the resource property.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "explicit-reset",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { value?: string | null; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\explicit-reset",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\explicit-reset",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "property-constraints-outside-scope",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ @maxLength(10) value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { value?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\property-constraints-outside-scope",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\property-constraints-outside-scope",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "update-only-not-create-input",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ @visibility(Lifecycle.Update) value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { value?: string; };\n  }>;\n  @parameterVisibility(Lifecycle.Create) create is ArmResourceCreateOrReplaceSync<Widget>;\n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\update-only-not-create-input",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\update-only-not-create-input",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "suppressed-authored-property",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { #suppress \"@azure-tools/typespec-azure-resource-manager/arm-resource-patch\" \"Intentional exception.\"\nextra?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\suppressed-authored-property",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\suppressed-authored-property",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "empty-associated-body",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\nmodel Widget is ProxyResource<{}> { ...ResourceNameParameter<Widget>; }\n      @armResourceOperations interface Widgets {\n        update is ArmCustomPatchSync<Widget, PatchModel = {}>;\n      }\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\empty-associated-body",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\empty-associated-body",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The PATCH request body must contain at least one updatable property.",
+          "sourceFile": "main.tsp",
+          "line": 7,
+          "column": 9
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The PATCH request body must contain at least one updatable property.",
+          "sourceFile": "main.tsp",
+          "line": 7,
+          "column": 9
+        }
+      ],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "unassociated-http-outside-scope",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n@route(\"/custom\") @put op replace(@body body: { value?: string }): void;@route(\"/custom\") @patch op update(@body body: { extra?: string }): void;\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\unassociated-http-outside-scope",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "target-only"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\unassociated-http-outside-scope",
+      "status": "success",
+      "rawDiagnostics": [],
+      "diagnostics": [],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultActivation": "not-assessed"
+    }
+  },
+  {
+    "case": "configured-disable-explicitly-overridden",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { extra?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\configured-disable-explicitly-overridden",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "configured"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\configured-disable-explicitly-overridden",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "ambientDiagnostics": [],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        }
+      ],
+      "defaultTargetDiagnostics": []
+    }
+  },
+  {
+    "case": "arm-all-activation",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { extra?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\arm-all-activation",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "configured"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\arm-all-activation",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "ambientDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-common-types-version",
+          "severity": "warning",
+          "message": "Specify the ARM common-types version using the @armCommonTypesVersion decorator on the service namespace or on each version of the service version enum.",
+          "sourceFile": "main.tsp",
+          "line": 4,
+          "column": 50
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/resource-missing-read",
+          "severity": "warning",
+          "message": "Resource 'Widget' must have a get/read operation.",
+          "sourceFile": "main.tsp",
+          "line": 7,
+          "column": 34
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/missing-operations-endpoint",
+          "severity": "warning",
+          "message": "Arm namespace Widgets is missing the Operations interface. Add \"interface Operations extends Azure.ResourceManager.Operations {}\".",
+          "sourceFile": "main.tsp",
+          "line": 4,
+          "column": 50
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-provisioning-state",
+          "severity": "warning",
+          "message": "The RP-specific property model in the 'properties' property of this resource must contain a 'provisioningState property.  The property type should be an enum or a union of string values, and it must specify known state values 'Succeeded', 'Failed', and 'Canceled'.",
+          "sourceFile": "main.tsp",
+          "line": 6,
+          "column": 33
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+          "severity": "warning",
+          "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 5
+        }
+      ],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        }
+      ],
+      "defaultTargetDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'."
+        }
+      ]
+    }
+  },
+  {
+    "case": "resource-manager-activation",
+    "source": "import \"@typespec/http\"; import \"@typespec/versioning\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http; using TypeSpec.Rest; using Azure.ResourceManager;\n@service @armProviderNamespace namespace Contoso.Widgets;\n\nmodel Widget is TrackedResource<{ value?: string; }> { ...ResourceNameParameter<Widget>; }\n@armResourceOperations interface Widgets {\n  update is ArmCustomPatchSync<Widget, PatchModel = {\n    tags?: Record<string>; properties?: { extra?: string; };\n  }>;\n  \n}\n",
+    "input": {
+      "specsRepo": "<specs>",
+      "project": {
+        "sourcePath": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\resource-manager-activation",
+        "apiVersion": "2026-01-01"
+      },
+      "validatorRule": "PatchPropertiesCorrespondToPutProperties",
+      "tspRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-patch"
+      ],
+      "scope": "source",
+      "nativeMode": "configured"
+    },
+    "receipt": {
+      "project": "<evidence>\\.lintdiff-local\\pr5481-fix-20261201-resource\\controls\\resource-manager-activation",
+      "status": "success",
+      "rawDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "diagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 43
+        }
+      ],
+      "ambientDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-core/require-versioned",
+          "severity": "warning",
+          "message": "Azure services should use the versioning library to define versions for their services. Add the '@versioned' decorator to the service namespace.",
+          "sourceFile": "main.tsp",
+          "line": 4,
+          "column": 50
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-common-types-version",
+          "severity": "warning",
+          "message": "Specify the ARM common-types version using the @armCommonTypesVersion decorator on the service namespace or on each version of the service version enum.",
+          "sourceFile": "main.tsp",
+          "line": 4,
+          "column": 50
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/missing-operations-endpoint",
+          "severity": "warning",
+          "message": "Arm namespace Widgets is missing the Operations interface. Add \"interface Operations extends Azure.ResourceManager.Operations {}\".",
+          "sourceFile": "main.tsp",
+          "line": 4,
+          "column": 50
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-provisioning-state",
+          "severity": "warning",
+          "message": "The RP-specific property model in the 'properties' property of this resource must contain a 'provisioningState property.  The property type should be an enum or a union of string values, and it must specify known state values 'Succeeded', 'Failed', and 'Canceled'.",
+          "sourceFile": "main.tsp",
+          "line": 6,
+          "column": 33
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+          "severity": "warning",
+          "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+          "sourceFile": "main.tsp",
+          "line": 9,
+          "column": 5
+        },
+        {
+          "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+          "severity": "warning",
+          "message": "Anonymous model should be defined as a named model declaration.",
+          "sourceFile": "main.tsp",
+          "line": 8,
+          "column": 53
+        }
+      ],
+      "packages": [
+        {
+          "name": "@typespec/compiler",
+          "version": "1.18.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+          "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "@azure-tools/typespec-autorest",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-autor_9d76ebd16ad1db5a0107be92a31128e4\\node_modules\\@azure-tools\\typespec-autorest\\dist\\src\\index.js",
+          "sha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-resource-manager",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+          "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+        },
+        {
+          "name": "autorest",
+          "version": "3.8.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\autorest@3.8.0\\node_modules\\autorest\\dist\\exports.js",
+          "sha256": "dda319cef00738aee565422799857ba8a883c54b67d595284a60f34f6d6d83f2"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator",
+          "version": "2.2.4",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator@2.2.4\\node_modules\\@microsoft.azure\\openapi-validator\\dist\\index.js",
+          "sha256": "48c7dd60d49154b609d73a9640a0725ef5d6ccc86346361a322cefdd72aa1fcd"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-core",
+          "version": "1.0.7",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-core@1.0.7\\node_modules\\@microsoft.azure\\openapi-validator-core\\dist\\index.js",
+          "sha256": "c9e8139d0be3c415490a2583cc9b9daba040e0a84130b89412ddf1bbe94b0ca4"
+        },
+        {
+          "name": "@microsoft.azure/openapi-validator-rulesets",
+          "version": "2.2.6",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@microsoft.azure+openapi-validator-rulesets@2.2.6\\node_modules\\@microsoft.azure\\openapi-validator-rulesets\\dist\\index.js",
+          "sha256": "0913519358ae8cd006c1d59580db753166fd084f0e6a46e5faf6c542413e5be9"
+        },
+        {
+          "name": "@azure-tools/typespec-azure-rulesets",
+          "version": "0.74.0",
+          "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_fa928b621e53b2da5cd190b8f2cf5fe5\\node_modules\\@azure-tools\\typespec-azure-rulesets\\dist\\src\\index.js",
+          "sha256": "77b5852d8ec37e82157b25a8e55e2037aa4847bda1be4d65a5cc666ee44facea"
+        }
+      ],
+      "defaultTargetDiagnostics": [
+        {
+          "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'."
+        }
+      ]
+    }
+  }
+]

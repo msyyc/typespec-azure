@@ -1,0 +1,612 @@
+{
+  "project": "specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'monitoringAccountId' must be compatible with the resource property.",
+      "sourceFile": "typespec/models.tsp",
+      "line": 80,
+      "column": 5
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'monitoringAccountId' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "typespec/models.tsp",
+        "line": 80,
+        "column": 5
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 104,
+        "column": 5
+      },
+      "propertyType": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Monitor.ObservabilityAgentProperties",
+      "target": {
+        "sourceFile": "typespec/models.tsp",
+        "line": 104,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringAccountId"
+      ],
+      "name": "monitoringAccountId",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 78,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 14,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate.monitoringAccountId",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 80,
+        "column": 5
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties.monitoringAccountId",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 20,
+        "column": 5
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "typespec/models.tsp",
+        "line": 80,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "properties",
+        "enabled"
+      ],
+      "name": "enabled",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 78,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 14,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 87,
+        "column": 5
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 27,
+        "column": 5
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "typespec/models.tsp",
+        "line": 87,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Monitor.ObservabilityAgents.update",
+        "kind": "Operation",
+        "sourceFile": "typespec/agents/agents.tsp",
+        "line": 28,
+        "column": 5
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Monitor/observabilityAgents/{observabilityAgentName}",
+      "resource": {
+        "name": "Microsoft.Monitor.ObservabilityAgentResource",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 110,
+        "column": 9
+      },
+      "body": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPatch",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 97,
+        "column": 9
+      },
+      "jsonPath": [
+        "properties",
+        "operations"
+      ],
+      "name": "operations",
+      "patchModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 78,
+        "column": 9
+      },
+      "resourceModel": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties",
+        "kind": "Model",
+        "sourceFile": "typespec/models.tsp",
+        "line": 14,
+        "column": 9
+      },
+      "property": {
+        "name": "Microsoft.Monitor.ObservabilityAgentPropertiesUpdate.operations",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 91,
+        "column": 5
+      },
+      "propertyType": "Microsoft.Monitor.OperationEntry[]",
+      "counterpart": {
+        "name": "Microsoft.Monitor.ObservabilityAgentProperties.operations",
+        "kind": "ModelProperty",
+        "sourceFile": "typespec/models.tsp",
+        "line": 31,
+        "column": 5
+      },
+      "counterpartType": "Microsoft.Monitor.OperationEntry[]",
+      "target": {
+        "sourceFile": "typespec/models.tsp",
+        "line": 91,
+        "column": 5
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

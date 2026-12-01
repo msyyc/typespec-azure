@@ -1,0 +1,2169 @@
+{
+  "project": "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'tags' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'tags' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'ArcSetting'.",
+      "sourceFile": "models.tsp",
+      "line": 2010,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachines.update",
+        "kind": "Operation",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/edgeMachines/{edgeMachineName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.DevicePools.update",
+        "kind": "Operation",
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/devicePools/{devicePoolName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'ArcSetting'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2015,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ArcSettingsPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ArcSettingProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2015,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "connectivityProperties"
+      ],
+      "name": "connectivityProperties",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2021,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1898,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatchProperties.connectivityProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2025,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingProperties.connectivityProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1945,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2025,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "connectivityProperties",
+        "enabled"
+      ],
+      "name": "enabled",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5478,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5478,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5482,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties.enabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5482,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5482,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.ArcSettings.update",
+        "kind": "Operation",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.ArcSetting",
+        "kind": "Model",
+        "sourceFile": "ArcSetting.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ArcSettingsPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2005,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "connectivityProperties",
+        "serviceConfigurations"
+      ],
+      "name": "serviceConfigurations",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5478,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5478,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties.serviceConfigurations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5488,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ServiceConfiguration[]",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ArcConnectivityProperties.serviceConfigurations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5488,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ServiceConfiguration[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5488,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2841,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2841,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2846,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.Cluster.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2846,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2846,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2846,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2851,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ClusterPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.Cluster.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ClusterProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2851,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cloudManagementEndpoint"
+      ],
+      "name": "cloudManagementEndpoint",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2857,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2093,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties.cloudManagementEndpoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2861,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties.cloudManagementEndpoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2128,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2861,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "aadClientId"
+      ],
+      "name": "aadClientId",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2857,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2093,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties.aadClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2866,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties.aadClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2133,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2866,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "aadTenantId"
+      ],
+      "name": "aadTenantId",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2857,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2093,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties.aadTenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2871,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties.aadTenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2138,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2871,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "desiredProperties"
+      ],
+      "name": "desiredProperties",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2857,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2093,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatchProperties.desiredProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2876,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterProperties.desiredProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2174,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2876,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "desiredProperties",
+        "windowsServerSubscription"
+      ],
+      "name": "windowsServerSubscription",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties.windowsServerSubscription",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2580,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.WindowsServerSubscription",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties.windowsServerSubscription",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2580,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.WindowsServerSubscription",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2580,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ClusterPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2836,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "desiredProperties",
+        "diagnosticLevel"
+      ],
+      "name": "diagnosticLevel",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties.diagnosticLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2585,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.DiagnosticLevel",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ClusterDesiredProperties.diagnosticLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2585,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.DiagnosticLevel",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2585,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4577,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ExtensionPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.Extension.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ExtensionProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4577,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extensionParameters"
+      ],
+      "name": "extensionParameters",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4583,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4400,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchProperties.extensionParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4587,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AzureStackHCI.ExtensionPatchParameters",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ExtensionProperties.extensionParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4410,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.AzureStackHCI.ExtensionParameters",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4587,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extensionParameters",
+        "typeHandlerVersion"
+      ],
+      "name": "typeHandlerVersion",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4434,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters.typeHandlerVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4597,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters.typeHandlerVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4453,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4597,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extensionParameters",
+        "enableAutomaticUpgrade"
+      ],
+      "name": "enableAutomaticUpgrade",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4434,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters.enableAutomaticUpgrade",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4602,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters.enableAutomaticUpgrade",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4476,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4602,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extensionParameters",
+        "settings"
+      ],
+      "name": "settings",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4434,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters.settings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4608,
+        "column": 3
+      },
+      "propertyType": "unknown",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters.settings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4464,
+        "column": 3
+      },
+      "counterpartType": "unknown",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4608,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.Extensions.update",
+        "kind": "Operation",
+        "sourceFile": "Extension.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/clusters/{clusterName}/arcSettings/{arcSettingName}/extensions/{extensionName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.Extension",
+        "kind": "Model",
+        "sourceFile": "Extension.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4573,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "extensionParameters",
+        "protectedSettings"
+      ],
+      "name": "protectedSettings",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4434,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.ExtensionPatchParameters.protectedSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4615,
+        "column": 3
+      },
+      "propertyType": "unknown",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.ExtensionParameters.protectedSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4471,
+        "column": 3
+      },
+      "counterpartType": "unknown",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4615,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachines.update",
+        "kind": "Operation",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/edgeMachines/{edgeMachineName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachines.update",
+        "kind": "Operation",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/edgeMachines/{edgeMachineName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachines.update",
+        "kind": "Operation",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/edgeMachines/{edgeMachineName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachines.update",
+        "kind": "Operation",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/edgeMachines/{edgeMachineName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachine",
+        "kind": "Model",
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.EdgeMachinePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7273,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "EdgeMachine.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.DevicePools.update",
+        "kind": "Operation",
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/devicePools/{devicePoolName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.DevicePools.update",
+        "kind": "Operation",
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/devicePools/{devicePoolName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Microsoft.AzureStackHCI.DevicePool.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.DevicePools.update",
+        "kind": "Operation",
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/devicePools/{devicePoolName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AzureStackHCI.DevicePools.update",
+        "kind": "Operation",
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AzureStackHCI/devicePools/{devicePoolName}",
+      "resource": {
+        "name": "Microsoft.AzureStackHCI.DevicePool",
+        "kind": "Model",
+        "sourceFile": "DevicePool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AzureStackHCI.DevicePoolPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7105,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "DevicePool.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

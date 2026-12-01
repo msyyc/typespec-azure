@@ -1,0 +1,2245 @@
+{
+  "project": "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'name' in the PATCH body must be an updatable property of resource 'ReservationResponse'.",
+      "sourceFile": "models.tsp",
+      "line": 2164,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'name' in the PATCH body must be an updatable property of resource 'ReservationResponse'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2164,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.Patch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2134,
+        "column": 3
+      },
+      "propertyType": "Reservations.PatchProperties",
+      "counterpart": {
+        "name": "Reservations.ReservationResponse.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Reservations.ReservationsProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2134,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeType"
+      ],
+      "name": "appliedScopeType",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2144,
+        "column": 3
+      },
+      "propertyType": "Reservations.AppliedScopeType",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1774,
+        "column": 3
+      },
+      "counterpartType": "Reservations.AppliedScopeType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2144,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopes"
+      ],
+      "name": "appliedScopes",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.appliedScopes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2149,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.appliedScopes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1769,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2149,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties"
+      ],
+      "name": "appliedScopeProperties",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2154,
+        "column": 3
+      },
+      "propertyType": "Reservations.AppliedScopeProperties",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1889,
+        "column": 3
+      },
+      "counterpartType": "Reservations.AppliedScopeProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2154,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.AppliedScopeProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1465,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.AppliedScopeProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1465,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1465,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "managementGroupId"
+      ],
+      "name": "managementGroupId",
+      "patchModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.AppliedScopeProperties.managementGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1470,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.AppliedScopeProperties.managementGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1470,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1470,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "subscriptionId"
+      ],
+      "name": "subscriptionId",
+      "patchModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.AppliedScopeProperties.subscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1475,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.AppliedScopeProperties.subscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1475,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1475,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "resourceGroupId"
+      ],
+      "name": "resourceGroupId",
+      "patchModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.AppliedScopeProperties.resourceGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1480,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.AppliedScopeProperties.resourceGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1480,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1480,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1461,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.AppliedScopeProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1485,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.AppliedScopeProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1485,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1485,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "instanceFlexibility"
+      ],
+      "name": "instanceFlexibility",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.instanceFlexibility",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2159,
+        "column": 3
+      },
+      "propertyType": "Reservations.InstanceFlexibility",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.instanceFlexibility",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1759,
+        "column": 3
+      },
+      "counterpartType": "Reservations.InstanceFlexibility",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2159,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2164,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2164,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renew"
+      ],
+      "name": "renew",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2169,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1899,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2169,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties"
+      ],
+      "name": "renewProperties",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.renewProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2172,
+        "column": 3
+      },
+      "propertyType": "Reservations.PatchPropertiesRenewProperties",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.renewProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1914,
+        "column": 3
+      },
+      "counterpartType": "Reservations.RenewPropertiesResponse",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2172,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties"
+      ],
+      "name": "purchaseProperties",
+      "patchModel": {
+        "name": "Reservations.PatchPropertiesRenewProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2182,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.RenewPropertiesResponse",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1988,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchPropertiesRenewProperties.purchaseProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2186,
+        "column": 3
+      },
+      "propertyType": "Reservations.PurchaseRequest",
+      "counterpart": {
+        "name": "Reservations.RenewPropertiesResponse.purchaseProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1992,
+        "column": 3
+      },
+      "counterpartType": "Reservations.PurchaseRequest",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2186,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequest.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 3
+      },
+      "propertyType": "Reservations.SkuName",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequest.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 3
+      },
+      "counterpartType": "Reservations.SkuName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1370,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Reservations.SkuName",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1387,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.SkuName",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1387,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.SkuName.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.SkuName.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequest.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1376,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequest.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1376,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1376,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1366,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1381,
+        "column": 3
+      },
+      "propertyType": "Reservations.PurchaseRequestProperties",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1381,
+        "column": 3
+      },
+      "counterpartType": "Reservations.PurchaseRequestProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1381,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "reservedResourceType"
+      ],
+      "name": "reservedResourceType",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.reservedResourceType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 3
+      },
+      "propertyType": "Reservations.ReservedResourceType",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.reservedResourceType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 3
+      },
+      "counterpartType": "Reservations.ReservedResourceType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "billingScopeId"
+      ],
+      "name": "billingScopeId",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.billingScopeId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1404,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.billingScopeId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1404,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "term"
+      ],
+      "name": "term",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.term",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 3
+      },
+      "propertyType": "Reservations.ReservationTerm",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.term",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 3
+      },
+      "counterpartType": "Reservations.ReservationTerm",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "billingPlan"
+      ],
+      "name": "billingPlan",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.billingPlan",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1414,
+        "column": 3
+      },
+      "propertyType": "Reservations.ReservationBillingPlan",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.billingPlan",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1414,
+        "column": 3
+      },
+      "counterpartType": "Reservations.ReservationBillingPlan",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1414,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "quantity"
+      ],
+      "name": "quantity",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.quantity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1419,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.quantity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1419,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1419,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1424,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1424,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1424,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "appliedScopeType"
+      ],
+      "name": "appliedScopeType",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1429,
+        "column": 3
+      },
+      "propertyType": "Reservations.AppliedScopeType",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1429,
+        "column": 3
+      },
+      "counterpartType": "Reservations.AppliedScopeType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1429,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "appliedScopes"
+      ],
+      "name": "appliedScopes",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1434,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopes",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1434,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1434,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "appliedScopeProperties"
+      ],
+      "name": "appliedScopeProperties",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1439,
+        "column": 3
+      },
+      "propertyType": "Reservations.AppliedScopeProperties",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1439,
+        "column": 3
+      },
+      "counterpartType": "Reservations.AppliedScopeProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1439,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "renew"
+      ],
+      "name": "renew",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1444,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1444,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1444,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "reservedResourceProperties"
+      ],
+      "name": "reservedResourceProperties",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.reservedResourceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1449,
+        "column": 3
+      },
+      "propertyType": "Reservations.PurchaseRequestPropertiesReservedResourceProperties",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.reservedResourceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1449,
+        "column": 3
+      },
+      "counterpartType": "Reservations.PurchaseRequestPropertiesReservedResourceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1449,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "reservedResourceProperties",
+        "instanceFlexibility"
+      ],
+      "name": "instanceFlexibility",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestPropertiesReservedResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestPropertiesReservedResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1491,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestPropertiesReservedResourceProperties.instanceFlexibility",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1495,
+        "column": 3
+      },
+      "propertyType": "Reservations.InstanceFlexibility",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestPropertiesReservedResourceProperties.instanceFlexibility",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1495,
+        "column": 3
+      },
+      "counterpartType": "Reservations.InstanceFlexibility",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1495,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "reviewDateTime"
+      ],
+      "name": "reviewDateTime",
+      "patchModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PurchaseRequestProperties.reviewDateTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1455,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Reservations.PurchaseRequestProperties.reviewDateTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1455,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1455,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Reservations.ReservationResponses.update",
+        "kind": "Operation",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 80,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "resource": {
+        "name": "Reservations.ReservationResponse",
+        "kind": "Model",
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Reservations.Patch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2130,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "reviewDateTime"
+      ],
+      "name": "reviewDateTime",
+      "patchModel": {
+        "name": "Reservations.PatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2140,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Reservations.ReservationsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 7
+      },
+      "property": {
+        "name": "Reservations.PatchProperties.reviewDateTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2178,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Reservations.ReservationsProperties.reviewDateTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1831,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2178,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

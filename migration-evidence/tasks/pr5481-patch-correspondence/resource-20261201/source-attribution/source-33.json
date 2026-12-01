@@ -1,0 +1,969 @@
+{
+  "project": "specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'userAssignedIdentities' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 876,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}/monitoredSubscriptions/default",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'userAssignedIdentities' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 871,
+        "column": 3
+      },
+      "propertyType": "Dynatrace.Observability.MonitorUpdateProperties",
+      "counterpart": {
+        "name": "Dynatrace.Observability.MonitorResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.MonitorProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 871,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "planData"
+      ],
+      "name": "planData",
+      "patchModel": {
+        "name": "Dynatrace.Observability.MonitorUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 882,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.MonitorProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 613,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.MonitorUpdateProperties.planData",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 886,
+        "column": 3
+      },
+      "propertyType": "Dynatrace.Observability.PlanData",
+      "counterpart": {
+        "name": "Dynatrace.Observability.MonitorProperties.planData",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 642,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.PlanData",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 886,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "planData",
+        "usageType"
+      ],
+      "name": "usageType",
+      "patchModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.PlanData.usageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 810,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Dynatrace.Observability.PlanData.usageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 810,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 810,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "planData",
+        "billingCycle"
+      ],
+      "name": "billingCycle",
+      "patchModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.PlanData.billingCycle",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Dynatrace.Observability.PlanData.billingCycle",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "planData",
+        "planDetails"
+      ],
+      "name": "planDetails",
+      "patchModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.PlanData.planDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Dynatrace.Observability.PlanData.planDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "planData",
+        "effectiveDate"
+      ],
+      "name": "effectiveDate",
+      "patchModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.PlanData",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 806,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.PlanData.effectiveDate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Dynatrace.Observability.PlanData.effectiveDate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Dynatrace.Observability.MonitorResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.IdentityProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 832,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Dynatrace.Observability.IdentityProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 848,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.ManagedIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitorResource",
+        "kind": "Model",
+        "sourceFile": "MonitorResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitorResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 860,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 832,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Dynatrace.Observability.IdentityProperties.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 854,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}/monitoredSubscriptions/default",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Dynatrace.Observability.SubscriptionList",
+      "counterpart": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.SubscriptionList",
+      "target": {
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}/monitoredSubscriptions/default",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "operation"
+      ],
+      "name": "operation",
+      "patchModel": {
+        "name": "Dynatrace.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 405,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 405,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.SubscriptionList.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 410,
+        "column": 3
+      },
+      "propertyType": "Dynatrace.Observability.SubscriptionListOperation",
+      "counterpart": {
+        "name": "Dynatrace.Observability.SubscriptionList.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 410,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.SubscriptionListOperation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 410,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Dynatrace.Observability/monitors/{monitorName}/monitoredSubscriptions/default",
+      "resource": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Dynatrace.Observability.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoredSubscriptionList"
+      ],
+      "name": "monitoredSubscriptionList",
+      "patchModel": {
+        "name": "Dynatrace.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 405,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Dynatrace.Observability.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 405,
+        "column": 7
+      },
+      "property": {
+        "name": "Dynatrace.Observability.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 416,
+        "column": 3
+      },
+      "propertyType": "Dynatrace.Observability.MonitoredSubscription[]",
+      "counterpart": {
+        "name": "Dynatrace.Observability.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 416,
+        "column": 3
+      },
+      "counterpartType": "Dynatrace.Observability.MonitoredSubscription[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 416,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

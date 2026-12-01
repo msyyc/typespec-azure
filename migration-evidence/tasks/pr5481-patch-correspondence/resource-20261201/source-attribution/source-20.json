@@ -1,0 +1,5514 @@
+{
+  "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'clusterSelectorTerms' must be compatible with the resource property.",
+      "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+      "line": 204,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.update",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.update",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 138,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Gates.update",
+        "kind": "Operation",
+        "sourceFile": "gate.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/gates/{gateName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Gate",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.GatePatch",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 195,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'clusterSelectorTerms' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 204,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.update",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.update",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.Fleet.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "fleet.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.update",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.update",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.Fleet.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "fleet.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 51,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.Legacy.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Fleets.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleet.tsp",
+        "line": 234,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Fleet",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetPatch",
+        "kind": "Model",
+        "sourceFile": "fleet.tsp",
+        "line": 157,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 41,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.Legacy.ManagedServiceIdentityV4.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/managed-identity.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "fleet.tsp",
+        "line": 167,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.update",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMember.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.FleetMemberProperties",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.update",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "group"
+      ],
+      "name": "group",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 39,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.group",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties.group",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.update",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 39,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 138,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMember.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.FleetMemberProperties",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 138,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 138,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "group"
+      ],
+      "name": "group",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 39,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.group",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties.group",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetMembers.updateAsync",
+        "kind": "Operation",
+        "sourceFile": "fleetmember.tsp",
+        "line": 138,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/members/{fleetMemberName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetMember",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties",
+        "kind": "Model",
+        "sourceFile": "fleetmember.tsp",
+        "line": 39,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerService.FleetMember, Microsoft.ContainerService.FleetMemberProperties>.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetMemberProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetmember.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 252,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 252,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties"
+      ],
+      "name": "managedNamespaceProperties",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.managedNamespaceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 259,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.ManagedNamespaceProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.managedNamespaceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.ManagedNamespaceProperties",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 259,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "annotations"
+      ],
+      "name": "annotations",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.annotations",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.annotations",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota"
+      ],
+      "name": "defaultResourceQuota",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultResourceQuota",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.ResourceQuota",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultResourceQuota",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.ResourceQuota",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "cpuRequest"
+      ],
+      "name": "cpuRequest",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "cpuLimit"
+      ],
+      "name": "cpuLimit",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "memoryRequest"
+      ],
+      "name": "memoryRequest",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "memoryLimit"
+      ],
+      "name": "memoryLimit",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy"
+      ],
+      "name": "defaultNetworkPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultNetworkPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.NetworkPolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultNetworkPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.NetworkPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy",
+        "ingress"
+      ],
+      "name": "ingress",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.ingress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PolicyRule",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.ingress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PolicyRule",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy",
+        "egress"
+      ],
+      "name": "egress",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.egress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PolicyRule",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.egress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PolicyRule",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adoptionPolicy"
+      ],
+      "name": "adoptionPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.adoptionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 262,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.AdoptionPolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.adoptionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.AdoptionPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deletePolicy"
+      ],
+      "name": "deletePolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.deletePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 265,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.DeletePolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.deletePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.DeletePolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 265,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy"
+      ],
+      "name": "propagationPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.propagationPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 268,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PropagationPolicyPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.propagationPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PropagationPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 268,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch.type",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 275,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PropagationType",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PropagationPolicy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PropagationType",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 275,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile"
+      ],
+      "name": "placementProfile",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch.placementProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PlacementProfilePatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PropagationPolicy.placementProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PlacementProfile",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement"
+      ],
+      "name": "defaultClusterResourcePlacement",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PlacementProfilePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 283,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PlacementProfile",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PlacementProfilePatch.defaultClusterResourcePlacement",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 285,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterResourcePlacementSpecPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PlacementProfile.defaultClusterResourcePlacement",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterResourcePlacementSpec",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 285,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy"
+      ],
+      "name": "policy",
+      "patchModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 42,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch.policy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.PlacementPolicyPatch",
+      "counterpart": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec.policy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.PlacementPolicy",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "placementType"
+      ],
+      "name": "placementType",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.placementType",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 175,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.PlacementType",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.placementType",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.PlacementType",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 175,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "clusterNames"
+      ],
+      "name": "clusterNames",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.clusterNames",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 178,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.clusterNames",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 178,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity"
+      ],
+      "name": "affinity",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.affinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.AffinityPatch",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.affinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.Affinity",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity"
+      ],
+      "name": "clusterAffinity",
+      "patchModel": {
+        "name": "Placement.V1.AffinityPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 189,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.Affinity",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 79,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.AffinityPatch.clusterAffinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 191,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterAffinityPatch",
+      "counterpart": {
+        "name": "Placement.V1.Affinity.clusterAffinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterAffinity",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 191,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity",
+        "requiredDuringSchedulingIgnoredDuringExecution"
+      ],
+      "name": "requiredDuringSchedulingIgnoredDuringExecution",
+      "patchModel": {
+        "name": "Placement.V1.ClusterAffinityPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 195,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterAffinity",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterAffinityPatch.requiredDuringSchedulingIgnoredDuringExecution",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 197,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterSelectorPatch",
+      "counterpart": {
+        "name": "Placement.V1.ClusterAffinity.requiredDuringSchedulingIgnoredDuringExecution",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterSelector",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 197,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity",
+        "requiredDuringSchedulingIgnoredDuringExecution",
+        "clusterSelectorTerms"
+      ],
+      "name": "clusterSelectorTerms",
+      "patchModel": {
+        "name": "Placement.V1.ClusterSelectorPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterSelector",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 91,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterSelectorPatch.clusterSelectorTerms",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 204,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterSelectorTermPatch[]",
+      "counterpart": {
+        "name": "Placement.V1.ClusterSelector.clusterSelectorTerms",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterSelectorTerm[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 204,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "tolerations"
+      ],
+      "name": "tolerations",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.tolerations",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.Toleration[]",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.tolerations",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.Toleration[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy"
+      ],
+      "name": "rolloutStrategy",
+      "patchModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 42,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch.rolloutStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.RolloutStrategy",
+      "counterpart": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec.rolloutStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.RolloutStrategy",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.RolloutStrategy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.RolloutStrategyType",
+      "counterpart": {
+        "name": "Placement.V1.RolloutStrategy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.RolloutStrategyType",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "clusterUpdateStrategy"
+      ],
+      "name": "clusterUpdateStrategy",
+      "patchModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.RolloutStrategy.clusterUpdateStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterUpdateStrategyReference",
+      "counterpart": {
+        "name": "Placement.V1.RolloutStrategy.clusterUpdateStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterUpdateStrategyReference",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.updateOld",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "clusterUpdateStrategy",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 24,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 24,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference.name",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference.name",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 252,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 252,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties"
+      ],
+      "name": "managedNamespaceProperties",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.managedNamespaceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 259,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.ManagedNamespaceProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.managedNamespaceProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.ManagedNamespaceProperties",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 259,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "annotations"
+      ],
+      "name": "annotations",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.annotations",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.annotations",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 85,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota"
+      ],
+      "name": "defaultResourceQuota",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultResourceQuota",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.ResourceQuota",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultResourceQuota",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.ResourceQuota",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "cpuRequest"
+      ],
+      "name": "cpuRequest",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "cpuLimit"
+      ],
+      "name": "cpuLimit",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.cpuLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "memoryRequest"
+      ],
+      "name": "memoryRequest",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 104,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultResourceQuota",
+        "memoryLimit"
+      ],
+      "name": "memoryLimit",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ResourceQuota",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 96,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ResourceQuota.memoryLimit",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy"
+      ],
+      "name": "defaultNetworkPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 78,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultNetworkPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.NetworkPolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.ManagedNamespaceProperties.defaultNetworkPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.NetworkPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy",
+        "ingress"
+      ],
+      "name": "ingress",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.ingress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PolicyRule",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.ingress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PolicyRule",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 114,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedNamespaceProperties",
+        "defaultNetworkPolicy",
+        "egress"
+      ],
+      "name": "egress",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.NetworkPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 112,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.egress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PolicyRule",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.NetworkPolicy.egress",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PolicyRule",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adoptionPolicy"
+      ],
+      "name": "adoptionPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.adoptionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 262,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.AdoptionPolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.adoptionPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.AdoptionPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "deletePolicy"
+      ],
+      "name": "deletePolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.deletePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 265,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.DeletePolicy",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.deletePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.DeletePolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 265,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy"
+      ],
+      "name": "propagationPolicy",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 257,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 38,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePropertiesPatch.propagationPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 268,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PropagationPolicyPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaceProperties.propagationPolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PropagationPolicy",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 268,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch.type",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 275,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PropagationType",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PropagationPolicy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PropagationType",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 275,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile"
+      ],
+      "name": "placementProfile",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 273,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PropagationPolicy",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PropagationPolicyPatch.placementProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.PlacementProfilePatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PropagationPolicy.placementProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.PlacementProfile",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 278,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement"
+      ],
+      "name": "defaultClusterResourcePlacement",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.PlacementProfilePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 283,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.PlacementProfile",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.PlacementProfilePatch.defaultClusterResourcePlacement",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 285,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterResourcePlacementSpecPatch",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.PlacementProfile.defaultClusterResourcePlacement",
+        "kind": "ModelProperty",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterResourcePlacementSpec",
+      "target": {
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 285,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy"
+      ],
+      "name": "policy",
+      "patchModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 42,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch.policy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.PlacementPolicyPatch",
+      "counterpart": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec.policy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.PlacementPolicy",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 166,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "placementType"
+      ],
+      "name": "placementType",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.placementType",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 175,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.PlacementType",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.placementType",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.PlacementType",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 175,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "clusterNames"
+      ],
+      "name": "clusterNames",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.clusterNames",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 178,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.clusterNames",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 178,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity"
+      ],
+      "name": "affinity",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.affinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.AffinityPatch",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.affinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.Affinity",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 181,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity"
+      ],
+      "name": "clusterAffinity",
+      "patchModel": {
+        "name": "Placement.V1.AffinityPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 189,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.Affinity",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 79,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.AffinityPatch.clusterAffinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 191,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterAffinityPatch",
+      "counterpart": {
+        "name": "Placement.V1.Affinity.clusterAffinity",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterAffinity",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 191,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity",
+        "requiredDuringSchedulingIgnoredDuringExecution"
+      ],
+      "name": "requiredDuringSchedulingIgnoredDuringExecution",
+      "patchModel": {
+        "name": "Placement.V1.ClusterAffinityPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 195,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterAffinity",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 85,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterAffinityPatch.requiredDuringSchedulingIgnoredDuringExecution",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 197,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterSelectorPatch",
+      "counterpart": {
+        "name": "Placement.V1.ClusterAffinity.requiredDuringSchedulingIgnoredDuringExecution",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterSelector",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 197,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "affinity",
+        "clusterAffinity",
+        "requiredDuringSchedulingIgnoredDuringExecution",
+        "clusterSelectorTerms"
+      ],
+      "name": "clusterSelectorTerms",
+      "patchModel": {
+        "name": "Placement.V1.ClusterSelectorPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterSelector",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 91,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterSelectorPatch.clusterSelectorTerms",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 204,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterSelectorTermPatch[]",
+      "counterpart": {
+        "name": "Placement.V1.ClusterSelector.clusterSelectorTerms",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterSelectorTerm[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 204,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "policy",
+        "tolerations"
+      ],
+      "name": "tolerations",
+      "patchModel": {
+        "name": "Placement.V1.PlacementPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 173,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.PlacementPolicy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 52,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.PlacementPolicyPatch.tolerations",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.Toleration[]",
+      "counterpart": {
+        "name": "Placement.V1.PlacementPolicy.tolerations",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.Toleration[]",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 185,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy"
+      ],
+      "name": "rolloutStrategy",
+      "patchModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 164,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 42,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterResourcePlacementSpecPatch.rolloutStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.RolloutStrategy",
+      "counterpart": {
+        "name": "Placement.V1.ClusterResourcePlacementSpec.rolloutStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.RolloutStrategy",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 169,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.RolloutStrategy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.RolloutStrategyType",
+      "counterpart": {
+        "name": "Placement.V1.RolloutStrategy.type",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.RolloutStrategyType",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 16,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "clusterUpdateStrategy"
+      ],
+      "name": "clusterUpdateStrategy",
+      "patchModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.RolloutStrategy",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.RolloutStrategy.clusterUpdateStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "propertyType": "Placement.V1.ClusterUpdateStrategyReference",
+      "counterpart": {
+        "name": "Placement.V1.RolloutStrategy.clusterUpdateStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "counterpartType": "Placement.V1.ClusterUpdateStrategyReference",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 19,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespace",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.FleetManagedNamespacePatch",
+        "kind": "Model",
+        "sourceFile": "fleetnamespace.tsp",
+        "line": 246,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "propagationPolicy",
+        "placementProfile",
+        "defaultClusterResourcePlacement",
+        "rolloutStrategy",
+        "clusterUpdateStrategy",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 24,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference",
+        "kind": "Model",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 24,
+        "column": 7
+      },
+      "property": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference.name",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Placement.V1.ClusterUpdateStrategyReference.name",
+        "kind": "ModelProperty",
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "kubefleet/apis/placement/v1/types.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Gates.update",
+        "kind": "Operation",
+        "sourceFile": "gate.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/gates/{gateName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Gate",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.GatePatch",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 195,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.GatePatch",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 195,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.Gate",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.GatePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "gate.tsp",
+        "line": 201,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.GatePatchProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.Gate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.GateProperties",
+      "target": {
+        "sourceFile": "gate.tsp",
+        "line": 201,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerService.Gates.update",
+        "kind": "Operation",
+        "sourceFile": "gate.tsp",
+        "line": 222,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/gates/{gateName}",
+      "resource": {
+        "name": "Microsoft.ContainerService.Gate",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerService.GatePatch",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 195,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.ContainerService.GatePatchProperties",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerService.GateProperties",
+        "kind": "Model",
+        "sourceFile": "gate.tsp",
+        "line": 60,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerService.GatePatchProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "gate.tsp",
+        "line": 208,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerService.GateState",
+      "counterpart": {
+        "name": "Microsoft.ContainerService.GateProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "gate.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerService.GateState",
+      "target": {
+        "sourceFile": "gate.tsp",
+        "line": 208,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

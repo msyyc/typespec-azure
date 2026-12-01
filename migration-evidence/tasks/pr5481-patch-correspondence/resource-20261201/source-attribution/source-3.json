@@ -1,0 +1,336 @@
+{
+  "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'decision' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "sourceFile": "models.tsp",
+      "line": 1126,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'justification' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "sourceFile": "models.tsp",
+      "line": 1131,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'insights' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "sourceFile": "models.tsp",
+      "line": 1172,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'decision' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1126,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'justification' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1131,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'insights' in the PATCH body must be an updatable property of resource 'AccessReviewDecision'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "jsonPath": [
+        "decision"
+      ],
+      "name": "decision",
+      "patchModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties.decision",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1126,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AttributeNamespaces.AccessReviewResult",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1126,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "jsonPath": [
+        "justification"
+      ],
+      "name": "justification",
+      "patchModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties.justification",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1131,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1131,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisions.patch",
+        "kind": "Operation",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Authorization/accessReviewScheduleDefinitions/{scheduleDefinitionId}/instances/{id}/decisions/{decisionId}",
+      "resource": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "jsonPath": [
+        "insights"
+      ],
+      "name": "insights",
+      "patchModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecision",
+        "kind": "Model",
+        "sourceFile": "AccessReviewDecision.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.AttributeNamespaces.AccessReviewDecisionProperties.insights",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 3
+      },
+      "propertyType": "Microsoft.AttributeNamespaces.AccessReviewDecisionInsight[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1172,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

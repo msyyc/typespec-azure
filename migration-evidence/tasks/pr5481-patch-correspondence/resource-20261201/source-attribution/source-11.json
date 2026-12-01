@@ -1,0 +1,4833 @@
+{
+  "project": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'allowContributors' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3237,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'milestones' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3242,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'allowContributors' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3237,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'milestones' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3242,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'allowContributors' in the PATCH body must be an updatable property of resource 'ConditionalCredit'.",
+      "sourceFile": "models.tsp",
+      "line": 3237,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'milestones' in the PATCH body must be an updatable property of resource 'ConditionalCredit'.",
+      "sourceFile": "models.tsp",
+      "line": 3242,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'primaryResourceId' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 2543,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'primaryBillingAccountResourceId' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 2553,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Discounts.update",
+        "kind": "Operation",
+        "sourceFile": "Discount.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/discounts/{discountName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.CreditSources.update",
+        "kind": "Operation",
+        "sourceFile": "CreditSource.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}/sources/{sourceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.CreditSource",
+        "kind": "Model",
+        "sourceFile": "CreditSource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditSourcePatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.FreeServicesOperations.update",
+        "kind": "Operation",
+        "sourceFile": "FreeServices.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/freeServices/{freeServiceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'allowContributors' in the PATCH body must be an updatable property of resource 'ConditionalCredit'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3237,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'milestones' in the PATCH body must be an updatable property of resource 'ConditionalCredit'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3242,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'primaryResourceId' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2543,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'primaryBillingAccountResourceId' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2553,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1403,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1403,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1054,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1413,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1058,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1413,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeType"
+      ],
+      "name": "appliedScopeType",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1054,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1418,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.AppliedScopeType",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1123,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.AppliedScopeType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1418,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties"
+      ],
+      "name": "appliedScopeProperties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1054,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.AppliedScopeProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1134,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.AppliedScopeProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1423,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 789,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 789,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 789,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "managementGroupId"
+      ],
+      "name": "managementGroupId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.managementGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 794,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.managementGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 794,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 794,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "subscriptionId"
+      ],
+      "name": "subscriptionId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.subscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 799,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.subscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 799,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 799,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "resourceGroupId"
+      ],
+      "name": "resourceGroupId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.resourceGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 804,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.resourceGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 804,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 804,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 809,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 809,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 809,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "appliedScopeProperties",
+        "benefitFilter"
+      ],
+      "name": "benefitFilter",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.benefitFilter",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AppliedScopeProperties.benefitFilter",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renew"
+      ],
+      "name": "renew",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1054,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1428,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1175,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1428,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties"
+      ],
+      "name": "renewProperties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1054,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequestProperties.renewProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1431,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.RenewProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModelProperties.renewProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1194,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.RenewProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1431,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties"
+      ],
+      "name": "purchaseProperties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.RenewProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1244,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.RenewProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1244,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.RenewProperties.purchaseProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.PurchaseRequest",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.RenewProperties.purchaseProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.PurchaseRequest",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1255,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1255,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1259,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.ResourceSku",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1259,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.ResourceSku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1259,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ResourceSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1250,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ResourceSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1250,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ResourceSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1251,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.ResourceSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1251,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1251,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1255,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1255,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1262,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1270,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1270,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1270,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "billingScopeId"
+      ],
+      "name": "billingScopeId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.billingScopeId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.billingScopeId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "term"
+      ],
+      "name": "term",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.term",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1280,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.Term",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.term",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1280,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.Term",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1280,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "billingPlan"
+      ],
+      "name": "billingPlan",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.billingPlan",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1285,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.BillingPlan",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.billingPlan",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1285,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.BillingPlan",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1285,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "appliedScopeType"
+      ],
+      "name": "appliedScopeType",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1290,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.AppliedScopeType",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.appliedScopeType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1290,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.AppliedScopeType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1290,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "commitment"
+      ],
+      "name": "commitment",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.commitment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1295,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.Commitment",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.commitment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1295,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.Commitment",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1295,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "commitment",
+        "grain"
+      ],
+      "name": "grain",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "commitment",
+        "currencyCode"
+      ],
+      "name": "currencyCode",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "commitment",
+        "amount"
+      ],
+      "name": "amount",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "propertyType": "float64",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "counterpartType": "float64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "renew"
+      ],
+      "name": "renew",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1307,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.renew",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1307,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1307,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "renewAction"
+      ],
+      "name": "renewAction",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.renewAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1312,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.RenewAction",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.renewAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1312,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.RenewAction",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1312,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+        "kind": "Operation",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanModel",
+        "kind": "Model",
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.SavingsPlanUpdateRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "renewProperties",
+        "purchaseProperties",
+        "properties",
+        "appliedScopeProperties"
+      ],
+      "name": "appliedScopeProperties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1317,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.AppliedScopeProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.PurchaseRequestProperties.appliedScopeProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1317,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.AppliedScopeProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1317,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Discounts.update",
+        "kind": "Operation",
+        "sourceFile": "Discount.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/discounts/{discountName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1857,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.DiscountPatchRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Discount.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.DiscountProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1857,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Discounts.update",
+        "kind": "Operation",
+        "sourceFile": "Discount.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/discounts/{discountName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1869,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.DiscountProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1687,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1873,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.DiscountProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1725,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1873,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Discounts.update",
+        "kind": "Operation",
+        "sourceFile": "Discount.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/discounts/{discountName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endAt"
+      ],
+      "name": "endAt",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1869,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.DiscountProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1687,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequestProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1878,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.DiscountProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1707,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1878,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Discounts.update",
+        "kind": "Operation",
+        "sourceFile": "Discount.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/discounts/{discountName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Discount",
+        "kind": "Model",
+        "sourceFile": "Discount.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.DiscountPatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1863,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1863,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2961,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2961,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2966,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.CreditPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Credit.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.CreditProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2966,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credit"
+      ],
+      "name": "credit",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2972,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.CreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties.credit",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2976,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.Commitment",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.CreditProperties.credit",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2809,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.Commitment",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2976,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credit",
+        "grain"
+      ],
+      "name": "grain",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credit",
+        "currencyCode"
+      ],
+      "name": "currencyCode",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credit",
+        "amount"
+      ],
+      "name": "amount",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "propertyType": "float64",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "counterpartType": "float64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endAt"
+      ],
+      "name": "endAt",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2972,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.CreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2982,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.CreditProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2982,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Credits.update",
+        "kind": "Operation",
+        "sourceFile": "Credit.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Credit",
+        "kind": "Model",
+        "sourceFile": "Credit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2956,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "breakdown"
+      ],
+      "name": "breakdown",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2972,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.CreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2785,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditPatchProperties.breakdown",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2988,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.CreditBreakdownItem[]",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.CreditProperties.breakdown",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2864,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.CreditBreakdownItem[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2988,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3210,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.ConditionalCreditProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3210,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3222,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3226,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3131,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3226,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endAt"
+      ],
+      "name": "endAt",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3222,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3232,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3164,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3232,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "allowContributors"
+      ],
+      "name": "allowContributors",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3222,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties.allowContributors",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3237,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.EnablementMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3237,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "milestones"
+      ],
+      "name": "milestones",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3222,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3122,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequestProperties.milestones",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3242,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.ConditionalCreditMilestone[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3242,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredits.update",
+        "kind": "Operation",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/conditionalCredits/{conditionalCreditName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.ConditionalCredit",
+        "kind": "Model",
+        "sourceFile": "ConditionalCredit.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.ConditionalCreditPatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3216,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3216,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2570,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Macc.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.MaccModelProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2570,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "commitment"
+      ],
+      "name": "commitment",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.commitment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2501,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.Commitment",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.commitment",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2404,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.Commitment",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2501,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "commitment",
+        "grain"
+      ],
+      "name": "grain",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Commitment.grain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.CommitmentGrain",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "commitment",
+        "currencyCode"
+      ],
+      "name": "currencyCode",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.currencyCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 834,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "commitment",
+        "amount"
+      ],
+      "name": "amount",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Commitment",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "propertyType": "float64",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.Price.amount",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "counterpartType": "float64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endAt"
+      ],
+      "name": "endAt",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2507,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2416,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2507,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "allowContributors"
+      ],
+      "name": "allowContributors",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.allowContributors",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2512,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.allowContributors",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2458,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2512,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "automaticShortfall"
+      ],
+      "name": "automaticShortfall",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.automaticShortfall",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2517,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.EnablementMode",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.automaticShortfall",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2427,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.EnablementMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2517,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "automaticShortfallSuppressReason"
+      ],
+      "name": "automaticShortfallSuppressReason",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.automaticShortfallSuppressReason",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2522,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.automaticShortfallSuppressReason",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2432,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2522,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "automaticShortfallSuppressReason",
+        "code"
+      ],
+      "name": "code",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2261,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason.code",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2265,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason.code",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2265,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2265,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "automaticShortfallSuppressReason",
+        "message"
+      ],
+      "name": "message",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2261,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason.message",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2270,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.AutomaticShortfallSuppressReason.message",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2270,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2270,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2527,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2383,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2527,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2532,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.MaccMilestoneStatus",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2372,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.MaccStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2532,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "milestones"
+      ],
+      "name": "milestones",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.milestones",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2538,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.MaccMilestone[]",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.milestones",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2443,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.MaccMilestone[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2538,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "primaryResourceId"
+      ],
+      "name": "primaryResourceId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.primaryResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2543,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.primaryResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2463,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2543,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "primaryBillingAccountResourceId"
+      ],
+      "name": "primaryBillingAccountResourceId",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2362,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequestProperties.primaryBillingAccountResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2553,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.MaccModelProperties.primaryBillingAccountResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2473,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2553,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.Maccs.update",
+        "kind": "Operation",
+        "sourceFile": "Macc.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/maccs/{maccName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.Macc",
+        "kind": "Model",
+        "sourceFile": "Macc.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.MaccPatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.CreditSources.update",
+        "kind": "Operation",
+        "sourceFile": "CreditSource.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/credits/{creditName}/sources/{sourceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.CreditSource",
+        "kind": "Model",
+        "sourceFile": "CreditSource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.CreditSourcePatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.CreditSourcePatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.CreditSource",
+        "kind": "Model",
+        "sourceFile": "CreditSource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.CreditSourcePatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3519,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3519,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.FreeServicesOperations.update",
+        "kind": "Operation",
+        "sourceFile": "FreeServices.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/freeServices/{freeServiceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3810,
+        "column": 3
+      },
+      "propertyType": "Microsoft.BillingBenefits.FreeServicesPatchRequestProperties",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.FreeServices.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.BillingBenefits.FreeServicesProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3810,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.FreeServicesOperations.update",
+        "kind": "Operation",
+        "sourceFile": "FreeServices.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/freeServices/{freeServiceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endAt"
+      ],
+      "name": "endAt",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequestProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3822,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.FreeServicesProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3723,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequestProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3826,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.BillingBenefits.FreeServicesProperties.endAt",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3747,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.BillingBenefits.FreeServicesOperations.update",
+        "kind": "Operation",
+        "sourceFile": "FreeServices.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.BillingBenefits/freeServices/{freeServiceName}",
+      "resource": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3806,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.BillingBenefits.FreeServices",
+        "kind": "Model",
+        "sourceFile": "FreeServices.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.BillingBenefits.FreeServicesPatchRequest.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3816,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3816,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

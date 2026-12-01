@@ -1,0 +1,2526 @@
+{
+  "project": "specification/edge/resource-manager/Microsoft.Edge/sites",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'addressResourceId' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 84,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'addressResourceId' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.Site.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 20,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "addressResourceId"
+      ],
+      "name": "addressResourceId",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress"
+      ],
+      "name": "siteAddress",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteAddressProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteAddressProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress1"
+      ],
+      "name": "streetAddress1",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress2"
+      ],
+      "name": "streetAddress2",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "city"
+      ],
+      "name": "city",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "stateOrProvince"
+      ],
+      "name": "stateOrProvince",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "country"
+      ],
+      "name": "country",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "postalCode"
+      ],
+      "name": "postalCode",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.Sites.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.Site.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 20,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "addressResourceId"
+      ],
+      "name": "addressResourceId",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress"
+      ],
+      "name": "siteAddress",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteAddressProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteAddressProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress1"
+      ],
+      "name": "streetAddress1",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress2"
+      ],
+      "name": "streetAddress2",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "city"
+      ],
+      "name": "city",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "stateOrProvince"
+      ],
+      "name": "stateOrProvince",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "country"
+      ],
+      "name": "country",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "postalCode"
+      ],
+      "name": "postalCode",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesBySubscription.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.Site.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 105,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 20,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "addressResourceId"
+      ],
+      "name": "addressResourceId",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.addressResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress"
+      ],
+      "name": "siteAddress",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Edge.SiteAddressProperties",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.siteAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Edge.SiteAddressProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 93,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress1"
+      ],
+      "name": "streetAddress1",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "streetAddress2"
+      ],
+      "name": "streetAddress2",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "city"
+      ],
+      "name": "city",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "stateOrProvince"
+      ],
+      "name": "stateOrProvince",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "country"
+      ],
+      "name": "country",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "siteAddress",
+        "postalCode"
+      ],
+      "name": "postalCode",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteAddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 53,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteAddressProperties.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Edge.SitesByServiceGroup.update",
+        "kind": "Operation",
+        "sourceFile": "Site.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/serviceGroups/{servicegroupName}/providers/Microsoft.Edge/sites/{siteName}",
+      "resource": {
+        "name": "Microsoft.Edge.Site",
+        "kind": "Model",
+        "sourceFile": "Site.tsp",
+        "line": 11,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Edge.SiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 103,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Microsoft.Edge.SiteUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 74,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Edge.SiteProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Edge.SiteUpdateProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Edge.SiteProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

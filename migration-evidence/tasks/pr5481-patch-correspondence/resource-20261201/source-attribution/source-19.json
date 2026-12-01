@@ -1,0 +1,3530 @@
+{
+  "project": "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'tags' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 936,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'tags' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 936,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'isArchiveEnabled' in the PATCH body must be an updatable property of resource 'Run'.",
+      "sourceFile": "models.tsp",
+      "line": 820,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'TaskRun'.",
+      "sourceFile": "models.tsp",
+      "line": 936,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'timerTriggers' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 1441,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'sourceTriggers' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 1447,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.AgentPools.update",
+        "kind": "Operation",
+        "sourceFile": "AgentPool.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/agentPools/{agentPoolName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Runs.update",
+        "kind": "Operation",
+        "sourceFile": "Run.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/runs/{runId}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Run",
+        "kind": "Model",
+        "sourceFile": "Run.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.RunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 816,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Runs.update",
+        "kind": "Operation",
+        "sourceFile": "Run.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/runs/{runId}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Run",
+        "kind": "Model",
+        "sourceFile": "Run.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.RunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 816,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'isArchiveEnabled' in the PATCH body must be an updatable property of resource 'Run'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'tags' in the PATCH body must be an updatable property of resource 'TaskRun'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 936,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'timerTriggers' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1441,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'sourceTriggers' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1447,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.AgentPools.update",
+        "kind": "Operation",
+        "sourceFile": "AgentPool.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/agentPools/{agentPoolName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 390,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.AgentPoolPropertiesUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.AgentPool.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.AgentPoolProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 390,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.AgentPools.update",
+        "kind": "Operation",
+        "sourceFile": "AgentPool.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/agentPools/{agentPoolName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "count"
+      ],
+      "name": "count",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 400,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 275,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolPropertiesUpdateParameters.count",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 404,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolProperties.count",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 279,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.AgentPools.update",
+        "kind": "Operation",
+        "sourceFile": "AgentPool.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/agentPools/{agentPoolName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 384,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.AgentPool",
+        "kind": "Model",
+        "sourceFile": "AgentPool.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.AgentPoolUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 396,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 396,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Runs.update",
+        "kind": "Operation",
+        "sourceFile": "Run.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/runs/{runId}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Run",
+        "kind": "Model",
+        "sourceFile": "Run.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.RunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 816,
+        "column": 7
+      },
+      "jsonPath": [
+        "isArchiveEnabled"
+      ],
+      "name": "isArchiveEnabled",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.RunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 816,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Run",
+        "kind": "Model",
+        "sourceFile": "Run.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.RunUpdateParameters.isArchiveEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 820,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 918,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.IdentityProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskRun.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "TaskRun.tsp",
+        "line": 30,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.IdentityProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 918,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.ResourceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.ResourceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.ContainerRegistry.UserIdentityProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.ContainerRegistry.UserIdentityProperties>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 925,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TaskRunPropertiesUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskRun.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TaskRunProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 925,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "runRequest"
+      ],
+      "name": "runRequest",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 942,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 887,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunPropertiesUpdateParameters.runRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 946,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.RunRequest",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskRunProperties.runRequest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 897,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.RunRequest",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 946,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "runRequest",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 494,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 494,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 494,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "runRequest",
+        "isArchiveEnabled"
+      ],
+      "name": "isArchiveEnabled",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.isArchiveEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 499,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.isArchiveEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 499,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 499,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "runRequest",
+        "agentPoolName"
+      ],
+      "name": "agentPoolName",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.agentPoolName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 504,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.agentPoolName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 504,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 504,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "runRequest",
+        "logTemplate"
+      ],
+      "name": "logTemplate",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.RunRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 489,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.logTemplate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 509,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.RunRequest.logTemplate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 509,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 509,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "forceUpdateTag"
+      ],
+      "name": "forceUpdateTag",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 942,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 887,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunPropertiesUpdateParameters.forceUpdateTag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskRunProperties.forceUpdateTag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 908,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 951,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 930,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskRun.location",
+        "kind": "ModelProperty",
+        "sourceFile": "TaskRun.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 930,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.TaskRuns.update",
+        "kind": "Operation",
+        "sourceFile": "TaskRun.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/taskRuns/{taskRunName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 914,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskRun",
+        "kind": "Model",
+        "sourceFile": "TaskRun.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskRunUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 936,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 936,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.IdentityProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.Task.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Task.tsp",
+        "line": 30,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.IdentityProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1326,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.ResourceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.ResourceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 841,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.ContainerRegistry.UserIdentityProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.IdentityProperties.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.ContainerRegistry.UserIdentityProperties>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 866,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1333,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.Task.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TaskProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1333,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1349,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TaskStatus",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 974,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TaskStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1349,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "platform"
+      ],
+      "name": "platform",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.platform",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1354,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.PlatformUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.platform",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 979,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.PlatformProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1354,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "platform",
+        "os"
+      ],
+      "name": "os",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 741,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters.os",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.OS",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties.os",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.OS",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1399,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "platform",
+        "architecture"
+      ],
+      "name": "architecture",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 741,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters.architecture",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1404,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.Architecture",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties.architecture",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 750,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.Architecture",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "platform",
+        "variant"
+      ],
+      "name": "variant",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1395,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 741,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.PlatformUpdateParameters.variant",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.Variant",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.PlatformProperties.variant",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 755,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.Variant",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1409,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "agentConfiguration"
+      ],
+      "name": "agentConfiguration",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.agentConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1359,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.AgentProperties",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.agentConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.AgentProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1359,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "agentConfiguration",
+        "cpu"
+      ],
+      "name": "cpu",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.AgentProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 761,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.AgentProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 761,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.AgentProperties.cpu",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.AgentProperties.cpu",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "agentPoolName"
+      ],
+      "name": "agentPoolName",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.agentPoolName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1364,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.agentPoolName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 989,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1364,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "timeout"
+      ],
+      "name": "timeout",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.timeout",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.timeout",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 996,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "step"
+      ],
+      "name": "step",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.step",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TaskStepUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.step",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1001,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TaskStepProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "step",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1416,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1420,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.StepType",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.StepType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1420,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "step",
+        "contextPath"
+      ],
+      "name": "contextPath",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1416,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters.contextPath",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1425,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties.contextPath",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1044,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1425,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "step",
+        "contextAccessToken"
+      ],
+      "name": "contextAccessToken",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1416,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskStepUpdateParameters.contextAccessToken",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1430,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskStepProperties.contextAccessToken",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1050,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1430,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger"
+      ],
+      "name": "trigger",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.trigger",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1379,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TriggerUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.trigger",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1006,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TriggerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1379,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "timerTriggers"
+      ],
+      "name": "timerTriggers",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1436,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1086,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters.timerTriggers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1441,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TimerTriggerUpdateParameters[]",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties.timerTriggers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1091,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TimerTrigger[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1441,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "sourceTriggers"
+      ],
+      "name": "sourceTriggers",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1436,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1086,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters.sourceTriggers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1447,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.SourceTriggerUpdateParameters[]",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties.sourceTriggers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1097,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.SourceTrigger[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1447,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger"
+      ],
+      "name": "baseImageTrigger",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1436,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1086,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TriggerUpdateParameters.baseImageTrigger",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1452,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TriggerProperties.baseImageTrigger",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.BaseImageTrigger",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1452,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger",
+        "baseImageTriggerType"
+      ],
+      "name": "baseImageTriggerType",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1560,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters.baseImageTriggerType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1564,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.BaseImageTriggerType",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger.baseImageTriggerType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1216,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.BaseImageTriggerType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1564,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger",
+        "updateTriggerEndpoint"
+      ],
+      "name": "updateTriggerEndpoint",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1560,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters.updateTriggerEndpoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1569,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger.updateTriggerEndpoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1221,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1569,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger",
+        "updateTriggerPayloadType"
+      ],
+      "name": "updateTriggerPayloadType",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1560,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters.updateTriggerPayloadType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1574,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.UpdateTriggerPayloadType",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger.updateTriggerPayloadType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1226,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.UpdateTriggerPayloadType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1574,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger",
+        "status"
+      ],
+      "name": "status",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1560,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1579,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.TriggerStatus",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger.status",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1231,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.TriggerStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1579,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trigger",
+        "baseImageTrigger",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1560,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1212,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTriggerUpdateParameters.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1584,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.BaseImageTrigger.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1236,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1584,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credentials"
+      ],
+      "name": "credentials",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.Credentials",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1011,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.Credentials",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credentials",
+        "sourceRegistry"
+      ],
+      "name": "sourceRegistry",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.Credentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Credentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.Credentials.sourceRegistry",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.Credentials.sourceRegistry",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1246,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credentials",
+        "sourceRegistry",
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1260,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1260,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credentials",
+        "sourceRegistry",
+        "loginMode"
+      ],
+      "name": "loginMode",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1260,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1260,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials.loginMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1273,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerRegistry.SourceRegistryLoginMode",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.SourceRegistryCredentials.loginMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1273,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerRegistry.SourceRegistryLoginMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1273,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "credentials",
+        "customRegistries"
+      ],
+      "name": "customRegistries",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.Credentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Credentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1242,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.Credentials.customRegistries",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1254,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.ContainerRegistry.CustomRegistryCredentials>",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.Credentials.customRegistries",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1254,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.ContainerRegistry.CustomRegistryCredentials>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1254,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "logTemplate"
+      ],
+      "name": "logTemplate",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 957,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskPropertiesUpdateParameters.logTemplate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ContainerRegistry.TaskProperties.logTemplate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1016,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerRegistry.Tasks.update",
+        "kind": "Operation",
+        "sourceFile": "Task.tsp",
+        "line": 50,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/tasks/{taskName}",
+      "resource": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerRegistry.Task",
+        "kind": "Model",
+        "sourceFile": "Task.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerRegistry.TaskUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1339,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1339,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

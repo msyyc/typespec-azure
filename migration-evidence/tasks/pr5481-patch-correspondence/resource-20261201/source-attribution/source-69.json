@@ -1,0 +1,1207 @@
+{
+  "project": "specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'SBNamespace'.",
+      "sourceFile": "models.tsp",
+      "line": 857,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'SBNamespace'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.SBSku",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespace.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 30,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.SBSku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 339,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.SkuName",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 339,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.SkuName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 339,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 344,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.SkuTier",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 344,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.SkuTier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 344,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 335,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBSku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 349,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBSku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 349,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 349,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.SBNamespaceUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespace.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.SBNamespaceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption"
+      ],
+      "name": "encryption",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 788,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 438,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 830,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.Encryption",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties.encryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 492,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.Encryption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 830,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keyVaultProperties"
+      ],
+      "name": "keyVaultProperties",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.Encryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.KeyVaultProperties[]",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.Encryption.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.KeyVaultProperties[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 542,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "keySource"
+      ],
+      "name": "keySource",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.Encryption.keySource",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "propertyType": "\"Microsoft.KeyVault\"",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.Encryption.keySource",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "counterpartType": "\"Microsoft.KeyVault\"",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 547,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryption",
+        "requireInfrastructureEncryption"
+      ],
+      "name": "requireInfrastructureEncryption",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.Encryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.Encryption.requireInfrastructureEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.Encryption.requireInfrastructureEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 552,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "privateEndpointConnections"
+      ],
+      "name": "privateEndpointConnections",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 788,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 438,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties.privateEndpointConnections",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.PrivateEndpointConnection[]",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties.privateEndpointConnections",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 497,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.PrivateEndpointConnection[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 835,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "disableLocalAuth"
+      ],
+      "name": "disableLocalAuth",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 788,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 438,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties.disableLocalAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties.disableLocalAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 502,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 840,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "alternateName"
+      ],
+      "name": "alternateName",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 788,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 438,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateProperties.alternateName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 845,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespaceProperties.alternateName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 507,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 845,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 781,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.Identity",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.SBNamespace.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.Identity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 781,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 355,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 355,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 371,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ServiceBus.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 371,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ServiceBus.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 371,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 355,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 355,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 377,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.ServiceBus.UserAssignedIdentity>",
+      "counterpart": {
+        "name": "Microsoft.ServiceBus.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 377,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.ServiceBus.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 377,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.ResourceNamespacePatch.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.azureLocation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ServiceBus.SBNamespaces.update",
+        "kind": "Operation",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceBus/namespaces/{namespaceName}",
+      "resource": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.ServiceBus.SBNamespaceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ServiceBus.SBNamespace",
+        "kind": "Model",
+        "sourceFile": "SBNamespace.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ServiceBus.ResourceNamespacePatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 863,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 863,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

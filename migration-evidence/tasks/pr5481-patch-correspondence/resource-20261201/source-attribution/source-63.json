@@ -1,0 +1,1604 @@
+{
+  "project": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'recoveryPointProperties' in the PATCH body must be an updatable property of resource 'RecoveryPointResource'.",
+      "sourceFile": "models.tsp",
+      "line": 3420,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoints.update",
+        "kind": "Operation",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupFabrics/{fabricName}/protectionContainers/{containerName}/protectedItems/{protectedItemName}/recoveryPoints/{recoveryPointId}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoints.update",
+        "kind": "Operation",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupFabrics/{fabricName}/protectionContainers/{containerName}/protectedItems/{protectedItemName}/recoveryPoints/{recoveryPointId}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      },
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "target": {
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "compilerSuppressed": true
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoints.update",
+        "kind": "Operation",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupFabrics/{fabricName}/protectionContainers/{containerName}/protectedItems/{protectedItemName}/recoveryPoints/{recoveryPointId}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'recoveryPointProperties' in the PATCH body must be an updatable property of resource 'RecoveryPointResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3420,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.BackupResourceConfig",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.BackupResourceConfig",
+      "target": {
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageModelType"
+      ],
+      "name": "storageModelType",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageModelType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1653,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageModelType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1653,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1653,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageType"
+      ],
+      "name": "storageType",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1658,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1658,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1658,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageTypeState"
+      ],
+      "name": "storageTypeState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageTypeState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1663,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageTypeState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.storageTypeState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1663,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageTypeState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1663,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "crossRegionRestoreFlag"
+      ],
+      "name": "crossRegionRestoreFlag",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.crossRegionRestoreFlag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1668,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.crossRegionRestoreFlag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1668,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1668,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dedupState"
+      ],
+      "name": "dedupState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.dedupState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1673,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.DedupState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.dedupState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1673,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.DedupState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1673,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "xcoolState"
+      ],
+      "name": "xcoolState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1649,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.xcoolState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1678,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.XcoolState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfig.xcoolState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1678,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.XcoolState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1678,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceStorageConfigsNonCRR.patch",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupstorageconfig/vaultstorageconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "eTag"
+      ],
+      "name": "eTag",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.eTag",
+        "kind": "ModelProperty",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceConfigResource.eTag",
+        "kind": "ModelProperty",
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "BackupResourceConfigResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+      "target": {
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageModelType"
+      ],
+      "name": "storageModelType",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageModelType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2071,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageModelType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2071,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2071,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageType"
+      ],
+      "name": "storageType",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2076,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageType",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2076,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2076,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storageTypeState"
+      ],
+      "name": "storageTypeState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageTypeState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2081,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.StorageTypeState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.storageTypeState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2081,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.StorageTypeState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2081,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enhancedSecurityState"
+      ],
+      "name": "enhancedSecurityState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.enhancedSecurityState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2086,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.EnhancedSecurityState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.enhancedSecurityState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2086,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.EnhancedSecurityState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2086,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "softDeleteFeatureState"
+      ],
+      "name": "softDeleteFeatureState",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.softDeleteFeatureState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2091,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.SoftDeleteFeatureState",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.softDeleteFeatureState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2091,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.SoftDeleteFeatureState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2091,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "softDeleteRetentionPeriodInDays"
+      ],
+      "name": "softDeleteRetentionPeriodInDays",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.softDeleteRetentionPeriodInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2096,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.softDeleteRetentionPeriodInDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2096,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2096,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceGuardOperationRequests"
+      ],
+      "name": "resourceGuardOperationRequests",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.resourceGuardOperationRequests",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2101,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.resourceGuardOperationRequests",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2101,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2101,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "isSoftDeleteFeatureStateEditable"
+      ],
+      "name": "isSoftDeleteFeatureStateEditable",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.isSoftDeleteFeatureStateEditable",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2106,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfig.isSoftDeleteFeatureStateEditable",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2106,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2106,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigs.update",
+        "kind": "Operation",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupconfig/vaultconfig",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "jsonPath": [
+        "eTag"
+      ],
+      "name": "eTag",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource",
+        "kind": "Model",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.eTag",
+        "kind": "ModelProperty",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.BackupResourceVaultConfigResource.eTag",
+        "kind": "ModelProperty",
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "BackupResourceVaultConfigResource.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoints.update",
+        "kind": "Operation",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupFabrics/{fabricName}/protectionContainers/{containerName}/protectedItems/{protectedItemName}/recoveryPoints/{recoveryPointId}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3402,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.PatchRecoveryPointInput",
+      "counterpart": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.RecoveryServices.RecoveryPoint",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3402,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoints.update",
+        "kind": "Operation",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{vaultName}/backupFabrics/{fabricName}/protectionContainers/{containerName}/protectedItems/{protectedItemName}/recoveryPoints/{recoveryPointId}",
+      "resource": {
+        "name": "Microsoft.RecoveryServices.RecoveryPointResource",
+        "kind": "Model",
+        "sourceFile": "RecoveryPointResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.RecoveryServices.UpdateRecoveryPointRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "recoveryPointProperties"
+      ],
+      "name": "recoveryPointProperties",
+      "patchModel": {
+        "name": "Microsoft.RecoveryServices.PatchRecoveryPointInput",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3416,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.RecoveryServices.RecoveryPoint",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2542,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.RecoveryServices.PatchRecoveryPointInput.recoveryPointProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3420,
+        "column": 3
+      },
+      "propertyType": "Microsoft.RecoveryServices.PatchRecoveryPointPropertiesInput",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3420,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

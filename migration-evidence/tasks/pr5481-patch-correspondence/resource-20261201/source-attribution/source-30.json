@@ -1,0 +1,1867 @@
+{
+  "project": "specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'dnsResolverOutboundEndpoints' in the PATCH body must be an updatable property of resource 'DnsForwardingRuleset'.",
+      "sourceFile": "models.tsp",
+      "line": 320,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolvers.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolver.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolver",
+        "kind": "Model",
+        "sourceFile": "DnsResolver.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 193,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.InboundEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "InboundEndpoint.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}/inboundEndpoints/{inboundEndpointName}",
+      "resource": {
+        "name": "Microsoft.Network.InboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "InboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.InboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.OutboundEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "OutboundEndpoint.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}/outboundEndpoints/{outboundEndpointName}",
+      "resource": {
+        "name": "Microsoft.Network.OutboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "OutboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.OutboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 282,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsForwardingRulesets.update",
+        "kind": "Operation",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.ForwardingRules.update",
+        "kind": "Operation",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/forwardingRules/{forwardingRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.VirtualNetworkLinks.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 72,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/virtualNetworkLinks/{virtualNetworkLinkName}",
+      "resource": {
+        "name": "Microsoft.Network.VirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverPolicy.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverPolicy",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicy.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 515,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinks.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverPolicyVirtualNetworkLink.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/virtualNetworkLinks/{dnsResolverPolicyVirtualNetworkLinkName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicyVirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 652,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverDomainLists.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverDomainLists/{dnsResolverDomainListName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsForwardingRulesets.update",
+        "kind": "Operation",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'dnsResolverOutboundEndpoints' in the PATCH body must be an updatable property of resource 'DnsForwardingRuleset'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 320,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolvers.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolver.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolver",
+        "kind": "Model",
+        "sourceFile": "DnsResolver.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 193,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 193,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolver",
+        "kind": "Model",
+        "sourceFile": "DnsResolver.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 199,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 199,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.InboundEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "InboundEndpoint.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}/inboundEndpoints/{inboundEndpointName}",
+      "resource": {
+        "name": "Microsoft.Network.InboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "InboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.InboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.InboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.InboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "InboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.InboundEndpointPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.OutboundEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "OutboundEndpoint.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolvers/{dnsResolverName}/outboundEndpoints/{outboundEndpointName}",
+      "resource": {
+        "name": "Microsoft.Network.OutboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "OutboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.OutboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 282,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.OutboundEndpointPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 282,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.OutboundEndpoint",
+        "kind": "Model",
+        "sourceFile": "OutboundEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.OutboundEndpointPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 288,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 288,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsForwardingRulesets.update",
+        "kind": "Operation",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      },
+      "jsonPath": [
+        "dnsResolverOutboundEndpoints"
+      ],
+      "name": "dnsResolverOutboundEndpoints",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch.dnsResolverOutboundEndpoints",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 320,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.SubResource[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 320,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsForwardingRulesets.update",
+        "kind": "Operation",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 316,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsForwardingRuleset",
+        "kind": "Model",
+        "sourceFile": "DnsForwardingRuleset.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsForwardingRulesetPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 327,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 327,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.ForwardingRules.update",
+        "kind": "Operation",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/forwardingRules/{forwardingRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.ForwardingRulePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 387,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.ForwardingRulePatchProperties",
+      "counterpart": {
+        "name": "Microsoft.Network.ForwardingRule.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.ForwardingRuleProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 387,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.ForwardingRules.update",
+        "kind": "Operation",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/forwardingRules/{forwardingRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "targetDnsServers"
+      ],
+      "name": "targetDnsServers",
+      "patchModel": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 393,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.ForwardingRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 333,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties.targetDnsServers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 398,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.TargetDnsServer[]",
+      "counterpart": {
+        "name": "Microsoft.Network.ForwardingRuleProperties.targetDnsServers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 343,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.TargetDnsServer[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 398,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.ForwardingRules.update",
+        "kind": "Operation",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/forwardingRules/{forwardingRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "metadata"
+      ],
+      "name": "metadata",
+      "patchModel": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 393,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.ForwardingRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 333,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties.metadata",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 404,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Network.ForwardingRuleProperties.metadata",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 349,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.ForwardingRules.update",
+        "kind": "Operation",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/forwardingRules/{forwardingRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.ForwardingRule",
+        "kind": "Model",
+        "sourceFile": "ForwardingRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.ForwardingRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "forwardingRuleState"
+      ],
+      "name": "forwardingRuleState",
+      "patchModel": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 393,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.ForwardingRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 333,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.ForwardingRulePatchProperties.forwardingRuleState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 409,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.ForwardingRuleState",
+      "counterpart": {
+        "name": "Microsoft.Network.ForwardingRuleProperties.forwardingRuleState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 354,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.ForwardingRuleState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 409,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.VirtualNetworkLinks.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 72,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/virtualNetworkLinks/{virtualNetworkLinkName}",
+      "resource": {
+        "name": "Microsoft.Network.VirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.VirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.VirtualNetworkLinkPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.Network.VirtualNetworkLink.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.VirtualNetworkLinkProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.VirtualNetworkLinks.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 72,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsForwardingRulesets/{dnsForwardingRulesetName}/virtualNetworkLinks/{virtualNetworkLinkName}",
+      "resource": {
+        "name": "Microsoft.Network.VirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "VirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 437,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "metadata"
+      ],
+      "name": "metadata",
+      "patchModel": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 449,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.VirtualNetworkLinkProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 415,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.VirtualNetworkLinkPatchProperties.metadata",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 454,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Network.VirtualNetworkLinkProperties.metadata",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 425,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 454,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverPolicies.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverPolicy.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverPolicy",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicy.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 515,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverPolicyPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 515,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolverPolicy",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicy.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverPolicyPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 590,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.DnsSecurityRulePatchProperties",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRule.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.DnsSecurityRuleProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 590,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "action"
+      ],
+      "name": "action",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 603,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 527,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties.action",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 607,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.DnsSecurityRuleAction",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties.action",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 537,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.DnsSecurityRuleAction",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 607,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "action",
+        "actionType"
+      ],
+      "name": "actionType",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleAction",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 574,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleAction",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 574,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRuleAction.actionType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 578,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.ActionType",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleAction.actionType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 578,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.ActionType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 578,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsResolverDomainLists"
+      ],
+      "name": "dnsResolverDomainLists",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 603,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 527,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties.dnsResolverDomainLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 612,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.SubResource[]",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties.dnsResolverDomainLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 551,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.SubResource[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 612,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedDomainLists"
+      ],
+      "name": "managedDomainLists",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 603,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 527,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties.managedDomainLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 618,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.ManagedDomainList[]",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties.managedDomainLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 557,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.ManagedDomainList[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 618,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dnsSecurityRuleState"
+      ],
+      "name": "dnsSecurityRuleState",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 603,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 527,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties.dnsSecurityRuleState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 623,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.DnsSecurityRuleState",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties.dnsSecurityRuleState",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 562,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.DnsSecurityRuleState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 623,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "priority"
+      ],
+      "name": "priority",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 603,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 527,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatchProperties.priority",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 629,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsSecurityRuleProperties.priority",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 532,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 629,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsSecurityRules.update",
+        "kind": "Operation",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/dnsSecurityRules/{dnsSecurityRuleName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 584,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsSecurityRule",
+        "kind": "Model",
+        "sourceFile": "DnsSecurityRule.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsSecurityRulePatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 597,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 597,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinks.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverPolicyVirtualNetworkLink.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverPolicies/{dnsResolverPolicyName}/virtualNetworkLinks/{dnsResolverPolicyVirtualNetworkLinkName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicyVirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 652,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinkPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 652,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLink",
+        "kind": "Model",
+        "sourceFile": "DnsResolverPolicyVirtualNetworkLink.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverPolicyVirtualNetworkLinkPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 658,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 658,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverDomainLists.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverDomainLists/{dnsResolverDomainListName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Network.DnsResolverDomainListPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsResolverDomainList.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Network.DnsResolverDomainListProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverDomainLists.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverDomainLists/{dnsResolverDomainListName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "domains"
+      ],
+      "name": "domains",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 712,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolverDomainListProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 664,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatchProperties.domains",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 716,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.Network.DnsResolverDomainListProperties.domains",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 668,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 716,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Network.DnsResolverDomainLists.update",
+        "kind": "Operation",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/dnsResolverDomainLists/{dnsResolverDomainListName}",
+      "resource": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Network.DnsResolverDomainList",
+        "kind": "Model",
+        "sourceFile": "DnsResolverDomainList.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Network.DnsResolverDomainListPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 706,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 706,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

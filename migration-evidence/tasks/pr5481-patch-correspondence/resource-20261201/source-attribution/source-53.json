@@ -1,0 +1,3342 @@
+{
+  "project": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'network' in the PATCH body must be an updatable property of resource 'Server'.",
+      "sourceFile": "models.tsp",
+      "line": 1325,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionSettings.update",
+        "kind": "Operation",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/advancedThreatProtectionSettings/{advancedThreatProtectionName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtection",
+        "kind": "Model",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Maintenances.update",
+        "kind": "Operation",
+        "sourceFile": "Maintenance.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/maintenances/{maintenanceName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Maintenance",
+        "kind": "Model",
+        "sourceFile": "Maintenance.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.MaintenanceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2022,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'network' in the PATCH body must be an updatable property of resource 'Server'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1325,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1251,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.MySQLServerIdentity",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Server.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Server.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.MySQLServerIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1251,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 843,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 843,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 859,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 843,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 843,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 865,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.DBforMySQL.UserAssignedIdentity>",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MySQLServerIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 865,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.DBforMySQL.UserAssignedIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 865,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1256,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.MySQLServerSku",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Server.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "Server.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.MySQLServerSku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1256,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 876,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 881,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ServerSkuTier",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MySQLServerSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 881,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ServerSkuTier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 881,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1263,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Server.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ServerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1263,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "administratorLoginPassword"
+      ],
+      "name": "administratorLoginPassword",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.administratorLoginPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1280,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.administratorLoginPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 900,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1280,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "version"
+      ],
+      "name": "version",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1285,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ServerVersion",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 905,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ServerVersion",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1285,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage"
+      ],
+      "name": "storage",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1290,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.Storage",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 976,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.Storage",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1290,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "storageSizeGB"
+      ],
+      "name": "storageSizeGB",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Storage.storageSizeGB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1064,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Storage.storageSizeGB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1064,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1064,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "iops"
+      ],
+      "name": "iops",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Storage.iops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1069,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Storage.iops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1069,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1069,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "autoGrow"
+      ],
+      "name": "autoGrow",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Storage.autoGrow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1074,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Storage.autoGrow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1074,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1074,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "logOnDisk"
+      ],
+      "name": "logOnDisk",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Storage.logOnDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1079,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Storage.logOnDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1079,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1079,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "autoIoScaling"
+      ],
+      "name": "autoIoScaling",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1059,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Storage.autoIoScaling",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1090,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Storage.autoIoScaling",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1090,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1090,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup"
+      ],
+      "name": "backup",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.backup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1295,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.Backup",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.backup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 981,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.Backup",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1295,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup",
+        "backupRetentionDays"
+      ],
+      "name": "backupRetentionDays",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Backup.backupRetentionDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1106,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Backup.backupRetentionDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1106,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1106,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup",
+        "backupIntervalHours"
+      ],
+      "name": "backupIntervalHours",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Backup.backupIntervalHours",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1111,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Backup.backupIntervalHours",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1111,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1111,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup",
+        "geoRedundantBackup"
+      ],
+      "name": "geoRedundantBackup",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1102,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Backup.geoRedundantBackup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1116,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Backup.geoRedundantBackup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1116,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.EnableStatusEnum",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1116,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability"
+      ],
+      "name": "highAvailability",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.highAvailability",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1300,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.HighAvailability",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.highAvailability",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 986,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.HighAvailability",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1300,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability",
+        "mode"
+      ],
+      "name": "mode",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1133,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.HighAvailabilityMode",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1133,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.HighAvailabilityMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1133,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability",
+        "standbyAvailabilityZone"
+      ],
+      "name": "standbyAvailabilityZone",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.standbyAvailabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.standbyAvailabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1144,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability",
+        "replicationMode"
+      ],
+      "name": "replicationMode",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.replicationMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.replicationMode",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.HighAvailability.replicationMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.replicationMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1150,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenancePolicy"
+      ],
+      "name": "maintenancePolicy",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.maintenancePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1305,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.MaintenancePolicy",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.maintenancePolicy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1003,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.MaintenancePolicy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1305,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenancePolicy",
+        "patchStrategy"
+      ],
+      "name": "patchStrategy",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenancePolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1176,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenancePolicy",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1176,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenancePolicy.patchStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1180,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.PatchStrategy",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenancePolicy.patchStrategy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1180,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.PatchStrategy",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1180,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow"
+      ],
+      "name": "maintenanceWindow",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1310,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.MaintenanceWindow",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1009,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.MaintenanceWindow",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1310,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "customWindow"
+      ],
+      "name": "customWindow",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.customWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1190,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.customWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1190,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1190,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "startHour"
+      ],
+      "name": "startHour",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.startHour",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1195,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.startHour",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1195,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1195,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "startMinute"
+      ],
+      "name": "startMinute",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.startMinute",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1200,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.startMinute",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1200,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1200,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "dayOfWeek"
+      ],
+      "name": "dayOfWeek",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1205,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1205,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1205,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "batchOfMaintenance"
+      ],
+      "name": "batchOfMaintenance",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1186,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.batchOfMaintenance",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1210,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.BatchOfMaintenance",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceWindow.batchOfMaintenance",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1210,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.BatchOfMaintenance",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1210,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replicationRole"
+      ],
+      "name": "replicationRole",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.replicationRole",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1315,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ReplicationRole",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.replicationRole",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 941,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ReplicationRole",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1315,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption"
+      ],
+      "name": "dataEncryption",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.dataEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1320,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.DataEncryption",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.dataEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 953,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.DataEncryption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1320,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "primaryUserAssignedIdentityId"
+      ],
+      "name": "primaryUserAssignedIdentityId",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.primaryUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1031,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.primaryUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1031,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1031,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "primaryKeyURI"
+      ],
+      "name": "primaryKeyURI",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.primaryKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1037,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.primaryKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1037,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1037,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "geoBackupUserAssignedIdentityId"
+      ],
+      "name": "geoBackupUserAssignedIdentityId",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.geoBackupUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1042,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.geoBackupUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1042,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1042,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "geoBackupKeyURI"
+      ],
+      "name": "geoBackupKeyURI",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.geoBackupKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1048,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.geoBackupKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1048,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1048,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1027,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1053,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.DataEncryptionType",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.DataEncryption.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1053,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.DataEncryptionType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1053,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "network"
+      ],
+      "name": "network",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1275,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 888,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerPropertiesForUpdate.network",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1325,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.Network",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ServerProperties.network",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 992,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.Network",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1325,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1247,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ServerForUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1269,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1269,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.Configuration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ConfigurationProperties",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Configuration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ConfigurationProperties",
+      "target": {
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "value"
+      ],
+      "name": "value",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 694,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 694,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 694,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "currentValue"
+      ],
+      "name": "currentValue",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.currentValue",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.currentValue",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "source"
+      ],
+      "name": "source",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 690,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 734,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.ConfigurationSource",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.ConfigurationProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 734,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.ConfigurationSource",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 734,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionSettings.update",
+        "kind": "Operation",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/advancedThreatProtectionSettings/{advancedThreatProtectionName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtection",
+        "kind": "Model",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtection",
+        "kind": "Model",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionForUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1418,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.AdvancedThreatProtectionUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtection.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.AdvancedThreatProtectionProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1418,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionSettings.update",
+        "kind": "Operation",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/advancedThreatProtectionSettings/{advancedThreatProtectionName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtection",
+        "kind": "Model",
+        "sourceFile": "AdvancedThreatProtection.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1412,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1424,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1389,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionUpdateProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1428,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.AdvancedThreatProtectionState",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.AdvancedThreatProtectionProperties.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1400,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.AdvancedThreatProtectionState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1428,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Maintenances.update",
+        "kind": "Operation",
+        "sourceFile": "Maintenance.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/maintenances/{maintenanceName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Maintenance",
+        "kind": "Model",
+        "sourceFile": "Maintenance.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.MaintenanceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2022,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2022,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.Maintenance",
+        "kind": "Model",
+        "sourceFile": "Maintenance.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenanceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2028,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforMySQL.MaintenancePropertiesForUpdate",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.Maintenance.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforMySQL.MaintenanceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2028,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforMySQL.Maintenances.update",
+        "kind": "Operation",
+        "sourceFile": "Maintenance.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/maintenances/{maintenanceName}",
+      "resource": {
+        "name": "Microsoft.DBforMySQL.Maintenance",
+        "kind": "Model",
+        "sourceFile": "Maintenance.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforMySQL.MaintenanceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2022,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceStartTime"
+      ],
+      "name": "maintenanceStartTime",
+      "patchModel": {
+        "name": "Microsoft.DBforMySQL.MaintenancePropertiesForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2034,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforMySQL.MaintenanceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1946,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforMySQL.MaintenancePropertiesForUpdate.maintenanceStartTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2039,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.DBforMySQL.MaintenanceProperties.maintenanceStartTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1963,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2039,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

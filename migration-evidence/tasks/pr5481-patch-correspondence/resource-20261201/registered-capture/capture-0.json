@@ -1,0 +1,72 @@
+{
+  "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+  "candidate": "56f741591963f549cd37ec557372d47fb1ad73a8",
+  "compilerFactoryCalls": 1,
+  "registration": "Public exported $linter rule definition; wrap reportDiagnostic before actual compiler/linter execution. No direct create/navigate replay or production-file change.",
+  "ruleModuleSha256": "f6e4ebbb3bdf9ea77a1fc98988f1fff6bb5b26d1d1115176fdc21be1d229e195",
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "sourceFile": "ComputeResource.tsp",
+      "line": 80,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ComputeResource'.",
+      "sourceFile": "models.tsp",
+      "line": 4292,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'userAssignedIdentities' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 5735,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The request body of a PATCH must be a model with a subset of resource properties",
+      "sourceFile": "InferenceEndpoint.tsp",
+      "line": 143,
+      "column": 3
+    }
+  ],
+  "captures": [
+    {
+      "messageId": "missingTags",
+      "message": "Resource PATCH must contain the 'tags' property.",
+      "sourceFile": "ComputeResource.tsp",
+      "line": 80,
+      "column": 3,
+      "compilerSuppressed": false
+    },
+    {
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ComputeResource'.",
+      "sourceFile": "models.tsp",
+      "line": 4292,
+      "column": 3,
+      "compilerSuppressed": false
+    },
+    {
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'userAssignedIdentities' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 5735,
+      "column": 3,
+      "compilerSuppressed": false
+    },
+    {
+      "messageId": "default",
+      "message": "The request body of a PATCH must be a model with a subset of resource properties",
+      "sourceFile": "InferenceEndpoint.tsp",
+      "line": 143,
+      "column": 3,
+      "compilerSuppressed": false
+    }
+  ],
+  "boundary": "Actual registered target-only source compile; original callback receives every unchanged diagnostic. Captured minus configured multiset identifies compiler-suppressed occurrences. Only these two inspected projects, not an exhaustive corpus suppression total."
+}

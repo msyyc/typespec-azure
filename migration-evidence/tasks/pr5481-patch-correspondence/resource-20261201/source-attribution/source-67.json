@@ -1,0 +1,3432 @@
+{
+  "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'name' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 868,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'operation' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'name' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 868,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'operation' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'name' in the PATCH body must be an updatable property of resource 'ResourceGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 868,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'operation' in the PATCH body must be an updatable property of resource 'TagsResource'.",
+      "sourceFile": "models.tsp",
+      "line": 1032,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.TagsResources.updateAtScope",
+        "kind": "Operation",
+        "sourceFile": "TagsResource.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/{scope}/providers/Microsoft.Resources/tags/default",
+      "resource": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'name' in the PATCH body must be an updatable property of resource 'ResourceGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 868,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.TagsResources.updateAtScope",
+        "kind": "Operation",
+        "sourceFile": "TagsResource.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/{scope}/providers/Microsoft.Resources/tags/default",
+      "resource": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'operation' in the PATCH body must be an updatable property of resource 'TagsResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "jsonPath": [
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 868,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.ResourceGroup.name",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 868,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 873,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.ResourceGroupProperties",
+      "counterpart": {
+        "name": "Microsoft.Resources.ResourceGroup.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.ResourceGroupProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 873,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "jsonPath": [
+        "managedBy"
+      ],
+      "name": "managedBy",
+      "patchModel": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 878,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.ResourceGroup.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 30,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 878,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.ResourceGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "resource": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 864,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.ResourceGroup",
+        "kind": "Model",
+        "sourceFile": "ResourceGroup.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.ResourceGroupPatchable.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 884,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 884,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.TagsResources.updateAtScope",
+        "kind": "Operation",
+        "sourceFile": "TagsResource.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/{scope}/providers/Microsoft.Resources/tags/default",
+      "resource": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "jsonPath": [
+        "operation"
+      ],
+      "name": "operation",
+      "patchModel": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.TagsPatchResource.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.TagsPatchOperation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1032,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.TagsResources.updateAtScope",
+        "kind": "Operation",
+        "sourceFile": "TagsResource.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/{scope}/providers/Microsoft.Resources/tags/default",
+      "resource": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.TagsPatchResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1037,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Tags",
+      "counterpart": {
+        "name": "Microsoft.Resources.TagsResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Tags",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1037,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.TagsResources.updateAtScope",
+        "kind": "Operation",
+        "sourceFile": "TagsResource.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/{scope}/providers/Microsoft.Resources/tags/default",
+      "resource": {
+        "name": "Microsoft.Resources.TagsResource",
+        "kind": "Model",
+        "sourceFile": "TagsResource.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.TagsPatchResource",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1028,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Resources.Tags",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1016,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Tags",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1016,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Tags.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1022,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Resources.Tags.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1022,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1022,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/resource.tsp",
+        "line": 241,
+        "column": 3
+      },
+      "propertyType": "unknown",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/resource.tsp",
+        "line": 241,
+        "column": 3
+      },
+      "counterpartType": "unknown",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan"
+      ],
+      "name": "plan",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.plan",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Plan",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.plan",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Plan",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "publisher"
+      ],
+      "name": "publisher",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.publisher",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.publisher",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "product"
+      ],
+      "name": "product",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.product",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.product",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "promotionCode"
+      ],
+      "name": "promotionCode",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.promotionCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.promotionCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "version"
+      ],
+      "name": "version",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "managedBy"
+      ],
+      "name": "managedBy",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Sku",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Sku",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "size"
+      ],
+      "name": "size",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "model"
+      ],
+      "name": "model",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.model",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.model",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Identity",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Identity",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.ResourceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.Resources.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.ResourceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.Resources.IdentityUserAssignedIdentitiesValue>",
+      "counterpart": {
+        "name": "Microsoft.Resources.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.Resources.IdentityUserAssignedIdentitiesValue>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.Resources.updateById",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "route": "/{resourceId}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/resource.tsp",
+        "line": 241,
+        "column": 3
+      },
+      "propertyType": "unknown",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/resource.tsp",
+        "line": 241,
+        "column": 3
+      },
+      "counterpartType": "unknown",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan"
+      ],
+      "name": "plan",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.plan",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Plan",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.plan",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Plan",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "publisher"
+      ],
+      "name": "publisher",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.publisher",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.publisher",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 698,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "product"
+      ],
+      "name": "product",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.product",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.product",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "promotionCode"
+      ],
+      "name": "promotionCode",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.promotionCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.promotionCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 708,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "plan",
+        "version"
+      ],
+      "name": "version",
+      "patchModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Plan",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 689,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Plan.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Plan.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 713,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "managedBy"
+      ],
+      "name": "managedBy",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.managedBy",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Sku",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Sku",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 723,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 728,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "size"
+      ],
+      "name": "size",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.size",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "family"
+      ],
+      "name": "family",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.family",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 738,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "model"
+      ],
+      "name": "model",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.model",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.model",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 719,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Resources.Sku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.Identity",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.Identity",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 53,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Resources.ResourceIdentityType",
+      "counterpart": {
+        "name": "Microsoft.Resources.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Resources.ResourceIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 770,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.Resources.IdentityUserAssignedIdentitiesValue>",
+      "counterpart": {
+        "name": "Microsoft.Resources.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.Resources.IdentityUserAssignedIdentitiesValue>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 776,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Resources.SpecificResources.update",
+        "kind": "Operation",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "resource": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Resources.GenericResource",
+        "kind": "Model",
+        "sourceFile": "GenericResource.tsp",
+        "line": 20,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Resources.GenericResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.Resources.GenericResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "GenericResource.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

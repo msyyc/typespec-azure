@@ -1,0 +1,5192 @@
+{
+  "project": "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'AutoExportJob'.",
+      "sourceFile": "models.tsp",
+      "line": 1901,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'ImportJob'.",
+      "sourceFile": "models.tsp",
+      "line": 2067,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'RebalanceJob'.",
+      "sourceFile": "models.tsp",
+      "line": 2608,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoExportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoExportJobs/{autoExportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ImportJob.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/importJobs/{importJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoImportJobs/{autoImportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ExpansionJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ExpansionJob.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/expansionJobs/{expansionJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ExpansionJob",
+        "kind": "Model",
+        "sourceFile": "ExpansionJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ExpansionJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2445,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.RebalanceJobs.update",
+        "kind": "Operation",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/rebalanceJobs/{rebalanceJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.RebalanceJob",
+        "kind": "Model",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2593,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoExportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoExportJobs/{autoExportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'AutoExportJob'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1901,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ImportJob.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/importJobs/{importJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'ImportJob'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.RebalanceJobs.update",
+        "kind": "Operation",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/rebalanceJobs/{rebalanceJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.RebalanceJob",
+        "kind": "Model",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2593,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'adminStatus' in the PATCH body must be an updatable property of resource 'RebalanceJob'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2608,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1695,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1695,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1700,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AmlFilesystemUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystem.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AmlFilesystemProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1700,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings"
+      ],
+      "name": "encryptionSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1706,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1314,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties.encryptionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties.encryptionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey"
+      ],
+      "name": "keyEncryptionKey",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1462,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1462,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings.keyEncryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1466,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.KeyVaultKeyReference",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemEncryptionSettings.keyEncryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1466,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.KeyVaultKeyReference",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1466,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "keyUrl"
+      ],
+      "name": "keyUrl",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.keyUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.keyUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "sourceVault"
+      ],
+      "name": "sourceVault",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.sourceVault",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.sourceVault",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "sourceVault",
+        "id"
+      ],
+      "name": "id",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault.id",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault.id",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow"
+      ],
+      "name": "maintenanceWindow",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1706,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1314,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AmlFilesystemUpdatePropertiesMaintenanceWindow",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1374,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AmlFilesystemPropertiesMaintenanceWindow",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "dayOfWeek"
+      ],
+      "name": "dayOfWeek",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdatePropertiesMaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1726,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemPropertiesMaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1498,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdatePropertiesMaintenanceWindow.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1730,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.MaintenanceDayOfWeekType",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemPropertiesMaintenanceWindow.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1502,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.MaintenanceDayOfWeekType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1730,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "timeOfDayUTC"
+      ],
+      "name": "timeOfDayUTC",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdatePropertiesMaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1726,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemPropertiesMaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1498,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdatePropertiesMaintenanceWindow.timeOfDayUTC",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1737,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemPropertiesMaintenanceWindow.timeOfDayUTC",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1509,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1737,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "rootSquashSettings"
+      ],
+      "name": "rootSquashSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1706,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1314,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdateProperties.rootSquashSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1720,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemProperties.rootSquashSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1384,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1720,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "rootSquashSettings",
+        "mode"
+      ],
+      "name": "mode",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1621,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AmlFilesystemSquashMode",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1621,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AmlFilesystemSquashMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1621,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "rootSquashSettings",
+        "noSquashNidLists"
+      ],
+      "name": "noSquashNidLists",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.noSquashNidLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1626,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.noSquashNidLists",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1626,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1626,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "rootSquashSettings",
+        "squashUID"
+      ],
+      "name": "squashUID",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.squashUID",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1632,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.squashUID",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1632,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1632,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AmlFilesystems.update",
+        "kind": "Operation",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AmlFilesystem",
+        "kind": "Model",
+        "sourceFile": "AmlFilesystem.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AmlFilesystemUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1690,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "rootSquashSettings",
+        "squashGID"
+      ],
+      "name": "squashGID",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.squashGID",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AmlFilesystemRootSquashSettings.squashGID",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoExportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoExportJobs/{autoExportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1890,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1890,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoExportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoExportJobs/{autoExportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1893,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AutoExportJobUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AutoExportJob.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AutoExportJobProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1893,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoExportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoExportJobs/{autoExportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoExportJob",
+        "kind": "Model",
+        "sourceFile": "AutoExportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1885,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adminStatus"
+      ],
+      "name": "adminStatus",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1897,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoExportJobProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1753,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoExportJobUpdateProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1901,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AutoExportJobAdminStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AutoExportJobProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1764,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AutoExportJobAdminStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1901,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ImportJob.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/importJobs/{importJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2056,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2056,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ImportJob.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/importJobs/{importJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2059,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.ImportJobUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.ImportJob.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.ImportJobProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2059,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ImportJob.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/importJobs/{importJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ImportJob",
+        "kind": "Model",
+        "sourceFile": "ImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2051,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adminStatus"
+      ],
+      "name": "adminStatus",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.ImportJobUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2063,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.ImportJobProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1907,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.ImportJobUpdateProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.ImportJobAdminStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.ImportJobProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1918,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.ImportJobAdminStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2067,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoImportJobs/{autoImportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2340,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2340,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoImportJobs/{autoImportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2343,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AutoImportJobUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AutoImportJob.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AutoImportJobProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2343,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.AutoImportJobs.update",
+        "kind": "Operation",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/autoImportJobs/{autoImportJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.AutoImportJob",
+        "kind": "Model",
+        "sourceFile": "AutoImportJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2335,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adminStatus"
+      ],
+      "name": "adminStatus",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2347,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.AutoImportJobProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2073,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.AutoImportJobUpdateProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2351,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.AutoImportJobUpdatePropertiesAdminStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.AutoImportJobProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2083,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.AutoImportJobPropertiesAdminStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2351,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.ExpansionJobs.update",
+        "kind": "Operation",
+        "sourceFile": "ExpansionJob.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/expansionJobs/{expansionJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.ExpansionJob",
+        "kind": "Model",
+        "sourceFile": "ExpansionJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.ExpansionJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2445,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.ExpansionJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2445,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.ExpansionJob",
+        "kind": "Model",
+        "sourceFile": "ExpansionJob.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.ExpansionJobUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.RebalanceJobs.update",
+        "kind": "Operation",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/rebalanceJobs/{rebalanceJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.RebalanceJob",
+        "kind": "Model",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2593,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.RebalanceJob",
+        "kind": "Model",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2597,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.RebalanceJobUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.RebalanceJob.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.RebalanceJobProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2597,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.RebalanceJobs.update",
+        "kind": "Operation",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/amlFilesystems/{amlFilesystemName}/rebalanceJobs/{rebalanceJobName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.RebalanceJob",
+        "kind": "Model",
+        "sourceFile": "RebalanceJob.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2593,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "adminStatus"
+      ],
+      "name": "adminStatus",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2604,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.RebalanceJobProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2457,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.RebalanceJobUpdateProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2608,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.RebalanceJobAdminStatus",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.RebalanceJobProperties.adminStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2468,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.RebalanceJobAdminStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2608,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.Cache.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheProperties",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.Cache.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheProperties",
+      "target": {
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "upgradeSettings"
+      ],
+      "name": "upgradeSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.upgradeSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3224,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheUpgradeSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.upgradeSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3224,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheUpgradeSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3224,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "upgradeSettings",
+        "upgradeScheduleEnabled"
+      ],
+      "name": "upgradeScheduleEnabled",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3345,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings.upgradeScheduleEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3349,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings.upgradeScheduleEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3349,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3349,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "upgradeSettings",
+        "scheduledTime"
+      ],
+      "name": "scheduledTime",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3345,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3345,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings.scheduledTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3355,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUpgradeSettings.scheduledTime",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3355,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3355,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkSettings"
+      ],
+      "name": "networkSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.networkSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3229,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheNetworkSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.networkSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3229,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheNetworkSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3229,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkSettings",
+        "mtu"
+      ],
+      "name": "mtu",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.mtu",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3367,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.mtu",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3367,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3367,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkSettings",
+        "dnsServers"
+      ],
+      "name": "dnsServers",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.dnsServers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3378,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.dnsServers",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3378,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3378,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkSettings",
+        "dnsSearchDomain"
+      ],
+      "name": "dnsSearchDomain",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.dnsSearchDomain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.dnsSearchDomain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "networkSettings",
+        "ntpServer"
+      ],
+      "name": "ntpServer",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3361,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.ntpServer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3388,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheNetworkSettings.ntpServer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3388,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3388,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings"
+      ],
+      "name": "encryptionSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.encryptionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3234,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheEncryptionSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.encryptionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3234,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheEncryptionSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3234,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey"
+      ],
+      "name": "keyEncryptionKey",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3394,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3394,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings.keyEncryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3399,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.KeyVaultKeyReference",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings.keyEncryptionKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3399,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.KeyVaultKeyReference",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3399,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "keyUrl"
+      ],
+      "name": "keyUrl",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.keyUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.keyUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1477,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "sourceVault"
+      ],
+      "name": "sourceVault",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1472,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.sourceVault",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReference.sourceVault",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1482,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "keyEncryptionKey",
+        "sourceVault",
+        "id"
+      ],
+      "name": "id",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault.id",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.KeyVaultKeyReferenceSourceVault.id",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1492,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "encryptionSettings",
+        "rotationToLatestKeyVersionEnabled"
+      ],
+      "name": "rotationToLatestKeyVersionEnabled",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3394,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3394,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings.rotationToLatestKeyVersionEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3404,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheEncryptionSettings.rotationToLatestKeyVersionEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3404,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings"
+      ],
+      "name": "securitySettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.securitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3239,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheSecuritySettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.securitySettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3239,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheSecuritySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3239,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "securitySettings",
+        "accessPolicies"
+      ],
+      "name": "accessPolicies",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3410,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheSecuritySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3410,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheSecuritySettings.accessPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3415,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.NfsAccessPolicy[]",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheSecuritySettings.accessPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3415,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.NfsAccessPolicy[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3415,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings"
+      ],
+      "name": "directoryServicesSettings",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.directoryServicesSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3244,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheDirectorySettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.directoryServicesSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3244,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheDirectorySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3244,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory"
+      ],
+      "name": "activeDirectory",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings.activeDirectory",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3488,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings.activeDirectory",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3488,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3488,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "primaryDnsIpAddress"
+      ],
+      "name": "primaryDnsIpAddress",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.primaryDnsIpAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3503,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.primaryDnsIpAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3503,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3503,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "secondaryDnsIpAddress"
+      ],
+      "name": "secondaryDnsIpAddress",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.secondaryDnsIpAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3508,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.secondaryDnsIpAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3508,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3508,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "domainName"
+      ],
+      "name": "domainName",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.domainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.domainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3513,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "domainNetBiosName"
+      ],
+      "name": "domainNetBiosName",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.domainNetBiosName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3518,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.domainNetBiosName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3518,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3518,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "cacheNetBiosName"
+      ],
+      "name": "cacheNetBiosName",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.cacheNetBiosName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3524,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.cacheNetBiosName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3524,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3524,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "credentials"
+      ],
+      "name": "credentials",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3499,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3535,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettings.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3535,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3535,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "credentials",
+        "username"
+      ],
+      "name": "username",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials.username",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3545,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials.username",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3545,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3545,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "activeDirectory",
+        "credentials",
+        "password"
+      ],
+      "name": "password",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials.password",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3553,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheActiveDirectorySettingsCredentials.password",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3553,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3553,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload"
+      ],
+      "name": "usernameDownload",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings.usernameDownload",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3493,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheDirectorySettings.usernameDownload",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3493,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3493,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "extendedGroups"
+      ],
+      "name": "extendedGroups",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.extendedGroups",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3563,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.extendedGroups",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3563,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3563,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "usernameSource"
+      ],
+      "name": "usernameSource",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.usernameSource",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3568,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.UsernameSource",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.usernameSource",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3568,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.UsernameSource",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3568,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "groupFileURI"
+      ],
+      "name": "groupFileURI",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.groupFileURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3574,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.groupFileURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3574,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3574,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "userFileURI"
+      ],
+      "name": "userFileURI",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.userFileURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3580,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.userFileURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3580,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3580,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "ldapServer"
+      ],
+      "name": "ldapServer",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.ldapServer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3585,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.ldapServer",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3585,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3585,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "ldapBaseDN"
+      ],
+      "name": "ldapBaseDN",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.ldapBaseDN",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3591,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.ldapBaseDN",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3591,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3591,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "encryptLdapConnection"
+      ],
+      "name": "encryptLdapConnection",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.encryptLdapConnection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3596,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.encryptLdapConnection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3596,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3596,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "requireValidCertificate"
+      ],
+      "name": "requireValidCertificate",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.requireValidCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3601,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.requireValidCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3601,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3601,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "autoDownloadCertificate"
+      ],
+      "name": "autoDownloadCertificate",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.autoDownloadCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3606,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.autoDownloadCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3606,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3606,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "caCertificateURI"
+      ],
+      "name": "caCertificateURI",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.caCertificateURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3612,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.caCertificateURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3612,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3612,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "credentials"
+      ],
+      "name": "credentials",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3623,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettings.credentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3623,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3623,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "credentials",
+        "bindDn"
+      ],
+      "name": "bindDn",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3629,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3629,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials.bindDn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3634,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials.bindDn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3634,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3634,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "directoryServicesSettings",
+        "usernameDownload",
+        "credentials",
+        "bindPassword"
+      ],
+      "name": "bindPassword",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3629,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3629,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials.bindPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3640,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheUsernameDownloadSettingsCredentials.bindPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3640,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3640,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "primingJobs"
+      ],
+      "name": "primingJobs",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3183,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheProperties.primingJobs",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3256,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.PrimingJob[]",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheProperties.primingJobs",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3256,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.PrimingJob[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3256,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.Cache.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "Cache.tsp",
+        "line": 27,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.Cache.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "Cache.tsp",
+        "line": 27,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "Cache.tsp",
+        "line": 27,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.Cache.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Cache.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheIdentity",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.Cache.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Cache.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheIdentity",
+      "target": {
+        "sourceFile": "Cache.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3154,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3170,
+        "column": 3
+      },
+      "propertyType": "Microsoft.StorageCache.CacheIdentityType",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3170,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.StorageCache.CacheIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3170,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.StorageCache.Caches.update",
+        "kind": "Operation",
+        "sourceFile": "Cache.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageCache/caches/{cacheName}",
+      "resource": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.StorageCache.Cache",
+        "kind": "Model",
+        "sourceFile": "Cache.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.StorageCache.CacheIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.StorageCache.CacheIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3154,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.StorageCache.CacheIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.StorageCache.userAssignedIdentitiesValue>",
+      "counterpart": {
+        "name": "Microsoft.StorageCache.CacheIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.StorageCache.userAssignedIdentitiesValue>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

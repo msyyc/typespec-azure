@@ -1,0 +1,1080 @@
+{
+  "project": "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'organizationProperties' in the PATCH body must be an updatable property of resource 'PublicCloudConnector'.",
+      "sourceFile": "PublicCloud.tsp",
+      "line": 162,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.EndpointResources.update",
+        "kind": "Operation",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}/serviceConfigurations/{serviceConfigurationName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResource",
+        "kind": "Model",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResourcePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 144,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 554,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/solutionConfigurations/{solutionConfiguration}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 276,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 313,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'organizationProperties' in the PATCH body must be an updatable property of resource 'PublicCloudConnector'.",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.EndpointResources.update",
+        "kind": "Operation",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.EndpointProperties",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.EndpointProperties",
+      "target": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.EndpointResources.update",
+        "kind": "Operation",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.Type",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.Type",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.EndpointResources.update",
+        "kind": "Operation",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.EndpointResource",
+        "kind": "Model",
+        "sourceFile": "EndpointResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceId"
+      ],
+      "name": "resourceId",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties.resourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.EndpointProperties.resourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}/serviceConfigurations/{serviceConfigurationName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResource",
+        "kind": "Model",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResourcePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 144,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResourcePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 144,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResource",
+        "kind": "Model",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResourcePatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.ServiceConfigurationPropertiesPatch",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.ServiceConfigurationProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}/serviceConfigurations/{serviceConfigurationName}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResource",
+        "kind": "Model",
+        "sourceFile": "ServiceConfigurationResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationResourcePatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 144,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "port"
+      ],
+      "name": "port",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationPropertiesPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 156,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 118,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationPropertiesPatch.port",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 160,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.ServiceConfigurationProperties.port",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 132,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 160,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.PublicCloudConnectorPropertiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.PublicCloudConnectorProperties",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "awsCloudProfile"
+      ],
+      "name": "awsCloudProfile",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 143,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorProperties",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 176,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorPropertiesUpdate.awsCloudProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 145,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.AwsCloudProfileUpdate",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorProperties.awsCloudProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 179,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.AwsCloudProfile",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 145,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "awsCloudProfile",
+        "excludedAccounts"
+      ],
+      "name": "excludedAccounts",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.AwsCloudProfileUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 153,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.AwsCloudProfile",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 211,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.AwsCloudProfileUpdate.excludedAccounts",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.AwsCloudProfile.excludedAccounts",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gcpCloudProfile"
+      ],
+      "name": "gcpCloudProfile",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 143,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorProperties",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 176,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorPropertiesUpdate.gcpCloudProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.GcpCloudProfileUpdate",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorProperties.gcpCloudProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 183,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.GcpCloudProfile",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gcpCloudProfile",
+        "organizationProperties"
+      ],
+      "name": "organizationProperties",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.GcpCloudProfileUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 160,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.GcpCloudProfile",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 226,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.GcpCloudProfileUpdate.organizationProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.GcpOrganizationPropertiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.GcpCloudProfile.organizationProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 233,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.GcpOrganizationProperties",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 162,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectors.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 533,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridConnectivity/publicCloudConnectors/{publicCloudConnector}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnectorUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 127,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.PublicCloudConnector",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 110,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.TrackedResourceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 139,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 139,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 554,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/solutionConfigurations/{solutionConfiguration}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 276,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 313,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 313,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 276,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 318,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.SolutionConfigurationPropertiesUpdate",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.SolutionConfigurationProperties",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 318,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 554,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/solutionConfigurations/{solutionConfiguration}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 276,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 313,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "solutionType"
+      ],
+      "name": "solutionType",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 322,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 287,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationPropertiesUpdate.solutionType",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 324,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationProperties.solutionType",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 293,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 324,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 554,
+        "column": 3
+      },
+      "route": "/{resourceUri}/providers/Microsoft.HybridConnectivity/solutionConfigurations/{solutionConfiguration}",
+      "resource": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfiguration",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 276,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 313,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "solutionSettings"
+      ],
+      "name": "solutionSettings",
+      "patchModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 322,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 287,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationPropertiesUpdate.solutionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 327,
+        "column": 3
+      },
+      "propertyType": "Microsoft.HybridConnectivity.SolutionSettings",
+      "counterpart": {
+        "name": "Microsoft.HybridConnectivity.SolutionConfigurationProperties.solutionSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "PublicCloud.tsp",
+        "line": 296,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.HybridConnectivity.SolutionSettings",
+      "target": {
+        "sourceFile": "PublicCloud.tsp",
+        "line": 327,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

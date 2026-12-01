@@ -1,0 +1,3692 @@
+{
+  "project": "specification/informatica/resource-manager/Informatica.DataManagement/Informatica",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'informaticaOrganizationProperties' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "main.tsp",
+        "line": 739,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'existingResourceId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "main.tsp",
+        "line": 751,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'informaticaOrganizationProperties' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "main.tsp",
+        "line": 739,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'existingResourceId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "main.tsp",
+        "line": 751,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'informaticaOrganizationProperties' in the PATCH body must be an updatable property of resource 'InformaticaOrganizationResource'.",
+      "sourceFile": "main.tsp",
+      "line": 739,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'existingResourceId' in the PATCH body must be an updatable property of resource 'InformaticaOrganizationResource'.",
+      "sourceFile": "main.tsp",
+      "line": 751,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'informaticaOrganizationProperties' in the PATCH body must be an updatable property of resource 'InformaticaOrganizationResource'.",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 739,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'existingResourceId' in the PATCH body must be an updatable property of resource 'InformaticaOrganizationResource'.",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 751,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.OrganizationProperties",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 733,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "informaticaOrganizationProperties"
+      ],
+      "name": "informaticaOrganizationProperties",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OrganizationProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 320,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate.informaticaOrganizationProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 739,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 739,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails"
+      ],
+      "name": "marketplaceDetails",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OrganizationProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 320,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate.marketplaceDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 742,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.MarketplaceDetailsUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OrganizationProperties.marketplaceDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 329,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.MarketplaceDetails",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 742,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "marketplaceSubscriptionId"
+      ],
+      "name": "marketplaceSubscriptionId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.MarketplaceDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 755,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.MarketplaceDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 364,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.MarketplaceDetailsUpdate.marketplaceSubscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.MarketplaceDetails.marketplaceSubscriptionId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 366,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails"
+      ],
+      "name": "offerDetails",
+      "patchModel": {
+        "name": "Informatica.DataManagement.MarketplaceDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 755,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.MarketplaceDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 364,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.MarketplaceDetailsUpdate.offerDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.OfferDetailsUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.MarketplaceDetails.offerDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 374,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.OfferDetails",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "publisherId"
+      ],
+      "name": "publisherId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.publisherId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 381,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.publisherId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 381,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 381,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "offerId"
+      ],
+      "name": "offerId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.offerId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 385,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.offerId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 385,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 385,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "planId"
+      ],
+      "name": "planId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.planId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 389,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.planId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 389,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 389,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "planName"
+      ],
+      "name": "planName",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.planName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 393,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.planName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 393,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 393,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "termUnit"
+      ],
+      "name": "termUnit",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.termUnit",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 397,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.termUnit",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 397,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 397,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "marketplaceDetails",
+        "offerDetails",
+        "termId"
+      ],
+      "name": "termId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 769,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OfferDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 378,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OfferDetailsUpdate.termId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 401,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OfferDetails.termId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 401,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 401,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails"
+      ],
+      "name": "userDetails",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OrganizationProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 320,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate.userDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.UserDetailsUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OrganizationProperties.userDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 332,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.UserDetails",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails",
+        "firstName"
+      ],
+      "name": "firstName",
+      "patchModel": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 773,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.UserDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 430,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate.firstName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 433,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.UserDetails.firstName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 433,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 433,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails",
+        "lastName"
+      ],
+      "name": "lastName",
+      "patchModel": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 773,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.UserDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 430,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate.lastName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 437,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.UserDetails.lastName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 437,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 437,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails",
+        "emailAddress"
+      ],
+      "name": "emailAddress",
+      "patchModel": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 773,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.UserDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 430,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate.emailAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 440,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.email",
+      "counterpart": {
+        "name": "Informatica.DataManagement.UserDetails.emailAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 440,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.email",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 440,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails",
+        "upn"
+      ],
+      "name": "upn",
+      "patchModel": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 773,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.UserDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 430,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate.upn",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.UserDetails.upn",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "userDetails",
+        "phoneNumber"
+      ],
+      "name": "phoneNumber",
+      "patchModel": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 773,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.UserDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 430,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.UserDetailsUpdate.phoneNumber",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 447,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.UserDetails.phoneNumber",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 447,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 447,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails"
+      ],
+      "name": "companyDetails",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OrganizationProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 320,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate.companyDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.CompanyDetailsUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.OrganizationProperties.companyDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 335,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.CompanyDetails",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "companyName"
+      ],
+      "name": "companyName",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.companyName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 345,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.companyName",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 345,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 345,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "officeAddress"
+      ],
+      "name": "officeAddress",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.officeAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 348,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.officeAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 348,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 348,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "country"
+      ],
+      "name": "country",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.country",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 351,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.country",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 351,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 351,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "domain"
+      ],
+      "name": "domain",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.domain",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 354,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.domain",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 354,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 354,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "business"
+      ],
+      "name": "business",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.business",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 357,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.business",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 357,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 357,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "companyDetails",
+        "numberOfEmployees"
+      ],
+      "name": "numberOfEmployees",
+      "patchModel": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 777,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.CompanyDetails",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.CompanyDetailsUpdate.numberOfEmployees",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 360,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Informatica.DataManagement.CompanyDetails.numberOfEmployees",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 360,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 360,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.Organizations.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaOrganizationResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 727,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "existingResourceId"
+      ],
+      "name": "existingResourceId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.OrganizationProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 320,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.OrganizationPropertiesCustomUpdate.existingResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 751,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 751,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 256,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "counterpartType": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentityType",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 15,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.ManagedServiceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/managed-identity.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 787,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 787,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.description",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 793,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 470,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 793,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "platform"
+      ],
+      "name": "platform",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.platform",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 796,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.PlatformType",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.platform",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 473,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.PlatformType",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 796,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "applicationType"
+      ],
+      "name": "applicationType",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.applicationType",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 799,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ApplicationType",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.applicationType",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 476,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ApplicationType",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 799,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "computeUnits"
+      ],
+      "name": "computeUnits",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.computeUnits",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 802,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.computeUnits",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 479,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 802,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "executionTimeout"
+      ],
+      "name": "executionTimeout",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.executionTimeout",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 805,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.executionTimeout",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 482,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 805,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessAccountLocation"
+      ],
+      "name": "serverlessAccountLocation",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessAccountLocation",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 808,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessAccountLocation",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 485,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 808,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeNetworkProfile"
+      ],
+      "name": "serverlessRuntimeNetworkProfile",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessRuntimeNetworkProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 811,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimeNetworkProfileUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessRuntimeNetworkProfile",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 488,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ServerlessRuntimeNetworkProfile",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 811,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeNetworkProfile",
+        "networkInterfaceConfiguration"
+      ],
+      "name": "networkInterfaceConfiguration",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeNetworkProfileUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 837,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeNetworkProfile",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 644,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeNetworkProfileUpdate.networkInterfaceConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 839,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeNetworkProfile.networkInterfaceConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 646,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.NetworkInterfaceConfiguration",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 839,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeNetworkProfile",
+        "networkInterfaceConfiguration",
+        "vnetId"
+      ],
+      "name": "vnetId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 842,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 632,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate.vnetId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 634,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.VnetResourceId",
+      "counterpart": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration.vnetId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 634,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.VnetResourceId",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 634,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeNetworkProfile",
+        "networkInterfaceConfiguration",
+        "subnetId"
+      ],
+      "name": "subnetId",
+      "patchModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 842,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 632,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate.subnetId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 637,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration.subnetId",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 637,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 637,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeNetworkProfile",
+        "networkInterfaceConfiguration",
+        "vnetResourceGuid"
+      ],
+      "name": "vnetResourceGuid",
+      "patchModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 842,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 632,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfigurationUpdate.vnetResourceGuid",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 640,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.NetworkInterfaceConfiguration.vnetResourceGuid",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 640,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 640,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "advancedCustomProperties"
+      ],
+      "name": "advancedCustomProperties",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.advancedCustomProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.AdvancedCustomProperties[]",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.advancedCustomProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 492,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.AdvancedCustomProperties[]",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 815,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "supplementaryFileLocation"
+      ],
+      "name": "supplementaryFileLocation",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.supplementaryFileLocation",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 818,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.supplementaryFileLocation",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 495,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 818,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeDataDisks"
+      ],
+      "name": "serverlessRuntimeDataDisks",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessRuntimeDataDisks",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 823,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimeDataDisk[]",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessRuntimeDataDisks",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 500,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ServerlessRuntimeDataDisk[]",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 823,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeConfig"
+      ],
+      "name": "serverlessRuntimeConfig",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessRuntimeConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimeConfigPropertiesUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessRuntimeConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 503,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ServerlessRuntimeConfigProperties",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 826,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeConfig",
+        "cdiConfigProps"
+      ],
+      "name": "cdiConfigProps",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 845,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 514,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigPropertiesUpdate.cdiConfigProps",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 517,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.CdiConfigProps[]",
+      "counterpart": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigProperties.cdiConfigProps",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 517,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.CdiConfigProps[]",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 517,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeConfig",
+        "cdieConfigProps"
+      ],
+      "name": "cdieConfigProps",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 845,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 514,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigPropertiesUpdate.cdieConfigProps",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.CdiConfigProps[]",
+      "counterpart": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeConfigProperties.cdieConfigProps",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.CdiConfigProps[]",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeTags"
+      ],
+      "name": "serverlessRuntimeTags",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessRuntimeTags",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 830,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimeTag[]",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessRuntimeTags",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 507,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ServerlessRuntimeTag[]",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 830,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeUserContextProperties"
+      ],
+      "name": "serverlessRuntimeUserContextProperties",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 791,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 464,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimePropertiesCustomUpdate.serverlessRuntimeUserContextProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 833,
+        "column": 3
+      },
+      "propertyType": "Informatica.DataManagement.ServerlessRuntimeUserContextPropertiesUpdate",
+      "counterpart": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeProperties.serverlessRuntimeUserContextProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 510,
+        "column": 3
+      },
+      "counterpartType": "Informatica.DataManagement.ServerlessRuntimeUserContextProperties",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 833,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Informatica.DataManagement.ServerlessRuntimes.update",
+        "kind": "Operation",
+        "sourceFile": "main.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Informatica.DataManagement/organizations/{organizationName}/serverlessRuntimes/{serverlessRuntimeName}",
+      "resource": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 307,
+        "column": 7
+      },
+      "body": {
+        "name": "Informatica.DataManagement.InformaticaServerlessRuntimeResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 781,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serverlessRuntimeUserContextProperties",
+        "userContextToken"
+      ],
+      "name": "userContextToken",
+      "patchModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeUserContextPropertiesUpdate",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 848,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeUserContextProperties",
+        "kind": "Model",
+        "sourceFile": "main.tsp",
+        "line": 564,
+        "column": 7
+      },
+      "property": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeUserContextPropertiesUpdate.userContextToken",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Informatica.DataManagement.ServerlessRuntimeUserContextProperties.userContextToken",
+        "kind": "ModelProperty",
+        "sourceFile": "main.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "main.tsp",
+        "line": 567,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

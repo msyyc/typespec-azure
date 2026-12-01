@@ -1,0 +1,790 @@
+{
+  "project": "specification/datadog/resource-manager/Microsoft.Datadog/Datadog",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'cspm' in the PATCH body must be an updatable property of resource 'DatadogMonitorResource'.",
+      "sourceFile": "models.tsp",
+      "line": 760,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'resourceCollection' in the PATCH body must be an updatable property of resource 'DatadogMonitorResource'.",
+      "sourceFile": "models.tsp",
+      "line": 765,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'cspm' in the PATCH body must be an updatable property of resource 'DatadogMonitorResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 760,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'resourceCollection' in the PATCH body must be an updatable property of resource 'DatadogMonitorResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 736,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.MonitorUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.MonitorProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 736,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoringStatus"
+      ],
+      "name": "monitoringStatus",
+      "patchModel": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 751,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.MonitorProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 540,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties.monitoringStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 755,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.MonitoringStatus",
+      "counterpart": {
+        "name": "Microsoft.Datadog.MonitorProperties.monitoringStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 548,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.MonitoringStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 755,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cspm"
+      ],
+      "name": "cspm",
+      "patchModel": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 751,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.MonitorProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 540,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties.cspm",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 760,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 760,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resourceCollection"
+      ],
+      "name": "resourceCollection",
+      "patchModel": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 751,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.MonitorProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 540,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.MonitorUpdateProperties.resourceCollection",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 742,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 742,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.ResourceSku",
+      "counterpart": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.ResourceSku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 745,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.DatadogMonitorResources.update",
+        "kind": "Operation",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}",
+      "resource": {
+        "name": "Microsoft.Datadog.DatadogMonitorResource",
+        "kind": "Model",
+        "sourceFile": "DatadogMonitorResource.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.DatadogMonitorResourceUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 732,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Datadog.ResourceSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 514,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.ResourceSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 514,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.ResourceSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 518,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Datadog.ResourceSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 518,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 518,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.SubscriptionList",
+      "counterpart": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.SubscriptionList",
+      "target": {
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "operation"
+      ],
+      "name": "operation",
+      "patchModel": {
+        "name": "Microsoft.Datadog.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1030,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1030,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.SubscriptionList.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1035,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.Operation",
+      "counterpart": {
+        "name": "Microsoft.Datadog.SubscriptionList.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1035,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.Operation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1035,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptions.update",
+        "kind": "Operation",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Datadog/monitors/{monitorName}/monitoredSubscriptions/{configurationName}",
+      "resource": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Datadog.MonitoredSubscriptionProperties",
+        "kind": "Model",
+        "sourceFile": "MonitoredSubscriptionProperties.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "monitoredSubscriptionList"
+      ],
+      "name": "monitoredSubscriptionList",
+      "patchModel": {
+        "name": "Microsoft.Datadog.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1030,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Datadog.SubscriptionList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1030,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Datadog.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Datadog.MonitoredSubscription[]",
+      "counterpart": {
+        "name": "Microsoft.Datadog.SubscriptionList.monitoredSubscriptionList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Datadog.MonitoredSubscription[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

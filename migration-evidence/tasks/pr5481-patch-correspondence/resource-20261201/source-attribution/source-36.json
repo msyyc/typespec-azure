@@ -1,0 +1,2914 @@
+{
+  "project": "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'forwardAddress' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "sourceFile": "models.tsp",
+      "line": 2475,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'preferences' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "sourceFile": "models.tsp",
+      "line": 2480,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'notificationEmailList' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "sourceFile": "models.tsp",
+      "line": 2485,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'forwardAddress' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2475,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'preferences' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2480,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'notificationEmailList' in the PATCH body must be an updatable property of resource 'OrderItemResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2485,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2423,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.AddressUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.AddressResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.AddressProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2423,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress"
+      ],
+      "name": "shippingAddress",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2435,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.AddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateProperties.shippingAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2439,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.ShippingAddress",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.AddressProperties.shippingAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 775,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.ShippingAddress",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2439,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "streetAddress1"
+      ],
+      "name": "streetAddress1",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 802,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress1",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 802,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 802,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "streetAddress2"
+      ],
+      "name": "streetAddress2",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 807,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress2",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 807,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 807,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "streetAddress3"
+      ],
+      "name": "streetAddress3",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress3",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.streetAddress3",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 812,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "city"
+      ],
+      "name": "city",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.city",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "stateOrProvince"
+      ],
+      "name": "stateOrProvince",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.stateOrProvince",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 822,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "country"
+      ],
+      "name": "country",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 827,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.country",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 827,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 827,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "postalCode"
+      ],
+      "name": "postalCode",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 832,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.postalCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 832,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 832,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "zipExtendedCode"
+      ],
+      "name": "zipExtendedCode",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.zipExtendedCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.zipExtendedCode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 837,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "companyName"
+      ],
+      "name": "companyName",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.companyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 842,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.companyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 842,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 842,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "shippingAddress",
+        "addressType"
+      ],
+      "name": "addressType",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 798,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.addressType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 847,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.AddressType",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ShippingAddress.addressType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 847,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.AddressType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 847,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails"
+      ],
+      "name": "contactDetails",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2435,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.AddressProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 766,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateProperties.contactDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2444,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.ContactDetails",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.AddressProperties.contactDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 780,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.ContactDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2444,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails",
+        "contactName"
+      ],
+      "name": "contactName",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.contactName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.contactName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 857,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails",
+        "phone"
+      ],
+      "name": "phone",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.phone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 862,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.phone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 862,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 862,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails",
+        "phoneExtension"
+      ],
+      "name": "phoneExtension",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.phoneExtension",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 867,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.phoneExtension",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 867,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 867,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails",
+        "mobile"
+      ],
+      "name": "mobile",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.mobile",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.mobile",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 872,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "contactDetails",
+        "emailList"
+      ],
+      "name": "emailList",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ContactDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 853,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.emailList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 877,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ContactDetails.emailList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 877,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 877,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.AddressResources.update",
+        "kind": "Operation",
+        "sourceFile": "AddressResource.tsp",
+        "line": 52,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/addresses/{addressName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2419,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.AddressResource",
+        "kind": "Model",
+        "sourceFile": "AddressResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.AddressUpdateParameter.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2429,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2429,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2454,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.OrderItemUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.OrderItemProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2454,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "forwardAddress"
+      ],
+      "name": "forwardAddress",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2471,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1713,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties.forwardAddress",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2475,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.AddressProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2475,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "preferences"
+      ],
+      "name": "preferences",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2471,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1713,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties.preferences",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2480,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.Preferences",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2480,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "notificationEmailList"
+      ],
+      "name": "notificationEmailList",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2471,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1713,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties.notificationEmailList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2485,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2485,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails"
+      ],
+      "name": "orderItemDetails",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2471,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1713,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateProperties.orderItemDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2490,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.OrderItemDetailsUpdateParameter",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.OrderItemProperties.orderItemDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1717,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.OrderItemDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2490,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails"
+      ],
+      "name": "productDetails",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetailsUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2496,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1746,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetailsUpdateParameter.productDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2500,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.ProductDetailsUpdateParameter",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetails.productDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1750,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.ProductDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2500,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails"
+      ],
+      "name": "parentProvisioningDetails",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProductDetailsUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2511,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProductDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1849,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProductDetailsUpdateParameter.parentProvisioningDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2515,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.ProvisioningDetails",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProductDetails.parentProvisioningDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1881,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.ProvisioningDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2515,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "quantity"
+      ],
+      "name": "quantity",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.quantity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1969,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.quantity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1969,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1969,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "provisioningArmId"
+      ],
+      "name": "provisioningArmId",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.provisioningArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1974,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.provisioningArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1974,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1974,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "provisioningEndPoint"
+      ],
+      "name": "provisioningEndPoint",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.provisioningEndPoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1979,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.provisioningEndPoint",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1979,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1979,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "serialNumber"
+      ],
+      "name": "serialNumber",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.serialNumber",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1984,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.serialNumber",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1984,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1984,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "vendorName"
+      ],
+      "name": "vendorName",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.vendorName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1989,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.vendorName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1989,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1989,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "readyToConnectArmId"
+      ],
+      "name": "readyToConnectArmId",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.readyToConnectArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1994,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.readyToConnectArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1994,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1994,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "managementResourceArmId"
+      ],
+      "name": "managementResourceArmId",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.managementResourceArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1999,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.managementResourceArmId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1999,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1999,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "autoProvisioningStatus"
+      ],
+      "name": "autoProvisioningStatus",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.autoProvisioningStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.AutoProvisioningStatus",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.autoProvisioningStatus",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.AutoProvisioningStatus",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2010,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "productDetails",
+        "parentProvisioningDetails",
+        "devicePresenceVerification"
+      ],
+      "name": "devicePresenceVerification",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1964,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.devicePresenceVerification",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2015,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.DevicePresenceVerificationDetails",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ProvisioningDetails.devicePresenceVerification",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2015,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.DevicePresenceVerificationDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2015,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "siteDetails"
+      ],
+      "name": "siteDetails",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetailsUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2496,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1746,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetailsUpdateParameter.siteDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2505,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.SiteDetails",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.OrderItemDetails.siteDetails",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1765,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.SiteDetails",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2505,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "orderItemDetails",
+        "siteDetails",
+        "siteId"
+      ],
+      "name": "siteId",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.SiteDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2123,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.SiteDetails",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2123,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.SiteDetails.siteId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2127,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.SiteDetails.siteId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2127,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2127,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2460,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2460,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2465,
+        "column": 3
+      },
+      "propertyType": "Microsoft.EdgeOrder.ResourceIdentity",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 31,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.EdgeOrder.ResourceIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2465,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2336,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2336,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2340,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2340,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2340,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.EdgeOrder.OrderItemResources.update",
+        "kind": "Operation",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EdgeOrder/orderItems/{orderItemName}",
+      "resource": {
+        "name": "Microsoft.EdgeOrder.OrderItemResource",
+        "kind": "Model",
+        "sourceFile": "OrderItemResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.EdgeOrder.OrderItemUpdateParameter",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2450,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2336,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2336,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2358,
+        "column": 3
+      },
+      "propertyType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "counterpart": {
+        "name": "Microsoft.EdgeOrder.ResourceIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2358,
+        "column": 3
+      },
+      "counterpartType": "Record<Azure.ResourceManager.CommonTypes.UserAssignedIdentity | null>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2358,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

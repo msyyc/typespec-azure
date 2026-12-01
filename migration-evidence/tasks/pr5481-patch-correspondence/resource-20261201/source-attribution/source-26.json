@@ -1,0 +1,704 @@
+{
+  "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'autoUpdate' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3986,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'updateDelayOffset' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3991,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'autoUpdate' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3986,
+        "column": 3
+      },
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'updateDelayOffset' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 3991,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'autoUpdate' in the PATCH body must be an updatable property of resource 'IntegrationRuntimeResource'.",
+      "sourceFile": "models.tsp",
+      "line": 3986,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'updateDelayOffset' in the PATCH body must be an updatable property of resource 'IntegrationRuntimeResource'.",
+      "sourceFile": "models.tsp",
+      "line": 3991,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.update",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.integrationRuntimeNodesUpdate",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 349,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}/nodes/{nodeName}",
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeNodeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4457,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.update",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'autoUpdate' in the PATCH body must be an updatable property of resource 'IntegrationRuntimeResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3986,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.update",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'updateDelayOffset' in the PATCH body must be an updatable property of resource 'IntegrationRuntimeResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3991,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3795,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.Factory.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "Factory.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3795,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3800,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DataFactory.FactoryIdentity",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.Factory.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Factory.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DataFactory.FactoryIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3800,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.FactoryIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DataFactory.FactoryIdentityType",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.FactoryIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DataFactory.FactoryIdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3541,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.FactoryIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 3
+      },
+      "propertyType": "Record<unknown>",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.FactoryIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 3
+      },
+      "counterpartType": "Record<unknown>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3559,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3805,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DataFactory.FactoryUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.Factory.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DataFactory.FactoryProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3805,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.Factories.update",
+        "kind": "Operation",
+        "sourceFile": "Factory.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.Factory",
+        "kind": "Model",
+        "sourceFile": "Factory.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.FactoryUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3790,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.FactoryUpdateProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3811,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.FactoryProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3565,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.FactoryUpdateProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3815,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DataFactory.PublicNetworkAccess",
+      "counterpart": {
+        "name": "Microsoft.DataFactory.FactoryProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3610,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DataFactory.PublicNetworkAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3815,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.update",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "jsonPath": [
+        "autoUpdate"
+      ],
+      "name": "autoUpdate",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest.autoUpdate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3986,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DataFactory.IntegrationRuntimeAutoUpdate",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3986,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResources.update",
+        "kind": "Operation",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/integrationRuntimes/{integrationRuntimeName}",
+      "resource": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "jsonPath": [
+        "updateDelayOffset"
+      ],
+      "name": "updateDelayOffset",
+      "patchModel": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3982,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DataFactory.IntegrationRuntimeResource",
+        "kind": "Model",
+        "sourceFile": "IntegrationRuntimeResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DataFactory.UpdateIntegrationRuntimeRequest.updateDelayOffset",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3991,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3991,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

@@ -1,0 +1,4038 @@
+{
+  "project": "specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'Cluster'.",
+      "sourceFile": "models.tsp",
+      "line": 1960,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.DataConnections.update",
+        "kind": "Operation",
+        "sourceFile": "DataConnection.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/dataConnections/{dataConnectionName}",
+      "resource": {
+        "name": "Microsoft.Kusto.DataConnection",
+        "kind": "Model",
+        "sourceFile": "DataConnection.tsp",
+        "line": 26,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.DataConnection",
+        "kind": "Model",
+        "sourceFile": "DataConnection.tsp",
+        "line": 26,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Databases.update",
+        "kind": "Operation",
+        "sourceFile": "Database.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Database",
+        "kind": "Model",
+        "sourceFile": "Database.tsp",
+        "line": 26,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Database",
+        "kind": "Model",
+        "sourceFile": "Database.tsp",
+        "line": 26,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'location' in the PATCH body must be an updatable property of resource 'Cluster'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1960,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.Script.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.ScriptProperties",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Script.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.ScriptProperties",
+      "target": {
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "scriptUrl"
+      ],
+      "name": "scriptUrl",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.scriptUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2707,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.scriptUrl",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2707,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2707,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "forceUpdateTag"
+      ],
+      "name": "forceUpdateTag",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.forceUpdateTag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2726,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.forceUpdateTag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2726,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2726,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "continueOnErrors"
+      ],
+      "name": "continueOnErrors",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.continueOnErrors",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2731,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.continueOnErrors",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2731,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2731,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "scriptLevel"
+      ],
+      "name": "scriptLevel",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.scriptLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2742,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.ScriptLevel",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.scriptLevel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2742,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.ScriptLevel",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2742,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "principalPermissionsAction"
+      ],
+      "name": "principalPermissionsAction",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.principalPermissionsAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2747,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.PrincipalPermissionsAction",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.principalPermissionsAction",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2747,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.PrincipalPermissionsAction",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2747,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Scripts.update",
+        "kind": "Operation",
+        "sourceFile": "Script.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}/scripts/{scriptName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.Script",
+        "kind": "Model",
+        "sourceFile": "Script.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "managedIdentityResourceId"
+      ],
+      "name": "managedIdentityResourceId",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ScriptProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2702,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ScriptProperties.managedIdentityResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2752,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ScriptProperties.managedIdentityResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2752,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2752,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+      "target": {
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "privateLinkResourceId"
+      ],
+      "name": "privateLinkResourceId",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.privateLinkResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2825,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.privateLinkResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2825,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2825,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "privateLinkResourceRegion"
+      ],
+      "name": "privateLinkResourceRegion",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.privateLinkResourceRegion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2830,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.privateLinkResourceRegion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2830,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2830,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "groupId"
+      ],
+      "name": "groupId",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.groupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2835,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.groupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2835,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2835,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 58,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/managedPrivateEndpoints/{managedPrivateEndpointName}",
+      "resource": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpoint",
+        "kind": "Model",
+        "sourceFile": "ManagedPrivateEndpoint.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "requestMessage"
+      ],
+      "name": "requestMessage",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2821,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.requestMessage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2840,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ManagedPrivateEndpointProperties.requestMessage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2840,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2840,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.SandboxCustomImage.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.SandboxCustomImageProperties",
+      "counterpart": {
+        "name": "Microsoft.Kusto.SandboxCustomImage.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.SandboxCustomImageProperties",
+      "target": {
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "language"
+      ],
+      "name": "language",
+      "patchModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.language",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2762,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.Language",
+      "counterpart": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.language",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2762,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.Language",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2762,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "languageVersion"
+      ],
+      "name": "languageVersion",
+      "patchModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.languageVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2767,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.languageVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2767,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2767,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "baseImageName"
+      ],
+      "name": "baseImageName",
+      "patchModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.baseImageName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2772,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.baseImageName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2772,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2772,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.SandboxCustomImages.update",
+        "kind": "Operation",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/sandboxCustomImages/{sandboxCustomImageName}",
+      "resource": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.SandboxCustomImage",
+        "kind": "Model",
+        "sourceFile": "SandboxCustomImage.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "requirementsFileContent"
+      ],
+      "name": "requirementsFileContent",
+      "patchModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2758,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.requirementsFileContent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2777,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.SandboxCustomImageProperties.requirementsFileContent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2777,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2777,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1955,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1955,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "location"
+      ],
+      "name": "location",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.location",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1960,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.location",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.azureLocation",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1960,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1965,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.AzureSku",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Cluster.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "Cluster.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.AzureSku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1965,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.AzureSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1478,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.AzureSkuName",
+      "counterpart": {
+        "name": "Microsoft.Kusto.AzureSku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1478,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.AzureSkuName",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1478,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "capacity"
+      ],
+      "name": "capacity",
+      "patchModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.AzureSku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1483,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Kusto.AzureSku.capacity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1483,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1483,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.AzureSku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1474,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.AzureSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.AzureSkuTier",
+      "counterpart": {
+        "name": "Microsoft.Kusto.AzureSku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.AzureSkuTier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1488,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "zones"
+      ],
+      "name": "zones",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.zones",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1970,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Cluster.zones",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 453,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1970,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1975,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.Identity",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Cluster.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Cluster.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.Identity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1975,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.Kusto.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1510,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.IdentityType",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Identity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1510,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.IdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1510,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.Kusto.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Identity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1494,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.Kusto.ComponentsSgqdofSchemasIdentityPropertiesUserassignedidentitiesAdditionalproperties>",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Identity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.Kusto.ComponentsSgqdofSchemasIdentityPropertiesUserassignedidentitiesAdditionalproperties>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1516,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1980,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.ClusterProperties",
+      "counterpart": {
+        "name": "Microsoft.Kusto.Cluster.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.ClusterProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1980,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "trustedExternalTenants"
+      ],
+      "name": "trustedExternalTenants",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.trustedExternalTenants",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1572,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.TrustedExternalTenant[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.trustedExternalTenants",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1572,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.TrustedExternalTenant[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1572,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "optimizedAutoscale"
+      ],
+      "name": "optimizedAutoscale",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.optimizedAutoscale",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1577,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.OptimizedAutoscale",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.optimizedAutoscale",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1577,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.OptimizedAutoscale",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1577,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "optimizedAutoscale",
+        "version"
+      ],
+      "name": "version",
+      "patchModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1705,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "optimizedAutoscale",
+        "isEnabled"
+      ],
+      "name": "isEnabled",
+      "patchModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.isEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.isEnabled",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1710,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "optimizedAutoscale",
+        "minimum"
+      ],
+      "name": "minimum",
+      "patchModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.minimum",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.minimum",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1715,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "optimizedAutoscale",
+        "maximum"
+      ],
+      "name": "maximum",
+      "patchModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1701,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.maximum",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1720,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.Kusto.OptimizedAutoscale.maximum",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1720,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1720,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableDiskEncryption"
+      ],
+      "name": "enableDiskEncryption",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableDiskEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1582,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableDiskEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1582,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1582,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableStreamingIngest"
+      ],
+      "name": "enableStreamingIngest",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableStreamingIngest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1587,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableStreamingIngest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1587,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1587,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "virtualNetworkConfiguration"
+      ],
+      "name": "virtualNetworkConfiguration",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.virtualNetworkConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1592,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.VirtualNetworkConfiguration",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.virtualNetworkConfiguration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1592,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.VirtualNetworkConfiguration",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1592,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "virtualNetworkConfiguration",
+        "state"
+      ],
+      "name": "state",
+      "patchModel": {
+        "name": "Microsoft.Kusto.VirtualNetworkConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1726,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.VirtualNetworkConfiguration",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1726,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.VirtualNetworkConfiguration.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.VnetState",
+      "counterpart": {
+        "name": "Microsoft.Kusto.VirtualNetworkConfiguration.state",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.VnetState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties"
+      ],
+      "name": "keyVaultProperties",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1597,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.KeyVaultProperties",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.keyVaultProperties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1597,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.KeyVaultProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1597,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties",
+        "keyName"
+      ],
+      "name": "keyName",
+      "patchModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1758,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1758,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1758,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties",
+        "keyVersion"
+      ],
+      "name": "keyVersion",
+      "patchModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1763,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyVersion",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1763,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1763,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties",
+        "keyVaultUri"
+      ],
+      "name": "keyVaultUri",
+      "patchModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyVaultUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1768,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.keyVaultUri",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1768,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1768,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties",
+        "userIdentity"
+      ],
+      "name": "userIdentity",
+      "patchModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.userIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1773,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.userIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1773,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1773,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "keyVaultProperties",
+        "federatedIdentityClientId"
+      ],
+      "name": "federatedIdentityClientId",
+      "patchModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.KeyVaultProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1754,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.federatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.KeyVaultProperties.federatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1778,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enablePurge"
+      ],
+      "name": "enablePurge",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.enablePurge",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1602,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.enablePurge",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1602,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1602,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "languageExtensions"
+      ],
+      "name": "languageExtensions",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.languageExtensions",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1607,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.LanguageExtensionsList",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.languageExtensions",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1607,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.LanguageExtensionsList",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1607,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "languageExtensions",
+        "value"
+      ],
+      "name": "value",
+      "patchModel": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1784,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1784,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1790,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.LanguageExtension[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1790,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.LanguageExtension[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1790,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "languageExtensions",
+        "nextLink"
+      ],
+      "name": "nextLink",
+      "patchModel": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1784,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1784,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList.nextLink",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1796,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Kusto.LanguageExtensionsList.nextLink",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1796,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1796,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableDoubleEncryption"
+      ],
+      "name": "enableDoubleEncryption",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableDoubleEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1612,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableDoubleEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1612,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1612,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.PublicNetworkAccess",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.PublicNetworkAccess",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1617,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "allowedIpRangeList"
+      ],
+      "name": "allowedIpRangeList",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.allowedIpRangeList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1622,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.allowedIpRangeList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1622,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1622,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "engineType"
+      ],
+      "name": "engineType",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.engineType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1627,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.EngineType",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.engineType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1627,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.EngineType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1627,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "acceptedAudiences"
+      ],
+      "name": "acceptedAudiences",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.acceptedAudiences",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1633,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.AcceptedAudiences[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.acceptedAudiences",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1633,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.AcceptedAudiences[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1633,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "enableAutoStop"
+      ],
+      "name": "enableAutoStop",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableAutoStop",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.enableAutoStop",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1638,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "restrictOutboundNetworkAccess"
+      ],
+      "name": "restrictOutboundNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.restrictOutboundNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1643,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.ClusterNetworkAccessFlag",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.restrictOutboundNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1643,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.ClusterNetworkAccessFlag",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1643,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "allowedFqdnList"
+      ],
+      "name": "allowedFqdnList",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.allowedFqdnList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1648,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.allowedFqdnList",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1648,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1648,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "calloutPolicies"
+      ],
+      "name": "calloutPolicies",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.calloutPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1654,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.CalloutPolicy[]",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.calloutPolicies",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1654,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.CalloutPolicy[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1654,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Kusto.Clusters.update",
+        "kind": "Operation",
+        "sourceFile": "Cluster.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}",
+      "resource": {
+        "name": "Microsoft.Kusto.Cluster",
+        "kind": "Model",
+        "sourceFile": "Cluster.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Kusto.ClusterUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1949,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "publicIPType"
+      ],
+      "name": "publicIPType",
+      "patchModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Kusto.ClusterProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1537,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Kusto.ClusterProperties.publicIPType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1660,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Kusto.PublicIPType",
+      "counterpart": {
+        "name": "Microsoft.Kusto.ClusterProperties.publicIPType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1660,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Kusto.PublicIPType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1660,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

@@ -1,0 +1,1964 @@
+{
+  "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'provisioningState' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 7737,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'provisioningState' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 7737,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ImportSite'.",
+      "sourceFile": "models.tsp",
+      "line": 4122,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'MasterSite'.",
+      "sourceFile": "models.tsp",
+      "line": 4648,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ServerSiteResource'.",
+      "sourceFile": "models.tsp",
+      "line": 7134,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'VmwareSite'.",
+      "sourceFile": "models.tsp",
+      "line": 7699,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'HypervSite'.",
+      "sourceFile": "models.tsp",
+      "line": 2000,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'HypervMachine'.",
+      "sourceFile": "models.tsp",
+      "line": 3828,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'SqlSite'.",
+      "sourceFile": "models.tsp",
+      "line": 4758,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'SqlServerV2'.",
+      "sourceFile": "models.tsp",
+      "line": 5648,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'WebAppSite'.",
+      "sourceFile": "models.tsp",
+      "line": 5861,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'IisWebApplications'.",
+      "sourceFile": "models.tsp",
+      "line": 6332,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The request body of a PATCH must be a model with a subset of resource properties",
+      "sourceFile": "TomcatWebApplications.tsp",
+      "line": 40,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'Server'.",
+      "sourceFile": "models.tsp",
+      "line": 7584,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'MachineResource'.",
+      "sourceFile": "models.tsp",
+      "line": 8350,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ImportSites.update",
+        "kind": "Operation",
+        "sourceFile": "ImportSite.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/importSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MasterSites.update",
+        "kind": "Operation",
+        "sourceFile": "MasterSite.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ServerSiteResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.VmwareSites.update",
+        "kind": "Operation",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervSites.update",
+        "kind": "Operation",
+        "sourceFile": "HypervSite.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervMachines.update",
+        "kind": "Operation",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervMachine",
+        "kind": "Model",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervMachineUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3824,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlSites.update",
+        "kind": "Operation",
+        "sourceFile": "SqlSite.tsp",
+        "line": 78,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlSite",
+        "kind": "Model",
+        "sourceFile": "SqlSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4754,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlServerV2s.update",
+        "kind": "Operation",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}/sqlServers/{sqlServerName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlServerV2",
+        "kind": "Model",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlServerV2Update",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5644,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.WebAppSites.update",
+        "kind": "Operation",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.WebAppSite",
+        "kind": "Model",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.WebAppSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5857,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsController.update",
+        "kind": "Operation",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}/iisWebApplications/{webApplicationName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.IisWebApplications",
+        "kind": "Model",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 6328,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.TomcatWebApplicationsController.update",
+        "kind": "Operation",
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}/tomcatWebApplications/{webApplicationName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.TomcatWebApplications",
+        "kind": "Model",
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Record<unknown>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+        "line": 231,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.Servers.updateMachine",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7580,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MachineResources.update",
+        "kind": "Operation",
+        "sourceFile": "MachineResource.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MachineResource",
+        "kind": "Model",
+        "sourceFile": "MachineResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MachineResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 8346,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ImportSites.update",
+        "kind": "Operation",
+        "sourceFile": "ImportSite.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/importSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ImportSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4122,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MasterSites.update",
+        "kind": "Operation",
+        "sourceFile": "MasterSite.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'MasterSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4648,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ServerSiteResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'ServerSiteResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7134,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.VmwareSites.update",
+        "kind": "Operation",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'VmwareSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7699,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervSites.update",
+        "kind": "Operation",
+        "sourceFile": "HypervSite.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'HypervSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2000,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervMachines.update",
+        "kind": "Operation",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervMachine",
+        "kind": "Model",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervMachineUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3824,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'HypervMachine'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3828,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlSites.update",
+        "kind": "Operation",
+        "sourceFile": "SqlSite.tsp",
+        "line": 78,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlSite",
+        "kind": "Model",
+        "sourceFile": "SqlSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4754,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'SqlSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4758,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlServerV2s.update",
+        "kind": "Operation",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}/sqlServers/{sqlServerName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlServerV2",
+        "kind": "Model",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlServerV2Update",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5644,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'SqlServerV2'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5648,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.WebAppSites.update",
+        "kind": "Operation",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.WebAppSite",
+        "kind": "Model",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.WebAppSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5857,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'WebAppSite'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5861,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsController.update",
+        "kind": "Operation",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}/iisWebApplications/{webApplicationName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.IisWebApplications",
+        "kind": "Model",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 6328,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'IisWebApplications'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 6332,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.TomcatWebApplicationsController.update",
+        "kind": "Operation",
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}/tomcatWebApplications/{webApplicationName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.TomcatWebApplications",
+        "kind": "Model",
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Record<unknown>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_f7559a31d4c46cde882accf80e0a9949/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+        "line": 231,
+        "column": 7
+      },
+      "messageId": "default",
+      "message": "The request body of a PATCH must be a model with a subset of resource properties",
+      "target": {
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.Servers.updateMachine",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7580,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'Server'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7584,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MachineResources.update",
+        "kind": "Operation",
+        "sourceFile": "MachineResource.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MachineResource",
+        "kind": "Model",
+        "sourceFile": "MachineResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MachineResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 8346,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'properties' in the PATCH body must be an updatable property of resource 'MachineResource'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 8350,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ImportSites.update",
+        "kind": "Operation",
+        "sourceFile": "ImportSite.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/importSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4117,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ImportSites.update",
+        "kind": "Operation",
+        "sourceFile": "ImportSite.tsp",
+        "line": 44,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/importSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4112,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.ImportSite",
+        "kind": "Model",
+        "sourceFile": "ImportSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.ImportSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4122,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.ImportSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.ImportSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.ImportSiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4122,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MasterSites.update",
+        "kind": "Operation",
+        "sourceFile": "MasterSite.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4643,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4643,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MasterSites.update",
+        "kind": "Operation",
+        "sourceFile": "MasterSite.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4638,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.MasterSite",
+        "kind": "Model",
+        "sourceFile": "MasterSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.MasterSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4648,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.MasterSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.MasterSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.MasterSiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4648,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ServerSiteResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 7129,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7129,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.ServerSiteResources.update",
+        "kind": "Operation",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 74,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7124,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.ServerSiteResource",
+        "kind": "Model",
+        "sourceFile": "ServerSiteResource.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.ServerSiteResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 7134,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.ServerSiteResourceUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.ServerSiteResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.ServerSitesProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7134,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.VmwareSites.update",
+        "kind": "Operation",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 7694,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7694,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.VmwareSites.update",
+        "kind": "Operation",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7689,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.VmwareSite",
+        "kind": "Model",
+        "sourceFile": "VmwareSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.VmwareSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 7699,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.VmwareSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.VmwareSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.SitesProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7699,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervSites.update",
+        "kind": "Operation",
+        "sourceFile": "HypervSite.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1995,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1995,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervSites.update",
+        "kind": "Operation",
+        "sourceFile": "HypervSite.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1990,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.HypervSite",
+        "kind": "Model",
+        "sourceFile": "HypervSite.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.HypervSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2000,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.HypervSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.HypervSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.SiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2000,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.HypervMachines.update",
+        "kind": "Operation",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/hypervSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.HypervMachine",
+        "kind": "Model",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.HypervMachineUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3824,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.HypervMachineUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3824,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.HypervMachine",
+        "kind": "Model",
+        "sourceFile": "HypervMachine.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.HypervMachineUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3828,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.HypervMachineUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.HypervMachine.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.HypervMachineProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3828,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlSites.update",
+        "kind": "Operation",
+        "sourceFile": "SqlSite.tsp",
+        "line": 78,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlSite",
+        "kind": "Model",
+        "sourceFile": "SqlSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4754,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.SqlSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 4754,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.SqlSite",
+        "kind": "Model",
+        "sourceFile": "SqlSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.SqlSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 4758,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.SqlSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.SqlSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.SqlSiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 4758,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.SqlServerV2s.update",
+        "kind": "Operation",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/sqlSites/{sqlSiteName}/sqlServers/{sqlServerName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.SqlServerV2",
+        "kind": "Model",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.SqlServerV2Update",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5644,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.SqlServerV2Update",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5644,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.SqlServerV2",
+        "kind": "Model",
+        "sourceFile": "SqlServerV2.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.SqlServerV2Update.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5648,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.SqlServerV2UpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.SqlServerV2.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.SqlServerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5648,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.WebAppSites.update",
+        "kind": "Operation",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.WebAppSite",
+        "kind": "Model",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.WebAppSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5857,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.WebAppSiteUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 5857,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.WebAppSite",
+        "kind": "Model",
+        "sourceFile": "WebAppSite.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.WebAppSiteUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 5861,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.WebAppSiteUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.WebAppSite.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.WebAppSiteProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 5861,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsController.update",
+        "kind": "Operation",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/masterSites/{siteName}/webAppSites/{webAppSiteName}/iisWebApplications/{webApplicationName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.IisWebApplications",
+        "kind": "Model",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 6328,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 6328,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.IisWebApplications",
+        "kind": "Model",
+        "sourceFile": "IisWebApplications.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.IisWebApplicationsUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 6332,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.IisWebApplicationsUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.IisWebApplications.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.IisWebApplicationProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 6332,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.Servers.updateMachine",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/serverSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.ServerUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7580,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.ServerUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 7580,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.ServerUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 7584,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.ServerUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.Server.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.ServerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 7584,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.OffAzure.MachineResources.update",
+        "kind": "Operation",
+        "sourceFile": "MachineResource.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OffAzure/vmwareSites/{siteName}/machines/{machineName}",
+      "resource": {
+        "name": "Microsoft.OffAzure.MachineResource",
+        "kind": "Model",
+        "sourceFile": "MachineResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.OffAzure.MachineResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 8346,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.OffAzure.MachineResourceUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 8346,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.OffAzure.MachineResource",
+        "kind": "Model",
+        "sourceFile": "MachineResource.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.OffAzure.MachineResourceUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 8350,
+        "column": 3
+      },
+      "propertyType": "Microsoft.OffAzure.MachineResourceUpdateProperties",
+      "counterpart": {
+        "name": "Microsoft.OffAzure.MachineResource.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.OffAzure.VmwareMachineProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 8350,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

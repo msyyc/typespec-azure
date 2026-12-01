@@ -1,0 +1,1135 @@
+{
+  "project": "specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "volume.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Volume",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 34,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.Pool.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.PoolProperties",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resources"
+      ],
+      "name": "resources",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolProperties",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 44,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>.resources",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.Resources",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolProperties.resources",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.Resources",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resources",
+        "requests"
+      ],
+      "name": "requests",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.Resources",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 87,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.Resources",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 87,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.Resources.requests",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.Requests",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.Resources.requests",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.Requests",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 89,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "resources",
+        "requests",
+        "storage"
+      ],
+      "name": "storage",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.Requests",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 93,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.Requests",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 93,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.Requests.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.Requests.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType"
+      ],
+      "name": "poolType",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolProperties",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 44,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>.poolType",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.PoolType",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolProperties.poolType",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.PoolType",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "azureDisk"
+      ],
+      "name": "azureDisk",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.PoolType.azureDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.AzureDisk",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolType.azureDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.AzureDisk",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 103,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "azureDisk",
+        "disks"
+      ],
+      "name": "disks",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.AzureDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.AzureDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 154,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.AzureDisk.disks",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.Disk[]",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.AzureDisk.disks",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.Disk[]",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "elasticSan"
+      ],
+      "name": "elasticSan",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.PoolType.elasticSan",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.ElasticSan",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolType.elasticSan",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.ElasticSan",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "ephemeralDisk"
+      ],
+      "name": "ephemeralDisk",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolType",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 101,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.PoolType.ephemeralDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.EphemeralDisk",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolType.ephemeralDisk",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.EphemeralDisk",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "ephemeralDisk",
+        "replicas"
+      ],
+      "name": "replicas",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 215,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 215,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk.replicas",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 219,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk.replicas",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 219,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 219,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "poolType",
+        "ephemeralDisk",
+        "disks"
+      ],
+      "name": "disks",
+      "patchModel": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 215,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 215,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk.disks",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.Disk[]",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.EphemeralDisk.disks",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.Disk[]",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 150,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Pools.update",
+        "kind": "Operation",
+        "sourceFile": "pool.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Pool",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 32,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "assignments"
+      ],
+      "name": "assignments",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.PoolProperties",
+        "kind": "Model",
+        "sourceFile": "pool.tsp",
+        "line": 44,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Pool, Microsoft.ContainerStorage.PoolProperties>.assignments",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "propertyType": "Microsoft.ContainerStorage.Assignment[]",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.PoolProperties.assignments",
+        "kind": "ModelProperty",
+        "sourceFile": "pool.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.Assignment[]",
+      "target": {
+        "sourceFile": "pool.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "volume.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Volume",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 34,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.Volume",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 34,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "propertyType": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.Volume.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.ContainerStorage.VolumeProperties",
+      "target": {
+        "sourceFile": "volume.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "volume.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Volume",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 34,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "labels"
+      ],
+      "name": "labels",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.VolumeProperties",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 46,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "volume.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.VolumeProperties.labels",
+        "kind": "ModelProperty",
+        "sourceFile": "volume.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "volume.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.ContainerStorage.Volumes.update",
+        "kind": "Operation",
+        "sourceFile": "volume.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerStorage/pools/{poolName}/volumes/{volumeName}",
+      "resource": {
+        "name": "Microsoft.ContainerStorage.Volume",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 34,
+        "column": 7
+      },
+      "body": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModel<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 113,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "capacityGiB"
+      ],
+      "name": "capacityGiB",
+      "patchModel": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>",
+        "kind": "Model",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/foundations/arm.foundations.tsp",
+        "line": 99,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.ContainerStorage.VolumeProperties",
+        "kind": "Model",
+        "sourceFile": "volume.tsp",
+        "line": 46,
+        "column": 7
+      },
+      "property": {
+        "name": "Azure.ResourceManager.Foundations.ResourceUpdateModelProperties<Microsoft.ContainerStorage.Volume, Microsoft.ContainerStorage.VolumeProperties>.capacityGiB",
+        "kind": "ModelProperty",
+        "sourceFile": "volume.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "propertyType": "int64",
+      "counterpart": {
+        "name": "Microsoft.ContainerStorage.VolumeProperties.capacityGiB",
+        "kind": "ModelProperty",
+        "sourceFile": "volume.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "counterpartType": "int64",
+      "target": {
+        "sourceFile": "volume.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

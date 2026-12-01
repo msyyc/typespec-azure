@@ -2,144 +2,152 @@
 
 ## Current evidence
 
-Read [migration.md](migration.md),
-[the name-only assessment](names-20261117/assessment.md),
-[task metadata](refresh-20261117-names/task.json) and the
-[487-project comparison](refresh-20261117-names/staging-comparison/summary.json).
-The current candidate is **`fb7029f43ef7feaf88a8885070f4775d82e42fff`**:
-**85 warnings, all 487 projects successful, clean CLI completion**.
-This November 18 report-only refresh retains that exact completed execution.
-Other run directories remain immutable historical evidence; their whole-tree
-seals do not cover the refreshed Markdown.
+The assessed source is
+[`56f741591963f549cd37ec557372d47fb1ad73a8`](https://github.com/Azure/typespec-azure/commit/56f741591963f549cd37ec557372d47fb1ad73a8).
+Read [migration.md](migration.md), the
+[current assessment](resource-20261201/assessment.md),
+[complete differences](resource-20261201/differences.md) and
+[exact execution metadata](resource-20261201/task.json) together.
 
-From this task directory, verify the current whole-task inventory and recompute
-the saved diagnostic reconciliation:
+The final CLI exited **0**: **487 successful projects**, **210 configured
+warnings**, **185 configured in-scope findings**, and **25 excluded existing
+tags/object-body warnings**. A separate bounded actual registered execution
+captures one suppressed Quota body finding. The reader-facing observed total
+is therefore **186**, including that captured finding in the **two-project
+suppression-inspection subset**, not exhaustive corpus suppression coverage.
+Original configured arrays are unchanged.
+
+The [manifest](resource-20261201/coverage-full/manifest.json) records the exact
+source and execution times. The
+[exclusive owner receipt](resource-20261201/provenance/corpus-owner-receipt.json)
+includes preparation as well as execution. Baseline verification/copying did
+not regenerate Swagger. The sealed baseline and staging supplement were reused.
+
+## Verify saved observations
+
+From this task directory, with Python and Node on PATH:
 
 ```powershell
 python -B .\verify-integrity.py . check
-python -B .\names-20261117\reconcile.py --check
+python -B .\resource-20261201\tools\verify-current.py
 ```
 
-The [current inventory](integrity.json) excludes only itself and covers the
-current report, supporting assessment and separate companion proposal.
-The [earlier November 18 report inventory](report-20261118/publication-inventory.json)
-binds evidence commit `09632d48dd15f631c1acece9ddabbc8e4cd3f200`.
-The
-[November 17 inventory](refresh-20261117-names/provenance/publication-inventory.json)
-is preserved unchanged and binds the previous report tree at evidence commit
-`b225b1daab93a582eecd4660667a9d8eb872c2fe`. Neither dated inventory is a
-current-tree seal. The full candidate/archive/runtime verifier is reproducible
-from the [sealed November 18 report tree](https://github.com/msyyc/typespec-azure/blob/09632d48dd15f631c1acece9ddabbc8e4cd3f200/migration-evidence/tasks/pr5481-patch-correspondence/replay.md);
-the candidate, closure and execution receipts are unchanged.
-Current checks verify saved evidence and the report-only regrouping, not a
-new compile.
-Published receipts retain selected findings, ambient errors, status and runtime
-packages; unrelated ambient warnings are omitted and absolute roots sanitized.
-Raw/published hashes are in the
-[receipt ledger](refresh-20261117-names/provenance/receipt-transformations.json)
-and [capture ledger](refresh-20261117-names/source-attribution/transformations.json).
+The first command verifies the whole-task byte inventory, excluding only
+`integrity.json` itself. The second verifies transformation hashes, all final
+project statuses, configured and observed scopes, actual registered-capture
+arrays/runtime packages, and **byte-identical regeneration** of `analysis.json`
+and the complete generated difference appendix. It uses only committed
+observations and temporary output, without dependency installation, TypeSpec
+compilation, network access or Swagger generation. Saved replay was tested with
+Node 26.13.0 and Python; that analysis-only Node version is not the compiler-run
+runtime.
 
-Reconciliation compares complete diagnostic occurrence multisets **without
-message normalization or location deduplication**. It checks exactly 19 removed
-constraint warnings, no added warnings, all 51 ordered arrays and 26 newly omitted
-retained records. The 32 total not-migrated records remain separate from the
-92 accepted/non-leaf records in the original exact-source-target join;
-acceptance of a name is not proof of value compatibility. The
-[explicit reader-facing groups](names-20261117/assessment.md#explicit-frozen-run-groups)
-move DataBoxEdge's existing Swagger record out of the 1,132 excluded records
-and Informatica's wrapper out of those 92. Raw totals, source observations and
-the original join remain unchanged.
-
-## Reanalyze saved results
-
-Recover the unchanged staging supplement through the pinned data commit/archive
-in [publication provenance](provenance/staging-publication.json) and the
-[original baseline instructions](evidence-details.md#original-swagger-policy-and-frozen-evidence).
-Verify parent identity
-`aceebb4ebf1ae78205105a94337046d18e583472bd1ebf782effca1e24a75995`
-and supplement identity
-`e0a2c22b857b13fa8ccf318bff1c8a6beaf367e1a1210cbc71cf7161fd86d482`.
-The selected Swagger rule was evaluated in this staging supplement;
-its absent production shard means **not evaluated**, not compliant.
-
-With `$recoveredSupplement` set to the verified directory and
-`$newComparisonOutput` nonexistent:
+In a Git checkout, additionally verify actual committed blob bytes:
 
 ```powershell
-python -B .\refresh-20261117-names\compare-staging.py `
-  .\refresh-20261117-names\runs\full-corpus `
-  $recoveredSupplement $newComparisonOutput
+python -B .\verify-integrity.py . git
 ```
 
-Every output byte must match the committed `staging-comparison` files.
-This regenerates the comparison from downloaded observations without package
-installation, TypeSpec compilation or Swagger generation.
+Publication also runs the saved replay from a clean Git archive. The generated
+appendix and receipt JSON remain byte-preserved rather than reformatted.
+Human-authored report Markdown is formatted separately.
 
-The underlying exclusion and incidence-checking tests remain reusable:
+The [transformation ledger](resource-20261201/provenance/receipt-transformations.json)
+retains raw and published SHA-256 values. Physical roots are tokenized;
+selected warnings, ambient errors, runtime packages and statuses are retained.
+Only unrelated ambient warnings are omitted from native receipts.
+Conservative path/source-location summaries are not diagnostic deduplication
+or equivalent-defect identities.
+
+## Captured suppression and source attribution
+
+The [registered captures](resource-20261201/task.json) inspect Quota and
+MachineLearningServices. The wrapper decorates the public exported rule
+definition before the compiler invokes its registered factory. It records
+`reportDiagnostic` calls and forwards every unchanged diagnostic to the
+original context. No direct `create`/`navigateProgram` replay supplies these
+callbacks, and no production file is changed.
+
+Each registered factory runs once. Both configured diagnostic arrays and
+runtime-package receipts equal the corresponding full-run observations.
+The installed rule-module hash equals the member in the final package archive.
+Quota has zero configured warnings and one captured suppressed missing-body
+callback; MachineLearningServices has four configured/captured callbacks,
+including the surviving shared type finding, and no suppressed callback.
+Archived wrapper, input and owner receipts are in
+[`registered-capture`](resource-20261201/registered-capture) and
+[`tools`](resource-20261201/tools).
+
+The separate 80-project source observer belongs to the rejected
+`d3fd568039f27e2c662c16850f543aaf11aa6678` candidate. Its configured warning
+multisets and exact admission-head historical shadows matched all 80 inspected
+projects. The qualified source reuses only byte-unchanged resource branches
+and surviving exact warning identities. Rejected type decisions are labelled
+provisional. Its four source-reexecution suppression probes are not actual
+registered captures and are not independently added to the scorecard.
+Four historical context gaps remain explicitly labelled direct source
+inspection, not historical observer traces.
+
+## Recover exact packages
+
+The immutable
+[package release](https://github.com/msyyc/typespec-azure/releases/tag/lint-evidence-pr5481-resource-20261201)
+targets the exact assessed source. Download to a new empty directory:
 
 ```powershell
-python -B -m unittest discover -s .\assessment-20261105 -p test_assess_diagnostics.py
-python -B .\assessment-20261105\assess_diagnostics.py --check
-python -B -m unittest discover -s .\count-gap-20261106 -p test_reconcile.py
+gh release download lint-evidence-pr5481-resource-20261201 `
+  --repo msyyc/typespec-azure `
+  --pattern pr5481-resource-20261201-packages.zip --dir $newEmptyDirectory
+Get-FileHash "$newEmptyDirectory\pr5481-resource-20261201-packages.zip" -Algorithm SHA256
 ```
 
-That first assessment's TypeSpec results are historical; only its unchanged
-**1,132 excluded / 182 retained Swagger records** support this comparison.
-The current incidence equation is
-**182 - 85 = 92 + 32 + 1 + 3 - 31 = 97**.
-Scripts check observations and membership, not the authored policy decision or
-unestablished cross-version defect identity.
-
-## Actual execution
-
-The final CLI exited **0** with **487 successful projects** and **85 findings**.
-Its [manifest](refresh-20261117-names/runs/full-corpus/manifest.json)
-records the exact November 17 UTC start/finish times and `complete` status;
-[task metadata](refresh-20261117-names/task.json) retains the exit code. It reused
-the frozen Swagger baseline and evaluated staging supplement. All required
-final integrity/report stages ran inside the CLI; no post-exit recovery or
-replacement native run was necessary.
-
-Supplemental work separately executed actual published Incorrect/Correct
-snippets, 12 extraction/suppression controls and source capture for all
-51 retained-record projects. Captured diagnostic arrays equal their full-run
-arrays exactly, including order. These source-predicate probes are not
-substitute full runs or Swagger regeneration.
-
-The November 12 observation at `f2079b236` contained **104 warnings** and retained
-direct format/bounds checking. Its [dated assessment](direct-20261112/assessment.md)
-remains immutable. The earlier November 10 observation at `ade5040b6`
-contained **108 findings** and needed finalization recovery:
-[receipt](refresh-20261110-wrapper/provenance/integrity-reconciliation.json).
-Neither historical observation nor its old whole-tree seal certifies this
-name-only candidate.
+Expected SHA-256:
+`60c94d82aa2d2f47f2691dd56290d1eccca4d9f7e49e160a5857265b31e5bd59`;
+size **2,753,649 bytes**. The
+[publication receipt](resource-20261201/provenance/package-publication.json)
+records a successful upload/download byte round trip. All 20 final archives
+and every tar member were independently checked against
+[`artifact-members.json`](resource-20261201/provenance/artifact-members.json).
+The ZIP also contains an index and the rejected ARM archive; do not install
+that rejected archive as the final candidate.
 
 ## A genuinely new execution
 
-Saved-data checks do not constitute fresh TypeSpec execution.
-Recover the exact candidate/core, artifacts and runtime from the
-[prepared plan](refresh-20261117-names/provenance/plan.json).
-Current source is `fb7029f43ef7feaf88a8885070f4775d82e42fff`;
-core is `e06f6b34fdad9d7f49bfc084a598b03c60684e9a`;
-actual generator and replay tooling are both
-`688486d1e9a1701c34fc912c01705d098625c2a3`.
-The relevant lintdiff code, root manifest and lockfile are unchanged from the
-previous tooling revision, but the actual current identity is retained.
-Specs remain `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`, preserved through
-the recorded fetchable personal-fork source ref/canonical commit.
+Saved replay is not a new compile. Use isolated candidate/specs worktrees and
+the exact [plan](resource-20261201/provenance/plan.json),
+[process-local overrides](resource-20261201/provenance/runtime-overrides.json)
+and [runtime receipts](resource-20261201/provenance/runtime-installation).
+Candidate/core are `56f741591963f549cd37ec557372d47fb1ad73a8` /
+`41e2a4e70f0ea49ee52fa9d0d6d3d9c698c6ac08`; specs are
+`2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`; actual tooling is
+`cbed1dfbb308c0b80ca33b7d2e7d6e7456154274`.
 
-Use isolated clean candidate/specs worktrees, verify all artifacts and the
-sealed baseline/supplement, then use the existing integration runner's
-**patch/install stages only**, never its checkout/reset stage on preserved
-sources. The
-[process-local override policy](refresh-20261117-names/provenance/runtime-overrides.json)
-retains original workspace overrides and exact candidate archives.
-Substitute isolated paths for publication tokens; do not alter global
-registry/configuration or silently install latest libraries. This is not a
-fully transitive locked-regeneration claim.
+The native runner entry is unchanged from historical tooling `688486d`.
+The relevant tooling change normalizes project configuration; the frozen
+configurations do not exercise that change. Candidate packaging used Node
+26.5.0/pnpm 11.10.0; specs execution used Node 26.5.0/pnpm 12.6.0.
+Use the approved registry `https://packagefeedproxy.microsoft.io/npm/` and
+process-local overrides; do not modify global registry/configuration.
+Twenty exact-source archives do not establish a fully transitive locked install.
 
-From exact tooling `packages\typespec-lintdiff`, with **Node 26.13.0** and
-the frozen specs' **pnpm 12.6.0** on PATH:
+Recover the sealed baseline and supplement using the existing
+[baseline instructions](evidence-details.md#original-swagger-policy-and-frozen-evidence)
+and [staging publication provenance](provenance/staging-publication.json).
+Verify identities
+`aceebb4ebf1ae78205105a94337046d18e583472bd1ebf782effca1e24a75995`
+and `e0a2c22b857b13fa8ccf318bff1c8a6beaf367e1a1210cbc71cf7161fd86d482`.
+This Swagger rule runs in the staging supplement; an absent production shard
+means not evaluated, not compliant.
+
+A fresh run needs its own question/budget and the shared atomic machine/user
+gate (`$env:LOCALAPPDATA\Copilot\lint-migration\corpus.lock`). Hold the exclusive
+file handle through every worker; never steal or bypass another owner's gate.
+The gate coordinates cooperating sessions, not arbitrary external runners.
+Use existing patch/install stages only, not checkout/reset on preserved sources.
+Substitute isolated paths for publication tokens. Run the archived injected
+and applicable portable controls before invoking the existing runner.
+
+From exact tooling `packages\typespec-lintdiff`, under the pinned specs runtime:
 
 ```powershell
 node --import tsx/esm test\harness\native-coverage.ts `
@@ -152,14 +160,30 @@ node --import tsx/esm test\harness\native-coverage.ts `
   --concurrency 2 --output $newEmptyOutput
 ```
 
-Keep all 487 projects, failures, suppressions and original exit/status.
-A new execution needs its own concrete question and cost/budget; do not
-overwrite these observations or regenerate Swagger. Run selected
-violating/compliant controls first. Supplemental attribution uses
-`names-20261117\capture-controls.mjs`, `capture-projects.mjs` and the existing
-`wrapper-20261110\join-contexts.mjs`.
+Keep all 487 projects, failures, suppressions and actual CLI exit/status.
+Do not overwrite frozen observations or regenerate Swagger. The separate
+registered-capture replay is limited to the two documented projects.
 
-Publication verification also replays the exact staged Git tree in a temporary
-isolated archive and compares regenerated comparison files byte-for-byte.
-It performs no native compilation or Swagger generation and does not claim
-a second full execution.
+## Validation and historical evidence
+
+The [validation receipts](resource-20261201/validation) cover 54 canonical tests,
+build, production typecheck, root type-aware lint/format, Chronus coverage,
+generated docs and actual published examples (one/zero intended warnings,
+zero compiler errors). The final gate passed 19 injected controls, 37 applicable
+portable controls and 487 projects. Six unrelated portable resource-group
+fixtures were predeclared not applicable. A broad ad hoc test-config no-emit
+command failed on unchanged unrelated inputs; its failure is retained, not
+presented as passing production validation.
+
+The rejected 271-warning run is retained under
+[`rejected`](resource-20261201/rejected). The
+[independent delta proof](resource-20261201/provenance/qualified-delta-verified.json)
+establishes exactly 61 removed type warnings, no additions, unchanged resource
+branches, seven ancestor declarations replacing 32 leaves, and six exact
+operation-qualified Swagger occurrences for four accepted PUT-only distinctions.
+
+All historical report directories remain unchanged. The former 85-warning
+name-only execution and its original replay remain available in the
+[prior evidence tree](https://github.com/msyyc/typespec-azure/blob/2aa1adb576450b91716845c88ce9f303712da92b/migration-evidence/tasks/pr5481-patch-correspondence/replay.md).
+The earlier 104/108-warning runs, seals, wrapper recovery and companion proposals
+are historical evidence, not validation of the current resource policy.

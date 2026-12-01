@@ -1,0 +1,62 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "../../core/vitest.config" without a file extension (packages/typespec-azure-examples/vitest.config.ts:2:45). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (core/packages/typespec-vscode/vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.0.5 <candidate>
+
+ ❯ |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts (51 tests | 5 failed) 44173ms
+   × accepts separately declared resource identifier types () 715ms
+   × accepts separately declared resource identifier types ([]) 693ms
+   × does not require whole resource objects inside collections ({ name: string; count: int32 }[]) 673ms
+   × does not require whole resource objects inside collections ({ @visibility(Lifecycle.Read) status: string; name: string }[]) 694ms
+   × does not require whole resource objects inside collections (Record<{ @visibility(Lifecycle.Read) status: string; name: string }>) 745ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts > accepts separately declared resource identifier types ()
+ FAIL  |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts > accepts separately declared resource identifier types ([])
+AssertionError: Unexpected diagnostics:
+Z:/test/main.tsp:16:63 - warning @azure-tools/typespec-azure-resource-manager/arm-resource-patch: The type of PATCH property 'value' must be compatible with the resource property.
+
+simple
+
+ ❯ expectDiagnosticEmpty ../../core/packages/compiler/src/testing/expect.ts:14:5
+ ❯ Object.toBeValid ../../core/packages/compiler/src/testing/rule-tester.ts:115:7
+ ❯ test/rules/patch-operations.test.ts:112:5
+    110|   async (collection) => {
+    111|     const id = `Azure.Core.armResourceIdentifier<[{ type: "Contoso.Wid…
+    112|     await tester
+       |     ^
+    113|       .expect(resourcePatch(`value?: ${id};`, `properties?: { value?: …
+    114|       .toBeValid();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts > does not require whole resource objects inside collections ({ name: string; count: int32 }[])
+ FAIL  |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts > does not require whole resource objects inside collections ({ @visibility(Lifecycle.Read) status: string; name: string }[])
+ FAIL  |@azure-tools/typespec-azure-resource-manager| test/rules/patch-operations.test.ts > does not require whole resource objects inside collections (Record<{ @visibility(Lifecycle.Read) status: string; name: string }>)
+AssertionError: Unexpected diagnostics:
+Z:/test/main.tsp:16:63 - warning @azure-tools/typespec-azure-resource-manager/arm-resource-patch: The type of PATCH property 'value' must be compatible with the resource property.
+
+simple
+
+ ❯ expectDiagnosticEmpty ../../core/packages/compiler/src/testing/expect.ts:14:5
+ ❯ Object.toBeValid ../../core/packages/compiler/src/testing/rule-tester.ts:115:7
+ ❯ test/rules/patch-operations.test.ts:126:3
+    124|   ],
+    125| ])("does not require whole resource objects inside collections (%s)", …
+    126|   await tester
+       |   ^
+    127|     .expect(resourcePatch(`value?: ${resourceType};`, `properties?: { …
+    128|     .toBeValid();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 46 passed (51)
+   Start at  13:49:32
+   Duration  68.06s (tests 66%, transform 26%, import 9%)

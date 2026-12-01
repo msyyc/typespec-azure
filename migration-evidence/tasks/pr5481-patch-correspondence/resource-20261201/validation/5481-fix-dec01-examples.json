@@ -1,0 +1,41 @@
+{
+  "document": "<candidate>\\packages\\typespec-azure-resource-manager\\src\\rules\\arm-resource-patch.md",
+  "sha256": "6b0353187a78690b83295633418eceabcebc39c263eadcc10709224d9bd17123",
+  "validatedAt": "2026-12-01T05:59:27.591Z",
+  "command": "mise exec -- node <session-files>\\5481-fix-dec01-examples.mjs",
+  "infrastructure": "Existing website unified/remark parser and package UnwrappedTester",
+  "audience": "ARM resource authors",
+  "templates": [
+    "ArmCustomPatchSync<Widget, PatchModel = ...>"
+  ],
+  "setup": "import \"@typespec/http\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http;\nusing Azure.ResourceManager;\n@service\n@armProviderNamespace\nnamespace Contoso.Widgets;\n",
+  "sharedResource": "model Widget\n  is TrackedResource<{\n    displayName?: string;\n  }> {\n  ...ResourceNameParameter<Widget>;\n}",
+  "registeredRule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+  "results": [
+    {
+      "heading": "\u274c Incorrect",
+      "snippet": "@armResourceOperations\ninterface Widgets {\n  update is ArmCustomPatchSync<\n    Widget,\n    PatchModel = {\n      tags?: Record<string>;\n      properties?: {\n        displayName?: string;\n        extra?: string;\n      };\n    }\n  >;\n}",
+      "source": "import \"@typespec/http\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http;\nusing Azure.ResourceManager;\n@service\n@armProviderNamespace\nnamespace Contoso.Widgets;\n\nmodel Widget\n  is TrackedResource<{\n    displayName?: string;\n  }> {\n  ...ResourceNameParameter<Widget>;\n}\n@armResourceOperations\ninterface Widgets {\n  update is ArmCustomPatchSync<\n    Widget,\n    PatchModel = {\n      tags?: Record<string>;\n      properties?: {\n        displayName?: string;\n        extra?: string;\n      };\n    }\n  >;\n}\n",
+      "diagnostics": [
+        {
+          "code": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+          "message": "The property 'extra' in the PATCH body must be an updatable property of resource 'Widget'.",
+          "pos": 490,
+          "end": 504,
+          "authoredTarget": "extra?: string"
+        }
+      ],
+      "compilerErrors": 0,
+      "ambientDiagnostics": []
+    },
+    {
+      "heading": "\u2705 Correct",
+      "snippet": "@armResourceOperations\ninterface Widgets {\n  update is ArmCustomPatchSync<\n    Widget,\n    PatchModel = {\n      tags?: Record<string>;\n      properties?: {\n        displayName?: string;\n      };\n    }\n  >;\n}",
+      "source": "import \"@typespec/http\";\nimport \"@azure-tools/typespec-azure-resource-manager\";\nusing TypeSpec.Http;\nusing Azure.ResourceManager;\n@service\n@armProviderNamespace\nnamespace Contoso.Widgets;\n\nmodel Widget\n  is TrackedResource<{\n    displayName?: string;\n  }> {\n  ...ResourceNameParameter<Widget>;\n}\n@armResourceOperations\ninterface Widgets {\n  update is ArmCustomPatchSync<\n    Widget,\n    PatchModel = {\n      tags?: Record<string>;\n      properties?: {\n        displayName?: string;\n      };\n    }\n  >;\n}\n",
+      "diagnostics": [],
+      "compilerErrors": 0,
+      "ambientDiagnostics": []
+    }
+  ],
+  "limitation": "One-time actual-document execution, not continuous documentation testing."
+}

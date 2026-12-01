@@ -1,0 +1,477 @@
+{
+  "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'parentGroupId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 602,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'parentGroupId' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 602,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'displayName' in the PATCH body must be an updatable property of resource 'ManagementGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 597,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'parentGroupId' in the PATCH body must be an updatable property of resource 'ManagementGroup'.",
+      "sourceFile": "models.tsp",
+      "line": 602,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.Management.ManagementGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}",
+      "resource": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.HierarchySettingsOperationGroup.update",
+        "kind": "Operation",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}/settings/default",
+      "resource": {
+        "name": "Microsoft.Management.HierarchySettings",
+        "kind": "Model",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.Management.ManagementGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}",
+      "resource": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'displayName' in the PATCH body must be an updatable property of resource 'ManagementGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 597,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.ManagementGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}",
+      "resource": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'parentGroupId' in the PATCH body must be an updatable property of resource 'ManagementGroup'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 602,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.Management.ManagementGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}",
+      "resource": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "jsonPath": [
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 597,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 597,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.ManagementGroups.update",
+        "kind": "Operation",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}",
+      "resource": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "jsonPath": [
+        "parentGroupId"
+      ],
+      "name": "parentGroupId",
+      "patchModel": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Management.ManagementGroup",
+        "kind": "Model",
+        "sourceFile": "ManagementGroup.tsp",
+        "line": 14,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Management.PatchManagementGroupRequest.parentGroupId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 602,
+        "column": 3
+      },
+      "propertyType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 602,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.HierarchySettingsOperationGroup.update",
+        "kind": "Operation",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}/settings/default",
+      "resource": {
+        "name": "Microsoft.Management.HierarchySettings",
+        "kind": "Model",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Management.HierarchySettings",
+        "kind": "Model",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 769,
+        "column": 3
+      },
+      "propertyType": "Microsoft.Management.CreateOrUpdateSettingsProperties",
+      "counterpart": {
+        "name": "Microsoft.Management.HierarchySettings.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.Management.HierarchySettingsProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 769,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.HierarchySettingsOperationGroup.update",
+        "kind": "Operation",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}/settings/default",
+      "resource": {
+        "name": "Microsoft.Management.HierarchySettings",
+        "kind": "Model",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "requireAuthorizationForGroupCreation"
+      ],
+      "name": "requireAuthorizationForGroupCreation",
+      "patchModel": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 775,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Management.HierarchySettingsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 744,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsProperties.requireAuthorizationForGroupCreation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.Management.HierarchySettingsProperties.requireAuthorizationForGroupCreation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 753,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 779,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.Management.HierarchySettingsOperationGroup.update",
+        "kind": "Operation",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/providers/Microsoft.Management/managementGroups/{groupId}/settings/default",
+      "resource": {
+        "name": "Microsoft.Management.HierarchySettings",
+        "kind": "Model",
+        "sourceFile": "HierarchySettings.tsp",
+        "line": 17,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsRequest",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 765,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "defaultManagementGroup"
+      ],
+      "name": "defaultManagementGroup",
+      "patchModel": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 775,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.Management.HierarchySettingsProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 744,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.Management.CreateOrUpdateSettingsProperties.defaultManagementGroup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 784,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.Management.HierarchySettingsProperties.defaultManagementGroup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 758,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 784,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

@@ -1,0 +1,5973 @@
+{
+  "project": "specification/postgresql/DBforPostgreSQL.Management",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'availabilityZone' in the PATCH body must be an updatable property of resource 'Server'.",
+      "sourceFile": "models.tsp",
+      "line": 3478,
+      "column": 3
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'sourceServerResourceId' in the PATCH body must be an updatable property of resource 'Server'.",
+      "sourceFile": "models.tsp",
+      "line": 3491,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1813,
+        "column": 7
+      }
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/virtualendpoints/{virtualEndpointName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint",
+        "kind": "Model",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3833,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'availabilityZone' in the PATCH body must be an updatable property of resource 'Server'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3478,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'sourceServerResourceId' in the PATCH body must be an updatable property of resource 'Server'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3491,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2491,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Migration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MigrationProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2491,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sourceDbServerResourceId"
+      ],
+      "name": "sourceDbServerResourceId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.sourceDbServerResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2506,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.sourceDbServerResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2085,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2506,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sourceDbServerFullyQualifiedDomainName"
+      ],
+      "name": "sourceDbServerFullyQualifiedDomainName",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.sourceDbServerFullyQualifiedDomainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2512,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.sourceDbServerFullyQualifiedDomainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2091,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2512,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "targetDbServerFullyQualifiedDomainName"
+      ],
+      "name": "targetDbServerFullyQualifiedDomainName",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.targetDbServerFullyQualifiedDomainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2518,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.targetDbServerFullyQualifiedDomainName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2104,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2518,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters"
+      ],
+      "name": "secretParameters",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.secretParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2523,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.secretParameters",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2109,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MigrationSecretParameters",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2523,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters",
+        "adminCredentials"
+      ],
+      "name": "adminCredentials",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2587,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2444,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch.adminCredentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2592,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.AdminCredentialsForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters.adminCredentials",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2449,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.AdminCredentials",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2592,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters",
+        "adminCredentials",
+        "sourceServerPassword"
+      ],
+      "name": "sourceServerPassword",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentialsForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2610,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2467,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentialsForPatch.sourceServerPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2616,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentials.sourceServerPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2473,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2616,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters",
+        "adminCredentials",
+        "targetServerPassword"
+      ],
+      "name": "targetServerPassword",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentialsForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2610,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentials",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2467,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentialsForPatch.targetServerPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2623,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.AdminCredentials.targetServerPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2480,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2623,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters",
+        "sourceServerUsername"
+      ],
+      "name": "sourceServerUsername",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2587,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2444,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch.sourceServerUsername",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2598,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters.sourceServerUsername",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2455,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2598,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "secretParameters",
+        "targetServerUsername"
+      ],
+      "name": "targetServerUsername",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2587,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2444,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParametersForPatch.targetServerUsername",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2604,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationSecretParameters.targetServerUsername",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2461,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2604,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dbsToMigrate"
+      ],
+      "name": "dbsToMigrate",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.dbsToMigrate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2529,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.dbsToMigrate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2115,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2529,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "setupLogicalReplicationOnSourceDbIfNeeded"
+      ],
+      "name": "setupLogicalReplicationOnSourceDbIfNeeded",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.setupLogicalReplicationOnSourceDbIfNeeded",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2535,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.LogicalReplicationOnSourceServer",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.setupLogicalReplicationOnSourceDbIfNeeded",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2121,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.LogicalReplicationOnSourceServer",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2535,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "overwriteDbsInTarget"
+      ],
+      "name": "overwriteDbsInTarget",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.overwriteDbsInTarget",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2540,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.OverwriteDatabasesOnTargetServer",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.overwriteDbsInTarget",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2126,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.OverwriteDatabasesOnTargetServer",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2540,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "migrationWindowStartTimeInUtc"
+      ],
+      "name": "migrationWindowStartTimeInUtc",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.migrationWindowStartTimeInUtc",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2546,
+        "column": 3
+      },
+      "propertyType": "utcDateTime",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.migrationWindowStartTimeInUtc",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2132,
+        "column": 3
+      },
+      "counterpartType": "utcDateTime",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2546,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "migrateRoles"
+      ],
+      "name": "migrateRoles",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.migrateRoles",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2551,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MigrateRolesAndPermissions",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.migrateRoles",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2143,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MigrateRolesAndPermissions",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2551,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "startDataMigration"
+      ],
+      "name": "startDataMigration",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.startDataMigration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2556,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.StartDataMigration",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.startDataMigration",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2148,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.StartDataMigration",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2556,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "triggerCutover"
+      ],
+      "name": "triggerCutover",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.triggerCutover",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2561,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.TriggerCutover",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.triggerCutover",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2153,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.TriggerCutover",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2561,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dbsToTriggerCutoverOn"
+      ],
+      "name": "dbsToTriggerCutoverOn",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.dbsToTriggerCutoverOn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.dbsToTriggerCutoverOn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2158,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2566,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cancel"
+      ],
+      "name": "cancel",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.cancel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2571,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.Cancel",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.cancel",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2163,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Cancel",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2571,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dbsToCancelMigrationOn"
+      ],
+      "name": "dbsToCancelMigrationOn",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.dbsToCancelMigrationOn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.dbsToCancelMigrationOn",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2168,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2576,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "migrationMode"
+      ],
+      "name": "migrationMode",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2503,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2031,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationPropertiesForPatch.migrationMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2581,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MigrationMode",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationProperties.migrationMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2052,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MigrationMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2581,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Migrations.update",
+        "kind": "Operation",
+        "sourceFile": "Migration.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2486,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Migration",
+        "kind": "Model",
+        "sourceFile": "Migration.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MigrationResourceForPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2497,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku"
+      ],
+      "name": "sku",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3387,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.SkuForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Server.sku",
+        "kind": "ModelProperty",
+        "sourceFile": "Server.tsp",
+        "line": 30,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Sku",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3387,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "name"
+      ],
+      "name": "name",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.SkuForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3410,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2909,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.SkuForPatch.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3414,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Sku.name",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2913,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3414,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "sku",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.SkuForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3410,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Sku",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2909,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.SkuForPatch.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3419,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.SkuTier",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Sku.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2918,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.SkuTier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3419,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity"
+      ],
+      "name": "identity",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3392,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Server.identity",
+        "kind": "ModelProperty",
+        "sourceFile": "Server.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3392,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "userAssignedIdentities"
+      ],
+      "name": "userAssignedIdentities",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2929,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.DBforPostgreSQL.UserIdentity>",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.userAssignedIdentities",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2929,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.DBforPostgreSQL.UserIdentity>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2929,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "principalId"
+      ],
+      "name": "principalId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.principalId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2934,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.principalId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2934,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2934,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "identity",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2924,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2939,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.IdentityType",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.UserAssignedIdentity.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2939,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.IdentityType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 2939,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Server.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ServerProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3398,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "administratorLoginPassword"
+      ],
+      "name": "administratorLoginPassword",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.administratorLoginPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3437,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.administratorLoginPassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2979,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3437,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "version"
+      ],
+      "name": "version",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3442,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.PostgresMajorVersion",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.version",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 2984,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.PostgresMajorVersion",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3442,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage"
+      ],
+      "name": "storage",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3447,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.Storage",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.storage",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3007,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Storage",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3447,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "storageSizeGB"
+      ],
+      "name": "storageSizeGB",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.storageSizeGB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3112,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.storageSizeGB",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3112,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3112,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "autoGrow"
+      ],
+      "name": "autoGrow",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3117,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.StorageAutoGrow",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3117,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.StorageAutoGrow",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "autoGrowMaxThresholdMb"
+      ],
+      "name": "autoGrowMaxThresholdMb",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrowMaxThresholdMb",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3124,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrowMaxThresholdMb",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3124,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3124,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "autoGrowIncrementPercent"
+      ],
+      "name": "autoGrowIncrementPercent",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrowIncrementPercent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3131,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.autoGrowIncrementPercent",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3131,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3131,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "tier"
+      ],
+      "name": "tier",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3136,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.AzureManagedDiskPerformanceTier",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.tier",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3136,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.AzureManagedDiskPerformanceTier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3136,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "iops"
+      ],
+      "name": "iops",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.iops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3141,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.iops",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3141,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3141,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "throughput"
+      ],
+      "name": "throughput",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.throughput",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3146,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.throughput",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3146,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3146,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "storage",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Storage",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3107,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3151,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.StorageType",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Storage.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3151,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.StorageType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3151,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup"
+      ],
+      "name": "backup",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.backup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3452,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.BackupForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.backup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3022,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Backup",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3452,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup",
+        "backupRetentionDays"
+      ],
+      "name": "backupRetentionDays",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.BackupForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3527,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3231,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.BackupForPatch.backupRetentionDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3531,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Backup.backupRetentionDays",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3235,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3531,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "backup",
+        "immutableBackup"
+      ],
+      "name": "immutableBackup",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.BackupForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3527,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Backup",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3231,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.BackupForPatch.immutableBackup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3543,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ImmutableBackup",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Backup.immutableBackup",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3247,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ImmutableBackup",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3543,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability"
+      ],
+      "name": "highAvailability",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.highAvailability",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3457,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.HighAvailabilityForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.highAvailability",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3032,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.HighAvailability",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3457,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability",
+        "mode"
+      ],
+      "name": "mode",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailabilityForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3556,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3288,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailabilityForPatch.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3560,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.PostgreSqlFlexibleServerHighAvailabilityMode",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailability.mode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3292,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.PostgreSqlFlexibleServerHighAvailabilityMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3560,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "highAvailability",
+        "standbyAvailabilityZone"
+      ],
+      "name": "standbyAvailabilityZone",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailabilityForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3556,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailability",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3288,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailabilityForPatch.standbyAvailabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3571,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.HighAvailability.standbyAvailabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3303,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3571,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow"
+      ],
+      "name": "maintenanceWindow",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3463,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.maintenanceWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3038,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MaintenanceWindow",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3463,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "customWindow"
+      ],
+      "name": "customWindow",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3577,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3309,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch.customWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3581,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow.customWindow",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3313,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3581,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "startHour"
+      ],
+      "name": "startHour",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3577,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3309,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch.startHour",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3586,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow.startHour",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3318,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3586,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "startMinute"
+      ],
+      "name": "startMinute",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3577,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3309,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch.startMinute",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3591,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow.startMinute",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3323,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3591,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "maintenanceWindow",
+        "dayOfWeek"
+      ],
+      "name": "dayOfWeek",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3577,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3309,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindowForPatch.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3596,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.MaintenanceWindow.dayOfWeek",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3328,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3596,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "authConfig"
+      ],
+      "name": "authConfig",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.authConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3468,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.AuthConfigForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.authConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3012,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.AuthConfig",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3468,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "authConfig",
+        "activeDirectoryAuth"
+      ],
+      "name": "activeDirectoryAuth",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3602,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3157,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch.activeDirectoryAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3606,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.MicrosoftEntraAuth",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig.activeDirectoryAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3161,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.MicrosoftEntraAuth",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3606,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "authConfig",
+        "passwordAuth"
+      ],
+      "name": "passwordAuth",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3602,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3157,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch.passwordAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3611,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.PasswordBasedAuth",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig.passwordAuth",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3166,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.PasswordBasedAuth",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3611,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "authConfig",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3602,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3157,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfigForPatch.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3616,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.AuthConfig.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3171,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3616,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption"
+      ],
+      "name": "dataEncryption",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.dataEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3473,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.DataEncryption",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.dataEncryption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3017,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.DataEncryption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3473,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "primaryKeyURI"
+      ],
+      "name": "primaryKeyURI",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3182,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3182,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3182,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "primaryUserAssignedIdentityId"
+      ],
+      "name": "primaryUserAssignedIdentityId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3187,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3187,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3187,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "geoBackupKeyURI"
+      ],
+      "name": "geoBackupKeyURI",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3193,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupKeyURI",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3193,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3193,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "geoBackupUserAssignedIdentityId"
+      ],
+      "name": "geoBackupUserAssignedIdentityId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3198,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupUserAssignedIdentityId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3198,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3198,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "type"
+      ],
+      "name": "type",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3203,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.DataEncryptionType",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.type",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3203,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.DataEncryptionType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3203,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "primaryFederatedIdentityClientId"
+      ],
+      "name": "primaryFederatedIdentityClientId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryFederatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3220,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.uuid",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.primaryFederatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3220,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.uuid",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3220,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "dataEncryption",
+        "geoBackupFederatedIdentityClientId"
+      ],
+      "name": "geoBackupFederatedIdentityClientId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3177,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupFederatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3225,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.uuid",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.DataEncryption.geoBackupFederatedIdentityClientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3225,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.uuid",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3225,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "availabilityZone"
+      ],
+      "name": "availabilityZone",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.availabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3478,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.availabilityZone",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3062,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3478,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "createMode"
+      ],
+      "name": "createMode",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.CreateModeForPatch",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.createMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3085,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.CreateMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3484,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sourceServerResourceId"
+      ],
+      "name": "sourceServerResourceId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.sourceServerResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3491,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.sourceServerResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3044,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3491,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replicationRole"
+      ],
+      "name": "replicationRole",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.replicationRole",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3500,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ReplicationRole",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.replicationRole",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3067,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ReplicationRole",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3500,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replica"
+      ],
+      "name": "replica",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.replica",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3506,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.Replica",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.replica",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3079,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Replica",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3506,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replica",
+        "role"
+      ],
+      "name": "role",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.role",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3338,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ReplicationRole",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.role",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3338,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ReplicationRole",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3338,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replica",
+        "promoteMode"
+      ],
+      "name": "promoteMode",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.promoteMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3356,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ReadReplicaPromoteMode",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.promoteMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3356,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ReadReplicaPromoteMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3356,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "replica",
+        "promoteOption"
+      ],
+      "name": "promoteOption",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Replica",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3334,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.promoteOption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3362,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ReadReplicaPromoteOption",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Replica.promoteOption",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3362,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ReadReplicaPromoteOption",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3362,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "network"
+      ],
+      "name": "network",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.network",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3511,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.Network",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.network",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3027,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Network",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3511,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "network",
+        "publicNetworkAccess"
+      ],
+      "name": "publicNetworkAccess",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Network.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3264,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ServerPublicNetworkAccessState",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Network.publicNetworkAccess",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3264,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ServerPublicNetworkAccessState",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3264,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "network",
+        "delegatedSubnetResourceId"
+      ],
+      "name": "delegatedSubnetResourceId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Network.delegatedSubnetResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3269,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Network.delegatedSubnetResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3269,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3269,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "network",
+        "privateDnsZoneArmResourceId"
+      ],
+      "name": "privateDnsZoneArmResourceId",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Network",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3260,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Network.privateDnsZoneArmResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3278,
+        "column": 3
+      },
+      "propertyType": "Azure.Core.armResourceIdentifier",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Network.privateDnsZoneArmResourceId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3278,
+        "column": 3
+      },
+      "counterpartType": "Azure.Core.armResourceIdentifier",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3278,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cluster"
+      ],
+      "name": "cluster",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.cluster",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3517,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.Cluster",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.cluster",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3097,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.Cluster",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3517,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cluster",
+        "clusterSize"
+      ],
+      "name": "clusterSize",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3368,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3368,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3372,
+        "column": 3
+      },
+      "propertyType": "int32",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster.clusterSize",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3372,
+        "column": 3
+      },
+      "counterpartType": "int32",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3372,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "cluster",
+        "defaultDatabaseName"
+      ],
+      "name": "defaultDatabaseName",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3368,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3368,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster.defaultDatabaseName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3377,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Cluster.defaultDatabaseName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3377,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3377,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "fipsMode"
+      ],
+      "name": "fipsMode",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3425,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 2967,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerPropertiesForPatch.fipsMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3521,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.FipsMode",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ServerProperties.fipsMode",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3101,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.FipsMode",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3521,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Servers.update",
+        "kind": "Operation",
+        "sourceFile": "Server.tsp",
+        "line": 68,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3383,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Server",
+        "kind": "Model",
+        "sourceFile": "Server.tsp",
+        "line": 18,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ServerForPatch.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3404,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3404,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1813,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1813,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1818,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1818,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1813,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "value"
+      ],
+      "name": "value",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties.value",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1748,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.Configurations.update",
+        "kind": "Operation",
+        "sourceFile": "Configuration.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/configurations/{configurationName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.Configuration",
+        "kind": "Model",
+        "sourceFile": "Configuration.tsp",
+        "line": 19,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationForUpdate",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1813,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "source"
+      ],
+      "name": "source",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1744,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1777,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.ConfigurationProperties.source",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1777,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1777,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/virtualendpoints/{virtualEndpointName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint",
+        "kind": "Model",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3833,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3833,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint",
+        "kind": "Model",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3838,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3838,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/virtualendpoints/{virtualEndpointName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint",
+        "kind": "Model",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3833,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "endpointType"
+      ],
+      "name": "endpointType",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3845,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3845,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties.endpointType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3849,
+        "column": 3
+      },
+      "propertyType": "Microsoft.DBforPostgreSQL.VirtualEndpointType",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties.endpointType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3849,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.DBforPostgreSQL.VirtualEndpointType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3849,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoints.update",
+        "kind": "Operation",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/virtualendpoints/{virtualEndpointName}",
+      "resource": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpoint",
+        "kind": "Model",
+        "sourceFile": "VirtualEndpoint.tsp",
+        "line": 22,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceForPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3833,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "members"
+      ],
+      "name": "members",
+      "patchModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3845,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 3845,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties.members",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3854,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "Microsoft.DBforPostgreSQL.VirtualEndpointResourceProperties.members",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 3854,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 3854,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}

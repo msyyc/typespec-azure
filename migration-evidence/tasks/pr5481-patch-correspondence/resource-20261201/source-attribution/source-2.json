@@ -1,0 +1,694 @@
+{
+  "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'revision' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      }
+    ],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": [
+      {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+        "message": "The property 'revision' in the PATCH body does not correspond to a property in the PUT body.",
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      }
+    ]
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The property 'revision' in the PATCH body must be an updatable property of resource 'Workbook'.",
+      "sourceFile": "models.tsp",
+      "line": 254,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "messageId": "missingProperty",
+      "message": "The property 'revision' in the PATCH body must be an updatable property of resource 'Workbook'.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "kind"
+      ],
+      "name": "kind",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "propertyType": "WorkbooksApi.WorkbookUpdateSharedTypeKind",
+      "counterpart": {
+        "name": "WorkbooksApi.Workbook.kind",
+        "kind": "ModelProperty",
+        "sourceFile": "Workbook.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "counterpartType": "ApplicationInsightsCommonTypes.WorkbookSharedTypeKind",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 212,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Azure.ResourceManager.CommonTypes.TrackedResource.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "counterpartType": "Record<string>",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 212,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "propertyType": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+      "counterpart": {
+        "name": "WorkbooksApi.Workbook.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "counterpartType": "WorkbooksApi.WorkbookProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "displayName"
+      ],
+      "name": "displayName",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.displayName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 227,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "serializedData"
+      ],
+      "name": "serializedData",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.serializedData",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 232,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.serializedData",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 232,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "category"
+      ],
+      "name": "category",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.category",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 237,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.category",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 237,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "tags"
+      ],
+      "name": "tags",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 242,
+        "column": 3
+      },
+      "propertyType": "string[]",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.tags",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 90,
+        "column": 3
+      },
+      "counterpartType": "string[]",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 242,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "description"
+      ],
+      "name": "description",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.description",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 113,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "WorkbooksApi.Workbooks.update",
+        "kind": "Operation",
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "resource": {
+        "name": "WorkbooksApi.Workbook",
+        "kind": "Model",
+        "sourceFile": "Workbook.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "WorkbooksApi.WorkbookUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 201,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "revision"
+      ],
+      "name": "revision",
+      "patchModel": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 223,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "WorkbooksApi.WorkbookProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 57,
+        "column": 7
+      },
+      "property": {
+        "name": "WorkbooksApi.WorkbookPropertiesUpdateParameters.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "WorkbooksApi.WorkbookProperties.revision",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 120,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "resourceVisible": false,
+      "family": "missingProperty"
+    }
+  ]
+}

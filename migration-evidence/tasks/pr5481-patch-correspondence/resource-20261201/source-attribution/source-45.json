@@ -1,0 +1,4588 @@
+{
+  "project": "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations",
+  "boundary": "Installed final production rule with observation-only probes; exact configured diagnostic multiset reproduced. Compiler suppression probes are separate from captured diagnostics. Resource and path identities are retained; this is source, not projected-version evidence.",
+  "extraction": "Expose no new predicate or solver: log the owning rule's actual association, property counterpart and branch decisions. Imports resolve to the injected installed package closure. Instrumented traversal verified against registered execution.",
+  "ruleModuleSha256": "5d75e068499665a9ffd97b26b414b3ade232af623cd9dcdaf645410a1ecccbc0",
+  "instrumentedModuleSha256": "26fb6418853c72d37554eccbea44e4e4e2658de01dac3650d29804ab1c133515",
+  "historicalShadow": {
+    "sourceCommit": "57f2e6d49891c0fe06937949ebe078a284b55909",
+    "ruleSha256": "7c75c815a68e9499a256407cb3d3f5c2172315ca0daa463574ba73cc99c422e2",
+    "bodySha256": "220f2128feb890d3b0c817b3112342ed4d5c6ea80c8314edb906cf0ab84d0486",
+    "boundary": "Exact admission-head name-only rule, transpiled without type changes and run against this same current compiler/library program. Not a second frozen-corpus run. Shadow/suppression observations never augment candidate raw counts.",
+    "rawDiagnostics": [],
+    "matchesHistoricalDiagnosticMultiset": true,
+    "historicalNativeDiagnostics": []
+  },
+  "rawDiagnostics": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-resource-patch",
+      "message": "The type of PATCH property 'kustomizations' must be compatible with the resource property.",
+      "sourceFile": "models.tsp",
+      "line": 1029,
+      "column": 3
+    }
+  ],
+  "operations": [
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      }
+    }
+  ],
+  "predicateDiagnostics": [
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "messageId": "incompatibleProperty",
+      "message": "The type of PATCH property 'kustomizations' must be compatible with the resource property.",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1029,
+        "column": 3
+      },
+      "compilerSuppressed": false
+    }
+  ],
+  "decisions": [
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties"
+      ],
+      "name": "properties",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 988,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration.properties",
+        "kind": "ModelProperty",
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_452812227fa4da7afa7ca38177d7f169/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 988,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "sourceKind"
+      ],
+      "name": "sourceKind",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.sourceKind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 998,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.SourceKindType",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.sourceKind",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 233,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.SourceKindType",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 998,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "suspend"
+      ],
+      "name": "suspend",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.suspend",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1003,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.suspend",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 238,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1003,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository"
+      ],
+      "name": "gitRepository",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.gitRepository",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1008,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.gitRepository",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1008,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "url"
+      ],
+      "name": "url",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1046,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 352,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1046,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "timeoutInSeconds"
+      ],
+      "name": "timeoutInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1052,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 358,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1052,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "syncIntervalInSeconds"
+      ],
+      "name": "syncIntervalInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1058,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 364,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1058,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "repositoryRef"
+      ],
+      "name": "repositoryRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.repositoryRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1063,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.repositoryRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 369,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1063,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "repositoryRef",
+        "branch"
+      ],
+      "name": "branch",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.branch",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 411,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.branch",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 411,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 411,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "repositoryRef",
+        "tag"
+      ],
+      "name": "tag",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.tag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 417,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.tag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 417,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 417,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "repositoryRef",
+        "semver"
+      ],
+      "name": "semver",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.semver",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 423,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.semver",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 423,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 423,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "repositoryRef",
+        "commit"
+      ],
+      "name": "commit",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 406,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.commit",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 429,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.RepositoryRefDefinition.commit",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 429,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 429,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "sshKnownHosts"
+      ],
+      "name": "sshKnownHosts",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.sshKnownHosts",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1069,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.sshKnownHosts",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 375,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1069,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "httpsUser"
+      ],
+      "name": "httpsUser",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.httpsUser",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1075,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.httpsUser",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 381,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1075,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "httpsCACert"
+      ],
+      "name": "httpsCACert",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.httpsCACert",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1082,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.httpsCACert",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 388,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1082,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "localAuthRef"
+      ],
+      "name": "localAuthRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1088,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 394,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1088,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "gitRepository",
+        "provider"
+      ],
+      "name": "provider",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1041,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 347,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryPatchDefinition.provider",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1094,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.ProviderType | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.GitRepositoryDefinition.provider",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 400,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.ProviderType | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1094,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket"
+      ],
+      "name": "bucket",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.bucket",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.bucket",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.BucketDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1013,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "url"
+      ],
+      "name": "url",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 439,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1105,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "bucketName"
+      ],
+      "name": "bucketName",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.bucketName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1111,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.bucketName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 444,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1111,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "insecure"
+      ],
+      "name": "insecure",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.insecure",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1117,
+        "column": 3
+      },
+      "propertyType": "boolean | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.insecure",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 449,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1117,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "timeoutInSeconds"
+      ],
+      "name": "timeoutInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1123,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 455,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1123,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "syncIntervalInSeconds"
+      ],
+      "name": "syncIntervalInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 461,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1129,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "accessKey"
+      ],
+      "name": "accessKey",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.accessKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.accessKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 467,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1135,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "bucket",
+        "localAuthRef"
+      ],
+      "name": "localAuthRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1100,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 435,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.BucketPatchDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1141,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.BucketDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 473,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1141,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob"
+      ],
+      "name": "azureBlob",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.azureBlob",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1018,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.azureBlob",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 253,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1018,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "url"
+      ],
+      "name": "url",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1152,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 484,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1152,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "containerName"
+      ],
+      "name": "containerName",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.containerName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1158,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.containerName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 490,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1158,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "timeoutInSeconds"
+      ],
+      "name": "timeoutInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1164,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 496,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1164,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "syncIntervalInSeconds"
+      ],
+      "name": "syncIntervalInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1170,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 502,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1170,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal"
+      ],
+      "name": "servicePrincipal",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.servicePrincipal",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1175,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.servicePrincipal",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 507,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1175,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "clientId"
+      ],
+      "name": "clientId",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.clientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1211,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.clientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 543,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1211,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "tenantId"
+      ],
+      "name": "tenantId",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1217,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.tenantId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 549,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1217,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "clientSecret"
+      ],
+      "name": "clientSecret",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.clientSecret",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1224,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.clientSecret",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 556,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1224,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "clientCertificate"
+      ],
+      "name": "clientCertificate",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.clientCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1231,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.clientCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 563,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1231,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "clientCertificatePassword"
+      ],
+      "name": "clientCertificatePassword",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.clientCertificatePassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.clientCertificatePassword",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 570,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1238,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "servicePrincipal",
+        "clientCertificateSendChain"
+      ],
+      "name": "clientCertificateSendChain",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1206,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 538,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalPatchDefinition.clientCertificateSendChain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1243,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ServicePrincipalDefinition.clientCertificateSendChain",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 575,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1243,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "accountKey"
+      ],
+      "name": "accountKey",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.accountKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1182,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.accountKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 514,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1182,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "sasToken"
+      ],
+      "name": "sasToken",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.sasToken",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1189,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.sasToken",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 521,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1189,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "managedIdentity"
+      ],
+      "name": "managedIdentity",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.managedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1194,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.ManagedIdentityPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.managedIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 526,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.ManagedIdentityDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1194,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "managedIdentity",
+        "clientId"
+      ],
+      "name": "clientId",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.ManagedIdentityPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1249,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.ManagedIdentityDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 581,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.ManagedIdentityPatchDefinition.clientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1254,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.ManagedIdentityDefinition.clientId",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 586,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1254,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "azureBlob",
+        "localAuthRef"
+      ],
+      "name": "localAuthRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1147,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 479,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobPatchDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1200,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.AzureBlobDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 532,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1200,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository"
+      ],
+      "name": "ociRepository",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.ociRepository",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1023,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.ociRepository",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 258,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1023,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "url"
+      ],
+      "name": "url",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 3
+      },
+      "propertyType": "url | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.url",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 598,
+        "column": 3
+      },
+      "counterpartType": "url | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1266,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "timeoutInSeconds"
+      ],
+      "name": "timeoutInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1272,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.timeoutInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 604,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1272,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "syncIntervalInSeconds"
+      ],
+      "name": "syncIntervalInSeconds",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1278,
+        "column": 3
+      },
+      "propertyType": "int64 | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.syncIntervalInSeconds",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 610,
+        "column": 3
+      },
+      "counterpartType": "int64 | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1278,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "repositoryRef"
+      ],
+      "name": "repositoryRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.repositoryRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1283,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.repositoryRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 615,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1283,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "repositoryRef",
+        "tag"
+      ],
+      "name": "tag",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1329,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 659,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition.tag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1334,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition.tag",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 664,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1334,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "repositoryRef",
+        "semver"
+      ],
+      "name": "semver",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1329,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 659,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition.semver",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1340,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition.semver",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 670,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1340,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "repositoryRef",
+        "digest"
+      ],
+      "name": "digest",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1329,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 659,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefPatchDefinition.digest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1346,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryRefDefinition.digest",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 676,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1346,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "layerSelector"
+      ],
+      "name": "layerSelector",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.layerSelector",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1288,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.LayerSelectorPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.layerSelector",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 620,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.LayerSelectorDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1288,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "layerSelector",
+        "mediaType"
+      ],
+      "name": "mediaType",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1352,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 682,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorPatchDefinition.mediaType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1357,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorDefinition.mediaType",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 687,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1357,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "layerSelector",
+        "operation"
+      ],
+      "name": "operation",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1352,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 682,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorPatchDefinition.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1363,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.OperationType | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.LayerSelectorDefinition.operation",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 693,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.OperationType | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1363,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "verify"
+      ],
+      "name": "verify",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.verify",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1293,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.verify",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 625,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.VerifyDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1293,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "verify",
+        "provider"
+      ],
+      "name": "provider",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition.provider",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 3
+      },
+      "propertyType": "string",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition.provider",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 703,
+        "column": 3
+      },
+      "counterpartType": "string",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1373,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "verify",
+        "verificationConfig"
+      ],
+      "name": "verificationConfig",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition.verificationConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1380,
+        "column": 3
+      },
+      "propertyType": "Record<string> | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition.verificationConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 710,
+        "column": 3
+      },
+      "counterpartType": "Record<string> | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1380,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "verify",
+        "matchOidcIdentity"
+      ],
+      "name": "matchOidcIdentity",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1369,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 699,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyPatchDefinition.matchOidcIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1386,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.MatchOidcIdentityPatchDefinition[] | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.VerifyDefinition.matchOidcIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 716,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.MatchOidcIdentityDefinition[] | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1386,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "insecure"
+      ],
+      "name": "insecure",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.insecure",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1299,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.insecure",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 630,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1299,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "useWorkloadIdentity"
+      ],
+      "name": "useWorkloadIdentity",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.useWorkloadIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1305,
+        "column": 3
+      },
+      "propertyType": "boolean",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.useWorkloadIdentity",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 635,
+        "column": 3
+      },
+      "counterpartType": "boolean",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1305,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "serviceAccountName"
+      ],
+      "name": "serviceAccountName",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.serviceAccountName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.serviceAccountName",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 641,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1311,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "tlsConfig"
+      ],
+      "name": "tlsConfig",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.tlsConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1316,
+        "column": 3
+      },
+      "propertyType": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.tlsConfig",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 646,
+        "column": 3
+      },
+      "counterpartType": "Microsoft.KubernetesConfiguration.TlsConfigDefinition",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1316,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "tlsConfig",
+        "clientCertificate"
+      ],
+      "name": "clientCertificate",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition.clientCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1413,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition.clientCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 743,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1413,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "tlsConfig",
+        "privateKey"
+      ],
+      "name": "privateKey",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition.privateKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1420,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition.privateKey",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 750,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1420,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "tlsConfig",
+        "caCertificate"
+      ],
+      "name": "caCertificate",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1407,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 737,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigPatchDefinition.caCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1427,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.TlsConfigDefinition.caCertificate",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 757,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1427,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "ociRepository",
+        "localAuthRef"
+      ],
+      "name": "localAuthRef",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 1261,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 593,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryPatchDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 3
+      },
+      "propertyType": "string | null",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.OCIRepositoryDefinition.localAuthRef",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 652,
+        "column": 3
+      },
+      "counterpartType": "string | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1322,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "kustomizations"
+      ],
+      "name": "kustomizations",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.kustomizations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1029,
+        "column": 3
+      },
+      "propertyType": "Record<Microsoft.KubernetesConfiguration.KustomizationPatchDefinition>",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.kustomizations",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 265,
+        "column": 3
+      },
+      "counterpartType": "Record<Microsoft.KubernetesConfiguration.KustomizationDefinition> | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1029,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": "incompatibleProperty"
+    },
+    {
+      "operation": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurations.update",
+        "kind": "Operation",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/fluxConfigurations/{fluxConfigurationName}",
+      "resource": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfiguration",
+        "kind": "Model",
+        "sourceFile": "FluxConfiguration.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "body": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatch",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 984,
+        "column": 7
+      },
+      "jsonPath": [
+        "properties",
+        "configurationProtectedSettings"
+      ],
+      "name": "configurationProtectedSettings",
+      "patchModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 994,
+        "column": 7
+      },
+      "resourceModel": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties",
+        "kind": "Model",
+        "sourceFile": "models.tsp",
+        "line": 217,
+        "column": 7
+      },
+      "property": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationPatchProperties.configurationProtectedSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 1035,
+        "column": 3
+      },
+      "propertyType": "Record<string>",
+      "counterpart": {
+        "name": "Microsoft.KubernetesConfiguration.FluxConfigurationProperties.configurationProtectedSettings",
+        "kind": "ModelProperty",
+        "sourceFile": "models.tsp",
+        "line": 273,
+        "column": 3
+      },
+      "counterpartType": "Record<string> | null",
+      "target": {
+        "sourceFile": "models.tsp",
+        "line": 1035,
+        "column": 3
+      },
+      "resourceVisible": true,
+      "family": null
+    }
+  ]
+}
