@@ -1,27 +1,24 @@
 {
   "linterPr": "https://github.com/Azure/typespec-azure/pull/5551",
-  "linterHead": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
-  "linterBaseline": "66a6bb59c32d807c7da39cef75dfb3ee6e6f7f62",
-  "compilerCommit": "0cd81c809eafeba001f15cb34a0d1dcf8f15bb37",
-  "ruleAndDocsGitBlobsUnchangedFromFrozenAssessment": {
-    "packages/typespec-azure-core/src/rules/no-unnamed-types.ts": "f5168ea52ff5b75cf35aa74b25f690dc51fa536c",
-    "packages/typespec-azure-core/src/rules/no-unnamed-types.md": "2a858fd089df4973997a190d6522c1c82f55c810"
-  },
+  "linterHead": "a96c4c6393604f834ff5d04bfbf43e651e5bff76",
+  "linterBaseline": "81775f5db2ec4d8ef5bc87eaf3b0dca5d310a46b",
+  "compilerCommit": "d27e499be722442be9a5b5332b11cb99324b924c",
+  "ruleGitBlobUnchangedFromFrozenAssessment": "f5168ea52ff5b75cf35aa74b25f690dc51fa536c",
+  "documentationAndTestChanges": "Author-facing cleanup and canonical operation suppression regression; production naming rule unchanged",
   "ci": {
-    "runId": 46368305362,
-    "jobId": 141679035189,
+    "runId": 46836111391,
+    "jobId": 143304849905,
     "runAttempt": 1,
-    "url": "https://github.com/Azure/typespec-azure/actions/runs/46368305362/job/141679035189",
+    "url": "https://github.com/Azure/typespec-azure/actions/runs/46836111391/job/143304849905",
     "conclusion": "failure",
-    "projects": 610,
-    "passedProjects": 601,
+    "projects": 611,
+    "passedProjects": 602,
     "failedProjects": 9,
-    "fullCapturedUtf8LogSha256": "72029344011c4e20abb6a29de73d1cf3a4d33f59166f2effaef7e91843e74a12",
-    "capturedValidationUtf8LogSha256": "94503b38035622f99601ec4633eb06341189624879101c4553195adde39e7f5d",
+    "fullCapturedUtf8LogSha256": "799f644bfe82a0926dc79aa0ef66b85f4f6af46cc3f3f1b8ef775debd16bc8d6",
     "consumerCheckoutRepository": "Azure/azure-rest-api-specs",
     "consumerCheckoutBranch": "typespec-next",
     "testedConsumerCommit": null,
-    "testedConsumerCommitLimitation": "The captured validation step logs the typespec-next branch, not its checkout SHA. Proposal base is pinned separately; all diagnostic source locations and relevant payloads reconcile to the freshly fetched base.",
+    "testedConsumerCommitLimitation": "Checkout records repository and typespec-next ref, not exact consumer SHA; proposal base pinned independently and target/supporting files reconciled.",
     "entrypointsInOrder": [
       {
         "name": "client.tsp",
@@ -34,35 +31,17 @@
     "compileWarningPromotion": "--warn-as-error",
     "discoveryPattern": "specification/**/tspconfig.yaml",
     "excludedPattern": "specification/ai-foundry/data-plane/Foundry/**",
-    "stopsProjectAtFirstFailingEntrypoint": true,
-    "otherCompletedLinterWorkflows": [
-      {
-        "conclusion": "success",
-        "databaseId": 46368305456,
-        "headSha": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
-        "name": "CI",
-        "status": "completed",
-        "url": "https://github.com/Azure/typespec-azure/actions/runs/46368305456"
-      },
-      {
-        "conclusion": "success",
-        "databaseId": 46368305389,
-        "headSha": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
-        "name": "Integration",
-        "status": "completed",
-        "url": "https://github.com/Azure/typespec-azure/actions/runs/46368305389"
-      }
-    ]
+    "stopsProjectAtFirstFailingEntrypoint": true
   },
   "proposalBase": {
     "repository": "Azure/azure-rest-api-specs",
     "branch": "typespec-next",
-    "commit": "64e690ae1b1d48a9f0084290f3fda4bb6f579682",
+    "commit": "c5d190523c9f90a98f195427e3f96c4cce5ac063",
     "isClaimedAsLoggedTestedCommit": false,
     "allReportedTargetLocationsAndPayloadsReconciled": true
   },
   "causality": {
-    "comparison": "Current PR head versus its merged canonical-main parent.",
+    "comparison": "Final linter head versus current merged canonical main 81775f5db2; rule TypeScript byte-identical to frozen assessed af1c08da26.",
     "newReportingPaths": [
       "Actual HTTP response payload traversal",
       "Concrete generic response naming",
@@ -77,42 +56,54 @@
         "startLine": 38,
         "endLine": 39,
         "baseBlob": "3913b72752ab8e56abfa65a55ab0a670b4b4ea37",
-        "text": "/** The properties for the table entity. */\nalias TableEntityProperties = Record<unknown>;"
+        "text": "/** The properties for the table entity. */\nalias TableEntityProperties = Record<unknown>;",
+        "previousBaseBlob": "3913b72752ab8e56abfa65a55ab0a670b4b4ea37",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       },
       {
         "file": "specification/cosmos-db/data-plane/Tables/models.tsp",
         "startLine": 446,
         "endLine": 469,
         "baseBlob": "3913b72752ab8e56abfa65a55ab0a670b4b4ea37",
-        "text": "/** Insert entity successful response with content */\n#suppress \"@azure-tools/typespec-client-generator-core/csharp-model-suffix\" \"Name kept for backward compatibility\"\nmodel InsertEntityEchoResponse {\n  /** 201 Created. Includes echo response */\n  @statusCode statusCode: 201;\n\n  /** Content-Type header */\n  @header(\"Content-Type\")\n  contentType: \"application/json;odata=minimalmetadata\";\n\n  /** Whether the content echo was requested and applied. */\n  @header(\"Preference-Applied\")\n  preferenceApplied?: string;\n\n  ...ApiVersionHeader;\n  ...RequestIdResponseHeader;\n  ...ClientRequestIdHeader;\n  ...DateResponseHeader;\n  ...EtagResponseHeader;\n\n  /** The created entity properties. */\n  #suppress \"@azure-tools/typespec-azure-core/bad-record-type\" \"Union types are not supported\"\n  @body\n  tableEntityProperties: TableEntityProperties;"
+        "text": "/** Insert entity successful response with content */\n#suppress \"@azure-tools/typespec-client-generator-core/csharp-model-suffix\" \"Name kept for backward compatibility\"\nmodel InsertEntityEchoResponse {\n  /** 201 Created. Includes echo response */\n  @statusCode statusCode: 201;\n\n  /** Content-Type header */\n  @header(\"Content-Type\")\n  contentType: \"application/json;odata=minimalmetadata\";\n\n  /** Whether the content echo was requested and applied. */\n  @header(\"Preference-Applied\")\n  preferenceApplied?: string;\n\n  ...ApiVersionHeader;\n  ...RequestIdResponseHeader;\n  ...ClientRequestIdHeader;\n  ...DateResponseHeader;\n  ...EtagResponseHeader;\n\n  /** The created entity properties. */\n  #suppress \"@azure-tools/typespec-azure-core/bad-record-type\" \"Union types are not supported\"\n  @body\n  tableEntityProperties: TableEntityProperties;",
+        "previousBaseBlob": "3913b72752ab8e56abfa65a55ab0a670b4b4ea37",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       },
       {
         "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
         "startLine": 190,
         "endLine": 228,
         "baseBlob": "0411888959ede469c8ced94622f252829ffd443f",
-        "text": "    /**\n     * Retrieve a single entity.\n     */\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"Existing API\"\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"Existing API\"\n    @get\n    @route(\"/{table}(PartitionKey='{partitionKey}',RowKey='{rowKey}')\")\n    op queryEntityWithPartitionAndRowKey is TablesJsonOperation<\n      {\n        ...TablePathParameter;\n        ...TimeoutParameter;\n        ...FormatParameter;\n        ...SelectParameter;\n        ...FilterParameter;\n\n        /**\n         * The partition key of the entity.\n         */\n        @path\n        partitionKey: string;\n\n        /**\n         * The row key of the entity.\n         */\n        @path\n        rowKey: string;\n      },\n      {\n        /** The entity properties. */\n        #suppress \"@azure-tools/typespec-azure-core/bad-record-type\" \"Union types are not supported\"\n        @body tableEntityProperties: TableEntityProperties;\n\n        ...EtagResponseHeader;\n\n        /** Content-Type header */\n        #suppress \"@typespec/http/content-type-ignored\" \"Template for existing API\"\n        @header(\"Content-Type\")\n        contentType: \"application/json;odata=minimalmetadata\";\n"
+        "text": "    /**\n     * Retrieve a single entity.\n     */\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"Existing API\"\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"Existing API\"\n    @get\n    @route(\"/{table}(PartitionKey='{partitionKey}',RowKey='{rowKey}')\")\n    op queryEntityWithPartitionAndRowKey is TablesJsonOperation<\n      {\n        ...TablePathParameter;\n        ...TimeoutParameter;\n        ...FormatParameter;\n        ...SelectParameter;\n        ...FilterParameter;\n\n        /**\n         * The partition key of the entity.\n         */\n        @path\n        partitionKey: string;\n\n        /**\n         * The row key of the entity.\n         */\n        @path\n        rowKey: string;\n      },\n      {\n        /** The entity properties. */\n        #suppress \"@azure-tools/typespec-azure-core/bad-record-type\" \"Union types are not supported\"\n        @body tableEntityProperties: TableEntityProperties;\n\n        ...EtagResponseHeader;\n\n        /** Content-Type header */\n        #suppress \"@typespec/http/content-type-ignored\" \"Template for existing API\"\n        @header(\"Content-Type\")\n        contentType: \"application/json;odata=minimalmetadata\";\n",
+        "previousBaseBlob": "0411888959ede469c8ced94622f252829ffd443f",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       },
       {
         "file": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/models.tsp",
-        "startLine": 1918,
-        "endLine": 1922,
-        "baseBlob": "59f200e30a93c2c2f885d5f45c9baa390e529cdf",
-        "text": "/**\n * The configuration object for the specified configuration for the specified cluster.\n */\n#suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\nalias ClusterConfiguration = Record<string>;"
+        "startLine": 1969,
+        "endLine": 1973,
+        "baseBlob": "9170cae2429ecd668b6c7933ff46241a4574b443",
+        "text": "/**\n * The configuration object for the specified configuration for the specified cluster.\n */\n#suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\nalias ClusterConfiguration = Record<string>;",
+        "previousBaseBlob": "59f200e30a93c2c2f885d5f45c9baa390e529cdf",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       },
       {
         "file": "specification/cognitiveservices/data-plane/OpenAIInference/models/common.tsp",
         "startLine": 11,
-        "endLine": 35,
+        "endLine": 32,
         "baseBlob": "b28363841030fdce944d9c8cffd9f427b4f1333c",
-        "text": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"OpenAI is a case-sensitive name\"\n@doc(\"The response data for a requested list of items.\")\n@added(ServiceApiVersions.v2024_07_01_Preview)\nmodel OpenAIPageableListOf<T> {\n  @doc(\"The object type, which is always list.\")\n  object: \"list\";\n\n  @doc(\"The requested list of items.\")\n  data?: T[];\n\n  @encodedName(\"application/json\", \"first_id\")\n  @doc(\"The first ID represented in this list.\")\n  firstId?: string;\n\n  @encodedName(\"application/json\", \"last_id\")\n  @doc(\"The last ID represented in this list.\")\n  lastId?: string;\n\n  @encodedName(\"application/json\", \"has_more\")\n  @doc(\"A value indicating whether there are additional values available not captured in this list.\")\n  hasMore?: boolean;\n}"
+        "text": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"OpenAI is a case-sensitive name\"\n@doc(\"The response data for a requested list of items.\")\n@added(ServiceApiVersions.v2024_07_01_Preview)\nmodel OpenAIPageableListOf<T> {\n  @doc(\"The object type, which is always list.\")\n  object: \"list\";\n\n  @doc(\"The requested list of items.\")\n  data?: T[];\n\n  @encodedName(\"application/json\", \"first_id\")\n  @doc(\"The first ID represented in this list.\")\n  firstId?: string;\n\n  @encodedName(\"application/json\", \"last_id\")\n  @doc(\"The last ID represented in this list.\")\n  lastId?: string;\n\n  @encodedName(\"application/json\", \"has_more\")\n  @doc(\"A value indicating whether there are additional values available not captured in this list.\")\n  hasMore?: boolean;\n}",
+        "previousBaseBlob": "b28363841030fdce944d9c8cffd9f427b4f1333c",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       },
       {
         "file": "specification/ai/data-plane/OpenAIAssistants/common/models.tsp",
         "startLine": 50,
         "endLine": 73,
         "baseBlob": "eef7843feda1fbfbdd38e02bebc98cca17406af2",
-        "text": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"OpenAI is a case-sensitive name\"\n@doc(\"The response data for a requested list of items.\")\nmodel OpenAIPageableListOf<T> {\n  @doc(\"The object type, which is always list.\")\n  object: \"list\";\n\n  @doc(\"The requested list of items.\")\n  data: T[];\n\n  @encodedName(\"application/json\", \"first_id\")\n  @doc(\"The first ID represented in this list.\")\n  firstId: string;\n\n  @encodedName(\"application/json\", \"last_id\")\n  @doc(\"The last ID represented in this list.\")\n  lastId: string;\n\n  @encodedName(\"application/json\", \"has_more\")\n  @doc(\"A value indicating whether there are additional values available not captured in this list.\")\n  hasMore: boolean;\n}\n\nalias DeletionStatus = {\n  @doc(\"The ID of the resource specified for deletion.\")"
+        "text": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"OpenAI is a case-sensitive name\"\n@doc(\"The response data for a requested list of items.\")\nmodel OpenAIPageableListOf<T> {\n  @doc(\"The object type, which is always list.\")\n  object: \"list\";\n\n  @doc(\"The requested list of items.\")\n  data: T[];\n\n  @encodedName(\"application/json\", \"first_id\")\n  @doc(\"The first ID represented in this list.\")\n  firstId: string;\n\n  @encodedName(\"application/json\", \"last_id\")\n  @doc(\"The last ID represented in this list.\")\n  lastId: string;\n\n  @encodedName(\"application/json\", \"has_more\")\n  @doc(\"A value indicating whether there are additional values available not captured in this list.\")\n  hasMore: boolean;\n}\n\nalias DeletionStatus = {\n  @doc(\"The ID of the resource specified for deletion.\")",
+        "previousBaseBlob": "eef7843feda1fbfbdd38e02bebc98cca17406af2",
+        "reconciliation": "Exact supporting declaration excerpt retained; relocated in current base. HDInsight file also contains unrelated documentation-required suppressions."
       }
     ]
   },
@@ -121,370 +112,323 @@
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "line": 1132,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:0",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listRelatedCategories",
-      "authoredDeclarationLine": 1132,
-      "proposedSuppressionLine": 1125
+      "authoredDeclarationLine": 1132
     },
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "line": 28,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:1",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "AtlasOperation",
-      "authoredDeclarationLine": 28,
-      "proposedSuppressionLine": 27
+      "authoredDeclarationLine": 28
     },
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "line": 1376,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:2",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listRelatedTerms",
-      "authoredDeclarationLine": 1376,
-      "proposedSuppressionLine": 1371
+      "authoredDeclarationLine": 1376
     },
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "line": 28,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:3",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "AtlasOperation",
-      "authoredDeclarationLine": 28,
-      "proposedSuppressionLine": 27
+      "authoredDeclarationLine": 28
     },
     {
       "file": "specification/purview/data-plane/datamap/client.tsp",
       "line": 88,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:4",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "getRelatedCategories",
-      "authoredDeclarationLine": 88,
-      "proposedSuppressionLine": 88
+      "authoredDeclarationLine": 88
     },
     {
       "file": "specification/purview/data-plane/datamap/client.tsp",
       "line": 99,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:5",
       "project": "specification/purview/data-plane/datamap",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "getRelatedTerms",
-      "authoredDeclarationLine": 99,
-      "proposedSuppressionLine": 100
+      "authoredDeclarationLine": 99
     },
     {
       "file": "specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp",
       "line": 100,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:6",
       "project": "specification/network/resource-manager/Microsoft.Network/Network",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listLearnedRoutes",
-      "authoredDeclarationLine": 100,
-      "proposedSuppressionLine": 99
+      "authoredDeclarationLine": 100
     },
     {
       "file": "specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp",
       "line": 115,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:7",
       "project": "specification/network/resource-manager/Microsoft.Network/Network",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listAdvertisedRoutes",
-      "authoredDeclarationLine": 115,
-      "proposedSuppressionLine": 115
+      "authoredDeclarationLine": 115
     },
     {
       "file": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
       "line": 136,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:8",
       "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "get",
-      "authoredDeclarationLine": 136,
-      "proposedSuppressionLine": 136
+      "authoredDeclarationLine": 136
     },
     {
       "file": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp",
       "line": 158,
       "column": 5,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Anonymous model should be defined as a named model declaration.",
       "occurrenceId": "ci:9",
       "project": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "resourceSyncRulesUpdate",
-      "authoredDeclarationLine": 138,
-      "proposedSuppressionLine": 138
+      "authoredDeclarationLine": 138
     },
     {
       "file": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp",
       "line": 24,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:10",
       "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "generatePreviewArtifacts",
-      "authoredDeclarationLine": 24,
-      "proposedSuppressionLine": 21
+      "authoredDeclarationLine": 24
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "line": 197,
       "column": 8,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:11",
       "project": "specification/cosmos-db/data-plane/Tables",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "queryEntityWithPartitionAndRowKey",
-      "authoredDeclarationLine": 197,
-      "proposedSuppressionLine": 194
+      "authoredDeclarationLine": 197
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "line": 23,
       "column": 6,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:12",
       "project": "specification/cosmos-db/data-plane/Tables",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "TablesJsonOperation",
-      "authoredDeclarationLine": 23,
-      "proposedSuppressionLine": 23
+      "authoredDeclarationLine": 23
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "line": 399,
       "column": 8,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:13",
       "project": "specification/cosmos-db/data-plane/Tables",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "insertEntity",
-      "authoredDeclarationLine": 399,
-      "proposedSuppressionLine": 398
+      "authoredDeclarationLine": 399
     },
     {
       "file": "specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp",
       "line": 27,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:14",
       "project": "specification/cognitiveservices/data-plane/OpenAIInference",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listBatches",
-      "authoredDeclarationLine": 27,
-      "proposedSuppressionLine": 24
+      "authoredDeclarationLine": 27
     },
     {
       "file": "specification/cognitiveservices/data-plane/OpenAIInference/client.tsp",
       "line": 82,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:15",
       "project": "specification/cognitiveservices/data-plane/OpenAIInference",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listBatches",
-      "authoredDeclarationLine": 82,
-      "proposedSuppressionLine": 82
+      "authoredDeclarationLine": 82
     },
     {
       "file": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp",
       "line": 255,
       "column": 3,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:16",
       "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listTrace",
-      "authoredDeclarationLine": 255,
-      "proposedSuppressionLine": 255
+      "authoredDeclarationLine": 255
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp",
       "line": 43,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<Assistant>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:17",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listAssistants",
-      "authoredDeclarationLine": 43,
-      "proposedSuppressionLine": 40
+      "authoredDeclarationLine": 43
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp",
       "line": 51,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<ThreadMessage>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:18",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listMessages",
-      "authoredDeclarationLine": 51,
-      "proposedSuppressionLine": 48
+      "authoredDeclarationLine": 51
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp",
       "line": 58,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<ThreadRun>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:19",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listRuns",
-      "authoredDeclarationLine": 58,
-      "proposedSuppressionLine": 55
+      "authoredDeclarationLine": 58
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp",
       "line": 52,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<RunStep>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:20",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listRunSteps",
-      "authoredDeclarationLine": 52,
-      "proposedSuppressionLine": 49
+      "authoredDeclarationLine": 52
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp",
       "line": 24,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<VectorStore>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:21",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listVectorStores",
-      "authoredDeclarationLine": 24,
-      "proposedSuppressionLine": 21
+      "authoredDeclarationLine": 24
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp",
       "line": 23,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:22",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listVectorStoreFiles",
-      "authoredDeclarationLine": 23,
-      "proposedSuppressionLine": 20
+      "authoredDeclarationLine": 23
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp",
       "line": 82,
       "column": 4,
+      "ciSeverity": "error",
+      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "message": "Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.",
       "occurrenceId": "ci:23",
       "project": "specification/ai/data-plane/OpenAIAssistants",
-      "code": "@azure-tools/typespec-azure-core/no-unnamed-types",
-      "ciSeverity": "error",
-      "ruleSeverity": "warning",
       "classification": "confirmed-pr-caused-compatibility",
       "authoredDeclaration": "listVectorStoreFileBatchFiles",
-      "authoredDeclarationLine": 82,
-      "proposedSuppressionLine": 79
+      "authoredDeclarationLine": 82
     }
   ],
+  "excludedDiagnostics": [],
   "targets": [
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "declarationLine": 1132,
       "declaration": "listRelatedCategories",
       "kind": "operation",
-      "reason": "Preserve the existing listRelatedCategories dictionary response for backward compatibility.",
+      "reason": "Preserve the existing listRelatedCategories response contract for backward compatibility.",
       "occurrences": ["ci:0"],
       "messages": [
         "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -493,19 +437,22 @@
       "baseBlob": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
       "sourceExcerpt": "    parameters are currently not being enabled and won't work even they are passed.\n    \"\"\")\n  @route(\"/atlas/v2/glossary/category/{categoryId}/related\")\n  @get\n  listRelatedCategories is AtlasOperation<\n    {\n      @doc(\"The globally unique identifier of the category.\")\n      @path\n      categoryId: string;\n\n      @doc(\"The page size - by default there is no paging.\")\n      @query\n      limit?: int32;\n\n      @doc(\"The offset for pagination purpose.\")\n      @query\n      offset?: int32;\n\n      @doc(\"The sort order, ASC (default) or DESC.\")\n      @query\n      sort?: string;\n    },\n    OkResponse<Record<AtlasRelatedCategoryHeader[]>>,\n    {}\n  >;",
       "suppressionLine": 1125,
-      "newDeclarationLine": 1134,
-      "proposalBlob": "5de4ef305806e4f501b154245d0234c6bf7093c0",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/purview/data-plane/datamap/routes.tsp#L1132",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/purview/data-plane/datamap/routes.tsp#L1125"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/purview/data-plane/datamap/routes.tsp#L1132",
+      "baseInsertionLine": 1124,
+      "currentBaseBlobVerified": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 1134,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/purview/data-plane/datamap/routes.tsp#L1125",
+      "proposalBlob": "6fc9bec5f2b5eb2c612f714ff49a80d5a444cb0b"
     },
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "declarationLine": 28,
       "declaration": "AtlasOperation",
       "kind": "operation-template",
-      "reason": "Preserve the existing AtlasOperation dictionary response instances for backward compatibility.",
+      "reason": "Preserve the existing AtlasOperation response contract for backward compatibility.",
       "occurrences": ["ci:1", "ci:3"],
       "messages": [
         "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.",
@@ -515,19 +462,22 @@
       "baseBlob": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
       "sourceExcerpt": "alias AtlasApiVersionParameterTraits = Azure.Core.Traits.VersionParameterTrait<AtlasApiVersionParameter>;\n\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"This is Atlas API, which does not require api version\"\n@doc(\"The operation defined for Atlas APIs\")\nop AtlasOperation<\n  TParams extends TypeSpec.Reflection.Model,\n  TResponse,\n  Traits extends TypeSpec.Reflection.Model = {}\n>(...TraitProperties<Traits, TraitLocation.ApiVersionParameter>, ...TParams):\n  | TResponse\n  | AtlasErrorResponse;\n\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"This is Atlas API, which does not require api version\"\nop AtlasRpcOperation<\n  TParams extends TypeSpec.Reflection.Model,\n  TResponse extends TypeSpec.Reflection.Model,\n  Traits extends TypeSpec.Reflection.Model = {},\n  TraitContexts extends TraitContext = TraitContext.Undefined\n> is AtlasOperation<\n  TParams & TraitProperties<Traits, TraitLocation.Parameters>,\n  TResponse & TraitProperties<Traits, TraitLocation.Response, TraitContexts>,\n  Traits\n>;\n\nalias OkResponse<T> = {",
       "suppressionLine": 27,
-      "newDeclarationLine": 29,
-      "proposalBlob": "5de4ef305806e4f501b154245d0234c6bf7093c0",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Operation-template declaration: applies to instances, not restricted to the observed instantiation.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/purview/data-plane/datamap/routes.tsp#L28",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/purview/data-plane/datamap/routes.tsp#L27"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/purview/data-plane/datamap/routes.tsp#L28",
+      "baseInsertionLine": 27,
+      "currentBaseBlobVerified": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 29,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/purview/data-plane/datamap/routes.tsp#L27",
+      "proposalBlob": "6fc9bec5f2b5eb2c612f714ff49a80d5a444cb0b"
     },
     {
       "file": "specification/purview/data-plane/datamap/routes.tsp",
       "declarationLine": 1376,
       "declaration": "listRelatedTerms",
       "kind": "operation",
-      "reason": "Preserve the existing listRelatedTerms dictionary response for backward compatibility.",
+      "reason": "Preserve the existing listRelatedTerms response contract for backward compatibility.",
       "occurrences": ["ci:2"],
       "messages": [
         "Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -536,19 +486,22 @@
       "baseBlob": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
       "sourceExcerpt": "    parameters are currently not being enabled and won't work even they are passed.\n    \"\"\")\n  @route(\"/atlas/v2/glossary/terms/{termId}/related\")\n  @get\n  listRelatedTerms is AtlasOperation<\n    {\n      @doc(\"The globally unique identifier for glossary term.\")\n      @path\n      termId: string;\n\n      @doc(\"The page size - by default there is no paging.\")\n      @query\n      limit?: int32;\n\n      @doc(\"The offset for pagination purpose.\")\n      @query\n      offset?: int32;\n\n      @doc(\"The sort order, ASC (default) or DESC.\")\n      @query\n      sort?: string;\n    },\n    OkResponse<Record<AtlasRelatedTermHeader[]>>,\n    AtlasApiVersionParameterTraits\n  >;",
       "suppressionLine": 1371,
-      "newDeclarationLine": 1379,
-      "proposalBlob": "5de4ef305806e4f501b154245d0234c6bf7093c0",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/purview/data-plane/datamap/routes.tsp#L1376",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/purview/data-plane/datamap/routes.tsp#L1371"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/purview/data-plane/datamap/routes.tsp#L1376",
+      "baseInsertionLine": 1369,
+      "currentBaseBlobVerified": "6bb7b352195ae2f77768a56ac809e21f3f9ea3e2",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 1379,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/purview/data-plane/datamap/routes.tsp#L1371",
+      "proposalBlob": "6fc9bec5f2b5eb2c612f714ff49a80d5a444cb0b"
     },
     {
       "file": "specification/purview/data-plane/datamap/client.tsp",
       "declarationLine": 88,
       "declaration": "getRelatedCategories",
       "kind": "operation",
-      "reason": "Preserve the existing getRelatedCategories dictionary response for backward compatibility.",
+      "reason": "Preserve the existing getRelatedCategories response contract for backward compatibility.",
       "occurrences": ["ci:4"],
       "messages": [
         "Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -557,19 +510,22 @@
       "baseBlob": "94fa51a35fc8622aff7cbfc547c75b5f255aaa95",
       "sourceExcerpt": "  getCategory is PurviewDataMap.Glossary.getCategory;\n  updateCategory is PurviewDataMap.Glossary.updateCategory;\n  deleteCategory is PurviewDataMap.Glossary.deleteCategory;\n  partialUpdateCategory is PurviewDataMap.Glossary.partialUpdateCategory;\n  getRelatedCategories is PurviewDataMap.Glossary.listRelatedCategories;\n  getCategoryTerms is PurviewDataMap.Glossary.listCategoryTerms;\n  createTerm is PurviewDataMap.Glossary.createTerm;\n  getTerm is PurviewDataMap.Glossary.getTerm;\n  updateTerm is PurviewDataMap.Glossary.updateTerm;\n  deleteTerm is PurviewDataMap.Glossary.deleteTerm;\n  partialUpdateTerm is PurviewDataMap.Glossary.partialUpdateTerm;\n  createTerms is PurviewDataMap.Glossary.createTerms;\n  getEntitiesAssignedWithTerm is PurviewDataMap.Glossary.listEntitiesAssignedWithTerm;\n  assignTermToEntities is PurviewDataMap.Glossary.assignTermToEntities;\n  deleteTermAssignmentFromEntities is PurviewDataMap.Glossary.deleteTermAssignmentFromEntities;\n  getRelatedTerms is PurviewDataMap.Glossary.listRelatedTerms;\n  get is PurviewDataMap.Glossary.get;\n  update is PurviewDataMap.Glossary.update;\n  delete is PurviewDataMap.Glossary.delete;\n  getCategories is PurviewDataMap.Glossary.listCategories;\n  getCategoriesHeaders is PurviewDataMap.Glossary.listCategoriesHeaders;\n  getDetailed is PurviewDataMap.Glossary.getDetailed;\n  partialUpdate is PurviewDataMap.Glossary.partialUpdate;\n  getTerms is PurviewDataMap.Glossary.listTerms;\n  getTermHeaders is PurviewDataMap.Glossary.listTermHeaders;",
       "suppressionLine": 88,
-      "newDeclarationLine": 89,
-      "proposalBlob": "91f57e70b997452284b806046268fb1a5e705987",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/purview/data-plane/datamap/client.tsp#L88",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/purview/data-plane/datamap/client.tsp#L88"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/purview/data-plane/datamap/client.tsp#L88",
+      "baseInsertionLine": 88,
+      "currentBaseBlobVerified": "94fa51a35fc8622aff7cbfc547c75b5f255aaa95",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 89,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/purview/data-plane/datamap/client.tsp#L88",
+      "proposalBlob": "3552d4ec277684871de7f9b963ba712ecd9b3452"
     },
     {
       "file": "specification/purview/data-plane/datamap/client.tsp",
       "declarationLine": 99,
       "declaration": "getRelatedTerms",
       "kind": "operation",
-      "reason": "Preserve the existing getRelatedTerms dictionary response for backward compatibility.",
+      "reason": "Preserve the existing getRelatedTerms response contract for backward compatibility.",
       "occurrences": ["ci:5"],
       "messages": [
         "Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -578,19 +534,22 @@
       "baseBlob": "94fa51a35fc8622aff7cbfc547c75b5f255aaa95",
       "sourceExcerpt": "  createTerms is PurviewDataMap.Glossary.createTerms;\n  getEntitiesAssignedWithTerm is PurviewDataMap.Glossary.listEntitiesAssignedWithTerm;\n  assignTermToEntities is PurviewDataMap.Glossary.assignTermToEntities;\n  deleteTermAssignmentFromEntities is PurviewDataMap.Glossary.deleteTermAssignmentFromEntities;\n  getRelatedTerms is PurviewDataMap.Glossary.listRelatedTerms;\n  get is PurviewDataMap.Glossary.get;\n  update is PurviewDataMap.Glossary.update;\n  delete is PurviewDataMap.Glossary.delete;\n  getCategories is PurviewDataMap.Glossary.listCategories;\n  getCategoriesHeaders is PurviewDataMap.Glossary.listCategoriesHeaders;\n  getDetailed is PurviewDataMap.Glossary.getDetailed;\n  partialUpdate is PurviewDataMap.Glossary.partialUpdate;\n  getTerms is PurviewDataMap.Glossary.listTerms;\n  getTermHeaders is PurviewDataMap.Glossary.listTermHeaders;\n}\n\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\"\n@operationGroup\ninterface Discovery {\n  query is PurviewDataMap.Discovery.query;\n  suggest is PurviewDataMap.Discovery.suggest;\n  autoComplete is PurviewDataMap.Discovery.autoComplete;\n}\n\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\"",
       "suppressionLine": 100,
-      "newDeclarationLine": 101,
-      "proposalBlob": "91f57e70b997452284b806046268fb1a5e705987",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/purview/data-plane/datamap/client.tsp#L99",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/purview/data-plane/datamap/client.tsp#L100"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/purview/data-plane/datamap/client.tsp#L99",
+      "baseInsertionLine": 99,
+      "currentBaseBlobVerified": "94fa51a35fc8622aff7cbfc547c75b5f255aaa95",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 101,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/purview/data-plane/datamap/client.tsp#L100",
+      "proposalBlob": "3552d4ec277684871de7f9b963ba712ecd9b3452"
     },
     {
       "file": "specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp",
       "declarationLine": 100,
       "declaration": "listLearnedRoutes",
       "kind": "operation",
-      "reason": "Preserve the existing listLearnedRoutes dictionary response for backward compatibility.",
+      "reason": "Preserve the existing listLearnedRoutes response contract for backward compatibility.",
       "occurrences": ["ci:6"],
       "messages": [
         "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -599,19 +558,22 @@
       "baseBlob": "c8967b788f23d9f67b60a08da9d6c78e9a0a9779",
       "sourceExcerpt": "  /**\n   * Retrieves a list of routes the virtual hub bgp connection has learned.\n   */\n  @action(\"learnedRoutes\")\n  listLearnedRoutes is VirtualHubBgpConnectionOps.ActionAsync<\n    BgpConnection,\n    void,\n    void,\n    Response =\n      | Record<PeerRoute[]>\n      | ArmAcceptedLroResponse<LroHeaders = ArmLroLocationHeader<FinalResult = PeerRouteList> &\n          Azure.Core.Foundations.RetryAfterHeader>,\n    OverrideErrorType = CloudError\n  >;\n\n  /**\n   * Retrieves a list of routes the virtual hub bgp connection is advertising to the specified peer.\n   */\n  @action(\"advertisedRoutes\")\n  listAdvertisedRoutes is VirtualHubBgpConnectionOps.ActionAsync<\n    BgpConnection,\n    void,\n    void,\n    Response =\n      | Record<PeerRoute[]>",
       "suppressionLine": 99,
-      "newDeclarationLine": 101,
-      "proposalBlob": "821f76a4c716b8eafb7268b64aad1e1601758e62",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L100",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L99"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L100",
+      "baseInsertionLine": 99,
+      "currentBaseBlobVerified": "c8967b788f23d9f67b60a08da9d6c78e9a0a9779",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 101,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L99",
+      "proposalBlob": "d00d80f1e9703b526a38327520710bf0d8051d0b"
     },
     {
       "file": "specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp",
       "declarationLine": 115,
       "declaration": "listAdvertisedRoutes",
       "kind": "operation",
-      "reason": "Preserve the existing listAdvertisedRoutes dictionary response for backward compatibility.",
+      "reason": "Preserve the existing listAdvertisedRoutes response contract for backward compatibility.",
       "occurrences": ["ci:7"],
       "messages": [
         "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName."
@@ -620,19 +582,22 @@
       "baseBlob": "c8967b788f23d9f67b60a08da9d6c78e9a0a9779",
       "sourceExcerpt": "  /**\n   * Retrieves a list of routes the virtual hub bgp connection is advertising to the specified peer.\n   */\n  @action(\"advertisedRoutes\")\n  listAdvertisedRoutes is VirtualHubBgpConnectionOps.ActionAsync<\n    BgpConnection,\n    void,\n    void,\n    Response =\n      | Record<PeerRoute[]>\n      | ArmAcceptedLroResponse<LroHeaders = ArmLroLocationHeader<FinalResult = PeerRouteList> &\n          Azure.Core.Foundations.RetryAfterHeader>,\n    OverrideErrorType = CloudError\n  >;\n}\n\n@@doc(BgpConnection.name, \"The name of the connection.\");\n@@doc(BgpConnection.properties, \"The properties of the Bgp connections.\");\n@@doc(\n  BgpConnections.createOrUpdate::parameters.resource,\n  \"Parameters of Bgp connection.\"\n);",
       "suppressionLine": 115,
-      "newDeclarationLine": 117,
-      "proposalBlob": "821f76a4c716b8eafb7268b64aad1e1601758e62",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L115",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L115"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L115",
+      "baseInsertionLine": 114,
+      "currentBaseBlobVerified": "c8967b788f23d9f67b60a08da9d6c78e9a0a9779",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 117,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/network/resource-manager/Microsoft.Network/Network/BgpConnection.tsp#L115",
+      "proposalBlob": "d00d80f1e9703b526a38327520710bf0d8051d0b"
     },
     {
       "file": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
       "declarationLine": 136,
       "declaration": "get",
       "kind": "operation",
-      "reason": "Preserve the existing get dictionary response for backward compatibility.",
+      "reason": "Preserve the existing get response contract for backward compatibility.",
       "occurrences": ["ci:8"],
       "messages": [
         "Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName."
@@ -641,38 +606,44 @@
       "baseBlob": "295f9f0dcc3c6add95c772c63a9a9d0af636549f",
       "sourceExcerpt": "\n  /**\n   * The configuration object for the specified cluster. This API is not recommended and might be removed in the future. Please consider using List configurations API instead.\n   */\n  get is ArmResourceRead<\n    Cluster,\n    Response = ArmResponse<ClusterConfiguration>,\n    Parameters = {\n      /**\n       * The name of the cluster configuration.\n       */\n      @path\n      @segment(\"configurations\")\n      @key\n      configurationName: string;\n    },\n    Error = ErrorResponse\n  >;\n}\n\n@armResourceOperations\ninterface Extensions {\n  /**\n   * Enables the Operations Management Suite (OMS) on the HDInsight cluster.\n   */",
       "suppressionLine": 136,
-      "newDeclarationLine": 137,
-      "proposalBlob": "fa8995fac0a2e3308414e1113e86199651a73764",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp#L136",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp#L136"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp#L136",
+      "baseInsertionLine": 136,
+      "currentBaseBlobVerified": "295f9f0dcc3c6add95c772c63a9a9d0af636549f",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 137,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp#L136",
+      "proposalBlob": "0674b839397cafabe85cd68e79ca73fe967f65ef"
     },
     {
       "file": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp",
       "declarationLine": 138,
       "declaration": "resourceSyncRulesUpdate",
       "kind": "operation",
-      "reason": "Preserve the existing JavaScript resourceSyncRulesUpdate response shape for backward compatibility.",
+      "reason": "Preserve the existing resourceSyncRulesUpdate response contract for backward compatibility.",
       "occurrences": ["ci:9"],
       "messages": ["Anonymous model should be defined as a named model declaration."],
       "classification": "confirmed-pr-caused-compatibility",
       "baseBlob": "b4ccfba338d15b4e98ce7f056e25001c7df74275",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop resourceSyncRulesUpdate(\n  ...ApiVersionParameter,\n  ...SubscriptionIdParameter,\n  ...ResourceGroupParameter,\n  provider: \"Microsoft.ExtendedLocation\",\n\n  @path\n  resourceName: string,\n\n  @path\n  childResourceName: string,\n\n  properties?: resourceSyncRuleProperties,\n\n  /**\n   * Resource tags\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  tags?: Record<string>,\n):\n  | {\n      statusCode: 200;\n      body: Microsoft.ExtendedLocation.resourceSyncRule;\n      azureAsyncOperation: string;\n      retryAfter: int32;\n    }\n  | Azure.ResourceManager.CommonTypes.ErrorResponse;",
       "suppressionLine": 138,
-      "newDeclarationLine": 139,
-      "proposalBlob": "080e295e6f4f9aaab69dab5a01a9e2fae7383170",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L138",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L138"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L138",
+      "baseInsertionLine": 138,
+      "currentBaseBlobVerified": "b4ccfba338d15b4e98ce7f056e25001c7df74275",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 139,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L138",
+      "proposalBlob": "9874bec629b1a817cedf01f426c2f21d76924bde"
     },
     {
       "file": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp",
       "declarationLine": 24,
       "declaration": "generatePreviewArtifacts",
       "kind": "operation",
-      "reason": "Preserve the existing generatePreviewArtifacts dictionary response for backward compatibility.",
+      "reason": "Preserve the existing generatePreviewArtifacts response contract for backward compatibility.",
       "occurrences": ["ci:10"],
       "messages": [
         "Response model 'Record<string>' should be defined as a named model declaration or a template with @friendlyName."
@@ -681,19 +652,22 @@
       "baseBlob": "bdf55b0d2866f95973ee7af5fdf35e0f94b1dd9c",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n@summary(\"Generate preview dockerfile and manifests.\")\n@route(\"/subscriptions/{subscriptionId}/providers/Microsoft.DevHub/locations/{location}/generatePreviewArtifacts\")\n@tag(\"Artifacts\")\nop generatePreviewArtifacts(\n  ...ApiVersionParameter,\n  ...SubscriptionIdParameter,\n  ...LocationResourceParameter,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @body parameters: ArtifactGenerationProperties,\n): ArmResponse<Record<string>> | ErrorResponse;",
       "suppressionLine": 21,
-      "newDeclarationLine": 25,
-      "proposalBlob": "5c71a3e07f3bf0b873f5553e2adb0d57e29f4aac",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp#L24",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp#L21"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp#L24",
+      "baseInsertionLine": 21,
+      "currentBaseBlobVerified": "bdf55b0d2866f95973ee7af5fdf35e0f94b1dd9c",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 25,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp#L21",
+      "proposalBlob": "6ca2f324aad6c6004c712119646e62d5cab48d7b"
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "declarationLine": 197,
       "declaration": "queryEntityWithPartitionAndRowKey",
       "kind": "operation",
-      "reason": "Preserve the existing queryEntityWithPartitionAndRowKey dictionary response for backward compatibility.",
+      "reason": "Preserve the existing queryEntityWithPartitionAndRowKey response contract for backward compatibility.",
       "occurrences": ["ci:11"],
       "messages": [
         "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName."
@@ -702,19 +676,22 @@
       "baseBlob": "0411888959ede469c8ced94622f252829ffd443f",
       "sourceExcerpt": "    #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"Existing API\"\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"Existing API\"\n    @get\n    @route(\"/{table}(PartitionKey='{partitionKey}',RowKey='{rowKey}')\")\n    op queryEntityWithPartitionAndRowKey is TablesJsonOperation<\n      {\n        ...TablePathParameter;\n        ...TimeoutParameter;\n        ...FormatParameter;\n        ...SelectParameter;\n        ...FilterParameter;\n\n        /**\n         * The partition key of the entity.\n         */\n        @path\n        partitionKey: string;\n\n        /**\n         * The row key of the entity.\n         */\n        @path\n        rowKey: string;\n      },\n      {",
       "suppressionLine": 194,
-      "newDeclarationLine": 199,
-      "proposalBlob": "e32a8f441d88d40141eb44c5f48731d25ef07e47",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/cosmos-db/data-plane/Tables/routes.tsp#L197",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/cosmos-db/data-plane/Tables/routes.tsp#L194"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/cosmos-db/data-plane/Tables/routes.tsp#L197",
+      "baseInsertionLine": 193,
+      "currentBaseBlobVerified": "0411888959ede469c8ced94622f252829ffd443f",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 199,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/cosmos-db/data-plane/Tables/routes.tsp#L194",
+      "proposalBlob": "7df9582851b48604fc7033a8c5c98f351db8e6f3"
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "declarationLine": 23,
       "declaration": "TablesJsonOperation",
       "kind": "operation-template",
-      "reason": "Preserve the existing TablesJsonOperation dictionary response instances for backward compatibility.",
+      "reason": "Preserve the existing TablesJsonOperation response contract for backward compatibility.",
       "occurrences": ["ci:12"],
       "messages": [
         "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName."
@@ -723,19 +700,22 @@
       "baseBlob": "0411888959ede469c8ced94622f252829ffd443f",
       "sourceExcerpt": "      })\n    | TablesServiceError;\n\n  /** Azure Tables operation template. Supported by both Storage and Cosmos. */\n  op TablesJsonOperation<\n    TParams extends TypeSpec.Reflection.Model,\n    TResponse extends TypeSpec.Reflection.Model\n  >(\n    /** DataServiceVersion header */\n    @header(\"DataServiceVersion\")\n    dataServiceVersion: \"3.0\",\n\n    ...ApiVersionHeader,\n    ...ClientRequestIdHeader,\n    ...TParams,\n  ):\n    | (TResponse & {\n        ...ApiVersionHeader;\n        ...RequestIdResponseHeader;\n        ...ClientRequestIdHeader;\n        ...DateResponseHeader;\n      })\n    | TablesError;\n\n  namespace Table {",
       "suppressionLine": 23,
-      "newDeclarationLine": 24,
-      "proposalBlob": "e32a8f441d88d40141eb44c5f48731d25ef07e47",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Operation-template declaration: applies to instances, not restricted to the observed instantiation.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/cosmos-db/data-plane/Tables/routes.tsp#L23",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/cosmos-db/data-plane/Tables/routes.tsp#L23"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/cosmos-db/data-plane/Tables/routes.tsp#L23",
+      "baseInsertionLine": 23,
+      "currentBaseBlobVerified": "0411888959ede469c8ced94622f252829ffd443f",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 24,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/cosmos-db/data-plane/Tables/routes.tsp#L23",
+      "proposalBlob": "7df9582851b48604fc7033a8c5c98f351db8e6f3"
     },
     {
       "file": "specification/cosmos-db/data-plane/Tables/routes.tsp",
       "declarationLine": 399,
       "declaration": "insertEntity",
       "kind": "operation",
-      "reason": "Preserve the existing insertEntity dictionary response for backward compatibility.",
+      "reason": "Preserve the existing insertEntity response contract for backward compatibility.",
       "occurrences": ["ci:13"],
       "messages": [
         "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName."
@@ -744,19 +724,22 @@
       "baseBlob": "0411888959ede469c8ced94622f252829ffd443f",
       "sourceExcerpt": "     */\n    #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"Existing API\"\n    @post\n    @route(\"/{table}\")\n    op insertEntity(\n      /** Content-Type header */\n      @header(\"Content-Type\")\n      contentType: \"application/json\",\n\n      /** DataServiceVersion header */\n      @header(\"DataServiceVersion\")\n      dataServiceVersion: \"3.0\",\n\n      ...ApiVersionHeader,\n      ...TablePathParameter,\n      ...TimeoutParameter,\n      ...FormatParameter,\n      ...ClientRequestIdHeader,\n\n      /**\n       * Specifies whether the response should include the inserted entity in the\n       * payload. Possible values are return-no-content and return-content.\n       */\n      @header(\"Prefer\")\n      prefer?: ResponseFormat,",
       "suppressionLine": 398,
-      "newDeclarationLine": 402,
-      "proposalBlob": "e32a8f441d88d40141eb44c5f48731d25ef07e47",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/cosmos-db/data-plane/Tables/routes.tsp#L399",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/cosmos-db/data-plane/Tables/routes.tsp#L398"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/cosmos-db/data-plane/Tables/routes.tsp#L399",
+      "baseInsertionLine": 396,
+      "currentBaseBlobVerified": "0411888959ede469c8ced94622f252829ffd443f",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 402,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/cosmos-db/data-plane/Tables/routes.tsp#L398",
+      "proposalBlob": "7df9582851b48604fc7033a8c5c98f351db8e6f3"
     },
     {
       "file": "specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp",
       "declarationLine": 27,
       "declaration": "listBatches",
       "kind": "operation",
-      "reason": "Preserve the existing listBatches response model for backward compatibility.",
+      "reason": "Preserve the existing listBatches response contract for backward compatibility.",
       "occurrences": ["ci:14"],
       "messages": [
         "Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName."
@@ -765,19 +748,22 @@
       "baseBlob": "0a6d202de03aaf0e167ede4fdc6544ebb2db9176",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@added(ServiceApiVersions.v2024_07_01_Preview)\n@route(\"/batches\")\nop listBatches(\n  /** Identifier for the last event from the previous pagination request. */\n  @query after?: string,\n\n  /** Number of batches to retrieve. Defaults to 20. */\n  @query limit?: int32,\n): OpenAIPageableListOf<Batch>;\n\n/**\n * Creates and executes a batch from an uploaded file of requests.\n * Response includes details of the enqueued job including job status.\n * The ID of the result file is added to the response once complete.\n *\n * @param batchCreateRequest The specification of the batch to create and execute.\n * @returns The requested new batch job.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"mirrored API responds with a container\"\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@post",
       "suppressionLine": 24,
-      "newDeclarationLine": 28,
-      "proposalBlob": "f790212a0ba8abd2725ac15597a3cb3997197896",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp#L27",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp#L24"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp#L27",
+      "baseInsertionLine": 24,
+      "currentBaseBlobVerified": "0a6d202de03aaf0e167ede4fdc6544ebb2db9176",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 28,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/cognitiveservices/data-plane/OpenAIInference/routes/batches.tsp#L24",
+      "proposalBlob": "5c278d4d827d2923e6b85a3f2142f3b68a996eb5"
     },
     {
       "file": "specification/cognitiveservices/data-plane/OpenAIInference/client.tsp",
       "declarationLine": 82,
       "declaration": "listBatches",
       "kind": "operation",
-      "reason": "Preserve the existing listBatches response model for backward compatibility.",
+      "reason": "Preserve the existing listBatches response contract for backward compatibility.",
       "occurrences": ["ci:15"],
       "messages": [
         "Response model 'OpenAIPageableListOf<Batch>' should be defined as a named model declaration or a template with @friendlyName."
@@ -786,19 +772,22 @@
       "baseBlob": "b2df7afed793ef1ec2e6f3043d1ee8cb77a65560",
       "sourceExcerpt": "  getFileContent is Azure.OpenAI.getFileContent;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"Existing name\"\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  listBatches is Azure.OpenAI.listBatches;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  createBatch is Azure.OpenAI.createBatch;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  getBatch is Azure.OpenAI.getBatch;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  cancelBatch is Azure.OpenAI.cancelBatch;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  createUpload is Azure.OpenAI.createUpload;\n\n  #suppress \"@azure-tools/typespec-azure-core/byos\" \"representation of existing multipart/form-data operation\"\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  addUploadPart is Azure.OpenAI.addUploadPart;\n\n  #suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n  completeUpload is Azure.OpenAI.completeUpload;\n",
       "suppressionLine": 82,
-      "newDeclarationLine": 83,
-      "proposalBlob": "670f7648d49365da0f450dadf47bbc3f1b664741",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/cognitiveservices/data-plane/OpenAIInference/client.tsp#L82",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/cognitiveservices/data-plane/OpenAIInference/client.tsp#L82"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/cognitiveservices/data-plane/OpenAIInference/client.tsp#L82",
+      "baseInsertionLine": 82,
+      "currentBaseBlobVerified": "b2df7afed793ef1ec2e6f3043d1ee8cb77a65560",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 83,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/cognitiveservices/data-plane/OpenAIInference/client.tsp#L82",
+      "proposalBlob": "51e85d3fc50dcfc0eb5814972632cd85ad091be8"
     },
     {
       "file": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp",
       "declarationLine": 255,
       "declaration": "listTrace",
       "kind": "operation",
-      "reason": "Preserve the existing listTrace dictionary response for backward compatibility.",
+      "reason": "Preserve the existing listTrace response contract for backward compatibility.",
       "occurrences": ["ci:16"],
       "messages": [
         "Response model 'Record<unknown>' should be defined as a named model declaration or a template with @friendlyName."
@@ -807,19 +796,22 @@
       "baseBlob": "4f8b29f5f4baeb1b107004b2cb47bbf99b02e1ee",
       "sourceExcerpt": "\n  /**\n   * Fetches trace collected by gateway.\n   */\n  listTrace is ArmResourceActionSync<\n    GatewayContract,\n    GatewayListTraceContract,\n    ArmResponse<Record<unknown>>\n  >;\n\n  /**\n   * Lists a collection of the APIs associated with a gateway.\n   */\n  @get\n  @action(\"apis\")\n  @list\n  gatewayApiListByService is ArmResourceActionSync<\n    GatewayContract,\n    void,\n    ArmResponse<ApiCollection>,\n    Parameters = {\n      /**\n       * |     Field     |     Usage     |     Supported operators     |     Supported functions     |</br>|-------------|-------------|-------------|-------------|</br>| name | filter | ge, le, eq, ne, gt, lt | substringof, contains, startswith, endswith |</br>\n       */\n      @query(\"$filter\")",
       "suppressionLine": 255,
-      "newDeclarationLine": 256,
-      "proposalBlob": "5935abb3f642f939c8814fc27b8f0768dd003d2f",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp#L255",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp#L255"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp#L255",
+      "baseInsertionLine": 255,
+      "currentBaseBlobVerified": "4f8b29f5f4baeb1b107004b2cb47bbf99b02e1ee",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 256,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp#L255",
+      "proposalBlob": "2165985f55ab5268100e522b4aeb67378306b419"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp",
       "declarationLine": 43,
       "declaration": "listAssistants",
       "kind": "operation",
-      "reason": "Preserve the existing listAssistants response model for backward compatibility.",
+      "reason": "Preserve the existing listAssistants response contract for backward compatibility.",
       "occurrences": ["ci:17"],
       "messages": [
         "Response model 'OpenAIPageableListOf<Assistant>' should be defined as a named model declaration or a template with @friendlyName."
@@ -828,19 +820,22 @@
       "baseBlob": "cc9df3039efa80e39f5d89b8062aec8207f41e5f",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@added(ServiceApiVersions.v2024_02_15_preview)\n@route(\"/assistants\")\nop listAssistants(...OpenAIListRequestOptions): OpenAIPageableListOf<Assistant>;\n\n/**\n * Retrieves an existing assistant.\n *\n * @param assistantId The ID of the assistant to retrieve.\n * @returns The requested assistant instance.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n#suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"mirrored API name parity\"\n@get\n@route(\"/assistants/{assistantId}\")\n@added(ServiceApiVersions.v2024_02_15_preview)\nop getAssistant(@path assistantId: string): Assistant;\n\n/**\n * Modifies an existing assistant.\n *\n * @param updateAssistantOptions The details of the modification to perform on a specified assistant.",
       "suppressionLine": 40,
-      "newDeclarationLine": 44,
-      "proposalBlob": "3ec6cfb0fc3e8a4d883ce68de80f85ab03e07664",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp#L43",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp#L40"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp#L43",
+      "baseInsertionLine": 40,
+      "currentBaseBlobVerified": "cc9df3039efa80e39f5d89b8062aec8207f41e5f",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 44,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/assistants/routes.tsp#L40",
+      "proposalBlob": "1dadc7cfdd38133c320ceb2366e29b566594a3fd"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp",
       "declarationLine": 51,
       "declaration": "listMessages",
       "kind": "operation",
-      "reason": "Preserve the existing listMessages response model for backward compatibility.",
+      "reason": "Preserve the existing listMessages response contract for backward compatibility.",
       "occurrences": ["ci:18"],
       "messages": [
         "Response model 'OpenAIPageableListOf<ThreadMessage>' should be defined as a named model declaration or a template with @friendlyName."
@@ -849,19 +844,22 @@
       "baseBlob": "22f1d681b7abb9ff12661375378199815fd5fe41",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/threads/{threadId}/messages\")\n@added(ServiceApiVersions.v2024_02_15_preview)\nop listMessages(\n  @path threadId: string,\n\n  /** Filter messages by the run ID that generated them. */\n  @added(ServiceApiVersions.v2024_05_01_preview)\n  @query\n  runId?: string,\n\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<ThreadMessage>;\n\n/**\n * Gets an existing message from an existing thread.\n *\n * @param threadId The ID of the thread to retrieve the specified message from.\n * @param messageId The ID of the message to retrieve from the specified thread.\n * @returns A representation of the requested message.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"",
       "suppressionLine": 48,
-      "newDeclarationLine": 52,
-      "proposalBlob": "88139cc20f2171ac1bb6ef5ec0546f6ce5c2aaa7",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp#L51",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp#L48"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp#L51",
+      "baseInsertionLine": 48,
+      "currentBaseBlobVerified": "22f1d681b7abb9ff12661375378199815fd5fe41",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 52,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/messages/routes.tsp#L48",
+      "proposalBlob": "4daf95b1c0fc67b7b7229d491440cf71e566ede0"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp",
       "declarationLine": 58,
       "declaration": "listRuns",
       "kind": "operation",
-      "reason": "Preserve the existing listRuns response model for backward compatibility.",
+      "reason": "Preserve the existing listRuns response contract for backward compatibility.",
       "occurrences": ["ci:19"],
       "messages": [
         "Response model 'OpenAIPageableListOf<ThreadRun>' should be defined as a named model declaration or a template with @friendlyName."
@@ -870,19 +868,22 @@
       "baseBlob": "38b144a25c5d6e4cadec1c6ecd7455bc19f78ce9",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/threads/{threadId}/runs\")\n@added(ServiceApiVersions.v2024_02_15_preview)\nop listRuns(\n  @path threadId: string,\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<ThreadRun>;\n\n/**\n * Gets an existing run from an existing thread.\n *\n * @param threadId The ID of the thread to retrieve run information from.\n * @param runId The ID of the thread to retrieve information about.\n * @returns The requested information about the specified thread run.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n#suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"mirrored API name parity\"\n@get\n@route(\"/threads/{threadId}/runs/{runId}\")\n@added(ServiceApiVersions.v2024_02_15_preview)\nop getRun(@path threadId: string, @path runId: string): ThreadRun;\n",
       "suppressionLine": 55,
-      "newDeclarationLine": 59,
-      "proposalBlob": "b6aa4099615fb3004a7770f80e2157ee0265feeb",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp#L58",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp#L55"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp#L58",
+      "baseInsertionLine": 55,
+      "currentBaseBlobVerified": "38b144a25c5d6e4cadec1c6ecd7455bc19f78ce9",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 59,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/runs/routes.tsp#L55",
+      "proposalBlob": "c96fbf6f7d3b025bf8e0920d6b8a93740bb4cf4a"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp",
       "declarationLine": 52,
       "declaration": "listRunSteps",
       "kind": "operation",
-      "reason": "Preserve the existing listRunSteps response model for backward compatibility.",
+      "reason": "Preserve the existing listRunSteps response contract for backward compatibility.",
       "occurrences": ["ci:20"],
       "messages": [
         "Response model 'OpenAIPageableListOf<RunStep>' should be defined as a named model declaration or a template with @friendlyName."
@@ -891,19 +892,22 @@
       "baseBlob": "759819752c2cb467fb7b43021c1c9289407414d1",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/threads/{threadId}/runs/{runId}/steps\")\n@added(ServiceApiVersions.v2024_02_15_preview)\nop listRunSteps(\n  @path threadId: string,\n  @path runId: string,\n\n  /** A list of additional fields to include in the response. */\n  @added(ServiceApiVersions.v2025_01_01_preview)\n  @query(\"include[]\")\n  runInclude?: RunIncludes[],\n\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<RunStep>;",
       "suppressionLine": 49,
-      "newDeclarationLine": 53,
-      "proposalBlob": "321801db9b2f8fbff5dc440adbe11689916f45ee",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp#L52",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp#L49"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp#L52",
+      "baseInsertionLine": 49,
+      "currentBaseBlobVerified": "759819752c2cb467fb7b43021c1c9289407414d1",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 53,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/run_steps/routes.tsp#L49",
+      "proposalBlob": "07e74366e22881e5ba49095cf5e756cc46c75b2b"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp",
       "declarationLine": 24,
       "declaration": "listVectorStores",
       "kind": "operation",
-      "reason": "Preserve the existing listVectorStores response model for backward compatibility.",
+      "reason": "Preserve the existing listVectorStores response contract for backward compatibility.",
       "occurrences": ["ci:21"],
       "messages": [
         "Response model 'OpenAIPageableListOf<VectorStore>' should be defined as a named model declaration or a template with @friendlyName."
@@ -912,19 +916,22 @@
       "baseBlob": "bf405b417c2992c528cb1cc5c8d5db58c1379637",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/vector_stores\")\n@added(ServiceApiVersions.v2024_05_01_preview)\nop listVectorStores(\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<VectorStore>;\n\n/**\n * Creates a vector store.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"mirrored API responds with a container\"\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@post\n@route(\"/vector_stores\")\n@added(ServiceApiVersions.v2024_05_01_preview)\nop createVectorStore(\n  /**\n   * Request object for creating a vector store.\n   */\n  @bodyRoot\n  body: VectorStoreOptions,\n): VectorStore;\n",
       "suppressionLine": 21,
-      "newDeclarationLine": 25,
-      "proposalBlob": "a83acff47ac5db52c3e70f344522f14ae32c6916",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp#L24",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp#L21"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp#L24",
+      "baseInsertionLine": 21,
+      "currentBaseBlobVerified": "bf405b417c2992c528cb1cc5c8d5db58c1379637",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 25,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp#L21",
+      "proposalBlob": "9c4d9215c3550861e591d12e25f50c205fa0689e"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp",
       "declarationLine": 23,
       "declaration": "listVectorStoreFiles",
       "kind": "operation",
-      "reason": "Preserve the existing listVectorStoreFiles response model for backward compatibility.",
+      "reason": "Preserve the existing listVectorStoreFiles response contract for backward compatibility.",
       "occurrences": ["ci:22"],
       "messages": [
         "Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName."
@@ -933,19 +940,22 @@
       "baseBlob": "091cf552420271e8e1481678a49112ccc25de0db",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/vector_stores/{vectorStoreId}/files\")\n@added(ServiceApiVersions.v2024_05_01_preview)\nop listVectorStoreFiles(\n  /** The ID of the vector store that the files belong to. */\n  @path vectorStoreId: string,\n\n  /** Filter by file status. */\n  @query filter?: VectorStoreFileStatusFilter,\n\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<VectorStoreFile>;\n\n/**\n * Create a vector store file by attaching a file to a vector store.\n */\n#suppress \"@azure-tools/typespec-azure-core/use-standard-names\" \"mirrored API responds with a container\"\n#suppress \"@azure-tools/typespec-azure-core/use-standard-operations\" \"not yet an Azure operation\"\n#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@post\n@route(\"/vector_stores/{vectorStoreId}/files\")\n@added(ServiceApiVersions.v2024_05_01_preview)\nop createVectorStoreFile(\n  /** The ID of the vector store for which to create a File. */",
       "suppressionLine": 20,
-      "newDeclarationLine": 24,
-      "proposalBlob": "d17ceaa23c6a910f61e1a71ad4e089413b52f283",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp#L23",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp#L20"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp#L23",
+      "baseInsertionLine": 20,
+      "currentBaseBlobVerified": "091cf552420271e8e1481678a49112ccc25de0db",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 24,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp#L20",
+      "proposalBlob": "9871a3861e74883aa2e53ddf0f578c17595e97f2"
     },
     {
       "file": "specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp",
       "declarationLine": 82,
       "declaration": "listVectorStoreFileBatchFiles",
       "kind": "operation",
-      "reason": "Preserve the existing listVectorStoreFileBatchFiles response model for backward compatibility.",
+      "reason": "Preserve the existing listVectorStoreFileBatchFiles response contract for backward compatibility.",
       "occurrences": ["ci:23"],
       "messages": [
         "Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName."
@@ -954,12 +964,15 @@
       "baseBlob": "07067922b307d6c9c4b8a9cbafd6758d95875fbf",
       "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"not yet versioned\"\n@get\n@route(\"/vector_stores/{vectorStoreId}/file_batches/{batchId}/files\")\n@added(ServiceApiVersions.v2024_05_01_preview)\nop listVectorStoreFileBatchFiles(\n  /** The ID of the vector store that the file batch belongs to. */\n  @path vectorStoreId: string,\n\n  /** The ID of the file batch that the files belong to. */\n  @path batchId: string,\n\n  /** Filter by file status. */\n  @query filter?: VectorStoreFileStatusFilter,\n\n  ...OpenAIListRequestOptions,\n): OpenAIPageableListOf<VectorStoreFile>;",
       "suppressionLine": 79,
-      "newDeclarationLine": 83,
-      "proposalBlob": "f47cf6cd06bbb4235020fdd3b404daca134ef9da",
       "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
       "scope": "Diagnosed operation declaration; enclosing operation for the anonymous expression.",
-      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/64e690ae1b1d48a9f0084290f3fda4bb6f579682/specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp#L82",
-      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/7b13805fedd2ac205bad530be3c4f7a7af80224b/specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp#L79"
+      "baseSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/c5d190523c9f90a98f195427e3f96c4cce5ac063/specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp#L82",
+      "baseInsertionLine": 79,
+      "currentBaseBlobVerified": "07067922b307d6c9c4b8a9cbafd6758d95875fbf",
+      "placementEvidence": "Current diagnosed declaration and its decorator boundary reconciled; exact current base source identity verified",
+      "newDeclarationLine": 83,
+      "proposalSourceUrl": "https://github.com/Azure/azure-rest-api-specs/blob/1cc6892462c218a0281905361f9f82a74b98dc6d/specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp#L79",
+      "proposalBlob": "8b0d1c960c615eb4309bb69eae385a5d88df8de4"
     }
   ],
   "projects": [
@@ -1033,19 +1046,19 @@
     "nonSuppressionChanges": 0,
     "allOriginalTextPreserved": true,
     "everyDirectiveMapsToOneConfirmedAuthoredTarget": true,
-    "diffSha256": "8e0320a17571acfbcf6023bb6607c574552a4af50092b5dfde796e4fa3f997f7",
+    "diffSha256": "b300ee3d7899edbb809baa93eaae387655f93cc45517ab758b1bc0a2622e8fa3",
     "consumerValidation": "not run; source/diff inspection only"
   },
-  "localConsumerValidation": "Intentionally not run; captured CI/source/diff inspection only.",
+  "localConsumerValidation": "Intentionally not run; CI/source/diff inspection only",
   "suppressionCiRequestedRerunAwaitedOrRepaired": false,
   "publicationStatus": "refreshed-draft-proposal-not-validated-or-merged",
   "companion": {
     "url": "https://github.com/Azure/azure-rest-api-specs/pull/48088",
     "repository": "Azure/azure-rest-api-specs",
     "baseBranch": "typespec-next",
-    "baseCommit": "64e690ae1b1d48a9f0084290f3fda4bb6f579682",
+    "baseCommit": "c5d190523c9f90a98f195427e3f96c4cce5ac063",
     "headBranch": "users/msyyc/suppress-pr5551-no-unnamed-types",
-    "headCommit": "7b13805fedd2ac205bad530be3c4f7a7af80224b",
+    "headCommit": "1cc6892462c218a0281905361f9f82a74b98dc6d",
     "isDraft": true,
     "files": 17,
     "additions": 23,
@@ -1053,14 +1066,14 @@
   },
   "refresh": {
     "mode": "explicit-public-companion-refresh",
-    "authorization": "After CI done, apply related skill use latest CI result of refresh supprestion PR https://github.com/Azure/azure-rest-api-specs/pull/48088",
-    "authorizedAt": "2026-11-30T06:51:14.723819+00:00",
-    "previousHead": "fbe0be8f26e7848a86b0938cb2cb6ab9f71c24e5",
-    "capturedExpectedShaLease": "fbe0be8f26e7848a86b0938cb2cb6ab9f71c24e5",
-    "oldPatchSha256": "295b3d52672f5f00d97f911dd81b29e77f62d8176afd49f537fa85605e73e3b6",
-    "retainedHistoricalReport": "https://github.com/msyyc/typespec-azure/blob/aa7df59dd310b31feaa7da82d663f7271785fca4/migration-evidence/tasks/avoid-anonymous-types/compatibility.md",
+    "authorization": "(1) fix your analysis. (2) after your fix, resolve conflict (3) after resolve conflict, refresh public suppression PR with lastest CI result",
+    "previousHead": "7b13805fedd2ac205bad530be3c4f7a7af80224b",
+    "capturedExpectedShaLease": "7b13805fedd2ac205bad530be3c4f7a7af80224b",
+    "oldPatchSha256": "8e0320a17571acfbcf6023bb6607c574552a4af50092b5dfde796e4fa3f997f7",
+    "retainedHistoricalReport": "https://github.com/msyyc/typespec-azure/blob/e542c50fb2b9a498588f56ec1dbf5a09e557f399/migration-evidence/tasks/avoid-anonymous-types/compatibility.md",
     "recreatedFromFreshConsumerBase": true,
     "oldProposalPatchOrCommitsCarriedOver": false,
+    "reopenedSameAutomaticallyClosedPr": true,
     "sourcePublication": "head-verified"
   },
   "frozenComparisonUnchanged": {

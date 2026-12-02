@@ -14,7 +14,8 @@
     "excludedOrSuppressedContextsNotClaimedCovered": true,
     "notPartOfFrozenSwaggerComparison": true,
     "localConsumerValidation": false,
-    "suppressionCiRequested": false
+    "suppressionCiRequested": false,
+    "currentPublicRefreshRevalidatedPrivateConsumer": false
   },
   "run": "20261118-standard-models-af1c08da26",
   "historicalAssessment": "https://github.com/msyyc/typespec-azure/blob/db11756289e0df80eac52ba37488b92b2e5e04b3/migration-evidence/tasks/avoid-anonymous-types/assessment.json",
@@ -128,16 +129,12 @@
       "populationIsFrozenSwaggerComparison": false
     },
     "latestHeadCompanionCi": {
-      "linterHead": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
-      "compilerCommit": "0cd81c809eafeba001f15cb34a0d1dcf8f15bb37",
-      "repositoryCiRun": 46368305456,
-      "repositoryCiConclusion": "success",
-      "integrationRun": 46368305389,
-      "integrationConclusion": "success",
-      "externalIntegrationRun": 46368305362,
+      "linterHead": "a96c4c6393604f834ff5d04bfbf43e651e5bff76",
+      "compilerCommit": "d27e499be722442be9a5b5332b11cb99324b924c",
+      "externalIntegrationRun": 46836111391,
       "externalIntegrationConclusion": "failure",
-      "projects": 610,
-      "passed": 601,
+      "projects": 611,
+      "passed": 602,
       "failed": 9,
       "reportedNamingErrors": 24,
       "distinctDiagnosticIdentities": 24,
@@ -153,7 +150,7 @@
   },
   "review": {
     "anonymousEnvelopeFinding": "implemented in current source with focused regressions",
-    "compatibilityAndRolloutFindings": "valid and open: historical assessed-source External Integration failed ten projects; latest-head External Integration fails nine. Publishing the refreshed suppression proposal does not establish green consumer CI or rollout readiness.",
+    "compatibilityAndRolloutFindings": "Valid pre-merge gate remains: latest final-head public External Integration fails nine projects. Refreshed companion publication is not green CI or rollout completion.",
     "cleanFinalHeadReviewClaimed": false,
     "newReviewRequested": false
   },
@@ -172,10 +169,10 @@
     },
     "suppressionCompanion": "https://github.com/Azure/azure-rest-api-specs/pull/48088",
     "suppressionCompanionRefreshed": true,
-    "suppressionCompanionLinterHead": "cb32eb3608481a478aba2c29ddb50f01b09c2472",
-    "suppressionCompanionBase": "64e690ae1b1d48a9f0084290f3fda4bb6f579682",
-    "suppressionCompanionHead": "7b13805fedd2ac205bad530be3c4f7a7af80224b",
-    "suppressionCompanionStatus": "refreshed-draft-proposal; source/diff inspected, no local consumer validation or suppression-CI requests",
+    "suppressionCompanionLinterHead": "a96c4c6393604f834ff5d04bfbf43e651e5bff76",
+    "suppressionCompanionBase": "c5d190523c9f90a98f195427e3f96c4cce5ac063",
+    "suppressionCompanionHead": "1cc6892462c218a0281905361f9f82a74b98dc6d",
+    "suppressionCompanionStatus": "reopened/refreshed draft; inspection-only, no local consumer validation or suppression-CI requests",
     "releaseReadyClaimed": false
   }
 }

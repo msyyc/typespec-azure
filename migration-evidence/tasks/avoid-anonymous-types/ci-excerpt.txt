@@ -1,16 +1,12 @@
-Source: https://github.com/Azure/typespec-azure/actions/runs/46368305362/job/141679035189
-Run attempt: 1
-Linter head: cb32eb3608481a478aba2c29ddb50f01b09c2472
-Compiler submodule: 0cd81c809eafeba001f15cb34a0d1dcf8f15bb37
-Sanitization: all failed-project TypeSpec diagnostics; removed ANSI and CLI step/timestamp prefixes, runner paths, and unrelated setup/environment output.
-Full captured UTF-8 CLI log SHA-256: 72029344011c4e20abb6a29de73d1cf3a4d33f59166f2effaef7e91843e74a12
+Source: https://github.com/Azure/typespec-azure/actions/runs/46836111391/job/143304849905
+Linter head: a96c4c6393604f834ff5d04bfbf43e651e5bff76
+Compiler submodule: d27e499be722442be9a5b5332b11cb99324b924c
+Sanitization: all failed-project TypeSpec diagnostics retained; ANSI, runner paths, setup/environment output and step/timestamp prefixes removed.
+Full captured UTF-8 CLI log SHA-256: 799f644bfe82a0926dc79aa0ef66b85f4f6af46cc3f3f1b8ef775debd16bc8d6
+Checkout: Azure/azure-rest-api-specs:typespec-next; exact checkout SHA not logged.
+Proposal base (independently pinned): c5d190523c9f90a98f195427e3f96c4cce5ac063
 
-Checkout repository: Azure/azure-rest-api-specs
-Checkout branch: typespec-next
-Consumer checkout SHA: not printed by harness; proposal base is pinned separately
-Proposal base: 64e690ae1b1d48a9f0084290f3fda4bb6f579682
-
-Failed-project diagnostics (all 24 occurrences):
+Failed-project diagnostics (24 raw occurrences):
 specification/purview/data-plane/datamap/routes.tsp:1132:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
 specification/purview/data-plane/datamap/routes.tsp:28:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedCategoryHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
 specification/purview/data-plane/datamap/routes.tsp:1376:3 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'Record<AtlasRelatedTermHeader[]>' should be defined as a named model declaration or a template with @friendlyName.
@@ -36,7 +32,7 @@ specification/ai/data-plane/OpenAIAssistants/vector_stores/routes.tsp:24:4 - err
 specification/ai/data-plane/OpenAIAssistants/vector_stores/files/routes.tsp:23:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.
 specification/ai/data-plane/OpenAIAssistants/vector_stores/file_batches/routes.tsp:82:4 - error @azure-tools/typespec-azure-core/no-unnamed-types: Response model 'OpenAIPageableListOf<VectorStoreFile>' should be defined as a named model declaration or a template with @friendlyName.
 
-Summary: 601 passed | 9 failed (610)
+Summary: 602 passed | 9 failed (611)
 Failed folders:
   - specification/purview/data-plane/datamap
   - specification/network/resource-manager/Microsoft.Network/Network
@@ -47,4 +43,3 @@ Failed folders:
   - specification/cognitiveservices/data-plane/OpenAIInference
   - specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement
   - specification/ai/data-plane/OpenAIAssistants
-Process completed with exit code 1.
