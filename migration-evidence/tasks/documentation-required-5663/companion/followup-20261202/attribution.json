@@ -1,0 +1,129 @@
+{
+  "ciRun": "https://github.com/Azure/typespec-azure/actions/runs/46793539882/job/143161806326",
+  "linterHead": "2d1bb1e6ffbf2e47a5f4abeb49cfd8dad6729ea1",
+  "linterMainComparison": "cf756ca677252454b62dd2c58b664fe278b08021",
+  "core": "d27e499be722442be9a5b5332b11cb99324b924c",
+  "testedSpecsCommit": null,
+  "testedSpecsCommitLimitation": "CI logs public typespec-next checkout but not its commit SHA; fetched proposal base is not asserted as exact tested commit",
+  "proposalBase": "a8128eaedf4d7f92f8ecf64a223b9aec86a99fc5",
+  "rawLogSha256": "a0d5d4f35dce43d2d3b6254daad6c1346125f9bea24f4ccdf39615225f18350f",
+  "logBytes": 605492,
+  "rawOccurrences": 6,
+  "uniqueTargets": 6,
+  "files": 3,
+  "exclusions": [],
+  "unresolved": [],
+  "effectiveInvocation": "tsp-integration azure-specs --stage validate; core getCompileCommand includes --warn-as-error",
+  "entrypointLimit": "Failed project folders and source targets logged; exact main/client entrypoint not independently labeled by log",
+  "inspection": "Complete diff and syntax-only AST; exact base content plus six directives; direct docs, names, predicate and exact attachments verified; baseline suppressions preserved",
+  "validation": "No local consumer compile/build/test/lint/format/install/emission or CI dispatch/rerun/wait",
+  "findings": [
+    {
+      "file": "specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations/main.tsp",
+      "line": 78,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "2026-12-01-preview",
+      "doc": "2026-12-01-preview",
+      "project": "specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations",
+      "ciLogLine": 3465,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:32:10.5065564Z specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations/main.tsp:78:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'2026-12-01-preview' Description:'2026-12-01-preview'",
+      "kind": "EnumMember",
+      "authoredContainer": "<anonymous file>.Versions",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    },
+    {
+      "file": "specification/inferenceservice/data-plane/InferenceService/models.tsp",
+      "line": 293,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "Jpeg",
+      "doc": "JPEG.",
+      "project": "specification/inferenceservice/data-plane/InferenceService",
+      "ciLogLine": 3479,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:32:11.5569499Z specification/inferenceservice/data-plane/InferenceService/models.tsp:293:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'Jpeg' Description:'JPEG.'",
+      "kind": "UnionVariant",
+      "authoredContainer": "<anonymous file>.EmbeddingImageFormat",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    },
+    {
+      "file": "specification/inferenceservice/data-plane/InferenceService/models.tsp",
+      "line": 296,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "Png",
+      "doc": "PNG.",
+      "project": "specification/inferenceservice/data-plane/InferenceService",
+      "ciLogLine": 3482,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:32:11.5573963Z specification/inferenceservice/data-plane/InferenceService/models.tsp:296:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'Png' Description:'PNG.'",
+      "kind": "UnionVariant",
+      "authoredContainer": "<anonymous file>.EmbeddingImageFormat",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    },
+    {
+      "file": "specification/inferenceservice/data-plane/InferenceService/models.tsp",
+      "line": 299,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "Gif",
+      "doc": "GIF.",
+      "project": "specification/inferenceservice/data-plane/InferenceService",
+      "ciLogLine": 3485,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:32:11.5578834Z specification/inferenceservice/data-plane/InferenceService/models.tsp:299:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'Gif' Description:'GIF.'",
+      "kind": "UnionVariant",
+      "authoredContainer": "<anonymous file>.EmbeddingImageFormat",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    },
+    {
+      "file": "specification/inferenceservice/data-plane/InferenceService/models.tsp",
+      "line": 302,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "Webp",
+      "doc": "WebP.",
+      "project": "specification/inferenceservice/data-plane/InferenceService",
+      "ciLogLine": 3488,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:32:11.5583195Z specification/inferenceservice/data-plane/InferenceService/models.tsp:302:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'Webp' Description:'WebP.'",
+      "kind": "UnionVariant",
+      "authoredContainer": "<anonymous file>.EmbeddingImageFormat",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    },
+    {
+      "file": "specification/cloudhealth/data-plane/CloudHealth/main.tsp",
+      "line": 815,
+      "column": 3,
+      "code": "@azure-tools/typespec-azure-core/documentation-required",
+      "name": "Equal",
+      "doc": "Equal.",
+      "project": "specification/cloudhealth/data-plane/CloudHealth",
+      "ciLogLine": 3645,
+      "rawOccurrence": "Azure REST API Specs\tUNKNOWN STEP\t2026-12-02T02:38:46.0718735Z specification/cloudhealth/data-plane/CloudHealth/main.tsp:815:3 - error @azure-tools/typespec-azure-core/documentation-required: Description must not match the name of the node it describes. Node name:'Equal' Description:'Equal.'",
+      "kind": "UnionVariant",
+      "authoredContainer": "<anonymous file>.SignalOperator",
+      "classification": "confirmed PR-caused newly introduced name-quality reporting path"
+    }
+  ],
+  "inventory": [
+    {
+      "file": "specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations/main.tsp",
+      "additions": 1,
+      "originalGitContentSha256": "d7e6f81a44c4ee3f81d0cfb936ad4755ad8b1119ccbbc1492b4e0948e9f50574",
+      "patchedWorkingTreeSha256": "dd0a3fe383d55f302db6c1235849345dafb2a2aea0460da1c3153e366130e55a",
+      "blob": "9b0456385bef336bb86976d3565cabe3617f2fc8"
+    },
+    {
+      "file": "specification/inferenceservice/data-plane/InferenceService/models.tsp",
+      "additions": 4,
+      "originalGitContentSha256": "3a279df90dec8004b9d4fcb2067bb9cc6ab0a836b9652f9314d853697a74034b",
+      "patchedWorkingTreeSha256": "ab402cfc63bada265f575182bc74e93072c4bd2bfad099997245e65475ea16df",
+      "blob": "cd965946af7ac58973a9f7e2cd5dc4dbef118a83"
+    },
+    {
+      "file": "specification/cloudhealth/data-plane/CloudHealth/main.tsp",
+      "additions": 1,
+      "originalGitContentSha256": "088e524ae043d7725ff3db0bf2e738209b3dad6d03710cf42cec1aa2ef33a7ce",
+      "patchedWorkingTreeSha256": "eb33c1199b36f46d4c3c39a7a8ec3292f2c83d7942b321b73bd269362ce7a096",
+      "blob": "1fcffb700a524b201062babd99aa97ea75b469a4"
+    }
+  ]
+}
