@@ -1,0 +1,62 @@
+{
+  "document": "projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/firewallRules.json",
+  "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/firewallRules",
+  "operationId": "FirewallRules_Replace",
+  "responses": {
+    "200": {
+      "description": "Azure operation completed successfully.",
+      "schema": {
+        "$ref": "#/definitions/FirewallRule"
+      }
+    },
+    "202": {
+      "description": "The request has been accepted for processing, but processing has not yet completed."
+    },
+    "default": {
+      "description": "An unexpected error response.",
+      "schema": {
+        "$ref": "../../../../../../../../../common-types/resource-management/v5/types.json#/definitions/ErrorResponse"
+      }
+    }
+  },
+  "hierarchy": {
+    "FirewallRule": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "./common.json#/definitions/ProxyResourceWithWritableName"
+        }
+      ]
+    }
+  },
+  "regenerated": false,
+  "resolvedHierarchy": [
+    {
+      "document": "projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/firewallRules.json",
+      "pointer": "/definitions/FirewallRule",
+      "x-ms-azure-resource": null,
+      "allOf": [
+        {
+          "$ref": "./common.json#/definitions/ProxyResourceWithWritableName"
+        }
+      ]
+    },
+    {
+      "document": "projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/common.json",
+      "pointer": "/definitions/ProxyResourceWithWritableName",
+      "x-ms-azure-resource": null,
+      "allOf": [
+        {
+          "$ref": "#/definitions/ResourceWithWritableName"
+        }
+      ]
+    },
+    {
+      "document": "projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/common.json",
+      "pointer": "/definitions/ResourceWithWritableName",
+      "x-ms-azure-resource": null,
+      "allOf": []
+    }
+  ],
+  "qualifyingEmittedMarker": false
+}

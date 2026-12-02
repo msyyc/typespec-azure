@@ -27,7 +27,7 @@
       "projectCount": 14,
       "nativeAttribution": {
         "status": "assessed exact operation and relevant comparison",
-        "mappedFindings": 38
+        "mappedFindings": 39
       }
     },
     {
@@ -43,10 +43,10 @@
   "swaggerRaw": 433,
   "swaggerReportedDocumentPathKeys": 387,
   "swaggerFileIndependentMemberPaths": 275,
-  "nativeRaw": 267,
-  "nativeAligned": 267,
-  "nativeSourceKeys": 260,
-  "nativeDefault": 267,
+  "nativeRaw": 268,
+  "nativeAligned": 268,
+  "nativeSourceKeys": 261,
+  "nativeDefault": 268,
   "swaggerProjects": [
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
     "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems",
@@ -300,11 +300,11 @@
     "limitation": "Shared-rule project overlap is not per-member finding attribution or operation equivalence"
   },
   "equalRawProjects": 443,
-  "swaggerHigherExcess": 215,
+  "swaggerHigherExcess": 214,
   "nativeHigherExcess": 49,
-  "absoluteDifference": 264,
-  "comparableActionableUnit": "Assessed exact project/HTTP-route references: 256 Swagger, 257 TypeSpec; routes are not normalized equivalent defects",
-  "memberNativeAttribution": "Assessed: 144 matching findings for PutRequestResponseSchemeArm; 1 matching findings for ConsistentResponseSchemaForPut; 38 matching findings for XmsResourceInPutResponse; 0 matching findings for PutGetPatchResponseSchema; 84 shared-rule findings not credited",
+  "absoluteDifference": 263,
+  "comparableActionableUnit": "Assessed exact project/HTTP-route references: 256 Swagger, 258 TypeSpec; routes are not normalized equivalent defects",
+  "memberNativeAttribution": "Assessed: 144 matching findings for PutRequestResponseSchemeArm; 1 matching findings for ConsistentResponseSchemaForPut; 39 matching findings for XmsResourceInPutResponse; 0 matching findings for PutGetPatchResponseSchema; 84 shared-rule findings not credited",
   "projects": [
     {
       "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
@@ -321,12 +321,12 @@
       "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
       "apiVersion": "2026-08-01-preview",
       "swagger": 20,
-      "native": 9,
-      "nativeRaw": 9,
-      "nativeDefault": 9,
-      "nativeMinusSwagger": -11,
-      "absoluteDifference": 11,
-      "relativeDifference": 0.55
+      "native": 10,
+      "nativeRaw": 10,
+      "nativeDefault": 10,
+      "nativeMinusSwagger": -10,
+      "absoluteDifference": 10,
+      "relativeDifference": 0.5
     },
     {
       "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
@@ -5667,13 +5667,13 @@
   "instanceMapping": {
     "rawSwagger": 433,
     "checkedSwaggerInstanceGroups": 277,
-    "nativeFindings": 267,
-    "nativePredicateFindings": 276,
+    "nativeFindings": 268,
+    "nativePredicateFindings": 277,
     "nativeFamilies": {
       "requestMismatch": 154,
       "responseMismatch": 52,
       "missingRequest": 26,
-      "resourceIdentity": 35
+      "resourceIdentity": 36
     },
     "members": [
       {
@@ -5688,7 +5688,7 @@
           "missed-request-registered-response-operation-absent-from-map": 4,
           "source-canonical-request-agrees-emitted-schemas-differ": 2
         },
-        "sameOperationNativeFindings": 157,
+        "sameOperationNativeFindings": 158,
         "mappedNativeFindings": 144,
         "mappedNativePredicates": 144,
         "classificationRawCounts": {
@@ -5721,17 +5721,15 @@
         "raw": 155,
         "groups": 57,
         "classifications": {
-          "mapped-resource-response": 38,
-          "native-resource-without-emitted-marker": 9,
-          "nonresource-response-not-exposed-by-resolver": 10
+          "mapped-resource-response": 39,
+          "nonresource-response-not-exposed-by-resolver": 18
         },
-        "sameOperationNativeFindings": 40,
-        "mappedNativeFindings": 38,
-        "mappedNativePredicates": 38,
+        "sameOperationNativeFindings": 41,
+        "mappedNativeFindings": 39,
+        "mappedNativePredicates": 39,
         "classificationRawCounts": {
-          "mapped-resource-response": 38,
-          "native-resource-without-emitted-marker": 9,
-          "nonresource-response-not-exposed-by-resolver": 108
+          "mapped-resource-response": 39,
+          "nonresource-response-not-exposed-by-resolver": 116
         }
       },
       {
@@ -5742,7 +5740,7 @@
           "missed-cross-operation-selected-ref-absent": 33,
           "missed-cross-operation-distinct-response-refs": 3
         },
-        "sameOperationNativeFindings": 12,
+        "sameOperationNativeFindings": 13,
         "mappedNativeFindings": 0,
         "mappedNativePredicates": 0,
         "classificationRawCounts": {
@@ -5756,18 +5754,18 @@
       "mapped-request-mismatch": 144,
       "additional-missing-request-policy": 25,
       "additional-canonical-response-policy": 41,
-      "mapped-resource-response": 35,
+      "mapped-resource-response": 36,
       "mapped-response-mismatch": 4,
       "source-only-operation-not-in-selected-version": 4,
       "additional-request-check-outside-swagger-200-201-selector": 1
     },
-    "traceProjects": 73,
+    "traceProjects": 69,
     "routeGrouping": {
       "identity": "exact frozen project sourcePath and HTTP route; methods and member checks are not separate routes",
       "swagger": 256,
-      "native": 257,
-      "both": 192,
-      "swaggerOnly": 64,
+      "native": 258,
+      "both": 193,
+      "swaggerOnly": 63,
       "nativeOnly": 65
     },
     "projects": [
@@ -5970,15 +5968,6 @@
         "mappedFindings": 0
       },
       {
-        "project": "specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure",
-        "swaggerRaw": 0,
-        "swaggerCheckGroups": 0,
-        "nativeFindings": 0,
-        "swaggerRoutes": 0,
-        "nativeRoutes": 0,
-        "mappedFindings": 0
-      },
-      {
         "project": "specification/dns/resource-manager/Microsoft.Network/Dns",
         "swaggerRaw": 0,
         "swaggerCheckGroups": 0,
@@ -6078,15 +6067,6 @@
         "mappedFindings": 5
       },
       {
-        "project": "specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting",
-        "swaggerRaw": 0,
-        "swaggerCheckGroups": 0,
-        "nativeFindings": 0,
-        "swaggerRoutes": 0,
-        "nativeRoutes": 0,
-        "mappedFindings": 0
-      },
-      {
         "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
         "swaggerRaw": 2,
         "swaggerCheckGroups": 2,
@@ -6129,15 +6109,6 @@
         "nativeFindings": 4,
         "swaggerRoutes": 0,
         "nativeRoutes": 4,
-        "mappedFindings": 0
-      },
-      {
-        "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi",
-        "swaggerRaw": 0,
-        "swaggerCheckGroups": 0,
-        "nativeFindings": 0,
-        "swaggerRoutes": 0,
-        "nativeRoutes": 0,
         "mappedFindings": 0
       },
       {
@@ -6200,15 +6171,6 @@
         "swaggerCheckGroups": 1,
         "nativeFindings": 0,
         "swaggerRoutes": 1,
-        "nativeRoutes": 0,
-        "mappedFindings": 0
-      },
-      {
-        "project": "specification/privatedns/resource-manager/Microsoft.Network/PrivateDns",
-        "swaggerRaw": 0,
-        "swaggerCheckGroups": 0,
-        "nativeFindings": 0,
-        "swaggerRoutes": 0,
         "nativeRoutes": 0,
         "mappedFindings": 0
       },
@@ -6378,10 +6340,10 @@
         "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
         "swaggerRaw": 20,
         "swaggerCheckGroups": 20,
-        "nativeFindings": 9,
+        "nativeFindings": 10,
         "swaggerRoutes": 16,
-        "nativeRoutes": 9,
-        "mappedFindings": 6
+        "nativeRoutes": 10,
+        "mappedFindings": 7
       },
       {
         "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
@@ -6430,9 +6392,9 @@
       }
     ],
     "routeCountDifferences": {
-      "swaggerHigherExcess": 48,
+      "swaggerHigherExcess": 47,
       "nativeHigherExcess": 49,
-      "absoluteDifference": 97
+      "absoluteDifference": 96
     }
   },
   "inventoryScope": "One explicit many-to-one mapping; shared native diagnostics are counted once. Independent member attribution and supplemental owner callbacks do not create a general many-to-many conclusion.",
@@ -6483,7 +6445,7 @@
             "projectCount": 14,
             "nativeAttribution": {
               "status": "assessed exact operation and relevant comparison",
-              "mappedFindings": 38
+              "mappedFindings": 39
             }
           },
           {
@@ -6499,10 +6461,10 @@
         "swaggerRaw": 433,
         "swaggerReportedDocumentPathKeys": 387,
         "swaggerFileIndependentMemberPaths": 275,
-        "nativeRaw": 267,
-        "nativeAligned": 267,
-        "nativeSourceKeys": 260,
-        "nativeDefault": 267,
+        "nativeRaw": 268,
+        "nativeAligned": 268,
+        "nativeSourceKeys": 261,
+        "nativeDefault": 268,
         "swaggerProjects": [
           "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
           "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems",
@@ -6744,11 +6706,11 @@
           "limitation": "Shared-rule project overlap is not per-member finding attribution or operation equivalence"
         },
         "equalRawProjects": 443,
-        "swaggerHigherExcess": 215,
+        "swaggerHigherExcess": 214,
         "nativeHigherExcess": 49,
-        "absoluteDifference": 264,
-        "comparableActionableUnit": "Assessed exact project/HTTP-route references: 256 Swagger, 257 TypeSpec; routes are not normalized equivalent defects",
-        "memberNativeAttribution": "Assessed: 144 matching findings for PutRequestResponseSchemeArm; 1 matching findings for ConsistentResponseSchemaForPut; 38 matching findings for XmsResourceInPutResponse; 0 matching findings for PutGetPatchResponseSchema; 84 shared-rule findings not credited",
+        "absoluteDifference": 263,
+        "comparableActionableUnit": "Assessed exact project/HTTP-route references: 256 Swagger, 258 TypeSpec; routes are not normalized equivalent defects",
+        "memberNativeAttribution": "Assessed: 144 matching findings for PutRequestResponseSchemeArm; 1 matching findings for ConsistentResponseSchemaForPut; 39 matching findings for XmsResourceInPutResponse; 0 matching findings for PutGetPatchResponseSchema; 84 shared-rule findings not credited",
         "projects": [
           {
             "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
@@ -6765,12 +6727,12 @@
             "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
             "apiVersion": "2026-08-01-preview",
             "swagger": 20,
-            "native": 9,
-            "nativeRaw": 9,
-            "nativeDefault": 9,
-            "nativeMinusSwagger": -11,
-            "absoluteDifference": 11,
-            "relativeDifference": 0.55
+            "native": 10,
+            "nativeRaw": 10,
+            "nativeDefault": 10,
+            "nativeMinusSwagger": -10,
+            "absoluteDifference": 10,
+            "relativeDifference": 0.5
           },
           {
             "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
@@ -12111,9 +12073,9 @@
         "instanceMapping": {
           "routeGrouping": {
             "swagger": 256,
-            "native": 257,
-            "both": 192,
-            "swaggerOnly": 64,
+            "native": 258,
+            "both": 193,
+            "swaggerOnly": 63,
             "nativeOnly": 65
           },
           "members": [
@@ -12129,7 +12091,7 @@
                 "missed-request-registered-response-operation-absent-from-map": 4,
                 "source-canonical-request-agrees-emitted-schemas-differ": 2
               },
-              "sameOperationNativeFindings": 157,
+              "sameOperationNativeFindings": 158,
               "mappedNativeFindings": 144,
               "mappedNativePredicates": 144,
               "classificationRawCounts": {
@@ -12162,17 +12124,15 @@
               "raw": 155,
               "groups": 57,
               "classifications": {
-                "mapped-resource-response": 38,
-                "native-resource-without-emitted-marker": 9,
-                "nonresource-response-not-exposed-by-resolver": 10
+                "mapped-resource-response": 39,
+                "nonresource-response-not-exposed-by-resolver": 18
               },
-              "sameOperationNativeFindings": 40,
-              "mappedNativeFindings": 38,
-              "mappedNativePredicates": 38,
+              "sameOperationNativeFindings": 41,
+              "mappedNativeFindings": 39,
+              "mappedNativePredicates": 39,
               "classificationRawCounts": {
-                "mapped-resource-response": 38,
-                "native-resource-without-emitted-marker": 9,
-                "nonresource-response-not-exposed-by-resolver": 108
+                "mapped-resource-response": 39,
+                "nonresource-response-not-exposed-by-resolver": 116
               }
             },
             {
@@ -12183,7 +12143,7 @@
                 "missed-cross-operation-selected-ref-absent": 33,
                 "missed-cross-operation-distinct-response-refs": 3
               },
-              "sameOperationNativeFindings": 12,
+              "sameOperationNativeFindings": 13,
               "mappedNativeFindings": 0,
               "mappedNativePredicates": 0,
               "classificationRawCounts": {

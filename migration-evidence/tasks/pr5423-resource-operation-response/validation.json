@@ -1,19 +1,23 @@
 {
-  "candidateCommit": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
-  "coreCommit": "683031f809a3394a374c21ed587979277f6dd5c7",
+  "candidateCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+  "coreCommit": "3afe635c987fb3eb88f004d1cc9f1eb51af41fbe",
   "candidateTests": {
-    "distinctVerifiedTests": 200,
-    "files": 4,
-    "canonicalSuite": 68,
-    "baselineCanonicalTests": 66,
-    "baselineResult": "The four new scope controls also passed on the prior implementation; they are regression guards, not proof of a pre-existing miss.",
-    "focusedCorrection": "Resolver-omitted LIST/PATCH-only behavior is explicit. Resolved canonical controls supply a real read occurrence; nonpaged collection tests use supported route decorators because paged templates reject unannotated items."
+    "distinctVerifiedTests": 65,
+    "files": 1,
+    "canonicalSuite": 65,
+    "baselineCanonicalTests": 64,
+    "baselineResult": "Before production changes:61 passed,3 expected missing-marker warnings failed. After changes:64/64 passed. Existing per-scope and registration guards retained.",
+    "focusedCorrection": "Resolver-omitted LIST/PATCH-only behavior is explicit. Resolved canonical controls supply a real read occurrence; nonpaged collection tests use supported route decorators because paged templates reject unannotated items.",
+    "postCorpusTestOnlyCommit": "75f39b404f5ceb5e2da962a6d7778435087cc255",
+    "corpusRegression": "rejects default-disabled custom ancestry on a legacy firewall replacement PUT",
+    "corpusCase": "specification/sql/resource-manager/Microsoft.Sql/SQL/Server.tsp:161; native-466.json",
+    "origin": "Public-API minimization of the frozen SQL legacy bulk replacement operation; not recommended ARM PUT-action authoring."
   },
   "candidateBuild": "Final committed ARM/rulesets and required integration closure rebuild passed; all archive JavaScript/TypeSpec payloads match frozen source/build outputs. Missing install-only packages use the same pinned core.",
   "typeAwareLintFormattingSpellingChronusWhitespace": "passed",
   "compiledDocumentationExamples": "Exact authored/generated violation and compliance snippets passed without a Markdown parser.",
   "selectedNativeControls": {
-    "passed": 40,
+    "passed": 43,
     "defaultActivationChecked": true
   },
   "portableControls": {
@@ -22,9 +26,9 @@
     "selection": "^(?!.*evaluates injected resource-group rule)",
     "reason": "Six fixtures require an unrelated resource-group-path-parameter migration absent from this candidate."
   },
-  "independentReview": {
-    "agent": "9f8993b4-bdae-48da-a89f-757426c1f44f",
-    "result": "No actionable bugs"
+  "review": {
+    "mode": "coordinator direct diff review",
+    "scope": "Four source/test/docs changes; history-informed acceptance controls retained"
   },
   "metadataControls": {
     "passed": 6,
@@ -33,7 +37,7 @@
   },
   "versionedMetadataControls": {
     "passed": 2,
-    "resourceBaseAndVirtualIdentityPreserved": true,
+    "resourceBaseAcceptanceAndUnmarkedVirtualRejection": true,
     "actualVersionedPropertyRemoval": true
   },
   "fullNativeRuns": {
@@ -46,621 +50,61 @@
   "swaggerGeneration": "not-run",
   "validatorExecution": "not-run",
   "externalSpecsCI": {
-    "head": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
-    "checks": [
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909839/job/138991581750",
-        "name": "Azure REST API Specs",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "External Integration"
-      }
-    ],
-    "status": "IN_PROGRESS",
-    "scope": "Moving external specs, separate from successful frozen 487-project assessment."
+    "status": "not yet evaluated at unpublished candidate; historical failures are not current validation"
   },
   "finalHeadCI": {
-    "head": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
-    "capturedAt": "2026-11-25T05:16:59.710354+00:00",
-    "status": "failed",
-    "failedChecks": [
-      "Measure package size"
-    ],
-    "pendingChecks": [
-      "Build (ubuntu-latest, Node 22.x)",
-      "Azure REST API Specs",
-      "Build (ubuntu-latest, Node 24.x)",
-      "Build (ubuntu-latest, Node 26.x)",
-      "Build (windows-latest, Node 22.x)",
-      "Build (windows-latest, Node 24.x)",
-      "Build (windows-latest, Node 26.x)",
-      "Python / Mock API Tests",
-      "Python / Type Checking",
-      "Python / Lint & Format",
-      "Python / Docs Validation",
-      "TypeScript / Run end-to-end Spector tests",
-      "Go / Mock API Tests (Go 1.27.3)",
-      "Go / Mock API Tests (Go 1.26.10)",
-      "typespec-azure - PR Tools",
-      "typespec-azure - PR Tools (PR Tools Publish playground & website)"
-    ],
-    "checks": [
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:09:20Z",
-        "conclusion": "FAILURE",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910115/job/138991582698",
-        "name": "Measure package size",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Package Size"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582301",
-        "name": "Build (ubuntu-latest, Node 22.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909839/job/138991581750",
-        "name": "Azure REST API Specs",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "External Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:12Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909842/job/138991581728",
-        "name": "Analyze (actions)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "CodeQL"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:46Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582815",
-        "name": "Check Changes",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:03:50Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991583014",
-        "name": "Detect Affected Targets",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:10:43Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909986/job/138991582141",
-        "name": "preview",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Preview"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582338",
-        "name": "Build (ubuntu-latest, Node 24.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:26Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909842/job/138991582051",
-        "name": "Analyze (javascript-typescript)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "CodeQL"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582155",
-        "name": "Build (ubuntu-latest, Node 26.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582475",
-        "name": "Build (windows-latest, Node 22.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582507",
-        "name": "Build (windows-latest, Node 24.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582375",
-        "name": "Build (windows-latest, Node 26.x)",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:08:36Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991582337",
-        "name": "Website",
-        "startedAt": "2026-11-25T05:03:25Z",
-        "status": "COMPLETED",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:05:24Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582865",
-        "name": "Spell check",
-        "startedAt": "2026-11-25T05:03:25Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:14:54Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991763293",
-        "name": "Python / Build & Regenerate",
-        "startedAt": "2026-11-25T05:03:54Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138995842114",
-        "name": "Python / Mock API Tests",
-        "startedAt": "2026-11-25T05:14:58Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:12:10Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550909891/job/138991581991",
-        "name": "E2E Tests",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "CI"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:05:21Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582668",
-        "name": "Format",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138995841952",
-        "name": "Python / Type Checking",
-        "startedAt": "2026-11-25T05:14:58Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:58Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582773",
-        "name": "Lint",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138995841945",
-        "name": "Python / Lint & Format",
-        "startedAt": "2026-11-25T05:14:58Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:20Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582388",
-        "name": "Versions consistency",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138995841938",
-        "name": "Python / Docs Validation",
-        "startedAt": "2026-11-25T05:14:58Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:26Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910003/job/138991582952",
-        "name": "Common types up to date",
-        "startedAt": "2026-11-25T05:03:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Consistency"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:06:58Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991763262",
-        "name": "Java / Build & Test",
-        "startedAt": "2026-11-25T05:03:54Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:15:03Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992912887",
-        "name": "Java / Regen & Spector Tests",
-        "startedAt": "2026-11-25T05:07:01Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:06:15Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991763343",
-        "name": "TypeScript / Build",
-        "startedAt": "2026-11-25T05:03:54Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:13:14Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992654407",
-        "name": "TypeScript / Run unit tests",
-        "startedAt": "2026-11-25T05:06:20Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992654382",
-        "name": "TypeScript / Run end-to-end Spector tests",
-        "startedAt": "2026-11-25T05:06:18Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:06:21Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991763231",
-        "name": "Go / Build",
-        "startedAt": "2026-11-25T05:03:55Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992688077",
-        "name": "Go / Mock API Tests (Go 1.27.3)",
-        "startedAt": "2026-11-25T05:06:25Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992688107",
-        "name": "Go / Mock API Tests (Go 1.26.10)",
-        "startedAt": "2026-11-25T05:06:24Z",
-        "status": "IN_PROGRESS",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:10:13Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992688076",
-        "name": "Go / Unit Tests",
-        "startedAt": "2026-11-25T05:06:24Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:09:05Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138992688089",
-        "name": "Go / Docs Validation",
-        "startedAt": "2026-11-25T05:06:25Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://dev.azure.com/azure-sdk/590cfd2a-581c-4dcb-a12e-6568ce786175/_build/results?buildId=7112189",
-        "name": "typespec-azure - PR Tools",
-        "startedAt": "2026-11-25T05:03:34Z",
-        "status": "QUEUED",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
-        "detailsUrl": "https://dev.azure.com/azure-sdk/590cfd2a-581c-4dcb-a12e-6568ce786175/_build/results?buildId=7112189",
-        "name": "typespec-azure - PR Tools (PR Tools Publish playground & website)",
-        "startedAt": "2026-11-25T05:03:35Z",
-        "status": "IN_PROGRESS",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:04:09Z",
-        "conclusion": "NEUTRAL",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/runs/138991839637",
-        "name": "CodeQL",
-        "startedAt": "2026-11-25T05:04:03Z",
-        "status": "COMPLETED",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:10:37Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://pkg.pr.new",
-        "name": "Continuous Releases",
-        "startedAt": "2026-11-25T05:10:37Z",
-        "status": "COMPLETED",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:14:54Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/apps/microsoft-github-policy-service",
-        "name": "license/cla",
-        "startedAt": "2026-11-25T05:14:54Z",
-        "status": "COMPLETED",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:11:59Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://dev.azure.com/azure-sdk/590cfd2a-581c-4dcb-a12e-6568ce786175/_build/results?buildId=7112189&view=logs&jobId=bc38e8b8-e027-53cb-48e7-2adbd1070eca",
-        "name": "typespec-azure - PR Tools (\ud83d\udd12 SDLSources SDL Sources Analysis (self))",
-        "startedAt": "2026-11-25T05:06:45Z",
-        "status": "COMPLETED",
-        "workflowName": ""
-      },
-      {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:03:38Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://dev.azure.com/azure-sdk/590cfd2a-581c-4dcb-a12e-6568ce786175/_build/results?buildId=7112189&view=logs&jobId=cebc98c9-efae-55e8-a8e2-6bab68548f30",
-        "name": "typespec-azure - PR Tools (\ud83d\udd12 SDLSources \ud83d\udd12 Agentless Tag)",
-        "startedAt": "2026-11-25T05:03:37Z",
-        "status": "COMPLETED",
-        "workflowName": ""
-      }
-    ],
-    "scope": "Available exact-head external status, not a historical pass or a full-suite green claim.",
-    "unrelatedBaseBuildFailure": {
-      "check": "Measure package size",
-      "phase": "Build (base)",
-      "targetBaseCommit": "42a033215c7512522f4117a71b02dc60b8aff060",
-      "errors": [
-        "packages/typespec-java/src/sse-utils.ts: SchemaContext.Sse does not exist",
-        "packages/typespec-java/src/sse-utils.ts: ModelOptions<ObjectSchema>.sseMetadata does not exist"
-      ],
-      "workflowEvidence": "https://github.com/Azure/typespec-azure/blob/d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4/.github/workflows/package-size.yml#L60-L75",
-      "log": "https://github.com/Azure/typespec-azure/actions/runs/45550910115/job/138991582698",
-      "candidateJavaCheck": {
-        "__typename": "CheckRun",
-        "completedAt": "2026-11-25T05:06:58Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/Azure/typespec-azure/actions/runs/45550910146/job/138991763262",
-        "name": "Java / Build & Test",
-        "startedAt": "2026-11-25T05:03:54Z",
-        "status": "COMPLETED",
-        "workflowName": "Integration"
-      },
-      "disposition": "Failure occurs after checkout of the target base, not in the assessed resolver change. Unrelated Java/base repair is not bundled into this task; no green-CI claim."
-    }
-  },
-  "companionSuppressionRefresh": {
-    "scope": "Subsequent companion-only refresh; frozen native assessment and earlier CI snapshot are unchanged.",
-    "linterCommit": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
-    "coreCommit": "683031f809a3394a374c21ed587979277f6dd5c7",
-    "completedExternalSpecsJob": "https://github.com/Azure/typespec-azure/actions/runs/45550909839/job/138991581750",
-    "externalSpecsConclusion": "failure",
-    "completedAt": "2026-11-25T05:30:28Z",
-    "passedProjects": 543,
-    "failedProjects": 62,
-    "totalProjects": 605,
-    "rawSelectedRuleDiagnostics": 289,
-    "uniqueTargetRuleMessageChecks": 269,
-    "suppressionTargets": 262,
-    "changedFiles": 170,
-    "consumerBase": "ac2c1811908bc058fc0d648f94748dbcaec378d0",
-    "consumerProposalCommit": "71573388a1020dab009eed02d2902cb30e74397a",
-    "companionPullRequest": "https://github.com/Azure/azure-rest-api-specs/pull/48087",
-    "evidence": "companion-suppressions.json",
-    "staticChecks": "Passed: all289 source excerpts and262 full operations reconciled;262 annotation-only additions,0 removals,170 files; original bytes exactly restored after removing additions.",
-    "localConsumerValidation": "Intentionally not run.",
-    "ciRerunWaitLandingMerge": "Not performed; this is not a green-CI claim."
+    "head": "75f39b404f5ceb5e2da962a6d7778435087cc255",
+    "observedAt": "2026-12-02T09:51:33.163870+00:00",
+    "status": "Not yet reported immediately after verified source push; CI not awaited",
+    "checks": []
   },
   "savedEvidenceTests": {
     "status": "passed",
     "tests": 35,
-    "scope": "Deterministic exact attribution, resolver association classification, distinct callback accounting and member/report reconciliation."
+    "scope": "Deterministic attribution, distinct callbacks, scope accounting and report reconciliation."
   },
   "remoteRecoveryRecount": {
     "status": "passed",
-    "receipt": "receipts/resolver-20261125-recovery.json",
-    "indexedFiles": 2802,
-    "originalNativeReceiptLinks": 487,
-    "unchangedPackageArchives": 18,
-    "assessmentMappingSummaryHashesIdentical": true
+    "receipt": "receipts/markers-20261202-recovery.json",
+    "indexedFiles": 2773,
+    "rawNativeReceipts": 487,
+    "packageArchives": 18,
+    "byteStableReanalysis": true,
+    "scope": "Downloaded saved-input replay, not a second corpus execution"
   },
   "fullRegenerationReplay": "not-run; saved-input recovery is not a new whole-corpus execution",
-  "postRunAttestation": "receipts/resolver-20261125-attestation.json",
-  "resolverDelta": {
-    "previousConfigured": 283,
-    "currentConfigured": 267,
-    "removed": 16,
-    "added": 0,
-    "affectedProjects": 11,
-    "removedMethods": {
-      "get": 15,
-      "post": 1
-    },
-    "removedOriginalComparisonDiagnostics": 0,
-    "swaggerReported": 433,
-    "typeSpecReported": 200,
-    "diagnosedContexts": 208,
-    "originalContexts": 277,
-    "scopedRawGap": 233,
-    "facts": "receipts/resolver-20261125-delta-facts.json"
-  },
-  "evidenceMarkdownFormatting": "passed with existing source-worktree Prettier configuration",
-  "reviewFix20261126": {
-    "admissionHead": "8f85e19f6b34839d83bbb732e6218221f32b75e5",
-    "publishedHead": "b730bce2b8da084666120341259cf217924055ff",
-    "comments": [
-      "R5423-30",
-      "R5423-31",
-      "R5423-32"
+  "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
+  "productionSourceUnchangedAfterCorpus": {
+    "assessedProductionCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+    "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
+    "changedFiles": [
+      "packages/typespec-azure-resource-manager/test/rules/arm-resource-operations.test.ts"
     ],
-    "scope": "Test-only, explicit user exception to comment-age cutoff.",
-    "canonicalTests": 62,
-    "commands": {
-      "mise exec -- pnpm exec vitest run --config vitest.config.fast.ts packages/typespec-azure-resource-manager/test/rules/arm-resource-operations.test.ts": "passed",
-      "mise exec -- pnpm format": "passed",
-      "mise exec -- pnpm lint": "passed"
-    },
-    "corpus": "Not required for test-only fixes; prior d40 measurements are not relabeled current-runtime results.",
-    "releaseNotes": "Existing rule changeset retained; test-only review cleanup adds no author-visible release note.",
-    "finalHeadCi": {
-      "head": "b730bce2b8da084666120341259cf217924055ff",
-      "formatLintBuildUnitAndPackageSize": "success",
-      "externalSpecs": "failure;289 selected-rule occurrences, all262 authored targets covered by the proposal",
-      "externalJob": "https://github.com/Azure/typespec-azure/actions/runs/45800499846/job/139842326361",
-      "observedOnly": true,
-      "ciRequestedRerunOrAwaited": false
-    }
+    "canonicalTests": 65,
+    "result": "passed; formatting and both lint passes passed. Test-only follow-up does not invalidate final production corpus."
   },
-  "companionSuppressionRefresh20261126": {
-    "consumerBase": "6ce3a7672418d3a57b7699fd4db294749aa2a304",
-    "consumerHead": "d73194243a581470427cc31ea665392ba6f55de6",
-    "priorHead": "c790f34d6c82adb047fb42f814fee47fd24fba87",
-    "annotations": 262,
-    "files": 170,
-    "staticVerification": {
-      "base": "6ce3a7672418d3a57b7699fd4db294749aa2a304",
-      "annotations": 262,
-      "files": 170,
-      "removedLines": 0,
-      "allOriginalWorkingBytesPreserved": true,
-      "placement": "Before operation decorators; declaration identities inspected using syntax parsing only.",
-      "localConsumerCompilationFormattingOrValidation": "Intentionally not run."
-    },
-    "evidenceLimit": {
-      "testedLinter": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
-      "currentLinter": "b730bce2b8da084666120341259cf217924055ff",
-      "testedCore": "683031f809a3394a374c21ed587979277f6dd5c7",
-      "currentCore": "41e2a4e70f0ea49ee52fa9d0d6d3d9c698c6ac08",
-      "nativeRuleAndArmImplementationUnchanged": true,
-      "consumerTargetFilesUnchanged": true,
-      "exactCurrentRuntimeValidation": "Already-completed current-head diagnostic CI inspected at b730/core41e; exact target/message/source-line correspondence confirmed. This is not validation of proposed suppression edits.",
-      "knownConsumerCi": "Earlier suppression PR CI has formatting and main-merge failures. New directives are placed before decorators by source inspection. No local formatter/compiler or suppression-CI validation; merge-induced legacy-reference failures are not repaired by API edits."
-    },
-    "currentHeadCiConfirmation": {
-      "job": "https://github.com/Azure/typespec-azure/actions/runs/45800499846/job/139842326361",
-      "linterHead": "b730bce2b8da084666120341259cf217924055ff",
-      "logSha256": "f1912ef3d8bc32f60377b97030bce74e92fd7ffd6915f26e0ec1a00fc09d8cf5",
-      "headCheckoutRecorded": true,
-      "coreCheckoutRecorded": true,
-      "rawSelectedOccurrences": 289,
-      "uniqueSelectedTargets": 262,
-      "uniqueSelectedTargetMessages": 269,
-      "missingFromProposal": [],
-      "proposalTargetsNotObserved": [],
-      "newMessageChecks": [],
-      "removedMessageChecks": [],
-      "otherDiagnostics": [],
-      "summary": [
-        "543 passed | 62 failed (605)"
-      ],
-      "consumerSourceLimit": "The job logs checkout of the moving typespec-next branch, not an immutable consumer SHA. All diagnosed authored declaration lines reconcile exactly with the fetched6ce proposal source; all target/rule/message identities match the retained individually attributed historical evidence. No immutable consumer commit is invented.",
-      "actualCore": "41e2a4e70f0ea49ee52fa9d0d6d3d9c698c6ac08",
-      "proposalSourceChangeRequired": false,
-      "receipt": "receipts/companion-20261126-b730-public-external.json"
-    }
+  "nativeDelta": {
+    "previousConfigured": 267,
+    "currentConfigured": 268,
+    "added": 1,
+    "removed": 0,
+    "affectedProjects": 1,
+    "ambientDiagnosticChanges": 0,
+    "disposition": "Intended marker-option correction on the SQL firewall replacement PUT.",
+    "comparison": "receipts/markers-20261202-comparison.json"
+  },
+  "postRunAttestation": "receipts/markers-20261202-attestation.json",
+  "sourcePublication": {
+    "head": "75f39b404f5ceb5e2da962a6d7778435087cc255",
+    "status": "remote Git ref and PR head verified",
+    "assessedProductionCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+    "postCorpusChange": "Only one canonical regression test; production inputs unchanged"
+  },
+  "reportValidation": {
+    "format": "Passed for149 changed/new Markdown/JSON/MJS artifacts using the candidate configuration; raw controls/baseline files not reformatted",
+    "lint": "Passed changed inspector with explicit candidate oxlint configuration",
+    "rendererReadback": "passed",
+    "savedEvidenceTests": 35,
+    "serialization": "Analyzer-generated instance-mapping JSON retains its byte-stable emitted serialization; Markdown/MJS are formatted. Initial asset recovery proved a JSON-whitespace-only discrepancy; r2 preserves the first asset and all failure evidence."
   }
 }

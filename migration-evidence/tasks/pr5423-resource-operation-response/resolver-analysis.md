@@ -1,5 +1,9 @@
 # Resolver refresh: changed targets and coverage impact
 
+This is the historical comparison assessed at `d40a080dd` with core `683031f80`.
+Its numbers are not the current marker-correction result. See the [current assessment](migration.md)
+and [marker correction](marker-analysis.md) for the fresh `cf422a001` measurements.
+
 The chosen `resolveArmResources` traversal reduces configured TypeSpec linter findings from 283 to 267. There are 16 removed diagnostics in 11 projects and no added targets. The removed findings are canonical-resource comparisons on 15 GETs and 1 POST, outside the four Swagger linters' assessed checks. They were already excluded from the previous attributed total; no corresponding original diagnostic is lost.
 
 Fresh attribution and owning callbacks still give **433 Swagger / 200 TypeSpec diagnostics**, covering **208 of 277 check contexts**. The scoped raw gap remains **233**. The unfiltered gap increases by 16; this does not create 16 new missing original checks. [Exact current accounting](diagnostic-count-components.json), [fresh owner evidence](gap-probes.json), [full target delta](receipts/resolver-20261125-comparison.json).

@@ -140,18 +140,24 @@ export async function inspectInstances({
       ...location(resource.type),
       resourceInstancePath: resource.resourceInstancePath,
       resourceName: resource.resourceName,
-      scope: typeof resource.scope === "string" ? resource.scope : resource.scope?.resourceInstancePath,
+      scope:
+        typeof resource.scope === "string" ? resource.scope : resource.scope?.resourceInstancePath,
       operations: [],
     };
     const entries = [
-      ...Object.values(resource.operations.lifecycle).flat().map((value) => ({ group: "lifecycle", value })),
+      ...Object.values(resource.operations.lifecycle)
+        .flat()
+        .map((value) => ({ group: "lifecycle", value })),
       ...resource.operations.lists.map((value) => ({ group: "lists", value })),
       ...resource.operations.actions.map((value) => ({ group: "actions", value })),
       ...(resource.associatedOperations ?? []).map((value) => ({ group: "associated", value })),
     ];
     for (const { group, value } of entries) {
-      const checked = !internal(resource.type) && !internal(value.operation) &&
-        (group === "lists" || group === "lifecycle" && ["read", "createOrUpdate", "update"].includes(value.kind));
+      const checked =
+        !internal(resource.type) &&
+        !internal(value.operation) &&
+        (group === "lists" ||
+          (group === "lifecycle" && ["read", "createOrUpdate", "update"].includes(value.kind)));
       const association = {
         resource: name(resource.type),
         resourceInstancePath: resource.resourceInstancePath,
@@ -161,8 +167,11 @@ export async function inspectInstances({
         operationKey: operationKey(value.operation),
         internal: internal(value.operation),
         checkedResponseKind: checked ? value.kind : undefined,
-        checkedPutRequest: checked && group === "lifecycle" &&
-          value.kind === "createOrUpdate" && value.httpOperation.verb === "put",
+        checkedPutRequest:
+          checked &&
+          group === "lifecycle" &&
+          value.kind === "createOrUpdate" &&
+          value.httpOperation.verb === "put",
       };
       if (!associations.has(value.operation)) associations.set(value.operation, []);
       associations.get(value.operation).push(association);
@@ -201,7 +210,7 @@ export async function inspectInstances({
     }
     return {
       nativeResource: declarations.some(
-        (model) => model.resolved || model.resourceBase || model.customDeclaration || model.virtualDeclaration,
+        (model) => model.resourceBase || model.customResourceOptions?.isAzureResource === true,
       ),
       nativeResourceDeclarations: declarations,
     };

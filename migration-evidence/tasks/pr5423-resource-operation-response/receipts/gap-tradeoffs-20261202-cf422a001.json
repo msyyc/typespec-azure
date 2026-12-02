@@ -1,0 +1,1082 @@
+{
+  "candidate": "cf422a0013427e5c0b22832f83d034f00b705278",
+  "core": "3afe635c987fb3eb88f004d1cc9f1eb51af41fbe",
+  "coreRepository": "https://github.com/microsoft/typespec",
+  "specs": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+  "scope": "Actual final selected-rule and existing-owner callbacks plus native declaration/resolver metadata; configured diagnostic equality required. No source changes, suppression removal, emission or validator execution.",
+  "plan": {
+    "question": "Attribute final native declarations, resolver exposure, canonical comparisons and selected/owner callbacks before authored suppression to exact frozen member contexts.",
+    "candidateCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+    "specsCommit": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+    "recordedBeforeExecution": "2026-12-02T09:30:05.261336+00:00",
+    "execution": "One affected-union metadata pass with exact saved configured-diagnostic equality; no authored-source changes, emission or validator execution.",
+    "estimatedMinutes": "10-25",
+    "concurrency": 2,
+    "passes": [
+      {
+        "mapping": {
+          "name": "native-resource-contract",
+          "validatorRules": [
+            "PutRequestResponseSchemeArm",
+            "ConsistentResponseSchemaForPut",
+            "PutGetPatchResponseSchema",
+            "XmsResourceInPutResponse"
+          ],
+          "nativeRules": [
+            "@azure-tools/typespec-azure-resource-manager/arm-resource-operation-response"
+          ],
+          "supplementalOwners": [
+            "@azure-tools/typespec-azure-resource-manager/no-response-body",
+            "@azure-tools/typespec-azure-core/response-schema-problem"
+          ]
+        },
+        "projects": [
+          "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+          "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems",
+          "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+          "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites",
+          "specification/attestation/resource-manager/Microsoft.Attestation/Attestation",
+          "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview",
+          "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+          "specification/automation/resource-manager/Microsoft.Automation/Automation",
+          "specification/batch/resource-manager/Microsoft.Batch/Batch",
+          "specification/billing/resource-manager/Microsoft.Billing/Billing",
+          "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+          "specification/cdn/resource-manager/Microsoft.Cdn/Cdn",
+          "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+          "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+          "specification/computebulkactions/ComputeBulkActions.Management",
+          "specification/confluent/resource-manager/Microsoft.Confluent/Confluent",
+          "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry",
+          "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+          "specification/datadog/resource-manager/Microsoft.Datadog/Datadog",
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+          "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+          "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+          "specification/dns/resource-manager/Microsoft.Network/Dns",
+          "specification/domainservices/resource-manager/Microsoft.AAD/DomainServices",
+          "specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask",
+          "specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid",
+          "specification/fileshares/resource-manager/Microsoft.FileShares/FileShares",
+          "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+          "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+          "specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis",
+          "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+          "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+          "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+          "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+          "specification/maps/resource-manager/Microsoft.Maps/Maps",
+          "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+          "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products",
+          "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus",
+          "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+          "specification/network/resource-manager/Microsoft.Network/Network/Network",
+          "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus",
+          "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+          "specification/portal/resource-manager/Microsoft.Portal/Portal",
+          "specification/postgresql/DBforPostgreSQL.Management",
+          "specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc",
+          "specification/quota/resource-manager/Microsoft.Quota/Quota",
+          "specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices",
+          "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+          "specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery",
+          "specification/redis/resource-manager/Microsoft.Cache/Redis",
+          "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota",
+          "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+          "specification/resources/resource-manager/Microsoft.Resources/deployments",
+          "specification/resources/resource-manager/Microsoft.Resources/resources",
+          "specification/search/resource-manager/Microsoft.Search/Search",
+          "specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI",
+          "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI",
+          "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+          "specification/sql/resource-manager/Microsoft.Sql/SQL",
+          "specification/storage/resource-manager/Microsoft.Storage/Storage",
+          "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync",
+          "specification/subscription/resource-manager/Microsoft.Subscription/Subscription",
+          "specification/support/resource-manager/Microsoft.Support/Support",
+          "specification/web/resource-manager/Microsoft.Web/AppService"
+        ],
+        "projectCount": 69,
+        "runDirectory": "$RUN_ROOT/coverage-native-resource-contract"
+      }
+    ]
+  },
+  "results": [
+    {
+      "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+      "startedAt": "2026-12-02T09:30:33.363242+00:00",
+      "finishedAt": "2026-12-02T09:30:55.059463+00:00",
+      "findings": 30,
+      "sourceOperations": 636,
+      "selectedOperations": 636,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems",
+      "startedAt": "2026-12-02T09:30:33.363644+00:00",
+      "finishedAt": "2026-12-02T09:30:41.238043+00:00",
+      "findings": 1,
+      "sourceOperations": 4,
+      "selectedOperations": 4,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/batch/resource-manager/Microsoft.Batch/Batch",
+      "startedAt": "2026-12-02T09:30:41.238174+00:00",
+      "finishedAt": "2026-12-02T09:30:50.881812+00:00",
+      "findings": 2,
+      "sourceOperations": 48,
+      "selectedOperations": 42,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "startedAt": "2026-12-02T09:30:50.882217+00:00",
+      "finishedAt": "2026-12-02T09:31:04.192198+00:00",
+      "findings": 2,
+      "sourceOperations": 188,
+      "selectedOperations": 188,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+      "startedAt": "2026-12-02T09:30:55.067731+00:00",
+      "finishedAt": "2026-12-02T09:31:05.699284+00:00",
+      "findings": 1,
+      "sourceOperations": 79,
+      "selectedOperations": 79,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/cdn/resource-manager/Microsoft.Cdn/Cdn",
+      "startedAt": "2026-12-02T09:31:04.193557+00:00",
+      "finishedAt": "2026-12-02T09:31:16.135433+00:00",
+      "findings": 2,
+      "sourceOperations": 143,
+      "selectedOperations": 115,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "startedAt": "2026-12-02T09:31:05.700328+00:00",
+      "finishedAt": "2026-12-02T09:31:13.478861+00:00",
+      "findings": 4,
+      "sourceOperations": 27,
+      "selectedOperations": 27,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "startedAt": "2026-12-02T09:31:13.479085+00:00",
+      "finishedAt": "2026-12-02T09:31:27.357180+00:00",
+      "findings": 0,
+      "sourceOperations": 196,
+      "selectedOperations": 191,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+      "startedAt": "2026-12-02T09:31:16.136527+00:00",
+      "finishedAt": "2026-12-02T09:31:29.261258+00:00",
+      "findings": 0,
+      "sourceOperations": 206,
+      "selectedOperations": 206,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/computebulkactions/ComputeBulkActions.Management",
+      "startedAt": "2026-12-02T09:31:27.358575+00:00",
+      "finishedAt": "2026-12-02T09:31:35.760361+00:00",
+      "findings": 1,
+      "sourceOperations": 16,
+      "selectedOperations": 16,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/confluent/resource-manager/Microsoft.Confluent/Confluent",
+      "startedAt": "2026-12-02T09:31:29.262419+00:00",
+      "finishedAt": "2026-12-02T09:31:38.728656+00:00",
+      "findings": 1,
+      "sourceOperations": 54,
+      "selectedOperations": 54,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry",
+      "startedAt": "2026-12-02T09:31:35.760602+00:00",
+      "finishedAt": "2026-12-02T09:31:46.066803+00:00",
+      "findings": 2,
+      "sourceOperations": 80,
+      "selectedOperations": 80,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+      "startedAt": "2026-12-02T09:31:38.729146+00:00",
+      "finishedAt": "2026-12-02T09:31:55.295867+00:00",
+      "findings": 33,
+      "sourceOperations": 319,
+      "selectedOperations": 319,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites",
+      "startedAt": "2026-12-02T09:31:46.067427+00:00",
+      "finishedAt": "2026-12-02T09:31:53.824269+00:00",
+      "findings": 1,
+      "sourceOperations": 5,
+      "selectedOperations": 5,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/datadog/resource-manager/Microsoft.Datadog/Datadog",
+      "startedAt": "2026-12-02T09:31:53.824392+00:00",
+      "finishedAt": "2026-12-02T09:32:02.405181+00:00",
+      "findings": 1,
+      "sourceOperations": 36,
+      "selectedOperations": 36,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "startedAt": "2026-12-02T09:31:55.297858+00:00",
+      "finishedAt": "2026-12-02T09:32:06.327077+00:00",
+      "findings": 1,
+      "sourceOperations": 104,
+      "selectedOperations": 104,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+      "startedAt": "2026-12-02T09:32:02.405592+00:00",
+      "finishedAt": "2026-12-02T09:32:12.318998+00:00",
+      "findings": 1,
+      "sourceOperations": 76,
+      "selectedOperations": 75,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "startedAt": "2026-12-02T09:32:06.327930+00:00",
+      "finishedAt": "2026-12-02T09:32:15.004934+00:00",
+      "findings": 1,
+      "sourceOperations": 24,
+      "selectedOperations": 24,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/dns/resource-manager/Microsoft.Network/Dns",
+      "startedAt": "2026-12-02T09:32:12.319799+00:00",
+      "finishedAt": "2026-12-02T09:32:20.544411+00:00",
+      "findings": 1,
+      "sourceOperations": 18,
+      "selectedOperations": 18,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/domainservices/resource-manager/Microsoft.AAD/DomainServices",
+      "startedAt": "2026-12-02T09:32:15.005213+00:00",
+      "finishedAt": "2026-12-02T09:32:23.143452+00:00",
+      "findings": 1,
+      "sourceOperations": 13,
+      "selectedOperations": 13,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask",
+      "startedAt": "2026-12-02T09:32:20.544667+00:00",
+      "finishedAt": "2026-12-02T09:32:29.142299+00:00",
+      "findings": 0,
+      "sourceOperations": 28,
+      "selectedOperations": 28,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid",
+      "startedAt": "2026-12-02T09:32:23.143678+00:00",
+      "finishedAt": "2026-12-02T09:32:35.975967+00:00",
+      "findings": 1,
+      "sourceOperations": 180,
+      "selectedOperations": 180,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/fileshares/resource-manager/Microsoft.FileShares/FileShares",
+      "startedAt": "2026-12-02T09:32:29.142724+00:00",
+      "finishedAt": "2026-12-02T09:32:37.543978+00:00",
+      "findings": 0,
+      "sourceOperations": 22,
+      "selectedOperations": 22,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+      "startedAt": "2026-12-02T09:32:35.977211+00:00",
+      "finishedAt": "2026-12-02T09:32:44.507534+00:00",
+      "findings": 0,
+      "sourceOperations": 27,
+      "selectedOperations": 27,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "startedAt": "2026-12-02T09:32:37.544352+00:00",
+      "finishedAt": "2026-12-02T09:32:46.531890+00:00",
+      "findings": 8,
+      "sourceOperations": 57,
+      "selectedOperations": 57,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis",
+      "startedAt": "2026-12-02T09:32:44.507808+00:00",
+      "finishedAt": "2026-12-02T09:32:53.996282+00:00",
+      "findings": 1,
+      "sourceOperations": 46,
+      "selectedOperations": 46,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+      "startedAt": "2026-12-02T09:32:46.532380+00:00",
+      "finishedAt": "2026-12-02T09:32:55.159088+00:00",
+      "findings": 1,
+      "sourceOperations": 40,
+      "selectedOperations": 39,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "startedAt": "2026-12-02T09:32:53.996743+00:00",
+      "finishedAt": "2026-12-02T09:33:03.587591+00:00",
+      "findings": 2,
+      "sourceOperations": 38,
+      "selectedOperations": 38,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "startedAt": "2026-12-02T09:32:55.159534+00:00",
+      "finishedAt": "2026-12-02T09:33:05.104626+00:00",
+      "findings": 5,
+      "sourceOperations": 48,
+      "selectedOperations": 48,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/attestation/resource-manager/Microsoft.Attestation/Attestation",
+      "startedAt": "2026-12-02T09:33:03.587996+00:00",
+      "finishedAt": "2026-12-02T09:33:12.315445+00:00",
+      "findings": 1,
+      "sourceOperations": 14,
+      "selectedOperations": 14,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview",
+      "startedAt": "2026-12-02T09:33:05.105156+00:00",
+      "finishedAt": "2026-12-02T09:33:14.179649+00:00",
+      "findings": 8,
+      "sourceOperations": 54,
+      "selectedOperations": 54,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+      "startedAt": "2026-12-02T09:33:12.315654+00:00",
+      "finishedAt": "2026-12-02T09:33:21.016523+00:00",
+      "findings": 4,
+      "sourceOperations": 20,
+      "selectedOperations": 20,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/maps/resource-manager/Microsoft.Maps/Maps",
+      "startedAt": "2026-12-02T09:33:14.180190+00:00",
+      "finishedAt": "2026-12-02T09:33:22.921741+00:00",
+      "findings": 0,
+      "sourceOperations": 23,
+      "selectedOperations": 23,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+      "startedAt": "2026-12-02T09:33:21.016870+00:00",
+      "finishedAt": "2026-12-02T09:33:29.865803+00:00",
+      "findings": 0,
+      "sourceOperations": 45,
+      "selectedOperations": 45,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products",
+      "startedAt": "2026-12-02T09:33:22.922009+00:00",
+      "finishedAt": "2026-12-02T09:33:30.825440+00:00",
+      "findings": 4,
+      "sourceOperations": 9,
+      "selectedOperations": 9,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus",
+      "startedAt": "2026-12-02T09:33:29.866201+00:00",
+      "finishedAt": "2026-12-02T09:33:37.737071+00:00",
+      "findings": 4,
+      "sourceOperations": 5,
+      "selectedOperations": 5,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+      "startedAt": "2026-12-02T09:33:30.825616+00:00",
+      "finishedAt": "2026-12-02T09:33:41.332707+00:00",
+      "findings": 3,
+      "sourceOperations": 68,
+      "selectedOperations": 68,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "startedAt": "2026-12-02T09:33:37.737260+00:00",
+      "finishedAt": "2026-12-02T09:34:12.712150+00:00",
+      "findings": 0,
+      "sourceOperations": 833,
+      "selectedOperations": 830,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus",
+      "startedAt": "2026-12-02T09:33:41.333321+00:00",
+      "finishedAt": "2026-12-02T09:33:50.491977+00:00",
+      "findings": 2,
+      "sourceOperations": 26,
+      "selectedOperations": 26,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "startedAt": "2026-12-02T09:33:50.492273+00:00",
+      "finishedAt": "2026-12-02T09:34:00.765019+00:00",
+      "findings": 3,
+      "sourceOperations": 85,
+      "selectedOperations": 85,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "startedAt": "2026-12-02T09:34:00.765706+00:00",
+      "finishedAt": "2026-12-02T09:34:08.951036+00:00",
+      "findings": 2,
+      "sourceOperations": 10,
+      "selectedOperations": 10,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/portal/resource-manager/Microsoft.Portal/Portal",
+      "startedAt": "2026-12-02T09:34:08.951316+00:00",
+      "finishedAt": "2026-12-02T09:34:17.082347+00:00",
+      "findings": 0,
+      "sourceOperations": 12,
+      "selectedOperations": 12,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/postgresql/DBforPostgreSQL.Management",
+      "startedAt": "2026-12-02T09:34:12.718482+00:00",
+      "finishedAt": "2026-12-02T09:34:23.014297+00:00",
+      "findings": 4,
+      "sourceOperations": 77,
+      "selectedOperations": 77,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc",
+      "startedAt": "2026-12-02T09:34:17.082564+00:00",
+      "finishedAt": "2026-12-02T09:34:26.464444+00:00",
+      "findings": 0,
+      "sourceOperations": 35,
+      "selectedOperations": 35,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/quota/resource-manager/Microsoft.Quota/Quota",
+      "startedAt": "2026-12-02T09:34:23.014877+00:00",
+      "finishedAt": "2026-12-02T09:34:32.836877+00:00",
+      "findings": 1,
+      "sourceOperations": 43,
+      "selectedOperations": 43,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices",
+      "startedAt": "2026-12-02T09:34:26.464813+00:00",
+      "finishedAt": "2026-12-02T09:34:35.417117+00:00",
+      "findings": 3,
+      "sourceOperations": 24,
+      "selectedOperations": 24,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+      "startedAt": "2026-12-02T09:34:32.837276+00:00",
+      "finishedAt": "2026-12-02T09:34:44.186253+00:00",
+      "findings": 7,
+      "sourceOperations": 115,
+      "selectedOperations": 85,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery",
+      "startedAt": "2026-12-02T09:34:35.417515+00:00",
+      "finishedAt": "2026-12-02T09:34:48.417306+00:00",
+      "findings": 14,
+      "sourceOperations": 154,
+      "selectedOperations": 154,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/redis/resource-manager/Microsoft.Cache/Redis",
+      "startedAt": "2026-12-02T09:34:44.187017+00:00",
+      "finishedAt": "2026-12-02T09:35:05.913825+00:00",
+      "findings": 2,
+      "sourceOperations": 41,
+      "selectedOperations": 41,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota",
+      "startedAt": "2026-12-02T09:34:48.418582+00:00",
+      "finishedAt": "2026-12-02T09:35:09.285678+00:00",
+      "findings": 2,
+      "sourceOperations": 6,
+      "selectedOperations": 6,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+      "startedAt": "2026-12-02T09:35:05.914503+00:00",
+      "finishedAt": "2026-12-02T09:35:15.816798+00:00",
+      "findings": 1,
+      "sourceOperations": 22,
+      "selectedOperations": 22,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/automation/resource-manager/Microsoft.Automation/Automation",
+      "startedAt": "2026-12-02T09:35:09.285900+00:00",
+      "finishedAt": "2026-12-02T09:35:21.657920+00:00",
+      "findings": 30,
+      "sourceOperations": 172,
+      "selectedOperations": 172,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "startedAt": "2026-12-02T09:35:15.817061+00:00",
+      "finishedAt": "2026-12-02T09:35:24.681309+00:00",
+      "findings": 5,
+      "sourceOperations": 55,
+      "selectedOperations": 55,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "startedAt": "2026-12-02T09:35:21.659348+00:00",
+      "finishedAt": "2026-12-02T09:35:30.196968+00:00",
+      "findings": 2,
+      "sourceOperations": 40,
+      "selectedOperations": 40,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "startedAt": "2026-12-02T09:35:24.681760+00:00",
+      "finishedAt": "2026-12-02T09:35:33.482678+00:00",
+      "findings": 1,
+      "sourceOperations": 30,
+      "selectedOperations": 29,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI",
+      "startedAt": "2026-12-02T09:35:30.197387+00:00",
+      "finishedAt": "2026-12-02T09:35:38.078450+00:00",
+      "findings": 1,
+      "sourceOperations": 6,
+      "selectedOperations": 6,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI",
+      "startedAt": "2026-12-02T09:35:33.483051+00:00",
+      "finishedAt": "2026-12-02T09:35:41.428028+00:00",
+      "findings": 1,
+      "sourceOperations": 10,
+      "selectedOperations": 10,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI",
+      "startedAt": "2026-12-02T09:35:38.078618+00:00",
+      "finishedAt": "2026-12-02T09:35:46.173044+00:00",
+      "findings": 0,
+      "sourceOperations": 13,
+      "selectedOperations": 13,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+      "startedAt": "2026-12-02T09:35:41.428300+00:00",
+      "finishedAt": "2026-12-02T09:35:49.253991+00:00",
+      "findings": 1,
+      "sourceOperations": 4,
+      "selectedOperations": 4,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI",
+      "startedAt": "2026-12-02T09:35:46.173285+00:00",
+      "finishedAt": "2026-12-02T09:35:54.812343+00:00",
+      "findings": 1,
+      "sourceOperations": 28,
+      "selectedOperations": 28,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI",
+      "startedAt": "2026-12-02T09:35:49.254137+00:00",
+      "finishedAt": "2026-12-02T09:35:56.910604+00:00",
+      "findings": 1,
+      "sourceOperations": 3,
+      "selectedOperations": 3,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI",
+      "startedAt": "2026-12-02T09:35:54.812783+00:00",
+      "finishedAt": "2026-12-02T09:36:02.820415+00:00",
+      "findings": 1,
+      "sourceOperations": 14,
+      "selectedOperations": 14,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "startedAt": "2026-12-02T09:35:56.910778+00:00",
+      "finishedAt": "2026-12-02T09:36:10.829205+00:00",
+      "findings": 1,
+      "sourceOperations": 173,
+      "selectedOperations": 173,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "startedAt": "2026-12-02T09:36:02.820648+00:00",
+      "finishedAt": "2026-12-02T09:36:26.577753+00:00",
+      "findings": 10,
+      "sourceOperations": 553,
+      "selectedOperations": 553,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "startedAt": "2026-12-02T09:36:10.830433+00:00",
+      "finishedAt": "2026-12-02T09:36:23.096095+00:00",
+      "findings": 1,
+      "sourceOperations": 139,
+      "selectedOperations": 139,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync",
+      "startedAt": "2026-12-02T09:36:23.097002+00:00",
+      "finishedAt": "2026-12-02T09:36:31.887742+00:00",
+      "findings": 5,
+      "sourceOperations": 46,
+      "selectedOperations": 46,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/subscription/resource-manager/Microsoft.Subscription/Subscription",
+      "startedAt": "2026-12-02T09:36:26.582434+00:00",
+      "finishedAt": "2026-12-02T09:36:34.614240+00:00",
+      "findings": 3,
+      "sourceOperations": 21,
+      "selectedOperations": 21,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/support/resource-manager/Microsoft.Support/Support",
+      "startedAt": "2026-12-02T09:36:31.888164+00:00",
+      "finishedAt": "2026-12-02T09:36:40.677841+00:00",
+      "findings": 2,
+      "sourceOperations": 44,
+      "selectedOperations": 44,
+      "savedDiagnosticEquality": true
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "startedAt": "2026-12-02T09:36:34.614521+00:00",
+      "finishedAt": "2026-12-02T09:36:56.017105+00:00",
+      "findings": 33,
+      "sourceOperations": 704,
+      "selectedOperations": 704,
+      "savedDiagnosticEquality": true
+    }
+  ],
+  "rawTraceHashes": [
+    {
+      "file": "native-11.json.instances.json",
+      "sha256": "c92a39995fc161e112fca10134aaf7839306ea6d2ee2469f22904ab122ab41b5",
+      "bytes": 11030633
+    },
+    {
+      "file": "native-16.json.instances.json",
+      "sha256": "56116a74c1cfe3300a7370417a2159f83308c14609d10e85d60cd09b3530d496",
+      "bytes": 31430
+    },
+    {
+      "file": "native-163.json.instances.json",
+      "sha256": "fd35e89761a8d9774fc4a8d7b3bdb8394d74927ee0c37d3aa0024d91cd58b247",
+      "bytes": 711449
+    },
+    {
+      "file": "native-164.json.instances.json",
+      "sha256": "0343e4e62bc2eb1c65a496a11f135f6bcdcd0791d04087f31f3222c2c7f4a7fb",
+      "bytes": 3377609
+    },
+    {
+      "file": "native-165.json.instances.json",
+      "sha256": "16049ed0fc2117428096f8e380872a0b5d7d6dc4ed269397bca725ff7cc233c9",
+      "bytes": 1436594
+    },
+    {
+      "file": "native-169.json.instances.json",
+      "sha256": "a146ec601e3a02f5e9b768c956fbbe7f8f5bc2e879e93402f0449ade7ed1de31",
+      "bytes": 2585457
+    },
+    {
+      "file": "native-17.json.instances.json",
+      "sha256": "9edd3001366428811dab6af508dcb531cf01b02770e1efd46d308e6f17928c60",
+      "bytes": 247975
+    },
+    {
+      "file": "native-175.json.instances.json",
+      "sha256": "cf20cface2c1657dbec9928b57a67d3c9b2a111978b62d06143c4bfe41c12b22",
+      "bytes": 3638567
+    },
+    {
+      "file": "native-180.json.instances.json",
+      "sha256": "ca0d5bf6ac3de43f0f0eebe3959d1509376641c7d7fecbc55c3f00d84ad08d55",
+      "bytes": 3372661
+    },
+    {
+      "file": "native-186.json.instances.json",
+      "sha256": "15fe59b9d51abfbc183946434212e2039fee8d109cdaa7e54a59c29e3c3b7880",
+      "bytes": 264470
+    },
+    {
+      "file": "native-190.json.instances.json",
+      "sha256": "b42979a39f5480e76c11f720e60ccfbdad40678516cec96cd5d9b3b846a304d6",
+      "bytes": 980396
+    },
+    {
+      "file": "native-194.json.instances.json",
+      "sha256": "2845b0954c754ec0e982147345a5140776d18fba7fd31ff2caeb2e49097ef236",
+      "bytes": 1554847
+    },
+    {
+      "file": "native-204.json.instances.json",
+      "sha256": "8311490de32f9c4b1ba5f5fbab991dc4926c32aac6fa6bf06fd764b9994ef417",
+      "bytes": 5829979
+    },
+    {
+      "file": "native-21.json.instances.json",
+      "sha256": "43db1b35645930ed316ebcc260a1a2a169b8fe3bbf14d19886a54f1b049657d4",
+      "bytes": 42120
+    },
+    {
+      "file": "native-212.json.instances.json",
+      "sha256": "af9b9315af12f20a71a844aebf00415cfd0fc1746ffc8fbd2ca791fe8d31d4d9",
+      "bytes": 656352
+    },
+    {
+      "file": "native-213.json.instances.json",
+      "sha256": "0f96ba5e063bbf12f2ab46b83c7db8bf59d758ec59274e3dd0216130538bbe43",
+      "bytes": 1659860
+    },
+    {
+      "file": "native-215.json.instances.json",
+      "sha256": "2bc4c12174487bc0ad1b82934fce4ca05b6bdd99ee3c7872d1926c8c19dd1d7b",
+      "bytes": 1278343
+    },
+    {
+      "file": "native-220.json.instances.json",
+      "sha256": "e289acc3dbbb718ad99cb14e79ff50a1cdbefd14c0a1ce7a6c34e72df3c33934",
+      "bytes": 417277
+    },
+    {
+      "file": "native-226.json.instances.json",
+      "sha256": "a4eb9d8095fbbe75fa50a12c530bb348e6b4199a7350620903f1b2c81b0b6988",
+      "bytes": 310269
+    },
+    {
+      "file": "native-229.json.instances.json",
+      "sha256": "42f77b2a3b7fee9931597eb2934d7554cca8a41ffc21a23c320969b07d74907b",
+      "bytes": 248906
+    },
+    {
+      "file": "native-230.json.instances.json",
+      "sha256": "0e050cac81a6252cff364f460a82ec282a06fbb8e4a8240623921212be0589e2",
+      "bytes": 523654
+    },
+    {
+      "file": "native-245.json.instances.json",
+      "sha256": "373bedf92dd40c95a3eae235e81867213ff8a5596f3dc2a2b20451fb33e94c86",
+      "bytes": 3307233
+    },
+    {
+      "file": "native-250.json.instances.json",
+      "sha256": "87730daf23879eef5bbddf4d628f677476f3404d44bb2341d4ad2cecab1e22c8",
+      "bytes": 383409
+    },
+    {
+      "file": "native-261.json.instances.json",
+      "sha256": "99ba19e63bb098b47b6f9991019fb1673f075336c4f5db1b7f4a81237e65eb35",
+      "bytes": 418528
+    },
+    {
+      "file": "native-264.json.instances.json",
+      "sha256": "eb36a945bb92ac73464923662209b235cd09c41b1afabb76cb5970bad11fbd85",
+      "bytes": 870779
+    },
+    {
+      "file": "native-266.json.instances.json",
+      "sha256": "d453bc87d3d8ac7c08a2e4e727f7dbd266142cec60676374affa66a4383ed563",
+      "bytes": 875402
+    },
+    {
+      "file": "native-269.json.instances.json",
+      "sha256": "2e58c012c1c045def42f2ffc52bc8545672123ad089a17c2af3fa35d072f854d",
+      "bytes": 743118
+    },
+    {
+      "file": "native-277.json.instances.json",
+      "sha256": "00fe39e2b942c15f1b64fc47a3f48b8804faeab625ca107ff6a99ee1a343858c",
+      "bytes": 629053
+    },
+    {
+      "file": "native-282.json.instances.json",
+      "sha256": "b7b6c571f97aa9678ddc559b92c611e84c974152e071e337048c1454f67ea258",
+      "bytes": 840302
+    },
+    {
+      "file": "native-29.json.instances.json",
+      "sha256": "72ac91076b6296be6ecf1b9950becb718725d16d2ebf46d38a73ce1b5a211b92",
+      "bytes": 232308
+    },
+    {
+      "file": "native-30.json.instances.json",
+      "sha256": "b89f263d82f061721a25edb713129b856abc4a275fdd61857ccd2260f6aa2ec3",
+      "bytes": 844467
+    },
+    {
+      "file": "native-306.json.instances.json",
+      "sha256": "acb6db154afcbab28fd904c686c8575366c235b4a994759b05e48f2944f5bc2a",
+      "bytes": 320673
+    },
+    {
+      "file": "native-309.json.instances.json",
+      "sha256": "308c16b632223b833e398e4150f4ba4603171e578ae0ef26f8a8083bb0c1afe1",
+      "bytes": 387965
+    },
+    {
+      "file": "native-310.json.instances.json",
+      "sha256": "9998dc31fb9ed37e03350c5d7439e5840197405013419478c09d3c996dd7a67a",
+      "bytes": 689742
+    },
+    {
+      "file": "native-311.json.instances.json",
+      "sha256": "00d8f215539da2aab139abc4641f17c3b21976b399df6690661ce8b8ff122f79",
+      "bytes": 122887
+    },
+    {
+      "file": "native-313.json.instances.json",
+      "sha256": "df8013ee07f2fa500d5ef6c6e9dc2a6966b49920c2b39adefb07cbb2e9aff412",
+      "bytes": 78349
+    },
+    {
+      "file": "native-351.json.instances.json",
+      "sha256": "606b9c5c91199f8454d6d78aff96accdb283dcc79aa3343f6050c7171ed7befa",
+      "bytes": 1274638
+    },
+    {
+      "file": "native-354.json.instances.json",
+      "sha256": "60438651421dc5d5db6dae02d16c2f888d17e68c2cf6748383f7ae9169ec1868",
+      "bytes": 13044100
+    },
+    {
+      "file": "native-359.json.instances.json",
+      "sha256": "4f9eca89b51e86c621ea3727d582c618eaf7af40c22cf7308f0b3b9e28ed4480",
+      "bytes": 491189
+    },
+    {
+      "file": "native-362.json.instances.json",
+      "sha256": "e6378af4255e5db46f3f88cc37097e903a1acd666b3928b1fd3cb72a4b65a21e",
+      "bytes": 1498655
+    },
+    {
+      "file": "native-37.json.instances.json",
+      "sha256": "b942840cab31c7781a79d773b9b7b7fe5cd86f0425eab789df0be18ae155dbeb",
+      "bytes": 183450
+    },
+    {
+      "file": "native-371.json.instances.json",
+      "sha256": "bbabd057ab7d5fadc3f5b67e26dae0107f7c3c27ee932eee2b11c69d34880919",
+      "bytes": 212683
+    },
+    {
+      "file": "native-374.json.instances.json",
+      "sha256": "bd7dd7e9fd993be89c1df7f690e8cc1cb8aafa4118705857cc5174fcf4e1b257",
+      "bytes": 1281198
+    },
+    {
+      "file": "native-375.json.instances.json",
+      "sha256": "90219641c5c9c86f4f0f5e45f495d7050d60aadec4217160ce66d17390df8360",
+      "bytes": 649075
+    },
+    {
+      "file": "native-387.json.instances.json",
+      "sha256": "e447c9d53a1ce79a1417709d225bfbe1825a94c6837ec9bff94bd2542c540ac9",
+      "bytes": 817723
+    },
+    {
+      "file": "native-388.json.instances.json",
+      "sha256": "98f667881dd487e54e04e3154f97ea703fe28cb833a31ea2a446528377fd851a",
+      "bytes": 405228
+    },
+    {
+      "file": "native-389.json.instances.json",
+      "sha256": "1030edd56c1a8832def685c1cb33ad03303e5fffeb1bc96dbc60d91d76d89e69",
+      "bytes": 1719634
+    },
+    {
+      "file": "native-391.json.instances.json",
+      "sha256": "1a346fd7fb0d72f4dce650995749dfe7236ef004d499ab3ebd56302025b46fad",
+      "bytes": 2190688
+    },
+    {
+      "file": "native-394.json.instances.json",
+      "sha256": "3fc3b31f2bd47989a2b0f90d61577551328757d1aa95e2359393156ad5299717",
+      "bytes": 751646
+    },
+    {
+      "file": "native-398.json.instances.json",
+      "sha256": "dbd0845f4308721c98775ef2363477ddf6682126f43cbd5f391d9238936b5a31",
+      "bytes": 108576
+    },
+    {
+      "file": "native-399.json.instances.json",
+      "sha256": "685202aa65b4e9907e81dba85cc05dda1745dc312bea0848e83b32b33eec28db",
+      "bytes": 354958
+    },
+    {
+      "file": "native-40.json.instances.json",
+      "sha256": "1a60a9fd80e10b771cb97a37546ce7290261d31f0969067dfe3bb388047fac70",
+      "bytes": 2917134
+    },
+    {
+      "file": "native-410.json.instances.json",
+      "sha256": "18525d5e11c654315810a20f6f27608ba17a177eb3aa1ece9689fb1546ac3096",
+      "bytes": 859284
+    },
+    {
+      "file": "native-413.json.instances.json",
+      "sha256": "b9245325578fe08b1cab17fac338445395c5bbb048ee004783e78291a69d961b",
+      "bytes": 605285
+    },
+    {
+      "file": "native-417.json.instances.json",
+      "sha256": "bf8a0d1048c2ea286809eecd5e81e7546e700e909d5888488f49caedd571fbc7",
+      "bytes": 469745
+    },
+    {
+      "file": "native-420.json.instances.json",
+      "sha256": "6d6fdeb496c40df784552a63692fb73c8377df59a1fa08591eacd0283411eb73",
+      "bytes": 105000
+    },
+    {
+      "file": "native-422.json.instances.json",
+      "sha256": "4020173768c3fadf9c6c563680a7cab39abe13c08b6fecdfe1838d7301c50500",
+      "bytes": 162355
+    },
+    {
+      "file": "native-437.json.instances.json",
+      "sha256": "b59cd56769d3c1c88fa2f4cf377bbba677cdcbb2162b3fcfbbdeaeef38688630",
+      "bytes": 228008
+    },
+    {
+      "file": "native-442.json.instances.json",
+      "sha256": "0de385530bbc6a6dbe29db36f8a5ea01f9fe00e0708d0698a93463a85fdbd028",
+      "bytes": 59243
+    },
+    {
+      "file": "native-443.json.instances.json",
+      "sha256": "614bc411d626c8191d08461c8ea218b451611724fecac5dff0386ebbfe4f9741",
+      "bytes": 430361
+    },
+    {
+      "file": "native-445.json.instances.json",
+      "sha256": "77674a919cfe107cdad8b29603f33f0a9dd9d4136bddf660853959d4a47eaec0",
+      "bytes": 50818
+    },
+    {
+      "file": "native-450.json.instances.json",
+      "sha256": "ff8ec46b8b724f0ebb5f22d2ee0d7d1964efb321f2a780fc3da5415eac7d3b15",
+      "bytes": 236936
+    },
+    {
+      "file": "native-454.json.instances.json",
+      "sha256": "48e817207f1bc1e9d95d1b1d890e0e56da2569f2988393c6e3456a31ebeb1e19",
+      "bytes": 3144720
+    },
+    {
+      "file": "native-466.json.instances.json",
+      "sha256": "a177cfef44c2cbedef6594e1d48d7b00d91c27be1cf85fce51a84f7409eb4e3d",
+      "bytes": 10560230
+    },
+    {
+      "file": "native-469.json.instances.json",
+      "sha256": "4130c7a5b70b4536cb8875335005836c5ae6427a572e0bba084cb4f228d1f02b",
+      "bytes": 2420627
+    },
+    {
+      "file": "native-474.json.instances.json",
+      "sha256": "27bf7c76318eef4c78057e7407e31ef5b49676002259c5dc48306b7966aa54fb",
+      "bytes": 774807
+    },
+    {
+      "file": "native-475.json.instances.json",
+      "sha256": "c484627ac08b1e1580ad0564714de1f0de0499c2ccec852da149083e425ed48f",
+      "bytes": 322133
+    },
+    {
+      "file": "native-476.json.instances.json",
+      "sha256": "a70ab58786950500ad1707269d258f8f3c3c9601992f55f1c2495ed64350b933",
+      "bytes": 743926
+    },
+    {
+      "file": "native-481.json.instances.json",
+      "sha256": "104ecf7db46eed18ce57ddcf5bc2f678c706e9e70ca67581e8fb8fc7991c00b8",
+      "bytes": 11712820
+    }
+  ],
+  "savedDiagnosticEquality": true,
+  "metadataDiagnostics": 0,
+  "inspectorScope": "One many-to-one mapping: final resolved-occurrence request/canonical response checks and the exclusively resolver-driven native PUT response policy. Actual selected-rule traversal and existing-owner callbacks are captured before authored suppression. Every project exactly reproduces its fresh full-corpus configured diagnostics."
+}

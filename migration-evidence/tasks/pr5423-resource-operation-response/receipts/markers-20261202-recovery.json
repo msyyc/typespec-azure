@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "assetSha256": "facbd69141786d5d0910047aa68f18f8c4e18fca7ad22090d6590e6ff18f6b7b",
+  "indexedFilesVerified": 2773,
+  "originalNativeReceiptLinksVerified": 487,
+  "unchangedPackageArchivesVerified": 18,
+  "recomputedAssessmentFileHashesIdentical": {
+    "instance-mapping.json": "f32ac93e893e1baa83a2c8d407b5a9e5e180f669c1f22013a80d587c93b310e9",
+    "summary.json": "85e6ee48c83c10fea06993c3eb7b3b476b91612fad8d781d7836344a9de44cbd",
+    "gap-assessment.json": "9666848bc3535f83cdc70f8ec35b793b45e51b09fdae9d9149dd3849e1b24f17"
+  },
+  "commands": [
+    [
+      "C:\\Program Files\\Python313\\python.exe",
+      "-B",
+      "analyze-instances.py",
+      "--root",
+      ".",
+      "--output",
+      "instance-mapping.json"
+    ],
+    [
+      "C:\\Program Files\\Python313\\python.exe",
+      "-B",
+      "assess-gaps.py",
+      "--verify"
+    ],
+    [
+      "C:\\Program Files\\Python313\\python.exe",
+      "-B",
+      "reanalyze.py",
+      "--verify-inventory"
+    ],
+    [
+      "C:\\Program Files\\Python313\\python.exe",
+      "-B",
+      "render-instances.py",
+      "--verify"
+    ],
+    [
+      "C:\\Program Files\\Python313\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "test_instance_analysis",
+      "test_reanalyze"
+    ]
+  ],
+  "scope": "Downloaded immutable saved-input recovery and deterministic reanalysis; no whole-corpus rerun."
+}

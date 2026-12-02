@@ -26,7 +26,7 @@ MEMBERS = {
     ),
     "XmsResourceInPutResponse": (
         "xms-resource-in-put-response", "with-xms-resource",
-        "Not equivalent to extension-presence checking. TypeSpec resource declarations determine response identity, regardless of emission flags or OpenAPI overrides. PUTs omitted by resolveArmResources remain undiagnosed.",
+        "Native resource-base metadata and explicitly true custom-resource options establish response-marker eligibility. Both body-bearing 200/201 responses are checked without reading OpenAPI overrides. Resolver omissions and source/latest-version representation differences prevent an overall equivalence claim.",
     ),
     "PutGetPatchResponseSchema": (
         "put-get-patch-response-schema", "put-get-patch-schema",
@@ -55,8 +55,8 @@ SHORT_DECISIONS = {
     "supported-polymorphism": "Preserve the hierarchy; establish canonical request registration. Response ancestry support does not prove derived-request acceptance.",
     "unregistered-entity-request": "Four legacy DTO contracts lack canonical registration; review visibility/wire models rather than add recursive schema equality.",
     "upstream-identity-bug": "Confirmed resolved-object-identity bug; intentionally do not port its false positives.",
-    "native-resource-representation": "The selected body is a native resource. Marker/emission differences do not make it invalid; intentionally do not reproduce extension-level parity.",
-    "resolver-operation-gap": "Ten marked Network PUTs target models without ARM declarations. Reported in #5995; resolve the API/modeling prerequisite, not by fallback enumeration.",
+    "native-resource-representation": "Source marker metadata qualifies, but the retained Swagger marker differs. Investigate the exact source/version/ancestry binding; registration or custom-declaration presence alone is no longer sufficient.",
+    "resolver-operation-gap": "Annotated PUTs with incomplete ARM resource registrations are absent from resolver collections. Fresh evidence includes Network, Compute, GuestConfiguration and SQL. Resolve the #5995 API/modeling prerequisite, not by fallback enumeration.",
     "standalone-operation-prerequisite": "Standalone operations violate required interface authoring. The prerequisite is not credited as a body diagnostic.",
     "response-resource-policy": "Inspect the exact selected native body, resolver exposure and callbacks; no extension-based inference or unrelated-warning credit.",
 }
@@ -303,13 +303,13 @@ def render(root):
         ],
         "XmsResourceInPutResponse": [
             ("Resolver-exposed ARM PUT, every body-bearing 200 and 201", "Covered",
-             "Resolved resources, native resource-base ancestry, virtual and existing custom declarations are accepted. Arrays, scalars and lookalike DTOs fail. A canonical response warning avoids a duplicate resource-identity warning."),
-            ("Extension overrides and custom emission options", "Intentional difference",
-             "They neither create nor erase native resource identity. The linter does not inspect extensions or simulate emitted Swagger."),
+             "Actual response ancestry must have resource-base metadata or a true custom-resource option. Registration and virtual/custom declaration presence alone do not qualify. A canonical response warning avoids a duplicate response warning."),
+            ("Custom resource options and inherited markers", "Covered native metadata contract",
+             "False without a qualifying ancestor is rejected; a true ancestor remains sufficient through a false child. The linter does not read extensions or simulate emitted Swagger."),
             ("Absent/void body and non-PUT operations", "Outside this check",
              "Body/status rules own absent bodies; the added resource-identity check applies only to PUT."),
             ("PUTs omitted by resolveArmResources", "Missing",
-             "Ten marked Network PUTs are absent from both resolver collections. Issue #5995 tracks the prerequisite; there is no fallback enumeration."),
+             "Marker-ineligible annotated PUTs are absent from both resolver collections. Fresh metadata retains every affected Network, Compute, GuestConfiguration and SQL context. Issue #5995 tracks the mechanism; there is no fallback enumeration."),
         ],
         "PutGetPatchResponseSchema": [
             ("Resolved lifecycle actual success responses and list items", "Covered canonical-resource policy",
@@ -419,11 +419,11 @@ Fresh TypeSpec linter execution at `{task['candidateCommit'][:9]}` succeeded for
 
 **Counting:** The selected rule emitted {summary['nativeRaw']} configured diagnostics: {selected_configured} are attributed to the original comparisons and {additional} concern different canonical, missing-body or source-version policies. The scoped total also includes {owner_configured} configured owning diagnostics and {captured} corresponding captured suppressed diagnostics. Thus **`{attributed} = ({summary['nativeRaw']} - {additional}) + {owner_configured} + {captured}`**. Distinct diagnostics remain distinct even when they concern the same check. [Full inclusion/exclusion and callback inventory](instance-correspondence.md), [scoped count components](diagnostic-count-components.json).
 
-**Analysis:** Corresponding diagnostics cover **{diagnosed} of {contexts} original check contexts**. A context identifies the Swagger rule, frozen project, resolved document, route and exact schema comparison; it is neither a diagnostic nor a confirmed service defect. The {contexts - diagnosed} contexts without corresponding findings include confirmed Swagger false positives, resource-marker policy differences, resolver omissions and unresolved resource/contract associations. Resolver-omitted LIST/PATCH-only occurrences are explicitly outside the implementation's traversal, not evidence of compliance. Canonical resource consistency does not implement arbitrary cross-method structural equality.
+**Analysis:** Corresponding diagnostics cover **{diagnosed} of {contexts} original check contexts**. A context identifies the Swagger rule, frozen project, resolved document, route and exact schema comparison; it is neither a diagnostic nor a confirmed service defect. The {contexts - diagnosed} contexts without corresponding findings include confirmed Swagger false positives, resolver omissions and unresolved resource/contract associations. The former marker-policy bucket is now one diagnosed context and eight existing resolver omissions, not nine accepted semantic differences. Resolver-omitted LIST/PATCH-only occurrences are explicitly outside the implementation's traversal, not evidence of compliance. Canonical resource consistency does not implement arbitrary cross-method structural equality.
 
 See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the complete signed reconciliation. All four [member assessments](gap-analysis.md) retain their own semantic limits; equal totals or project overlap cannot establish equivalent-defect coverage.
 
-**Resolver tradeoff:** Configured findings decreased by 16: 15 GET and one POST canonical comparisons previously outside the four Swagger checks. Fresh attributed counts and the scoped gap are unchanged. [Every removed target, resolver classification and code-backed examples](resolver-analysis.md).
+**Current change:** Lifecycle checks use explicit loops for each resolved occurrence. PUT marker eligibility now depends on resource-base metadata or a true custom-resource option, not registration alone. [Exact diagnostic changes and their disposition](marker-analysis.md) remain separate from the [historical resolver change](resolver-analysis.md).
 
 ## 3. Why diagnostic counts differ
 
@@ -437,7 +437,7 @@ See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the comp
 | Resolved lifecycle success bodies and list items | Covered canonical policy | Actual HTTP bodies and collection items use the resolved association; a warning is reported once per offending operation. This is not a generic structural cross-method matcher. [Success checks](members/ConsistentResponseSchemaForPut/migration.md), [lifecycle/list checks](members/PutGetPatchResponseSchema/migration.md). |
 | Body-bearing PUT 200 and 201 resource identity | Covered for resolver-exposed ARM operations | Every body-bearing success payload is checked. Scalars, arrays and lookalike DTOs fail; canonical response failures avoid duplicate identity warnings. [Resource identity](members/XmsResourceInPutResponse/migration.md). |
 | Same model at several scopes; equal bodies; resource ancestry | Covered controls | Four scope regressions also passed on the previous implementation, so they do not prove a historical miss. Multipart requests remain exempt; bodyless success responses stay with body/status policies. [Validation](validation.json). |
-| Marker/emission options versus resource declarations | Intentional policy difference | Resolved/native/custom/virtual identity is retained. This change does not tighten the separate custom-marker option policy or simulate extension presence. [Evidence](gap-analysis.md#native-resource-representation). |
+| True custom-resource options and inherited markers | Covered native metadata policy | A true option or resource-base ancestry qualifies; registration, virtual declarations and false custom options alone do not. Inherited true markers remain valid. No extension inspection or emission simulation. [Change evidence](marker-analysis.md). |
 | Unresolved resources and legacy operation/parent contracts | Missing / unresolved | LIST/PATCH-only resource occurrences and marked non-resource PUTs can be omitted by the resolver; no legacy discovery fallback is added. Genuine uncovered comparisons and modeling decisions remain visible. [Resolver gap](gap-analysis.md#resolver-operation-gap), [contract gaps](gap-analysis.md#unresolved-contracts). |
 
 ## NOTES
@@ -445,7 +445,7 @@ See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the comp
 - **Inputs:** Source `{task['candidateCommit'][:9]}`, actual core `{task['coreCommit'][:9]}`, frozen specs `{task['specsCommit'][:9]}`. Fresh source-program analysis reuses sealed latest-version Swagger and its staging supplement; no Swagger regeneration or version-aligned equivalence claim. [Provenance and recovery](evidence-details.md#assessment-boundary).
 - **Counting:** Original configured observations, exclusions, fresh suppressed callbacks and all member scopes are retained in [exact correspondence](instance-correspondence.md), [coverage accounting](gap-assessment.json) and [count components](diagnostic-count-components.json). Suppression capture covers the inspected affected union, including previously diagnosed projects, not every suppressed declaration.
 - **Validation:** Assessed unit/build/lint/docs, selected/injected controls and full-corpus results: [validation receipt](validation.json). Pending or historical external CI is not a current pass. [CI and recovery limits](evidence-details.md#validation-and-ci).
-- **Separate follow-ups:** [Closed compatibility suppression proposal #48087](https://github.com/Azure/azure-rest-api-specs/pull/48087) and [draft registration PR #47952](https://github.com/Azure/azure-rest-api-specs/pull/47952) are not refreshed or credited in frozen counts. [Companion limits](companion-suppressions.md), [registration compatibility evidence](gap-analysis.md#compatibility-gated-spec-follow-ups).
+- **Separate follow-ups:** [Closed public compatibility suppression proposal #48087](https://github.com/Azure/azure-rest-api-specs/pull/48087), [private draft companion (access required)](https://github.com/Azure/azure-rest-api-specs-pr/pull/31526), and [draft registration PR #47952](https://github.com/Azure/azure-rest-api-specs/pull/47952) remain separate proposals, not frozen-corpus credit. This cycle does not reopen or rebuild suppression branches. [Companion limits](companion-suppressions.md), [registration compatibility evidence](gap-analysis.md#compatibility-gated-spec-follow-ups).
 """
 
     lines = [
@@ -453,6 +453,10 @@ See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the comp
         "This appendix separates measured diagnostic coverage, semantic cause and recommended action. "
         "Recommendations are not approved policy retirements. [Migration assessment](migration.md).", "",
         "## Difference groups", "", *difference_table(),
+        '<a id="native-resource-representation"></a>', "## Marker-policy reassessment", "",
+        "The former nine marker-policy contexts are now one diagnosed SQL check and eight resolver omissions. "
+        "They are not retained as accepted semantic differences. "
+        "[Exact source/wire evidence, changed classifications and regression](marker-analysis.md).", "",
         '<a id="corroborated-count-only"></a>', "## Already-diagnosed count differences", "",
         "The following connected components have corresponding diagnostics but different raw cardinalities. "
         "Shared selected/owning callbacks are counted once, and distinct owning reports remain distinct. "
@@ -653,7 +657,7 @@ See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the comp
                 f'{", ".join(predicate["mappedSwaggerGroups"]) or "(no attributed selected check)"} |'
             )
     inventory.extend([
-        "", "[Metadata execution receipt](receipts/resolver-20261125-attestation.json) records the one mapping "
+        "", "[Metadata execution receipt](receipts/markers-20261202-attestation.json) records the one mapping "
         "pass, exact saved-diagnostic reproduction, full-graph hashes and relevant-target compaction. "
         "[Reproduction and limitations](evidence-details.md#read-recount-and-regenerate).",
     ])

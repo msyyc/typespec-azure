@@ -6,12 +6,12 @@ Project overlap is a population guard, not member-check coverage. This is one ma
 
 All 487 projects succeeded. Swagger projects: 57; TypeSpec: 58; both: 46; Swagger-only: 11; TypeSpec-only: 12.
 
-Raw directional excess: Swagger-higher 215; TypeSpec-higher 49; absolute difference 264. Source-location and JSON-path summaries are conservative identities, not equivalent violations.
+Raw directional excess: Swagger-higher 214; TypeSpec-higher 49; absolute difference 263. Source-location and JSON-path summaries are conservative identities, not equivalent violations.
 
 | Project                                                                                                                                   | Swagger raw | TypeSpec raw | TypeSpec minus Swagger | Absolute difference | Relative difference |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------------ | ---------------------- | ------------------- | ------------------- |
 | [`specification/network/resource-manager/Microsoft.Network/Network/Network`](instances/p-199707c82451.md)                                 | 170         | 0            | -170                   | 170                 | 1.000000            |
-| [`specification/sql/resource-manager/Microsoft.Sql/SQL`](instances/p-5941c238374d.md)                                                     | 20          | 9            | -11                    | 11                  | 0.550000            |
+| [`specification/sql/resource-manager/Microsoft.Sql/SQL`](instances/p-5941c238374d.md)                                                     | 20          | 10           | -10                    | 10                  | 0.500000            |
 | [`specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`](instances/p-6e7cc89a7ebd.md)                       | 22          | 30           | 8                      | 8                   | 0.266667            |
 | [`specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`](instances/p-da92c978c97e.md)                                   | 6           | 1            | -5                     | 5                   | 0.833333            |
 | [`specification/postgresql/DBforPostgreSQL.Management`](instances/p-43a32290b79b.md)                                                      | 9           | 4            | -5                     | 5                   | 0.555556            |

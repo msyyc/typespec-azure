@@ -1,0 +1,81 @@
+{
+  "task": "fix5423-native-markers-20261202T081338019",
+  "coordinator": "ed287c74-4a15-4038-9206-f5afa7a6eb6d",
+  "candidateCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+  "coreCommit": "3afe635c987fb3eb88f004d1cc9f1eb51af41fbe",
+  "previousCandidateCommit": "b8f0af82a68243bb4a6a6f38a91ca9b2149c589f",
+  "previousNativeCandidateCommit": "d40a080ddf7e504a40e0eaf3aa4c8aeede40b9f4",
+  "specsCommit": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+  "toolingCommit": "402e3fb202e9a16f0a8c7dfc1b799098cfba879d",
+  "descriptorMetadataCommit": "1c9d2b0e6a596754af1aa793b1906ff3c4ef2bd6",
+  "baselineIdentity": "aceebb4ebf1ae78205105a94337046d18e583472bd1ebf782effca1e24a75995",
+  "supplementIdentity": "e0a2c22b857b13fa8ccf318bff1c8a6beaf367e1a1210cbc71cf7161fd86d482",
+  "mappings": [
+    {
+      "name": "native-resource-contract",
+      "validatorRules": [
+        "PutRequestResponseSchemeArm",
+        "ConsistentResponseSchemaForPut",
+        "PutGetPatchResponseSchema",
+        "XmsResourceInPutResponse"
+      ],
+      "nativeRules": [
+        "@azure-tools/typespec-azure-resource-manager/arm-resource-operation-response"
+      ],
+      "supplementalOwners": [
+        "@azure-tools/typespec-azure-resource-manager/no-response-body",
+        "@azure-tools/typespec-azure-core/response-schema-problem"
+      ]
+    }
+  ],
+  "nativeContract": {
+    "enumeration": "Only resolveArmResources exposes resource occurrence associations and provider operations; no getArmResource/getArmResourceOperationList discovery or alternate HTTP/path fallback.",
+    "association": "Each occurrence's type is canonical for its lifecycle requests and success responses/list items; distinct scopes and paths are not collapsed by model.",
+    "resourceIdentity": "Actual PUT response payload ancestry has native Azure resource-base metadata or getCustomResourceOptions(...).isAzureResource === true. Resolved registration, virtual resource and custom-declaration presence alone do not satisfy the marker requirement. No extension reads or emission simulation.",
+    "diagnostics": "Request comparisons deduplicated by actual operation and expected model; canonical response warning once per operation after comparing relevant associations; no redundant resource-identity warning.",
+    "knownBoundary": "LIST/PATCH-only occurrence omission is retained, measured and documented; public resolver internals are outside this PR.",
+    "version": "Source declaration view versus retained latest-version Swagger; not universal version alignment.",
+    "direction": [
+      "https://github.com/Azure/typespec-azure/issues/6053#issuecomment-6927770475",
+      "https://github.com/Azure/typespec-azure/pull/5423#discussion_r4688566556"
+    ]
+  },
+  "resources": {
+    "candidate": "$CANDIDATE_ROOT",
+    "specs": "$SPECS_ROOT",
+    "evidence": "$EVIDENCE_ROOT",
+    "tooling": "$TOOLING_ROOT",
+    "packages": "$RUN_ROOT\\packages",
+    "baseline": "$BASELINE_ROOT",
+    "supplement": "$STAGING_ROOT"
+  },
+  "runtime": {
+    "node": "26.13.0",
+    "nodeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+    "candidateBuildNode": "26.5.0",
+    "specsPackageManager": "pnpm@12.6.0",
+    "specsPnpmDirectory": "$USER_PROFILE\\AppData\\Local\\mise\\installs\\pnpm\\12.6.0",
+    "candidatePackageManager": "pnpm@11.10.0",
+    "registry": "https://packagefeedproxy.microsoft.io/npm/"
+  },
+  "artifactCount": 18,
+  "expensiveGate": {
+    "question": "Validate lifecycle-loop invariance and native true-marker eligibility; investigate every added/removed diagnostic and refresh all four Swagger member assessments.",
+    "population": 487,
+    "nativeInvocations": 1,
+    "concurrency": 2,
+    "filter": null,
+    "limit": null,
+    "estimatedNativeMinutes": "45-90 plus preparation, 10-25 minutes affected-union metadata capture, attribution and publication",
+    "budget": "One stabilized full native candidate plus bounded fresh affected-union suppression/association inspection; no user-imposed ceiling. Preserve failures and investigate instead of reducing population.",
+    "baselinePolicy": "frozen-reference",
+    "swaggerGeneration": "not-run",
+    "validatorExecution": "not-run",
+    "selectedControls": 43,
+    "portableControls": 37,
+    "nonApplicableControls": 6,
+    "portableSelection": "^(?!.*evaluates injected resource-group rule)",
+    "preflightPolicyChanges": "Custom marker false now expects a warning. Added inherited true-marker, unmarked virtual response and resolved-but-unmarked canonical response controls. Retain all other prior applicable controls.",
+    "invalidatedEvidence": "All native observations, callbacks and marker classifications need fresh execution. Shared Swagger baseline/supplement remain immutable."
+  }
+}

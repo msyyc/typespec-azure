@@ -57,17 +57,18 @@ DECISIONS = {
     ),
     "native-resource-representation": (
         "Native resource identity differs from emitted marker presence", "Keep native semantics",
-        "The exact selected source body is a declared native resource, while frozen Swagger lacks its marker. "
-        "Resolved resource membership, resource-base ancestry, virtual resources and explicit custom declarations establish identity; "
-        "custom emission flags and OpenAPI overrides do not change it. This is an intentional representation "
-        "difference, not a diagnosed native violation or proof of marker-level equivalence.",
+        "The exact source and selected body have qualifying resource-base metadata or a true custom-resource option, "
+        "while frozen Swagger lacks its marker. Registration, virtual declarations and custom-option presence alone "
+        "are no longer sufficient. Inspect the retained source/version/reference and ancestry binding; "
+        "the TypeSpec check does not read OpenAPI overrides or establish emitted-marker equivalence.",
     ),
     "resolver-operation-gap": (
-        "Marked PUTs on non-ARM targets are omitted by the resolver", "API/modeling prerequisite; no fallback",
-        "Ten Microsoft.Network interface PUTs have non-resource selected bodies and action metadata targeting models "
-        "without ARM resource declarations. They are project-owned in an ARM namespace, but appear in neither resolved "
-        "resources nor providerOperations: the resource scan cannot discover their targets, while provider enumeration "
-        "excludes marked operations. Exact-head and three minimal marked/unmarked controls confirm the mechanism. "
+        "Marker-ineligible PUTs are omitted by the resolver", "API/modeling prerequisite; no fallback",
+        "The selected response bodies lack resource-base metadata and true custom-resource options. Their operations "
+        "are project-owned in ARM namespaces, but appear in neither resolved resources nor providerOperations: "
+        "the resource scan cannot discover complete resource registrations for their targets, while provider "
+        "enumeration excludes annotated operations. Fresh source/selected metadata covers Network, Compute, "
+        "GuestConfiguration and SQL; the earlier marked/unmarked controls explain the shared discovery mechanism. "
         "Azure/typespec-azure#5995 requests explicit prerequisite diagnostics or an unresolved-operation representation; "
         "do not promote DTOs into resources or bypass the resolver. This differs from #5994's registered-model "
         "LIST/PATCH-only omission and #5899's split identities.",

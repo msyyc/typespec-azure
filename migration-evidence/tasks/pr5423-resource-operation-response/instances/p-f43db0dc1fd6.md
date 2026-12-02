@@ -193,7 +193,7 @@
             "name": "TypeSpec.Http.OkResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_3bbaf28a86666bc7272d133b65f0ed9f/node_modules/@typespec/http/lib/main.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_c95db64e92e6f8d7b88825a57c1df638/node_modules/@typespec/http/lib/main.tsp",
               "line": 54,
               "column": 7
             },
@@ -319,7 +319,7 @@
             "name": "Azure.ResourceManager.ArmResponse<Microsoft.Marketplace.PrivateStore>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d9e44c01360e3f74ee605d4aa55553ab/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 19,
               "column": 7
             },
@@ -672,7 +672,7 @@
             "name": "TypeSpec.Http.OkResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_3bbaf28a86666bc7272d133b65f0ed9f/node_modules/@typespec/http/lib/main.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_c95db64e92e6f8d7b88825a57c1df638/node_modules/@typespec/http/lib/main.tsp",
               "line": 54,
               "column": 7
             },
