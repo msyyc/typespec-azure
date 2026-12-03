@@ -67,15 +67,35 @@
     },
     {
       "behavior": "Existing resource-manager default activation and authored source suppressions remain effective.",
-      "injectedControls": ["existing-resource-manager-default-policy", "authored-latest-suppression"],
+      "injectedControls": [
+        "existing-resource-manager-default-policy",
+        "authored-latest-suppression"
+      ],
       "result": "passed"
     },
     {
       "behavior": "All four actual final rule-documentation snippets compile through the public package Tester with the registered rule enabled and exact diagnostic targets/messages.",
       "documentation": "packages/typespec-azure-resource-manager/src/rules/arm-common-types-version.md",
       "documentationSha256": "2955b7c407a98602e0eeba25ed1f0d422ab518160aec3478b4f218927d9f57d9",
-      "snippetLines": [[16, 17], [23, 31], [39, 41], [49, 59]],
+      "snippetLines": [
+        [16, 17],
+        [23, 31],
+        [39, 41],
+        [49, 59]
+      ],
       "result": "passed"
+    }
+  ],
+  "reviewFollowups": [
+    {
+      "commit": "007f5edf30d471729e8dd11dbd6f033d01be4924",
+      "parent": "2d9db4ea1d54b84702dc2da75c99f0036c836b75",
+      "kind": "documentation-only",
+      "documentationSha256": "923ec75a6f5cca9b5f8c6b330c3e8b45ff0d414bef5e18e2d11f6271a091b38d",
+      "historicalValidatedDocumentationSha256": "2955b7c407a98602e0eeba25ed1f0d422ab518160aec3478b4f218927d9f57d9",
+      "allFourTypeSpecFencesUnchanged": true,
+      "validation": "Focused formatting and spelling on both changed Markdown files; complete diff and published-blob readback. No new compilation, unit or corpus run claimed.",
+      "mainSync": "Canonical main 1baa535340e9e34f44b85f33fbe13ab464857c5a already contained; normal push unchanged."
     }
   ],
   "limits": [

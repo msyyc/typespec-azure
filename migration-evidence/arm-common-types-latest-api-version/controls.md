@@ -71,3 +71,13 @@ All paths below are under `packages/samples/specs/resource-manager/`. Existing c
 | `resource-common-properties/private-links/main.tsp` | `2023-11-01-preview`       | `v5`                | Demonstrates older private-link schema compatibility     |
 
 The final sample's historical `2023-08-01` member retains `v4` **without a suppression**: historical older selection is compliant under the recovered policy. The complete sample test selection passed.
+
+## Documentation review follow-up
+
+Commit `007f5edf30d471729e8dd11dbd6f033d01be4924` changes only the rule Markdown and its existing unreleased change-note prose relative to parent `2d9db4ea1d54b84702dc2da75c99f0036c836b75`. It clarifies API/GA SDK compatibility, qualifies the upgrade example for services without a GA SDK, simplifies the Swagger mapping without dropping its scope limitations, and removes configuration omission as a reason to suppress.
+
+Focused Prettier and CSpell checks passed for the two changed Markdown files, using the checked-in configuration and existing installed tools. The first spelling command selected zero files; it was corrected with explicit `--files`, `--force-check`, `--no-gitignore`, and `--no-config-search`, and then checked both files with zero issues. The complete diff and both published source blobs were read back.
+
+The original validated document at `55770151a2ae8df4ad6baae90482f4f164424ea3` matches the recorded SHA-256 `2955b7c407a98602e0eeba25ed1f0d422ab518160aec3478b4f218927d9f57d9`. All four current TypeSpec code fences are byte-identical to those original accepted snippets. The current prose document has SHA-256 `923ec75a6f5cca9b5f8c6b330c3e8b45ff0d414bef5e18e2d11f6271a091b38d`; the old full-document hash and snippet line ranges remain historical, not updated execution receipts.
+
+No production, helper, registration, ruleset, dependency, test or core inputs changed in this review cycle. No new native unit, corpus or snippet-compilation run is required or claimed. Canonical main `1baa535340e9e34f44b85f33fbe13ab464857c5a` was already contained in the published head; the requested synchronization and normal push were no-ops. This does not relabel the older runtime closure or establish final-head CI readiness.
