@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T07:31:03.076Z",
+  "rule": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties",
+  "swaggerValidators": [
+    "PatchBodyParametersSchema",
+    "ConsistentPatchProperties",
+    "UnSupportedPatchProperties",
+    "PatchPropertiesCorrespondToPutProperties"
+  ],
+  "inputs": {
+    "candidateRepository": "https://github.com/Azure/typespec-azure",
+    "consolidationCommit": "7dbbd9555574809160add98fb8fb43bf0e6d1c58",
+    "publishedPrHeadCommit": "e8d3f5585b94d6ae05f0c16f0a7a8b2d0f3a3ce8",
+    "coreCommit": "d27e499be722442be9a5b5332b11cb99324b924c",
+    "specsRepository": "https://github.com/Azure/azure-rest-api-specs",
+    "specsCommit": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+    "baselineIdentity": "aceebb4ebf1ae78205105a94337046d18e583472bd1ebf782effca1e24a75995",
+    "stagingSupplementIdentity": "e0a2c22b857b13fa8ccf318bff1c8a6beaf367e1a1210cbc71cf7161fd86d482",
+    "nativeMode": "target-only",
+    "scope": "source"
+  },
+  "corpus": {
+    "selectedProjects": 487,
+    "assessableProjects": 487,
+    "unassessedProjects": 0,
+    "validatorProjects": 361,
+    "nativeProjects": 133,
+    "overlapProjects": 133,
+    "validatorOnlyProjects": 228,
+    "nativeOnlyProjects": 0,
+    "validatorRawCount": 2289,
+    "validatorFileIndependentCount": 1171,
+    "nativeRawCount": 1429,
+    "nativeAlignedCount": 1429,
+    "nativeUniqueSourceTargets": 1020
+  },
+  "swaggerMembers": [
+    {
+      "rule": "PatchBodyParametersSchema",
+      "rawCount": 715,
+      "projectCount": 97,
+      "coveredByNativeProjects": 95,
+      "validatorOnlyProjects": 2
+    },
+    {
+      "rule": "ConsistentPatchProperties",
+      "rawCount": 150,
+      "projectCount": 26,
+      "coveredByNativeProjects": 26,
+      "validatorOnlyProjects": 0
+    },
+    {
+      "rule": "UnSupportedPatchProperties",
+      "rawCount": 110,
+      "projectCount": 45,
+      "coveredByNativeProjects": 40,
+      "validatorOnlyProjects": 5
+    },
+    {
+      "rule": "PatchPropertiesCorrespondToPutProperties",
+      "rawCount": 1314,
+      "projectCount": 335,
+      "coveredByNativeProjects": 111,
+      "validatorOnlyProjects": 224
+    }
+  ],
+  "nativeByMessageKind": {
+    "required": {
+      "raw": 478,
+      "uniqueSourceMessages": 398,
+      "projects": 78
+    },
+    "default": {
+      "raw": 443,
+      "uniqueSourceMessages": 390,
+      "projects": 71
+    },
+    "missing": {
+      "raw": 361,
+      "uniqueSourceMessages": 230,
+      "projects": 33
+    },
+    "immutable": {
+      "raw": 138,
+      "uniqueSourceMessages": 130,
+      "projects": 42
+    },
+    "incompatibleType": {
+      "raw": 4,
+      "uniqueSourceMessages": 1,
+      "projects": 1
+    },
+    "nonObjectBody": {
+      "raw": 2,
+      "uniqueSourceMessages": 2,
+      "projects": 2
+    },
+    "missingBody": {
+      "raw": 2,
+      "uniqueSourceMessages": 2,
+      "projects": 2
+    },
+    "emptyBody": {
+      "raw": 1,
+      "uniqueSourceMessages": 1,
+      "projects": 1
+    }
+  },
+  "newChecksEvidence": {
+    "incompatibleType": [
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "sourceFile": "models.tsp",
+        "line": 5735,
+        "message": "The type of PATCH property 'identity.userAssignedIdentities' must be compatible with the resource property."
+      },
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "sourceFile": "models.tsp",
+        "line": 5735,
+        "message": "The type of PATCH property 'identity.userAssignedIdentities' must be compatible with the resource property."
+      },
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "sourceFile": "models.tsp",
+        "line": 5735,
+        "message": "The type of PATCH property 'identity.userAssignedIdentities' must be compatible with the resource property."
+      },
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "sourceFile": "models.tsp",
+        "line": 5735,
+        "message": "The type of PATCH property 'identity.userAssignedIdentities' must be compatible with the resource property."
+      }
+    ],
+    "missingBody": [
+      {
+        "project": "specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub",
+        "sourceFile": "ProviderMonitorSetting.tsp",
+        "line": 42,
+        "message": "The PATCH operation must have a request body."
+      },
+      {
+        "project": "specification/quota/resource-manager/Microsoft.Quota/Quota",
+        "sourceFile": "GroupQuotaSubscriptionId.tsp",
+        "line": 98,
+        "message": "The PATCH operation must have a request body."
+      }
+    ],
+    "nonObjectBody": [
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "sourceFile": "InferenceEndpoint.tsp",
+        "line": 143,
+        "message": "The request body of a PATCH must be a model with a subset of resource properties."
+      },
+      {
+        "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+        "sourceFile": "TomcatWebApplications.tsp",
+        "line": 40,
+        "message": "The request body of a PATCH must be a model with a subset of resource properties."
+      }
+    ],
+    "emptyBody": [
+      {
+        "project": "specification/netapp/resource-manager/Microsoft.NetApp/NetApp",
+        "sourceFile": "Snapshot.tsp",
+        "line": 116,
+        "message": "The PATCH request body must contain at least one updatable property."
+      }
+    ]
+  },
+  "deltaVsPriorPr5294": {
+    "priorRaw": 1413,
+    "consolidatedRaw": 1429,
+    "deltaRaw": 16,
+    "changedProjects": [
+      {
+        "project": "specification/netapp/resource-manager/Microsoft.NetApp/NetApp",
+        "priorPr5294Raw": 42,
+        "consolidatedRaw": 43,
+        "delta": 1,
+        "validatorRaw4Rules": 55,
+        "kinds": {
+          "immutable": 4,
+          "default": 26,
+          "required": 11,
+          "missing": 1,
+          "emptyBody": 1
+        }
+      },
+      {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "priorPr5294Raw": 11,
+        "consolidatedRaw": 16,
+        "delta": 5,
+        "validatorRaw4Rules": 27,
+        "kinds": {
+          "required": 5,
+          "missing": 3,
+          "default": 3,
+          "incompatibleType": 4,
+          "nonObjectBody": 1
+        }
+      },
+      {
+        "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+        "priorPr5294Raw": 17,
+        "consolidatedRaw": 18,
+        "delta": 1,
+        "validatorRaw4Rules": 10,
+        "kinds": {
+          "immutable": 17,
+          "nonObjectBody": 1
+        }
+      },
+      {
+        "project": "specification/oracle/resource-manager/Oracle.Database/OracleDatabase",
+        "priorPr5294Raw": 0,
+        "consolidatedRaw": 7,
+        "delta": 7,
+        "validatorRaw4Rules": 12,
+        "kinds": {
+          "default": 7
+        }
+      },
+      {
+        "project": "specification/quota/resource-manager/Microsoft.Quota/Quota",
+        "priorPr5294Raw": 1,
+        "consolidatedRaw": 2,
+        "delta": 1,
+        "validatorRaw4Rules": 3,
+        "kinds": {
+          "missingBody": 1,
+          "required": 1
+        }
+      },
+      {
+        "project": "specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub",
+        "priorPr5294Raw": 0,
+        "consolidatedRaw": 1,
+        "delta": 1,
+        "validatorRaw4Rules": 1,
+        "kinds": {
+          "missingBody": 1
+        }
+      }
+    ]
+  },
+  "localValidation": {
+    "unitTestFiles": [
+      "test/rules/no-unsafe-patch-body-properties.test.ts",
+      "test/rules/patch-operations.test.ts"
+    ],
+    "unitTestsPassed": 138,
+    "unitTestsFailed": 0,
+    "build": "passed",
+    "format": "passed",
+    "lint": "passed"
+  }
+}
