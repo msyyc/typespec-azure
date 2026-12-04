@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-d6c6d92c9a0f4dc9"></a>
-
 ## PutRequestResponseSchemeArm: d6c6d92c9a0f4dc9
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "ApiCreateOrUpdateParameter"]
+          "pointer": [
+            "definitions",
+            "ApiCreateOrUpdateParameter"
+          ]
         },
         "topLevelResolvedSchemaSha256": "363605794ce5370a178f9ed0d30b028292c451ca4d96ed2df4ea97d35343ef03",
         "xmsResourceInHierarchy": false
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -184,7 +192,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -274,7 +284,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -327,7 +339,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -358,7 +370,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -404,14 +416,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:2"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:0"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:0"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-a0043bfa2f35690b"></a>
-
 ## PutRequestResponseSchemeArm: a0043bfa2f35690b
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/tagDescriptions/{tagDescriptionId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -433,7 +446,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "TagDescriptionCreateParameters"]
+          "pointer": [
+            "definitions",
+            "TagDescriptionCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "9c0cb49ed5c5e448a07c79805376082884f3f13e0acbf54542f05554bdc9a986",
         "xmsResourceInHierarchy": false
@@ -445,7 +461,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagDescriptionContract"]
+            "pointer": [
+              "definitions",
+              "TagDescriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "4d8cb28b326ff5d4e2d2faf013368db0b1ef964f7cfae31ec2390e578598dda8",
           "xmsResourceInHierarchy": true
@@ -456,7 +475,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagDescriptionContract"]
+            "pointer": [
+              "definitions",
+              "TagDescriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "4d8cb28b326ff5d4e2d2faf013368db0b1ef964f7cfae31ec2390e578598dda8",
           "xmsResourceInHierarchy": true
@@ -592,7 +614,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagDescriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagDescriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -682,7 +706,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagDescriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagDescriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -735,7 +761,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -766,7 +792,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -812,14 +838,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:13"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:1"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:1"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-07a4fba5ab458883"></a>
-
 ## PutRequestResponseSchemeArm: 07a4fba5ab458883
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/certificates/{certificateId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -841,7 +868,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "CertificateCreateOrUpdateParameters"]
+          "pointer": [
+            "definitions",
+            "CertificateCreateOrUpdateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "7af06c99db4f6c497a09278c2a736f7f716de8a4d6226f0d4ed89d8c729969eb",
         "xmsResourceInHierarchy": false
@@ -853,7 +883,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "CertificateContract"]
+            "pointer": [
+              "definitions",
+              "CertificateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a3a0b842e4c4b9e2d06e0c8d2eb6decc0a08c994c491718e26f8e15f59956cff",
           "xmsResourceInHierarchy": true
@@ -864,7 +897,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "CertificateContract"]
+            "pointer": [
+              "definitions",
+              "CertificateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a3a0b842e4c4b9e2d06e0c8d2eb6decc0a08c994c491718e26f8e15f59956cff",
           "xmsResourceInHierarchy": true
@@ -1000,7 +1036,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.CertificateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.CertificateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1090,7 +1128,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.CertificateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.CertificateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1143,7 +1183,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -1174,7 +1214,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -1220,14 +1260,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:14"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:2"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:2"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-4f6894b5bb1a95e3"></a>
-
 ## PutRequestResponseSchemeArm: 4f6894b5bb1a95e3
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/gateways/{gatewayId}/apis/{apiId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -1249,7 +1290,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "AssociationContract"]
+          "pointer": [
+            "definitions",
+            "AssociationContract"
+          ]
         },
         "topLevelResolvedSchemaSha256": "c75d4d19d10c66b594cf9796278689071f772965d934455e095e5cdaeef895fd",
         "xmsResourceInHierarchy": true
@@ -1261,7 +1305,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -1272,7 +1319,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -1418,7 +1468,7 @@
             "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.ApiContract>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 19,
               "column": 7
             },
@@ -1455,7 +1505,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1508,7 +1560,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.ApiContract>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 363,
               "column": 7
             },
@@ -1545,7 +1597,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1598,7 +1652,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -1629,7 +1683,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -1671,14 +1725,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:3"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:3"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Gateway API association and storage migration use command/association inputs rather than the parent resource model. GatewayApi is registered as action, has a different ApiContract response and explicitly suppresses the current ARM rule. Do not compare its input to the Gateway parent simply because its verb is PUT. Review API design and justified exceptions separately rather than widening this resource listener.
+**Gap analysis and decision:** Gateway API association and storage migration use command/association inputs rather than replacing the parent resource. Do not assume every @put action takes the parent resource model as its request body.
 
 <a id="s-a24e9f05205ca77e"></a>
-
 ## PutRequestResponseSchemeArm: a24e9f05205ca77e
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/groups/{groupId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -1700,7 +1755,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "GroupCreateParameters"]
+          "pointer": [
+            "definitions",
+            "GroupCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "15b2324645f4d9e2302640f032b43b5e17bfba1eafe43ab46059fec1c71b8687",
         "xmsResourceInHierarchy": false
@@ -1712,7 +1770,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "GroupContract"]
+            "pointer": [
+              "definitions",
+              "GroupContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "71477ed63f310d12c08eb6ba518429cd169eeaa2ad808f4aaa89e6c77eec84a4",
           "xmsResourceInHierarchy": true
@@ -1723,7 +1784,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "GroupContract"]
+            "pointer": [
+              "definitions",
+              "GroupContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "71477ed63f310d12c08eb6ba518429cd169eeaa2ad808f4aaa89e6c77eec84a4",
           "xmsResourceInHierarchy": true
@@ -1859,7 +1923,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.GroupContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.GroupContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1949,7 +2015,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.GroupContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.GroupContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -2002,7 +2070,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -2033,7 +2101,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -2079,14 +2147,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:17"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:4"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:4"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-16bb019f51c54666"></a>
-
 ## PutRequestResponseSchemeArm: 16bb019f51c54666
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/identityProviders/{identityProviderName}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -2108,7 +2177,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "IdentityProviderCreateContract"]
+          "pointer": [
+            "definitions",
+            "IdentityProviderCreateContract"
+          ]
         },
         "topLevelResolvedSchemaSha256": "fee055e105411534b714116546e0fc8e7f0f8f44894675e9cd66fd64908c430a",
         "xmsResourceInHierarchy": true
@@ -2120,7 +2192,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "IdentityProviderContract"]
+            "pointer": [
+              "definitions",
+              "IdentityProviderContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "752c4e97fed2eb4a968413b88c612a6cba26058aefcd9e60f3d782ba4e959f11",
           "xmsResourceInHierarchy": true
@@ -2131,7 +2206,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "IdentityProviderContract"]
+            "pointer": [
+              "definitions",
+              "IdentityProviderContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "752c4e97fed2eb4a968413b88c612a6cba26058aefcd9e60f3d782ba4e959f11",
           "xmsResourceInHierarchy": true
@@ -2315,7 +2393,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.IdentityProviderContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.IdentityProviderContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -2405,7 +2485,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.IdentityProviderContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.IdentityProviderContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -2458,7 +2540,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -2489,7 +2571,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -2535,14 +2617,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:24"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:5"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:5"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-4074356758b8b55a"></a>
-
 ## PutRequestResponseSchemeArm: 4074356758b8b55a
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/namedValues/{namedValueId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -2564,7 +2647,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "NamedValueCreateContract"]
+          "pointer": [
+            "definitions",
+            "NamedValueCreateContract"
+          ]
         },
         "topLevelResolvedSchemaSha256": "c62c8ddb5d21bb8970a1262e4c9ee44e990bd4cee515955f19d317028149cdbd",
         "xmsResourceInHierarchy": true
@@ -2576,7 +2662,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "NamedValueContract"]
+            "pointer": [
+              "definitions",
+              "NamedValueContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b77d1f749674db0eaa88fd588704564590c491b5b7694bc359cc5aade8eb1d1c",
           "xmsResourceInHierarchy": true
@@ -2587,7 +2676,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "NamedValueContract"]
+            "pointer": [
+              "definitions",
+              "NamedValueContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b77d1f749674db0eaa88fd588704564590c491b5b7694bc359cc5aade8eb1d1c",
           "xmsResourceInHierarchy": true
@@ -2771,7 +2863,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.NamedValueContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.NamedValueContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -2861,7 +2955,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.NamedValueContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.NamedValueContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -2914,7 +3010,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -2945,7 +3041,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -2991,14 +3087,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:25"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:6"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:6"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-e7a795042777d9cf"></a>
-
 ## PutGetPatchResponseSchema: e7a795042777d9cf
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/portalsettings/delegation`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -3020,7 +3117,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalDelegationSettings"]
+          "pointer": [
+            "definitions",
+            "PortalDelegationSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "f8b5aca2019b38741e106b6f6d93dc5ec8b0f6e32f010e6f28b6c80c83a0ed4f",
         "xmsResourceInHierarchy": true
@@ -3032,7 +3132,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalDelegationSettings"]
+            "pointer": [
+              "definitions",
+              "PortalDelegationSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "f8b5aca2019b38741e106b6f6d93dc5ec8b0f6e32f010e6f28b6c80c83a0ed4f",
           "xmsResourceInHierarchy": true
@@ -3051,7 +3154,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalDelegationSettings"]
+            "pointer": [
+              "definitions",
+              "PortalDelegationSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "f8b5aca2019b38741e106b6f6d93dc5ec8b0f6e32f010e6f28b6c80c83a0ed4f",
           "xmsResourceInHierarchy": true
@@ -3068,7 +3174,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalDelegationSettings"]
+          "pointer": [
+            "definitions",
+            "PortalDelegationSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "f8b5aca2019b38741e106b6f6d93dc5ec8b0f6e32f010e6f28b6c80c83a0ed4f",
         "xmsResourceInHierarchy": true
@@ -3095,7 +3204,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalDelegationSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -3149,7 +3260,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalDelegationSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -3215,7 +3328,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.PortalDelegationSettings>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -3252,7 +3365,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalDelegationSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -3305,7 +3420,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -3336,7 +3451,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -3434,7 +3549,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalDelegationSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -3487,7 +3604,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -3518,7 +3635,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -3571,7 +3688,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalDelegationSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -3625,7 +3744,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalDelegationSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalDelegationSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -3691,7 +3812,7 @@
             "name": "Azure.ResourceManager.ArmNoContentResponse<\"Operation completed successfully.\">",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 300,
               "column": 7
             },
@@ -3717,7 +3838,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -3725,7 +3848,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -3756,7 +3879,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -3800,14 +3923,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutGetPatchResponseSchema:0"]
+  "rawObservationIds": [
+    "PutGetPatchResponseSchema:0"
+  ]
 }
 ```
 
-**Gap analysis and decision:** The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. Do not invent a response body or add a resource-schema warning merely to match that result. This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. This is a recommended intentional difference, not approved retirement or existing migration credit.
+**Gap analysis and decision:** Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.
 
 <a id="s-e0504c2667af2c28"></a>
-
 ## PutGetPatchResponseSchema: e0504c2667af2c28
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/portalsettings/signin`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -3829,7 +3953,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalSigninSettings"]
+          "pointer": [
+            "definitions",
+            "PortalSigninSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "652a78e3d1698ba569dece0962600d6c08ea8b56d0dfa14f4d642fe0ce6c89eb",
         "xmsResourceInHierarchy": true
@@ -3841,7 +3968,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalSigninSettings"]
+            "pointer": [
+              "definitions",
+              "PortalSigninSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "652a78e3d1698ba569dece0962600d6c08ea8b56d0dfa14f4d642fe0ce6c89eb",
           "xmsResourceInHierarchy": true
@@ -3860,7 +3990,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalSigninSettings"]
+            "pointer": [
+              "definitions",
+              "PortalSigninSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "652a78e3d1698ba569dece0962600d6c08ea8b56d0dfa14f4d642fe0ce6c89eb",
           "xmsResourceInHierarchy": true
@@ -3877,7 +4010,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalSigninSettings"]
+          "pointer": [
+            "definitions",
+            "PortalSigninSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "652a78e3d1698ba569dece0962600d6c08ea8b56d0dfa14f4d642fe0ce6c89eb",
         "xmsResourceInHierarchy": true
@@ -3904,7 +4040,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSigninSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -3958,7 +4096,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSigninSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -4024,7 +4164,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.PortalSigninSettings>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -4061,7 +4201,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalSigninSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -4114,7 +4256,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -4145,7 +4287,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -4243,7 +4385,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalSigninSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -4296,7 +4440,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -4327,7 +4471,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -4380,7 +4524,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSigninSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -4434,7 +4580,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSigninSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSigninSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -4500,7 +4648,7 @@
             "name": "Azure.ResourceManager.ArmNoContentResponse<\"Operation completed successfully.\">",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 300,
               "column": 7
             },
@@ -4526,7 +4674,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -4534,7 +4684,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -4565,7 +4715,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -4609,14 +4759,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutGetPatchResponseSchema:1"]
+  "rawObservationIds": [
+    "PutGetPatchResponseSchema:1"
+  ]
 }
 ```
 
-**Gap analysis and decision:** The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. Do not invent a response body or add a resource-schema warning merely to match that result. This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. This is a recommended intentional difference, not approved retirement or existing migration credit.
+**Gap analysis and decision:** Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.
 
 <a id="s-86196a233810a562"></a>
-
 ## PutGetPatchResponseSchema: 86196a233810a562
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/portalsettings/signup`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -4638,7 +4789,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalSignupSettings"]
+          "pointer": [
+            "definitions",
+            "PortalSignupSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "3e2d80aa07c389afe12a623c2ae8b247295d51eda3577d593a1097704dbb020b",
         "xmsResourceInHierarchy": true
@@ -4650,7 +4804,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalSignupSettings"]
+            "pointer": [
+              "definitions",
+              "PortalSignupSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "3e2d80aa07c389afe12a623c2ae8b247295d51eda3577d593a1097704dbb020b",
           "xmsResourceInHierarchy": true
@@ -4669,7 +4826,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "PortalSignupSettings"]
+            "pointer": [
+              "definitions",
+              "PortalSignupSettings"
+            ]
           },
           "topLevelResolvedSchemaSha256": "3e2d80aa07c389afe12a623c2ae8b247295d51eda3577d593a1097704dbb020b",
           "xmsResourceInHierarchy": true
@@ -4686,7 +4846,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PortalSignupSettings"]
+          "pointer": [
+            "definitions",
+            "PortalSignupSettings"
+          ]
         },
         "topLevelResolvedSchemaSha256": "3e2d80aa07c389afe12a623c2ae8b247295d51eda3577d593a1097704dbb020b",
         "xmsResourceInHierarchy": true
@@ -4713,7 +4876,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSignupSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -4767,7 +4932,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSignupSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -4833,7 +5000,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.PortalSignupSettings>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -4870,7 +5037,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalSignupSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -4923,7 +5092,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -4954,7 +5123,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -5052,7 +5221,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.PortalSignupSettings"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -5105,7 +5276,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -5136,7 +5307,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -5189,7 +5360,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSignupSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -5243,7 +5416,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.ApiManagement.PortalSignupSettings"],
+          "canonicalResources": [
+            "Microsoft.ApiManagement.PortalSignupSettings"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -5309,7 +5484,7 @@
             "name": "Azure.ResourceManager.ArmNoContentResponse<\"Operation completed successfully.\">",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 300,
               "column": 7
             },
@@ -5335,7 +5510,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -5343,7 +5520,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -5374,7 +5551,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -5418,14 +5595,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutGetPatchResponseSchema:2"]
+  "rawObservationIds": [
+    "PutGetPatchResponseSchema:2"
+  ]
 }
 ```
 
-**Gap analysis and decision:** The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. Do not invent a response body or add a resource-schema warning merely to match that result. This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. This is a recommended intentional difference, not approved retirement or existing migration credit.
+**Gap analysis and decision:** Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.
 
 <a id="s-9eca5628f4dd299e"></a>
-
 ## PutRequestResponseSchemeArm: 9eca5628f4dd299e
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/privateEndpointConnections/{privateEndpointConnectionName}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -5447,7 +5625,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "PrivateEndpointConnectionRequest"]
+          "pointer": [
+            "definitions",
+            "PrivateEndpointConnectionRequest"
+          ]
         },
         "topLevelResolvedSchemaSha256": "8d06d27e4977a7598c6af81e5eda9a79a02f437aad43f29a94148711b442e8c8",
         "xmsResourceInHierarchy": false
@@ -5459,7 +5640,10 @@
           },
           "reference": {
             "document": "common-types/resource-management/v5/privatelinks.json",
-            "pointer": ["definitions", "PrivateEndpointConnection"]
+            "pointer": [
+              "definitions",
+              "PrivateEndpointConnection"
+            ]
           },
           "topLevelResolvedSchemaSha256": "1bb5749af0cd09d5f1ab36343be59e60b1cb653ee1e10886d2ae9150137f47a1",
           "xmsResourceInHierarchy": true
@@ -5559,7 +5743,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Azure.ResourceManager.CommonTypes.PrivateEndpointConnection>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -5590,7 +5774,7 @@
               "name": "Azure.ResourceManager.CommonTypes.PrivateEndpointConnection",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
                 "line": 51,
                 "column": 7
               },
@@ -5637,7 +5821,7 @@
             "name": "Azure.ResourceManager.ArmAcceptedLroResponse<\"Resource operation accepted.\", { location: string, retryAfter: int32 }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 132,
               "column": 7
             },
@@ -5663,7 +5847,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -5671,7 +5857,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -5702,7 +5888,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -5744,14 +5930,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:7"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:7"
+  ]
 }
 ```
 
-**Gap analysis and decision:** ApiManagement PrivateEndpointConnection uses ApiManagementServiceResource as the legacy resource argument; RecoveryServices certificate uses Vault but returns VaultCertificateResponse. The complete registered-alias graph also exposes SyncJob.create as a read association of SourceControl, not an eligible create/update association for the SyncJob result. Existing canonical warnings compare to the parent, not the original request/result or SyncJob PUT/GET pair. Review child-resource/custom-operation modeling and preserve wire behavior; an extra equality warning is not the first fix.
+**Gap analysis and decision:** Three legacy operations (ApiManagement PrivateEndpointConnection, RecoveryServices VaultCertificate, Automation SyncJob) are registered against a parent resource but return a child/result model. Fix their resource registration rather than weakening the rule.
 
 <a id="s-9bd66fb3b423b668"></a>
-
 ## PutRequestResponseSchemeArm: 9bd66fb3b423b668
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/subscriptions/{sid}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -5773,7 +5960,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "SubscriptionCreateParameters"]
+          "pointer": [
+            "definitions",
+            "SubscriptionCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ea0c399d65674bb359d158dd4afd4359a25b0f78bc6585bbe5d16cddad83c220",
         "xmsResourceInHierarchy": false
@@ -5785,7 +5975,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "SubscriptionContract"]
+            "pointer": [
+              "definitions",
+              "SubscriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "460212c8c487380e32d5102d80a4ce36a045a8a693153f465cffdd4755f185d7",
           "xmsResourceInHierarchy": true
@@ -5796,7 +5989,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "SubscriptionContract"]
+            "pointer": [
+              "definitions",
+              "SubscriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "460212c8c487380e32d5102d80a4ce36a045a8a693153f465cffdd4755f185d7",
           "xmsResourceInHierarchy": true
@@ -5932,7 +6128,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.SubscriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.SubscriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6022,7 +6220,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.SubscriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.SubscriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6075,7 +6275,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -6106,7 +6306,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -6152,14 +6352,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:33"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:8"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:8"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-c24f5593e4c0444c"></a>
-
 ## PutRequestResponseSchemeArm: c24f5593e4c0444c
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/tags/{tagId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -6181,7 +6382,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "TagCreateUpdateParameters"]
+          "pointer": [
+            "definitions",
+            "TagCreateUpdateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ac72a890bc7841bbd32f1f0ece88cb3e8f3b606d15d84239d5ca07e8b0d5ed83",
         "xmsResourceInHierarchy": false
@@ -6193,7 +6397,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagContract"]
+            "pointer": [
+              "definitions",
+              "TagContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
           "xmsResourceInHierarchy": true
@@ -6204,7 +6411,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagContract"]
+            "pointer": [
+              "definitions",
+              "TagContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
           "xmsResourceInHierarchy": true
@@ -6340,7 +6550,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6430,7 +6642,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6483,7 +6697,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -6514,7 +6728,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -6560,14 +6774,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:4"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:9"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:9"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-5bc868e33cb12f58"></a>
-
 ## PutRequestResponseSchemeArm: 5bc868e33cb12f58
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/templates/{templateName}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -6589,7 +6804,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "EmailTemplateUpdateParameters"]
+          "pointer": [
+            "definitions",
+            "EmailTemplateUpdateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "6887ea9fd29794e31a4cef0ee8a5a844d9aeb5597b1a7322114c355c21a528a1",
         "xmsResourceInHierarchy": false
@@ -6601,7 +6819,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "EmailTemplateContract"]
+            "pointer": [
+              "definitions",
+              "EmailTemplateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "1a8596ee48f68e601d993e131404eb9be2e896cf655803e443e168356b06a1bf",
           "xmsResourceInHierarchy": true
@@ -6612,7 +6833,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "EmailTemplateContract"]
+            "pointer": [
+              "definitions",
+              "EmailTemplateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "1a8596ee48f68e601d993e131404eb9be2e896cf655803e443e168356b06a1bf",
           "xmsResourceInHierarchy": true
@@ -6711,7 +6935,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.EmailTemplateContract>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -6748,7 +6972,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.EmailTemplateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.EmailTemplateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6801,7 +7027,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.EmailTemplateContract>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 363,
               "column": 7
             },
@@ -6838,7 +7064,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.EmailTemplateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.EmailTemplateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -6891,7 +7119,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -6922,7 +7150,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -6968,14 +7196,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:16"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:10"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:10"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-6d6f81e97257180a"></a>
-
 ## PutRequestResponseSchemeArm: 6d6f81e97257180a
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/tenant/{accessName}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -6997,7 +7226,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "AccessInformationCreateParameters"]
+          "pointer": [
+            "definitions",
+            "AccessInformationCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ecf3acf2d0dd0cdc95f1d31a130ff79bee779993fb529f83b9c1853d3af7defe",
         "xmsResourceInHierarchy": false
@@ -7009,7 +7241,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "AccessInformationContract"]
+            "pointer": [
+              "definitions",
+              "AccessInformationContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "d7270e069ed86c2e47541f8f5a6311c0b03fd123b9f37685f24833cd8ae49e5b",
           "xmsResourceInHierarchy": true
@@ -7145,7 +7380,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.AccessInformationContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.AccessInformationContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -7198,7 +7435,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -7229,7 +7466,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -7275,14 +7512,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:35"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:11"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:11"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-abb6d8ec653be75b"></a>
-
 ## PutRequestResponseSchemeArm: abb6d8ec653be75b
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/users/{userId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -7304,7 +7542,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "UserCreateParameters"]
+          "pointer": [
+            "definitions",
+            "UserCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "0b787a73aa40e2dc1e537856e50be7089a13b52e9863292543ea9ab5586ff99b",
         "xmsResourceInHierarchy": false
@@ -7316,7 +7557,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "UserContract"]
+            "pointer": [
+              "definitions",
+              "UserContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
           "xmsResourceInHierarchy": true
@@ -7327,7 +7571,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "UserContract"]
+            "pointer": [
+              "definitions",
+              "UserContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
           "xmsResourceInHierarchy": true
@@ -7463,7 +7710,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.UserContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -7553,7 +7802,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.UserContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -7606,7 +7857,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -7637,7 +7888,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -7683,14 +7934,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:23"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:12"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:12"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-f480a1873a8a46d6"></a>
-
 ## PutRequestResponseSchemeArm: f480a1873a8a46d6
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/apis/{apiId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -7712,7 +7964,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "ApiCreateOrUpdateParameter"]
+          "pointer": [
+            "definitions",
+            "ApiCreateOrUpdateParameter"
+          ]
         },
         "topLevelResolvedSchemaSha256": "363605794ce5370a178f9ed0d30b028292c451ca4d96ed2df4ea97d35343ef03",
         "xmsResourceInHierarchy": false
@@ -7724,7 +7979,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -7735,7 +7993,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "ApiContract"]
+            "pointer": [
+              "definitions",
+              "ApiContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a5dcb74389d6fd3f5b41c9be3b1847f5a22cbc55ec5ae8ba1f8abb27a871eff3",
           "xmsResourceInHierarchy": true
@@ -7871,7 +8132,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -7961,7 +8224,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.ApiContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.ApiContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -8014,7 +8279,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -8045,7 +8310,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -8091,14 +8356,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:3"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:13"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:13"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-4fe374080228c379"></a>
-
 ## PutRequestResponseSchemeArm: 4fe374080228c379
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/certificates/{certificateId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -8120,7 +8386,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "CertificateCreateOrUpdateParameters"]
+          "pointer": [
+            "definitions",
+            "CertificateCreateOrUpdateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "7af06c99db4f6c497a09278c2a736f7f716de8a4d6226f0d4ed89d8c729969eb",
         "xmsResourceInHierarchy": false
@@ -8132,7 +8401,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "CertificateContract"]
+            "pointer": [
+              "definitions",
+              "CertificateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a3a0b842e4c4b9e2d06e0c8d2eb6decc0a08c994c491718e26f8e15f59956cff",
           "xmsResourceInHierarchy": true
@@ -8143,7 +8415,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "CertificateContract"]
+            "pointer": [
+              "definitions",
+              "CertificateContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "a3a0b842e4c4b9e2d06e0c8d2eb6decc0a08c994c491718e26f8e15f59956cff",
           "xmsResourceInHierarchy": true
@@ -8279,7 +8554,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.CertificateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.CertificateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -8369,7 +8646,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.CertificateContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.CertificateContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -8422,7 +8701,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -8453,7 +8732,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -8499,14 +8778,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:15"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:14"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:14"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-aab9a5c4285f75fb"></a>
-
 ## PutRequestResponseSchemeArm: aab9a5c4285f75fb
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/groups/{groupId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -8528,7 +8808,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "GroupCreateParameters"]
+          "pointer": [
+            "definitions",
+            "GroupCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "15b2324645f4d9e2302640f032b43b5e17bfba1eafe43ab46059fec1c71b8687",
         "xmsResourceInHierarchy": false
@@ -8540,7 +8823,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "GroupContract"]
+            "pointer": [
+              "definitions",
+              "GroupContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "71477ed63f310d12c08eb6ba518429cd169eeaa2ad808f4aaa89e6c77eec84a4",
           "xmsResourceInHierarchy": true
@@ -8551,7 +8837,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "GroupContract"]
+            "pointer": [
+              "definitions",
+              "GroupContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "71477ed63f310d12c08eb6ba518429cd169eeaa2ad808f4aaa89e6c77eec84a4",
           "xmsResourceInHierarchy": true
@@ -8687,7 +8976,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.GroupContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.GroupContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -8777,7 +9068,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.GroupContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.GroupContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -8830,7 +9123,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -8861,7 +9154,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -8907,14 +9200,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:20"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:15"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:15"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-e76bb208f825a268"></a>
-
 ## PutRequestResponseSchemeArm: e76bb208f825a268
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/namedValues/{namedValueId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -8936,7 +9230,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "NamedValueCreateContract"]
+          "pointer": [
+            "definitions",
+            "NamedValueCreateContract"
+          ]
         },
         "topLevelResolvedSchemaSha256": "c62c8ddb5d21bb8970a1262e4c9ee44e990bd4cee515955f19d317028149cdbd",
         "xmsResourceInHierarchy": true
@@ -8948,7 +9245,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "NamedValueContract"]
+            "pointer": [
+              "definitions",
+              "NamedValueContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b77d1f749674db0eaa88fd588704564590c491b5b7694bc359cc5aade8eb1d1c",
           "xmsResourceInHierarchy": true
@@ -8959,7 +9259,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "NamedValueContract"]
+            "pointer": [
+              "definitions",
+              "NamedValueContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b77d1f749674db0eaa88fd588704564590c491b5b7694bc359cc5aade8eb1d1c",
           "xmsResourceInHierarchy": true
@@ -9143,7 +9446,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.NamedValueContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.NamedValueContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -9233,7 +9538,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.NamedValueContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.NamedValueContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -9286,7 +9593,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -9317,7 +9624,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -9363,14 +9670,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:26"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:16"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:16"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-ddf45b716631a01b"></a>
-
 ## PutRequestResponseSchemeArm: ddf45b716631a01b
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/subscriptions/{sid}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -9392,7 +9700,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "SubscriptionCreateParameters"]
+          "pointer": [
+            "definitions",
+            "SubscriptionCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ea0c399d65674bb359d158dd4afd4359a25b0f78bc6585bbe5d16cddad83c220",
         "xmsResourceInHierarchy": false
@@ -9404,7 +9715,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "SubscriptionContract"]
+            "pointer": [
+              "definitions",
+              "SubscriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "460212c8c487380e32d5102d80a4ce36a045a8a693153f465cffdd4755f185d7",
           "xmsResourceInHierarchy": true
@@ -9415,7 +9729,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "SubscriptionContract"]
+            "pointer": [
+              "definitions",
+              "SubscriptionContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "460212c8c487380e32d5102d80a4ce36a045a8a693153f465cffdd4755f185d7",
           "xmsResourceInHierarchy": true
@@ -9551,7 +9868,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.SubscriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.SubscriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -9641,7 +9960,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.SubscriptionContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.SubscriptionContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -9694,7 +10015,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -9725,7 +10046,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -9771,14 +10092,15 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:34"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:17"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:17"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-ea5b75fffe317a54"></a>
-
 ## PutRequestResponseSchemeArm: ea5b75fffe317a54
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/tags/{tagId}`; `projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json`.
@@ -9800,7 +10122,10 @@
         },
         "reference": {
           "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-          "pointer": ["definitions", "TagCreateUpdateParameters"]
+          "pointer": [
+            "definitions",
+            "TagCreateUpdateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ac72a890bc7841bbd32f1f0ece88cb3e8f3b606d15d84239d5ca07e8b0d5ed83",
         "xmsResourceInHierarchy": false
@@ -9812,7 +10137,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagContract"]
+            "pointer": [
+              "definitions",
+              "TagContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
           "xmsResourceInHierarchy": true
@@ -9823,7 +10151,10 @@
           },
           "reference": {
             "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-            "pointer": ["definitions", "TagContract"]
+            "pointer": [
+              "definitions",
+              "TagContract"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
           "xmsResourceInHierarchy": true
@@ -9959,7 +10290,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -10049,7 +10382,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+              "canonicalResources": [
+                "Microsoft.ApiManagement.TagContract"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -10102,7 +10437,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -10133,7 +10468,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -10179,7 +10514,9 @@
     "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement:predicate:7"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:18"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:18"
+  ]
 }
 ```
 
@@ -10290,7 +10627,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Azure.ResourceManager.CommonTypes.PrivateEndpointConnection>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -10321,7 +10658,7 @@
             "name": "Azure.ResourceManager.CommonTypes.PrivateEndpointConnection",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
               "line": 51,
               "column": 7
             },
@@ -10368,7 +10705,7 @@
           "name": "Azure.ResourceManager.ArmAcceptedLroResponse<\"Resource operation accepted.\", { location: string, retryAfter: int32 }>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 132,
             "column": 7
           },
@@ -10394,7 +10731,9 @@
             }
           ]
         },
-        "bodies": [null]
+        "bodies": [
+          null
+        ]
       },
       {
         "statusCodes": "*",
@@ -10402,7 +10741,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -10433,7 +10772,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -10486,7 +10825,10 @@
             },
             "reference": {
               "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-              "pointer": ["definitions", "PrivateEndpointConnectionRequest"]
+              "pointer": [
+                "definitions",
+                "PrivateEndpointConnectionRequest"
+              ]
             },
             "topLevelResolvedSchemaSha256": "8d06d27e4977a7598c6af81e5eda9a79a02f437aad43f29a94148711b442e8c8",
             "xmsResourceInHierarchy": false
@@ -10498,7 +10840,10 @@
               },
               "reference": {
                 "document": "common-types/resource-management/v5/privatelinks.json",
-                "pointer": ["definitions", "PrivateEndpointConnection"]
+                "pointer": [
+                  "definitions",
+                  "PrivateEndpointConnection"
+                ]
               },
               "topLevelResolvedSchemaSha256": "1bb5749af0cd09d5f1ab36343be59e60b1cb653ee1e10886d2ae9150137f47a1",
               "xmsResourceInHierarchy": true
@@ -10619,7 +10964,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Azure.ResourceManager.CommonTypes.PrivateEndpointConnection>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -10650,7 +10995,7 @@
             "name": "Azure.ResourceManager.CommonTypes.PrivateEndpointConnection",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
               "line": 51,
               "column": 7
             },
@@ -10697,7 +11042,7 @@
           "name": "Azure.ResourceManager.ArmAcceptedLroResponse<\"Resource operation accepted.\", { location: string, retryAfter: int32 }>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 132,
             "column": 7
           },
@@ -10723,7 +11068,9 @@
             }
           ]
         },
-        "bodies": [null]
+        "bodies": [
+          null
+        ]
       },
       {
         "statusCodes": "*",
@@ -10731,7 +11078,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -10762,7 +11109,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -10815,7 +11162,10 @@
             },
             "reference": {
               "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-              "pointer": ["definitions", "PrivateEndpointConnectionRequest"]
+              "pointer": [
+                "definitions",
+                "PrivateEndpointConnectionRequest"
+              ]
             },
             "topLevelResolvedSchemaSha256": "8d06d27e4977a7598c6af81e5eda9a79a02f437aad43f29a94148711b442e8c8",
             "xmsResourceInHierarchy": false
@@ -10827,7 +11177,10 @@
               },
               "reference": {
                 "document": "common-types/resource-management/v5/privatelinks.json",
-                "pointer": ["definitions", "PrivateEndpointConnection"]
+                "pointer": [
+                  "definitions",
+                  "PrivateEndpointConnection"
+                ]
               },
               "topLevelResolvedSchemaSha256": "1bb5749af0cd09d5f1ab36343be59e60b1cb653ee1e10886d2ae9150137f47a1",
               "xmsResourceInHierarchy": true
@@ -10949,7 +11302,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11039,7 +11394,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11092,7 +11449,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -11123,7 +11480,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -11178,7 +11535,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11189,7 +11549,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11273,7 +11636,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.TagContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -11310,7 +11673,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11363,7 +11728,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.TagContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -11400,7 +11765,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11453,7 +11820,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -11484,7 +11851,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -11539,7 +11906,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11550,7 +11920,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11634,7 +12007,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.TagContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -11671,7 +12044,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11724,7 +12099,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.TagContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -11761,7 +12136,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.TagContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.TagContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -11814,7 +12191,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -11845,7 +12222,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -11900,7 +12277,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11911,7 +12291,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "TagContract"]
+                "pointer": [
+                  "definitions",
+                  "TagContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "8c5621162c1786bd4226fb9f358895e32f6ddec800ace060c2c7f6ccacdf8de9",
               "xmsResourceInHierarchy": true
@@ -11995,7 +12378,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.UserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -12032,7 +12415,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.UserContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -12085,7 +12470,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.UserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -12122,7 +12507,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.UserContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -12175,7 +12562,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -12206,7 +12593,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -12261,7 +12648,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "UserContract"]
+                "pointer": [
+                  "definitions",
+                  "UserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
               "xmsResourceInHierarchy": true
@@ -12272,7 +12662,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "UserContract"]
+                "pointer": [
+                  "definitions",
+                  "UserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
               "xmsResourceInHierarchy": true
@@ -12356,7 +12749,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.UserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -12393,7 +12786,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.UserContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -12446,7 +12841,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.UserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -12483,7 +12878,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.UserContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.UserContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -12536,7 +12933,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -12567,7 +12964,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -12622,7 +13019,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "UserContract"]
+                "pointer": [
+                  "definitions",
+                  "UserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
               "xmsResourceInHierarchy": true
@@ -12633,7 +13033,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "UserContract"]
+                "pointer": [
+                  "definitions",
+                  "UserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f93637aecd965e7d1bad8ae73a30fc5ec7b3218a1d2ecd62ff0171ffdb5cef",
               "xmsResourceInHierarchy": true
@@ -12717,7 +13120,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.NotificationContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -12754,7 +13157,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.NotificationContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.NotificationContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -12807,7 +13212,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -12838,7 +13243,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -12893,7 +13298,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "NotificationContract"]
+                "pointer": [
+                  "definitions",
+                  "NotificationContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f19949a57831ec8dea73e4ea9b081e49be4eaaf8ce893f1917748f04a4ff38",
               "xmsResourceInHierarchy": true
@@ -12977,7 +13385,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ApiManagement.NotificationContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -13014,7 +13422,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ApiManagement.NotificationContract"],
+            "canonicalResources": [
+              "Microsoft.ApiManagement.NotificationContract"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -13067,7 +13477,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -13098,7 +13508,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -13153,7 +13563,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "NotificationContract"]
+                "pointer": [
+                  "definitions",
+                  "NotificationContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "d1f19949a57831ec8dea73e4ea9b081e49be4eaaf8ce893f1917748f04a4ff38",
               "xmsResourceInHierarchy": true
@@ -13237,7 +13650,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.RecipientEmailContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -13327,7 +13740,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.RecipientEmailContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -13417,7 +13830,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -13448,7 +13861,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -13503,7 +13916,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientEmailContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientEmailContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "48f97a4302c99c3457e5192fed746eaae34cf2c134fb74328af8dddfc67428d3",
               "xmsResourceInHierarchy": true
@@ -13514,7 +13930,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientEmailContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientEmailContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "48f97a4302c99c3457e5192fed746eaae34cf2c134fb74328af8dddfc67428d3",
               "xmsResourceInHierarchy": true
@@ -13598,7 +14017,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.RecipientEmailContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -13688,7 +14107,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.RecipientEmailContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -13778,7 +14197,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -13809,7 +14228,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -13864,7 +14283,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientEmailContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientEmailContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "48f97a4302c99c3457e5192fed746eaae34cf2c134fb74328af8dddfc67428d3",
               "xmsResourceInHierarchy": true
@@ -13875,7 +14297,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientEmailContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientEmailContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "48f97a4302c99c3457e5192fed746eaae34cf2c134fb74328af8dddfc67428d3",
               "xmsResourceInHierarchy": true
@@ -13959,7 +14384,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.RecipientUserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -14049,7 +14474,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.RecipientUserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -14139,7 +14564,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -14170,7 +14595,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -14225,7 +14650,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientUserContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientUserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "ee0d46327fab65346f95afd6545812d879919a86b13cd7eef53ad355dc0eda9c",
               "xmsResourceInHierarchy": true
@@ -14236,7 +14664,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientUserContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientUserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "ee0d46327fab65346f95afd6545812d879919a86b13cd7eef53ad355dc0eda9c",
               "xmsResourceInHierarchy": true
@@ -14320,7 +14751,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Microsoft.ApiManagement.RecipientUserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -14410,7 +14841,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.ApiManagement.RecipientUserContract>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 363,
             "column": 7
           },
@@ -14500,7 +14931,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -14531,7 +14962,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -14586,7 +15017,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientUserContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientUserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "ee0d46327fab65346f95afd6545812d879919a86b13cd7eef53ad355dc0eda9c",
               "xmsResourceInHierarchy": true
@@ -14597,7 +15031,10 @@
               },
               "reference": {
                 "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
-                "pointer": ["definitions", "RecipientUserContract"]
+                "pointer": [
+                  "definitions",
+                  "RecipientUserContract"
+                ]
               },
               "topLevelResolvedSchemaSha256": "ee0d46327fab65346f95afd6545812d879919a86b13cd7eef53ad355dc0eda9c",
               "xmsResourceInHierarchy": true
@@ -14611,3 +15048,4 @@
 ```
 
 **Gap analysis and decision:** Review the authored canonical resource and actual success body. Parent/child, command, polling-result and collection-role associations are not automatically original cross-method comparisons; prefer wire-compatible spec fixes over weakening the rule.
+

@@ -1,10 +1,10 @@
 {
-  "taskId": "fix5423-native-markers-20261202T081338019",
-  "candidateCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+  "taskId": "fix5423-dec04-20261204T044519548",
+  "candidateCommit": "f346acddba80a54b486c332b773fe76b53141b5a",
   "coreCommit": "3afe635c987fb3eb88f004d1cc9f1eb51af41fbe",
   "specsCommit": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
   "toolingCommit": "402e3fb202e9a16f0a8c7dfc1b799098cfba879d",
-  "runId": "20261202-cf422a001",
+  "runId": "20261204-f346acddb",
   "mappings": [
     {
       "name": "native-resource-contract",
@@ -23,16 +23,16 @@
       ]
     }
   ],
-  "startedAt": "2026-12-02T08:47:14.772Z",
+  "startedAt": "2026-12-04T05:05:45.556Z",
   "fullNativeStatus": "complete",
   "selectedProjects": 487,
   "failedProjects": 0,
   "unassessedProjects": 0,
-  "previousEvidenceCommit": "d92990b70cd73cc2737e28c3b49057e1208df0bf",
+  "previousEvidenceCommit": "b408dcb372617721eca76190749657280a2c73f7",
   "swaggerCorpusRegeneration": "not-run",
   "validatorExecution": "not-run",
   "assessmentScope": {
-    "question": "Validate lifecycle-loop invariance and native true-marker eligibility; investigate every added/removed diagnostic and refresh all four Swagger member assessments.",
+    "question": "Validate single-pass loop optimization, non-PUT bucket removal, and non-single PUT request rejection across all 487 frozen ARM specs.",
     "population": 487,
     "nativeInvocations": 1,
     "concurrency": 2,
@@ -43,18 +43,18 @@
     "baselinePolicy": "frozen-reference",
     "swaggerGeneration": "not-run",
     "validatorExecution": "not-run",
-    "selectedControls": 43,
+    "selectedControls": 45,
     "portableControls": 37,
     "nonApplicableControls": 6,
     "portableSelection": "^(?!.*evaluates injected resource-group rule)",
-    "preflightPolicyChanges": "Custom marker false now expects a warning. Added inherited true-marker, unmarked virtual response and resolved-but-unmarked canonical response controls. Retain all other prior applicable controls.",
+    "preflightPolicyChanges": "Added multipart-put-request-rejected and file-put-request-rejected controls; retained all 43 prior controls.",
     "invalidatedEvidence": "All native observations, callbacks and marker classifications need fresh execution. Shared Swagger baseline/supplement remain immutable."
   },
   "activation": "Existing ruleset plus explicit selected-rule enablement; authored suppressions retained",
   "nativeContract": {
     "enumeration": "Only resolveArmResources exposes resource occurrence associations and provider operations; no getArmResource/getArmResourceOperationList discovery or alternate HTTP/path fallback.",
     "association": "Each occurrence's type is canonical for its lifecycle requests and success responses/list items; distinct scopes and paths are not collapsed by model.",
-    "resourceIdentity": "Actual PUT response payload ancestry has native Azure resource-base metadata or getCustomResourceOptions(...).isAzureResource === true. Resolved registration, virtual resource and custom-declaration presence alone do not satisfy the marker requirement. No extension reads or emission simulation.",
+    "resourceIdentity": "Single-pass resource traversal checks lifecycle read/createOrUpdate/update/lists against resource.type, rejects non-single (multipart/file) PUT request bodies, and checks PUT response markers (resource-base metadata or true custom-resource option) on createOrUpdate, legacy @put actions, and provider operations.",
     "diagnostics": "Request comparisons deduplicated by actual operation and expected model; canonical response warning once per operation after comparing relevant associations; no redundant resource-identity warning.",
     "knownBoundary": "LIST/PATCH-only occurrence omission is retained, measured and documented; public resolver internals are outside this PR.",
     "version": "Source declaration view versus retained latest-version Swagger; not universal version alignment.",
@@ -63,15 +63,5 @@
       "https://github.com/Azure/typespec-azure/pull/5423#discussion_r4688566556"
     ]
   },
-  "resolverIssue": "https://github.com/Azure/typespec-azure/issues/5994",
-  "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-  "postCorpusTestOnlyChange": {
-    "assessedProductionCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
-    "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-    "changedFiles": [
-      "packages/typespec-azure-resource-manager/test/rules/arm-resource-operations.test.ts"
-    ],
-    "canonicalTests": 65,
-    "result": "passed; formatting and both lint passes passed. Test-only follow-up does not invalidate final production corpus."
-  }
+  "resolverIssue": "https://github.com/Azure/typespec-azure/issues/5994"
 }

@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-e61cca263ccff3b7"></a>
-
 ## PutRequestResponseSchemeArm: e61cca263ccff3b7
 
 **Route/document:** `/providers/Microsoft.Subscription/aliases/{aliasName}`; `projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-          "pointer": ["definitions", "PutAliasRequest"]
+          "pointer": [
+            "definitions",
+            "PutAliasRequest"
+          ]
         },
         "topLevelResolvedSchemaSha256": "b8d2a9b53529adc42ee84581decdc7a8c14cfb6224789df5c5ee2c47120f956c",
         "xmsResourceInHierarchy": false
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-            "pointer": ["definitions", "SubscriptionAliasResponse"]
+            "pointer": [
+              "definitions",
+              "SubscriptionAliasResponse"
+            ]
           },
           "topLevelResolvedSchemaSha256": "58aa7a017733718d3de4281da89c7670b80d58bd05fdd3b4ce2bd01d3923da22",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-            "pointer": ["definitions", "SubscriptionAliasResponse"]
+            "pointer": [
+              "definitions",
+              "SubscriptionAliasResponse"
+            ]
           },
           "topLevelResolvedSchemaSha256": "58aa7a017733718d3de4281da89c7670b80d58bd05fdd3b4ce2bd01d3923da22",
           "xmsResourceInHierarchy": true
@@ -147,7 +155,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Subscription.SubscriptionAliasResponse>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -184,7 +192,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Subscription.SubscriptionAliasResponse"],
+              "canonicalResources": [
+                "Microsoft.Subscription.SubscriptionAliasResponse"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -237,7 +247,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.Subscription.SubscriptionAliasResponse, { location: string, retryAfter: int32 }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 337,
               "column": 7
             },
@@ -274,7 +284,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Subscription.SubscriptionAliasResponse"],
+              "canonicalResources": [
+                "Microsoft.Subscription.SubscriptionAliasResponse"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -327,7 +339,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -358,7 +370,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -404,14 +416,15 @@
     "specification/subscription/resource-manager/Microsoft.Subscription/Subscription:predicate:0"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:203"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:203"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-9fb05cc3244469f8"></a>
-
 ## PutRequestResponseSchemeArm: 9fb05cc3244469f8
 
 **Route/document:** `/providers/Microsoft.Subscription/policies/default`; `projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json`.
@@ -433,7 +446,10 @@
         },
         "reference": {
           "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-          "pointer": ["definitions", "PutTenantPolicyRequestProperties"]
+          "pointer": [
+            "definitions",
+            "PutTenantPolicyRequestProperties"
+          ]
         },
         "topLevelResolvedSchemaSha256": "bc569a7acb6a802f2ffd48aee2a22ed383f85acef9696d5e2ecc4fc79e57c5d5",
         "xmsResourceInHierarchy": false
@@ -445,7 +461,10 @@
           },
           "reference": {
             "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-            "pointer": ["definitions", "GetTenantPolicyResponse"]
+            "pointer": [
+              "definitions",
+              "GetTenantPolicyResponse"
+            ]
           },
           "topLevelResolvedSchemaSha256": "3cc3cc20c22e159a32067ba15f4c31be13aaa9e6f08d9fceb92e59ddf7ba56e2",
           "xmsResourceInHierarchy": true
@@ -544,7 +563,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Subscription.GetTenantPolicyResponse>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -581,7 +600,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Subscription.GetTenantPolicyResponse"],
+              "canonicalResources": [
+                "Microsoft.Subscription.GetTenantPolicyResponse"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -634,7 +655,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -665,7 +686,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -711,14 +732,15 @@
     "specification/subscription/resource-manager/Microsoft.Subscription/Subscription:predicate:2"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:204"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:204"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-09326584113e2a3a"></a>
-
 ## PutRequestResponseSchemeArm: 09326584113e2a3a
 
 **Route/document:** `/subscriptions/{subscriptionId}/providers/Microsoft.Subscription/changeTenantRequest/default`; `projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json`.
@@ -740,7 +762,10 @@
         },
         "reference": {
           "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-          "pointer": ["definitions", "TargetDirectoryRequest"]
+          "pointer": [
+            "definitions",
+            "TargetDirectoryRequest"
+          ]
         },
         "topLevelResolvedSchemaSha256": "9d0f43fead06e883fb35f55f1956a1a610c7c8db1710b8b8e1b08a507825373a",
         "xmsResourceInHierarchy": false
@@ -752,7 +777,10 @@
           },
           "reference": {
             "document": "projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json",
-            "pointer": ["definitions", "TargetDirectoryResult"]
+            "pointer": [
+              "definitions",
+              "TargetDirectoryResult"
+            ]
           },
           "topLevelResolvedSchemaSha256": "95b1cefcc7c0f97d77c833d6f1af81401d718cd686cf9fcefbe8ea9cbb90869a",
           "xmsResourceInHierarchy": true
@@ -851,7 +879,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Subscription.TargetDirectoryResult>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -888,7 +916,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Subscription.TargetDirectoryResult"],
+              "canonicalResources": [
+                "Microsoft.Subscription.TargetDirectoryResult"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -941,7 +971,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -972,7 +1002,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -1018,8 +1048,11 @@
     "specification/subscription/resource-manager/Microsoft.Subscription/Subscription:predicate:1"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:205"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:205"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
+

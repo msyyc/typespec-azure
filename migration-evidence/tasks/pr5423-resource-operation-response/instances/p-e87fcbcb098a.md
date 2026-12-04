@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-272fe9a097875b9c"></a>
-
 ## ConsistentResponseSchemaForPut: 272fe9a097875b9c
 
 **Route/document:** `/subscriptions/{subscriptionId}/providers/Microsoft.Capacity/resourceProviders/{providerId}/locations/{location}/serviceLimits/{resourceName}`; `projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-          "pointer": ["definitions", "CurrentQuotaLimitBase"]
+          "pointer": [
+            "definitions",
+            "CurrentQuotaLimitBase"
+          ]
         },
         "topLevelResolvedSchemaSha256": "b51dfdff1e37f688177d4e69a5146529eb97d9da670a043d029e739acf0fc806",
         "xmsResourceInHierarchy": true
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-            "pointer": ["definitions", "CurrentQuotaLimitBase"]
+            "pointer": [
+              "definitions",
+              "CurrentQuotaLimitBase"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b51dfdff1e37f688177d4e69a5146529eb97d9da670a043d029e739acf0fc806",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-            "pointer": ["definitions", "QuotaRequestSubmitResponse201"]
+            "pointer": [
+              "definitions",
+              "QuotaRequestSubmitResponse201"
+            ]
           },
           "topLevelResolvedSchemaSha256": "b3323ea2fc45d9bc626a10f4c9353bbf457ec2e43a40e639d33bf61ccb173751",
           "xmsResourceInHierarchy": false
@@ -75,7 +83,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+          "canonicalResources": [
+            "Quota.CurrentQuotaLimitBase"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -129,7 +139,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+          "canonicalResources": [
+            "Quota.CurrentQuotaLimitBase"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -195,7 +207,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Quota.CurrentQuotaLimitBase>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -232,7 +244,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+              "canonicalResources": [
+                "Quota.CurrentQuotaLimitBase"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -285,7 +299,7 @@
             "name": "Azure.ResourceManager.ArmCreatedResponse<Quota.QuotaRequestSubmitResponse201, { location: string, retryAfter: int32 }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 42,
               "column": 7
             },
@@ -439,7 +453,9 @@
       "column": 3
     }
   ],
-  "rawObservationIds": ["ConsistentResponseSchemaForPut:8"]
+  "rawObservationIds": [
+    "ConsistentResponseSchemaForPut:8"
+  ]
 }
 ```
 
@@ -478,7 +494,9 @@
         },
         "registeredResource": true,
         "resolvedResource": true,
-        "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+        "canonicalResources": [
+          "Quota.CurrentQuotaLimitBase"
+        ],
         "nativeResource": true,
         "nativeResourceDeclarations": [
           {
@@ -532,7 +550,9 @@
         },
         "registeredResource": true,
         "resolvedResource": true,
-        "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+        "canonicalResources": [
+          "Quota.CurrentQuotaLimitBase"
+        ],
         "nativeResource": true,
         "nativeResourceDeclarations": [
           {
@@ -598,7 +618,7 @@
           "name": "Azure.ResourceManager.ArmResponse<Quota.CurrentQuotaLimitBase>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 19,
             "column": 7
           },
@@ -635,7 +655,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Quota.CurrentQuotaLimitBase"],
+            "canonicalResources": [
+              "Quota.CurrentQuotaLimitBase"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -688,7 +710,7 @@
           "name": "Azure.ResourceManager.ArmCreatedResponse<Quota.QuotaRequestSubmitResponse201, { location: string, retryAfter: int32 }>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 42,
             "column": 7
           },
@@ -838,7 +860,10 @@
             },
             "reference": {
               "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-              "pointer": ["definitions", "CurrentQuotaLimitBase"]
+              "pointer": [
+                "definitions",
+                "CurrentQuotaLimitBase"
+              ]
             },
             "topLevelResolvedSchemaSha256": "b51dfdff1e37f688177d4e69a5146529eb97d9da670a043d029e739acf0fc806",
             "xmsResourceInHierarchy": true
@@ -850,7 +875,10 @@
               },
               "reference": {
                 "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-                "pointer": ["definitions", "CurrentQuotaLimitBase"]
+                "pointer": [
+                  "definitions",
+                  "CurrentQuotaLimitBase"
+                ]
               },
               "topLevelResolvedSchemaSha256": "b51dfdff1e37f688177d4e69a5146529eb97d9da670a043d029e739acf0fc806",
               "xmsResourceInHierarchy": true
@@ -861,7 +889,10 @@
               },
               "reference": {
                 "document": "projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota/swagger/stable/2020-10-25/quota.json",
-                "pointer": ["definitions", "QuotaRequestSubmitResponse201"]
+                "pointer": [
+                  "definitions",
+                  "QuotaRequestSubmitResponse201"
+                ]
               },
               "topLevelResolvedSchemaSha256": "b3323ea2fc45d9bc626a10f4c9353bbf457ec2e43a40e639d33bf61ccb173751",
               "xmsResourceInHierarchy": false
@@ -875,3 +906,4 @@
 ```
 
 **Gap analysis and decision:** Review the authored canonical resource and actual success body. Parent/child, command, polling-result and collection-role associations are not automatically original cross-method comparisons; prefer wire-compatible spec fixes over weakening the rule.
+

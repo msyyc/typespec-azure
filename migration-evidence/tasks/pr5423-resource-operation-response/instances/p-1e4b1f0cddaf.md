@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-84a4cb24142840d5"></a>
-
 ## ConsistentResponseSchemaForPut: 84a4cb24142840d5
 
 **Route/document:** `/providers/Microsoft.Portal/tenantConfigurations/{configurationName}`; `projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/tenantConfiguration.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-          "pointer": ["definitions", "Configuration"]
+          "pointer": [
+            "definitions",
+            "Configuration"
+          ]
         },
         "topLevelResolvedSchemaSha256": "258e9e2a15a433c3fb78e3fb0f57bb02a6ea69ea47fda27ff43f76951b235dba",
         "xmsResourceInHierarchy": true
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-            "pointer": ["definitions", "Configuration"]
+            "pointer": [
+              "definitions",
+              "Configuration"
+            ]
           },
           "topLevelResolvedSchemaSha256": "258e9e2a15a433c3fb78e3fb0f57bb02a6ea69ea47fda27ff43f76951b235dba",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-            "pointer": ["definitions", "Configuration"]
+            "pointer": [
+              "definitions",
+              "Configuration"
+            ]
           },
           "topLevelResolvedSchemaSha256": "258e9e2a15a433c3fb78e3fb0f57bb02a6ea69ea47fda27ff43f76951b235dba",
           "xmsResourceInHierarchy": true
@@ -75,7 +83,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Portal.Configuration"],
+          "canonicalResources": [
+            "Microsoft.Portal.Configuration"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -129,7 +139,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Portal.Configuration"],
+          "canonicalResources": [
+            "Microsoft.Portal.Configuration"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -195,7 +207,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Portal.Configuration>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -232,7 +244,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Portal.Configuration"],
+              "canonicalResources": [
+                "Microsoft.Portal.Configuration"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -285,7 +299,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.Portal.Configuration>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 363,
               "column": 7
             },
@@ -322,7 +336,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Portal.Configuration"],
+              "canonicalResources": [
+                "Microsoft.Portal.Configuration"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -375,7 +391,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -406,7 +422,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -448,14 +464,15 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["ConsistentResponseSchemaForPut:5"]
+  "rawObservationIds": [
+    "ConsistentResponseSchemaForPut:5"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Identical 200/201 references were compared by resolved JavaScript object identity. Do not reproduce this bug or count its absence as a missing useful diagnostic.
+**Gap analysis and decision:** The Swagger validator compares resolved JS objects with !== and flags identical 200 and 201 $ref targets as different. Intentionally not ported.
 
 <a id="s-20e9f2df566de610"></a>
-
 ## ConsistentResponseSchemaForPut: 20e9f2df566de610
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Portal/dashboards/{dashboardName}`; `projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/portal.json`.
@@ -477,7 +494,10 @@
         },
         "reference": {
           "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-          "pointer": ["definitions", "Dashboard"]
+          "pointer": [
+            "definitions",
+            "Dashboard"
+          ]
         },
         "topLevelResolvedSchemaSha256": "5aa0bac07846a5e785c9c4a7c461666b020d99ee0f036eaaab730edd4b21d02d",
         "xmsResourceInHierarchy": true
@@ -489,7 +509,10 @@
           },
           "reference": {
             "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-            "pointer": ["definitions", "Dashboard"]
+            "pointer": [
+              "definitions",
+              "Dashboard"
+            ]
           },
           "topLevelResolvedSchemaSha256": "5aa0bac07846a5e785c9c4a7c461666b020d99ee0f036eaaab730edd4b21d02d",
           "xmsResourceInHierarchy": true
@@ -500,7 +523,10 @@
           },
           "reference": {
             "document": "projects/specification/portal/resource-manager/Microsoft.Portal/Portal/swagger/stable/2026-04-01/common.json",
-            "pointer": ["definitions", "Dashboard"]
+            "pointer": [
+              "definitions",
+              "Dashboard"
+            ]
           },
           "topLevelResolvedSchemaSha256": "5aa0bac07846a5e785c9c4a7c461666b020d99ee0f036eaaab730edd4b21d02d",
           "xmsResourceInHierarchy": true
@@ -527,7 +553,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Portal.Dashboard"],
+          "canonicalResources": [
+            "Microsoft.Portal.Dashboard"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -581,7 +609,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Portal.Dashboard"],
+          "canonicalResources": [
+            "Microsoft.Portal.Dashboard"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -647,7 +677,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Portal.Dashboard>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -684,7 +714,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Portal.Dashboard"],
+              "canonicalResources": [
+                "Microsoft.Portal.Dashboard"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -737,7 +769,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<Microsoft.Portal.Dashboard>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 363,
               "column": 7
             },
@@ -774,7 +806,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Portal.Dashboard"],
+              "canonicalResources": [
+                "Microsoft.Portal.Dashboard"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -827,7 +861,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -858,7 +892,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -900,8 +934,11 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["ConsistentResponseSchemaForPut:4"]
+  "rawObservationIds": [
+    "ConsistentResponseSchemaForPut:4"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Identical 200/201 references were compared by resolved JavaScript object identity. Do not reproduce this bug or count its absence as a missing useful diagnostic.
+**Gap analysis and decision:** The Swagger validator compares resolved JS objects with !== and flags identical 200 and 201 $ref targets as different. Intentionally not ported.
+

@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-32e3c2def02f5a05"></a>
-
 ## PutRequestResponseSchemeArm: 32e3c2def02f5a05
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerRegistry/registries/{registryName}/webhooks/{webhookName}`; `projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json",
-          "pointer": ["definitions", "WebhookCreateParameters"]
+          "pointer": [
+            "definitions",
+            "WebhookCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ce3b545a484c4c0094163b4e0e2030c76fd91463dbf6fb8008504b6940e037f5",
         "xmsResourceInHierarchy": false
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json",
-            "pointer": ["definitions", "Webhook"]
+            "pointer": [
+              "definitions",
+              "Webhook"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8b97962c6eb801b42a5f1730348b2f3a24e559569591e05e58161ac4798cca9b",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json",
-            "pointer": ["definitions", "Webhook"]
+            "pointer": [
+              "definitions",
+              "Webhook"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8b97962c6eb801b42a5f1730348b2f3a24e559569591e05e58161ac4798cca9b",
           "xmsResourceInHierarchy": true
@@ -147,7 +155,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ContainerRegistry.Webhook>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -184,7 +192,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ContainerRegistry.Webhook"],
+              "canonicalResources": [
+                "Microsoft.ContainerRegistry.Webhook"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -237,7 +247,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.ContainerRegistry.Webhook, { azureAsyncOperation: string, retryAfter: int32 }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 337,
               "column": 7
             },
@@ -274,7 +284,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.ContainerRegistry.Webhook"],
+              "canonicalResources": [
+                "Microsoft.ContainerRegistry.Webhook"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -327,7 +339,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -358,7 +370,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -404,7 +416,9 @@
     "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry:predicate:1"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:59"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:59"
+  ]
 }
 ```
 
@@ -479,7 +493,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.ContainerRegistry.ArchiveVersion>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -516,7 +530,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ContainerRegistry.ArchiveVersion"],
+            "canonicalResources": [
+              "Microsoft.ContainerRegistry.ArchiveVersion"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -569,7 +585,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.ContainerRegistry.ArchiveVersion, { azureAsyncOperation: string, retryAfter: int32 }>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 337,
             "column": 7
           },
@@ -606,7 +622,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.ContainerRegistry.ArchiveVersion"],
+            "canonicalResources": [
+              "Microsoft.ContainerRegistry.ArchiveVersion"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -659,7 +677,7 @@
           "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
             "line": 290,
             "column": 7
           },
@@ -690,7 +708,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -745,7 +763,10 @@
               },
               "reference": {
                 "document": "projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json",
-                "pointer": ["definitions", "ArchiveVersion"]
+                "pointer": [
+                  "definitions",
+                  "ArchiveVersion"
+                ]
               },
               "topLevelResolvedSchemaSha256": "e8cb7a0109c6acae3fb0b2f65377eefbc04a93692b4a9ad50ab70c773b6b3d46",
               "xmsResourceInHierarchy": true
@@ -756,7 +777,10 @@
               },
               "reference": {
                 "document": "projects/specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry/swagger/preview/2026-09-01-preview/containerregistry.json",
-                "pointer": ["definitions", "ArchiveVersion"]
+                "pointer": [
+                  "definitions",
+                  "ArchiveVersion"
+                ]
               },
               "topLevelResolvedSchemaSha256": "e8cb7a0109c6acae3fb0b2f65377eefbc04a93692b4a9ad50ab70c773b6b3d46",
               "xmsResourceInHierarchy": true
@@ -770,3 +794,4 @@
 ```
 
 **Gap analysis and decision:** Additional body-existence policy; the Swagger selector skips missing bodies. Review the wire contract rather than inventing a request for count parity.
+

@@ -382,7 +382,7 @@ class ReportRenderingTests(unittest.TestCase):
         ]
         self.assertEqual(body[2], str(sum(row["typeSpecReported"] for row in differing)))
         self.assertGreater(int(body[2]), 0)
-        self.assertIn("existing response-body check", body[3])
+        self.assertIn("no-response-body", body[3])
         coverage = self.assessment["coverageAccounting"]
         self.assertIn(
             f'{coverage["coveredDiagnosticContexts"]} of {self.assessment["memberChecks"]}',

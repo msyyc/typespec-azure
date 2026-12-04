@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-147374c72a96fb47"></a>
-
 ## PutGetPatchResponseSchema: 147374c72a96fb47
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CognitiveServices/accounts/{accountName}/computes/{computeName}`; `projects/specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/swagger/preview/2026-09-15-preview/cognitiveservices.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/swagger/preview/2026-09-15-preview/cognitiveservices.json",
-          "pointer": ["definitions", "Compute"]
+          "pointer": [
+            "definitions",
+            "Compute"
+          ]
         },
         "topLevelResolvedSchemaSha256": "c32a470f6a32233c7fd796a4e28634a587894d6dbc2266cf013582520f50a738",
         "xmsResourceInHierarchy": true
@@ -46,7 +48,10 @@
           },
           "reference": {
             "document": "projects/specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/swagger/preview/2026-09-15-preview/cognitiveservices.json",
-            "pointer": ["definitions", "Compute"]
+            "pointer": [
+              "definitions",
+              "Compute"
+            ]
           },
           "topLevelResolvedSchemaSha256": "c32a470f6a32233c7fd796a4e28634a587894d6dbc2266cf013582520f50a738",
           "xmsResourceInHierarchy": true
@@ -73,7 +78,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.CognitiveServices.Compute"],
+          "canonicalResources": [
+            "Microsoft.CognitiveServices.Compute"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -127,7 +134,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.CognitiveServices.Compute"],
+          "canonicalResources": [
+            "Microsoft.CognitiveServices.Compute"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -193,7 +202,7 @@
             "name": "Azure.ResourceManager.ArmAcceptedLroResponse<\"Resource creation accepted.\", Azure.ResourceManager.ArmCombinedLroHeaders<Azure.ResourceManager.ArmOperationStatus<never, Azure.ResourceManager.ResourceProvisioningState>, Microsoft.CognitiveServices.Compute, TypeSpec.Rest.ResourceLocation, string>>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 132,
               "column": 7
             },
@@ -219,7 +228,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -227,7 +238,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -258,7 +269,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -319,7 +330,7 @@
             "name": "Azure.ResourceManager.ArmResponse<Microsoft.CognitiveServices.Compute>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 19,
               "column": 7
             },
@@ -356,7 +367,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.CognitiveServices.Compute"],
+              "canonicalResources": [
+                "Microsoft.CognitiveServices.Compute"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -409,7 +422,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -440,7 +453,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -483,8 +496,11 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["PutGetPatchResponseSchema:6"]
+  "rawObservationIds": [
+    "PutGetPatchResponseSchema:6"
+  ]
 }
 ```
 
-**Gap analysis and decision:** The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. Do not invent a response body or add a resource-schema warning merely to match that result. This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. This is a recommended intentional difference, not approved retirement or existing migration credit.
+**Gap analysis and decision:** Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.
+

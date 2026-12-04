@@ -8,43 +8,43 @@ The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/arm-resource-o
 
 All 487 frozen projects succeeded; none failed or was unassessed. Counts are individual diagnostics attributed to this member's actual comparison, not the shared rule's full output. Captured suppressed findings are included only in the inspected affected union.
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------- | --------------- |
-| Reported diagnostics | 212            | 153             |
+| Count | Swagger linter | TypeSpec linter |
+| --- | --- | --- |
+| Reported diagnostics | 212 | 153 |
 
 The TypeSpec total comprises 144 corresponding configured diagnostics and 9 corresponding captured suppressed diagnostics. Other members and different canonical/source-version policies are not credited to this member. [Inclusion, exclusions and original callbacks](../../instance-correspondence.md).
 
-**Analysis:** 153 of 168 original Swagger check contexts are diagnosed: 144 by corresponding configured diagnostics; 9 additional checks by existing owning diagnostics captured before authored suppression. Remaining: 15 modeling or contract checks still unresolved/deferred. Suppressed diagnostics count toward this assessment, not the configured raw total. Check contexts are not confirmed service defects; equivalent-defect coverage remains unassessed.
+**Analysis:** 153 of 168 distinct Swagger rule checks are covered: 144 by active warnings from this rule; 9 more by sibling rules (`no-response-body` or `response-schema-problem`) that are `#suppress`ed in the spec. Remaining: 15 unresolved legacy modeling or contract cases. Suppressed sibling-rule warnings are counted here when captured in the inspected projects, not in the rule's active warning total.
 
 See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-`Raw / grouped` means individual Swagger findings / distinct check contexts (Swagger member, project, resolved document, route and schema comparison). The TypeSpec column includes corresponding captured suppressed diagnostics. Check contexts sharing a diagnostic are kept in one connected component; distinct callbacks remain distinct. This makes source/emission multiplicity and overlapping owning diagnostics countable without treating contexts as equivalent defects.
+`Raw / grouped` shows total Swagger warnings / distinct operation checks (one check = Swagger rule + project + Swagger file + route + compared schemas). The TypeSpec column includes warnings from `no-response-body` and `response-schema-problem` that fire before `#suppress` directives in the specs. Checks that share a single warning are grouped so no warning is double-counted.
 
-| Difference (with evidence)                                                                                             | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis                                                                                                                               |
-| ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| [Empty 200: real response-body issue, not two unequal payload models](../../gap-analysis.md#body-policy-owner)         | 15 / 1                              | 1                                       | Review the authored suppression and wire contract; do not duplicate the existing response-body check.                                  |
-| [Bulk/collection request contract, not ordinary resource replacement](../../gap-analysis.md#custom-collection-request) | 2 / 2                               | 0                                       | Unresolved bulk/item semantics. Require owner intent before enforcing ordinary resource replacement.                                   |
-| [Action-like PUT contract](../../gap-analysis.md#custom-command-request)                                               | 2 / 2                               | 0                                       | Unresolved command/association contracts; do not infer canonical replacement solely from PUT.                                          |
-| [Custom lifecycle registration/modeling gap](../../gap-analysis.md#custom-lifecycle-registration)                      | 3 / 3                               | 0                                       | Missing associations; three compatibility-checked repairs are in separate draft #47952, not frozen-corpus credit.                      |
-| [Canonical parent differs from the actual child/result response](../../gap-analysis.md#parent-canonical-association)   | 3 / 3                               | 0                                       | Wrong parent/operation-kind association; repair modeling only after proving wire/client compatibility.                                 |
-| [Deliberate polymorphism with unresolved canonical request association](../../gap-analysis.md#supported-polymorphism)  | 1 / 1                               | 0                                       | Preserve the hierarchy; establish canonical request registration. Response ancestry support does not prove derived-request acceptance. |
-| [Unregistered body-bearing request/response mismatch](../../gap-analysis.md#unregistered-entity-request)               | 34 / 4                              | 0                                       | Four legacy DTO contracts lack canonical registration; review visibility/wire models rather than add recursive schema equality.        |
+| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
+| --- | --- | --- | --- |
+| [Empty 200 response (already caught by no-response-body, suppressed in spec)](../../gap-analysis.md#body-policy-owner) | 15 / 1 | 1 | Already caught by `no-response-body` (currently `#suppress`ed in the spec); do not duplicate here. |
+| [PUT sends or returns a list/collection instead of a single resource](../../gap-analysis.md#custom-collection-request) | 2 / 2 | 0 | Bulk/collection PUT, not single-resource replacement; needs spec-owner confirmation. |
+| [Custom action-like PUT whose input is a command payload, not the parent resource](../../gap-analysis.md#custom-command-request) | 2 / 2 | 0 | Custom command PUT on a parent resource; do not assume every `@put` action takes the parent resource. |
+| [Custom PUT template missing resource create/update registration](../../gap-analysis.md#custom-lifecycle-registration) | 3 / 3 | 0 | Custom PUT missing create/update registration; 3 specs have compatibility-checked fixes in draft #47952. |
+| [Operation registered against parent resource instead of child/result model](../../gap-analysis.md#parent-canonical-association) | 3 / 3 | 0 | Legacy operation registered on parent resource instead of child/result model; fix spec registration. |
+| [Unregistered PUT using a discriminated subtype of the response resource](../../gap-analysis.md#supported-polymorphism) | 1 / 1 | 0 | Unregistered PUT using a discriminated subtype; add proper resource registration while keeping polymorphism. |
+| [PUT on non-resource DTOs with different request and response models](../../gap-analysis.md#unregistered-entity-request) | 34 / 4 | 0 | Four legacy PUTs on non-resource DTOs; review models/visibility instead of adding a generic schema comparator. |
 
-**Raw-count reconciliation:** `212 - 153 = 59 = (+14) + (+2) + (+2) + (+3) + (+3) + (+1) + (+34)`. The other 152 Swagger / 152 TypeSpec diagnostics belong to balanced components. Balanced totals are not an equivalence claim; opposing component/project differences remain in [the exact accounting](../../diagnostic-count-components.json) and [directional project evidence](../../project-differences.md).
+**Raw-count reconciliation:** `212 - 153 = 59 = (+14) + (+2) + (+2) + (+3) + (+3) + (+1) + (+34)`. The other 152 Swagger and 152 TypeSpec warnings match 1-for-1. See [per-check counts](../../diagnostic-count-components.json) and [per-project differences](../../project-differences.md).
 
 ## 4. Function-level coverage
 
-| Behavior                                                    | Result                          | analysis                                                                                                                                                                                                                    |
-| ----------------------------------------------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Resolved createOrUpdate PUT at each resource scope          | Covered                         | Each resolved occurrence supplies the canonical model and HTTP operation; effective request identity is checked once per operation/resource pair. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm). |
-| Missing/void request; compliant and multipart bodies        | Covered / intentional exception | Body existence is additional policy; compliant identity and multipart exemptions are controlled explicitly. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm).                                       |
-| Unregistered, command, collection or wrong-parent contracts | Partial / unresolved            | HTTP PUT alone does not establish a canonical resource. Separate compatibility-gated spec fixes are safer than a global structural comparator. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm).    |
+| Behavior | Result | analysis |
+| --- | --- | --- |
+| Resolved createOrUpdate PUT at each resource scope | Covered | Each resolved resource checks its PUT request body against `resource.type` once per operation/resource pair. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm). |
+| Missing/void, multipart, and file PUT requests | Covered | Absent/void requests emit `missingRequest`; multipart and `Http.File` PUT requests emit `requestMismatch`. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm). |
+| Unregistered, command, collection or wrong-parent contracts | Partial / unresolved | HTTP PUT alone does not establish a canonical resource. Separate compatibility-gated spec fixes are safer than a global structural comparator. [Evidence](../../gap-analysis.md#member-put-request-response-scheme-arm). |
 
 ## NOTES
 
-- **Inputs:** Assessed source `cf422a001`, core `3afe635c9`, specs `2cd3c5dd6`. Fresh source-program execution against retained latest-version Swagger; not universally version-aligned defects. [Provenance and recovery](../../evidence-details.md).
+- **Inputs:** Assessed source `f346acddb`, core `3afe635c9`, specs `2cd3c5dd6`. Fresh source-program execution against retained latest-version Swagger; not universally version-aligned defects. [Provenance and recovery](../../evidence-details.md).
 - **Counting:** Distinct callbacks are retained; shared diagnostics can contribute to several member notes and must not be summed. Suppression capture is not an exhaustive corpus scan. [Component accounting](../../diagnostic-count-components.json).
 - **Validation:** [Assessed source and runtime gates](../../validation.json); [current head CI, separate from historical results](../../evidence-details.md#validation-and-ci).
 

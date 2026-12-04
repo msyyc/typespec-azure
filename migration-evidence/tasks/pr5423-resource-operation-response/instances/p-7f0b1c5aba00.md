@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-5855bd5b6e6f7223"></a>
-
 ## PutRequestResponseSchemeArm: 5855bd5b6e6f7223
 
 **Route/document:** `/{resourceId}/providers/Microsoft.Security/sqlVulnerabilityAssessments/default/baselineRules/{ruleId}`; `projects/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/swagger/preview/2026-04-01-preview/security-SqlVulnerabilityAssessments.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/swagger/preview/2026-04-01-preview/security-SqlVulnerabilityAssessments.json",
-          "pointer": ["definitions", "RuleResultsInput"]
+          "pointer": [
+            "definitions",
+            "RuleResultsInput"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ae31bf16637a1637a2f42f11bb780312e60cefca6bdd0a9a46b79a8123423eff",
         "xmsResourceInHierarchy": false
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/swagger/preview/2026-04-01-preview/security-SqlVulnerabilityAssessments.json",
-            "pointer": ["definitions", "RuleResults"]
+            "pointer": [
+              "definitions",
+              "RuleResults"
+            ]
           },
           "topLevelResolvedSchemaSha256": "26bbe1d5774c80402baed2425b646860b0f02de9730f87d758a7d3ba1c9cac30",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/swagger/preview/2026-04-01-preview/security-SqlVulnerabilityAssessments.json",
-            "pointer": ["definitions", "RuleResults"]
+            "pointer": [
+              "definitions",
+              "RuleResults"
+            ]
           },
           "topLevelResolvedSchemaSha256": "26bbe1d5774c80402baed2425b646860b0f02de9730f87d758a7d3ba1c9cac30",
           "xmsResourceInHierarchy": true
@@ -147,7 +155,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<SqlVulnerabilityAssessmentsAPI.RuleResults>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -184,7 +192,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["SqlVulnerabilityAssessmentsAPI.RuleResults"],
+              "canonicalResources": [
+                "SqlVulnerabilityAssessmentsAPI.RuleResults"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -237,7 +247,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedSyncResponse<SqlVulnerabilityAssessmentsAPI.RuleResults>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 363,
               "column": 7
             },
@@ -274,7 +284,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["SqlVulnerabilityAssessmentsAPI.RuleResults"],
+              "canonicalResources": [
+                "SqlVulnerabilityAssessmentsAPI.RuleResults"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -404,8 +416,11 @@
     "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI:predicate:0"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:185"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:185"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
+

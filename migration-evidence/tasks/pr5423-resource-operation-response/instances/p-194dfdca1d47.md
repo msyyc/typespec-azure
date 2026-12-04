@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-1eade2d50db1582c"></a>
-
 ## PutRequestResponseSchemeArm: 1eade2d50db1582c
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HealthcareApis/services/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}`; `projects/specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis/swagger/preview/2025-04-01-preview/healthcare-apis.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "common-types/resource-management/v3/privatelinks.json",
-          "pointer": ["definitions", "PrivateEndpointConnection"]
+          "pointer": [
+            "definitions",
+            "PrivateEndpointConnection"
+          ]
         },
         "topLevelResolvedSchemaSha256": "8a39d4d7921fb05f241bb162785366a5acc1b3d93ffd4e1c8f09324388bb0cc6",
         "xmsResourceInHierarchy": true
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis/swagger/preview/2025-04-01-preview/healthcare-apis.json",
-            "pointer": ["definitions", "PrivateEndpointConnectionDescription"]
+            "pointer": [
+              "definitions",
+              "PrivateEndpointConnectionDescription"
+            ]
           },
           "topLevelResolvedSchemaSha256": "dd4e738b997b5b594e5a00fe6b02f13d9d686cd9f202e7a6d0d7e41d61225ccb",
           "xmsResourceInHierarchy": true
@@ -58,7 +63,7 @@
           "name": "Azure.ResourceManager.CommonTypes.PrivateEndpointConnection",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
             "line": 51,
             "column": 7
           },
@@ -100,7 +105,7 @@
           "name": "Azure.ResourceManager.CommonTypes.PrivateEndpointConnection",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/private-links.tsp",
             "line": 51,
             "column": 7
           },
@@ -329,8 +334,11 @@
     "specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis:predicate:0"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:100"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:100"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
+

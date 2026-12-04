@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-3b8448268bb7dcd2"></a>
-
 ## ConsistentResponseSchemaForPut: 3b8448268bb7dcd2
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/serverGroupsv2/{clusterName}/privateEndpointConnections/{privateEndpointConnectionName}`; `projects/specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc/swagger/preview/2023-03-02-preview/postgresqlhsc.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "common-types/resource-management/v4/privatelinks.json",
-          "pointer": ["definitions", "PrivateEndpointConnection"]
+          "pointer": [
+            "definitions",
+            "PrivateEndpointConnection"
+          ]
         },
         "topLevelResolvedSchemaSha256": "ca39c48c7fcfad8c52d9868df1b7669be57a41677cb7e54584c075ddc2972f08",
         "xmsResourceInHierarchy": true
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "common-types/resource-management/v4/privatelinks.json",
-            "pointer": ["definitions", "PrivateEndpointConnection"]
+            "pointer": [
+              "definitions",
+              "PrivateEndpointConnection"
+            ]
           },
           "topLevelResolvedSchemaSha256": "ca39c48c7fcfad8c52d9868df1b7669be57a41677cb7e54584c075ddc2972f08",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "common-types/resource-management/v4/privatelinks.json",
-            "pointer": ["definitions", "PrivateEndpointConnection"]
+            "pointer": [
+              "definitions",
+              "PrivateEndpointConnection"
+            ]
           },
           "topLevelResolvedSchemaSha256": "ca39c48c7fcfad8c52d9868df1b7669be57a41677cb7e54584c075ddc2972f08",
           "xmsResourceInHierarchy": true
@@ -75,7 +83,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.DBforPostgreSQL.PrivateEndpointConnection"],
+          "canonicalResources": [
+            "Microsoft.DBforPostgreSQL.PrivateEndpointConnection"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -117,7 +127,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.DBforPostgreSQL.PrivateEndpointConnection"],
+          "canonicalResources": [
+            "Microsoft.DBforPostgreSQL.PrivateEndpointConnection"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -171,7 +183,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.DBforPostgreSQL.PrivateEndpointConnection>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -208,7 +220,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.DBforPostgreSQL.PrivateEndpointConnection"],
+              "canonicalResources": [
+                "Microsoft.DBforPostgreSQL.PrivateEndpointConnection"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -249,7 +263,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.DBforPostgreSQL.PrivateEndpointConnection, { azureAsyncOperation: string, location: string }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 337,
               "column": 7
             },
@@ -286,7 +300,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.DBforPostgreSQL.PrivateEndpointConnection"],
+              "canonicalResources": [
+                "Microsoft.DBforPostgreSQL.PrivateEndpointConnection"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -327,7 +343,7 @@
             "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
               "line": 290,
               "column": 7
             },
@@ -358,7 +374,7 @@
               "name": "Azure.ResourceManager.CommonTypes.ErrorResponse",
               "kind": "Model",
               "declaration": {
-                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+                "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
                 "line": 290,
                 "column": 7
               },
@@ -400,8 +416,11 @@
   "mappedNativeFindingIds": [],
   "mappedNativePredicateIds": [],
   "ownerReports": [],
-  "rawObservationIds": ["ConsistentResponseSchemaForPut:6"]
+  "rawObservationIds": [
+    "ConsistentResponseSchemaForPut:6"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Identical 200/201 references were compared by resolved JavaScript object identity. Do not reproduce this bug or count its absence as a missing useful diagnostic.
+**Gap analysis and decision:** The Swagger validator compares resolved JS objects with !== and flags identical 200 and 201 $ref targets as different. Intentionally not ported.
+

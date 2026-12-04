@@ -30,123 +30,90 @@ DECISIONS = {
         "violating/compliant reproducer before a rule correction. This probe is not a predicted post-fix gain.",
     ),
     "custom-lifecycle-registration": (
-        "Custom lifecycle registration/modeling gap", "P2: spec/template triage",
-        "The PUT lacks an eligible resolved create/update association despite a registered selected response. "
-        "Review the low-level/custom template or its resource argument before adding explicit lifecycle registration. "
-        "Verify emitted paths, operation IDs and wire schemas do not change; do not infer a canonical model from HTTP PUT alone. "
-        "The separate three-decorator follow-up is Azure/azure-rest-api-specs#47952; its modified specs are not frozen-corpus coverage.",
+        "Custom PUT template missing resource create/update registration", "P2: spec/template triage",
+        "The PUT uses a custom template without a resource create/update registration even though the response is a registered resource. "
+        "Review the custom template or its resource parameter before adding registration, keeping wire schemas and routes unchanged. "
+        "Three specs are addressed in separate draft PR Azure/azure-rest-api-specs#47952 (not counted in this frozen run).",
     ),
     "upstream-identity-bug": (
-        "Confirmed Swagger false positive", "Do not port",
-        "Identical 200/201 references were compared by resolved JavaScript object identity. "
-        "Do not reproduce this bug or count its absence as a missing useful diagnostic.",
+        "Swagger validator bug: reports identical 200 and 201 $ref schemas as different", "Do not port",
+        "The Swagger validator compares resolved JS objects with !== and flags identical 200 and 201 $ref targets as different. "
+        "Intentionally not ported.",
     ),
     "existing-success-schema-owner": (
-        "Genuine schema difference with an existing native owner", "P2: owner/suppression review",
-        "Quota deliberately models a quota resource at 200 and a submission-status envelope at 201. "
-        "Azure Core response-schema-problem already compares non-error success payload identities; the source explicitly suppresses it. "
-        "Use that owner and review the legacy-contract exception instead of adding a duplicate ARM warning. "
-        "The final LRO result is separately modeled as the quota resource; initial-envelope and final-result policies are different.",
+        "Different 200 and 201 models (already caught by response-schema-problem)", "P2: owner/suppression review",
+        "Quota intentionally returns the resource at 200 and a status envelope at 201. "
+        "Azure Core response-schema-problem already flags this and is suppressed in the spec. "
+        "Keep that rule as the owner instead of duplicating the check.",
     ),
     "response-resource-policy": (
-        "Unpaired native response-resource comparison", "P2: inspect exact native correspondence",
-        "The consolidated native resource-response check has no proven corresponding diagnostic here. "
-        "Inspect resolver exposure, selected status, native declaration metadata, source/latest-version body identity "
-        "and actual callbacks before suppression. Do not infer native resource identity from emitted extensions "
-        "or invent credit from an unrelated warning.",
+        "Unmatched PUT resource-response check", "P2: inspect exact native correspondence",
+        "No matching TypeSpec warning was confirmed for this PUT response. "
+        "Inspect whether resolveArmResources exposes the operation and check its response model ancestry directly.",
     ),
     "native-resource-representation": (
-        "Native resource identity differs from emitted marker presence", "Keep native semantics",
-        "The exact source and selected body have qualifying resource-base metadata or a true custom-resource option, "
-        "while frozen Swagger lacks its marker. Registration, virtual declarations and custom-option presence alone "
-        "are no longer sufficient. Inspect the retained source/version/reference and ancestry binding; "
-        "the TypeSpec check does not read OpenAPI overrides or establish emitted-marker equivalence.",
+        "TypeSpec resource metadata differs from emitted x-ms-azure-resource", "Keep native semantics",
+        "The response model has TypeSpec resource-base metadata or CustomAzureResource<true>, "
+        "while the saved Swagger lacks x-ms-azure-resource. Inspect the version/ancestry binding; "
+        "the TypeSpec rule does not inspect OpenAPI extension overrides.",
     ),
     "resolver-operation-gap": (
-        "Marker-ineligible PUTs are omitted by the resolver", "API/modeling prerequisite; no fallback",
-        "The selected response bodies lack resource-base metadata and true custom-resource options. Their operations "
-        "are project-owned in ARM namespaces, but appear in neither resolved resources nor providerOperations: "
-        "the resource scan cannot discover complete resource registrations for their targets, while provider "
-        "enumeration excludes annotated operations. Fresh source/selected metadata covers Network, Compute, "
-        "GuestConfiguration and SQL; the earlier marked/unmarked controls explain the shared discovery mechanism. "
-        "Azure/typespec-azure#5995 requests explicit prerequisite diagnostics or an unresolved-operation representation; "
-        "do not promote DTOs into resources or bypass the resolver. This differs from #5994's registered-model "
-        "LIST/PATCH-only omission and #5899's split identities.",
+        "PUT operations omitted by resolveArmResources (Network, Compute, GuestConfiguration, SQL)", "API/modeling prerequisite; no fallback",
+        "These PUTs return models without a standard resource base or CustomAzureResource<true>, so they should fail the marker check, "
+        "but resolveArmResources does not return them in resources or providerOperations because their target models lack complete ARM resource registrations "
+        "while their decorators exclude them from unassociated provider operations. "
+        "Tracked in Azure/typespec-azure#5995; we rely on resolveArmResources rather than adding a separate HTTP fallback scan.",
     ),
     "standalone-operation-prerequisite": (
-        "Standalone PUT is outside required ARM interface authoring", "Fix authoring prerequisite",
-        "The selected non-resource body belongs to a standalone operation. resolveArmResources does not expose it, "
-        "and use-interface owns the interface requirement. That prerequisite is not credited as a diagnostic of the "
-        "response-body predicate. Move the operation into compliant ARM authoring before assessing that predicate; "
-        "do not add a direct HTTP-enumeration fallback.",
+        "Standalone PUT outside an ARM interface", "Fix authoring prerequisite",
+        "This PUT is a standalone operation outside an interface, so resolveArmResources does not return it. "
+        "The use-interface rule owns interface placement; fix authoring before assessing the response body.",
     ),
     "body-policy-owner": (
-        "Empty 200: real response-body issue, not two unequal payload models", "P2: existing owner/spec fix",
-        "Keep schema consistency separate from response existence. Review no-response-body and authored suppressions, "
-        "and repair the spec only against the actual wire contract. Its current implementation checks the first ordinary response "
-        "and skips some template operations; source ownership alone is not measured coverage. "
-        "The focused owner-predicate results are linked in gap-analysis.md.",
+        "Empty 200 response (already caught by no-response-body, suppressed in spec)", "P2: existing owner/spec fix",
+        "Swagger flags an empty 200 response as a schema mismatch against the request or GET/PATCH response. "
+        "TypeSpec separates body presence from schema matching: no-response-body already catches these empty 200 responses, "
+        "but the specs currently #suppress no-response-body. Review those suppressions rather than duplicating the check here.",
     ),
     "bodyless-comparator-overreach": (
-        "Swagger schema-comparison false positive / policy overreach", "Recommend not porting",
-        "The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. "
-        "Do not invent a response body or add a resource-schema warning merely to match that result. "
-        "This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. "
-        "This is a recommended intentional difference, not approved retirement or existing migration credit.",
+        "Swagger compares bodyless 202/204 responses as schema mismatches", "Recommend not porting",
+        "Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. "
+        "We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.",
     ),
     "collection-comparator-overreach": (
-        "Swagger collection-shape comparison false positive", "Recommend not porting",
-        "The compared payloads are an entity/array/list-envelope role difference, not evidence of different resource item models. "
-        "The saved schemas show matching item identity. Keep list envelope/item validation separate; "
-        "do not compare wrapper reference names across collection and item-like methods. "
-        "This recommendation is not approved retirement or existing migration credit.",
+        "Swagger compares list envelope to resource item model (same item type)", "Recommend not porting",
+        "Swagger compares a collection wrapper/array name directly against the item model name even though the item type matches the resource. "
+        "We recommend not porting this false positive.",
     ),
     "custom-collection-request": (
-        "Bulk/collection request contract, not ordinary resource replacement", "Defer blanket equality",
-        "Annotations creates an item but returns an array; FirewallRules_Replace supplies a list to a collection operation. "
-        "These shapes are not automatically equivalent, but HTTP PUT alone does not establish a single-resource replacement contract. "
-        "Require spec-owner intent before extending the canonical-resource rule; do not claim these are confirmed compliant APIs.",
+        "PUT sends or returns a list/collection instead of a single resource", "Defer blanket equality",
+        "Annotations creates an item and returns an array; SQL FirewallRules_Replace sends a list to replace all rules. "
+        "These are bulk/collection operations rather than standard single-resource PUTs; defer until spec owners confirm intent.",
     ),
     "custom-command-request": (
-        "Action-like PUT contract", "Defer blanket equality",
-        "Gateway API association and storage migration use command/association inputs rather than the parent resource model. "
-        "GatewayApi is registered as action, has a different ApiContract response and explicitly suppresses the current ARM rule. "
-        "Do not compare its input to the Gateway parent simply because its verb is PUT. "
-        "Review API design and justified exceptions separately rather than widening this resource listener.",
+        "Custom action-like PUT whose input is a command payload, not the parent resource", "Defer blanket equality",
+        "Gateway API association and storage migration use command/association inputs rather than replacing the parent resource. "
+        "Do not assume every @put action takes the parent resource model as its request body.",
     ),
     "unregistered-entity-request": (
-        "Unregistered body-bearing request/response mismatch", "P2: contract/modeling investigation",
-        "The differing request and response are observable, but no eligible canonical create/update contract "
-        "for the returned DTO is established. TestJob's Runbooks.create is resolved as a Runbook action, "
-        "not a TestJob resource create/update operation. "
-        "ExportConfiguration, TestJob, ConnectionMonitor and PacketCapture need owner review of read-only fields, "
-        "visibility and actual contract before a modeling repair. These are four checked PUTs, not their repeated raw finding total. "
-        "Do not add a generic recursive schema comparator for these legacy DTOs.",
+        "PUT on non-resource DTOs with different request and response models", "P2: contract/modeling investigation",
+        "Four legacy PUTs (ExportConfiguration, TestJob, ConnectionMonitor, PacketCapture) operate on plain non-resource models "
+        "with no resource create/update registration. Review their models and visibility rather than adding a generic structural schema matcher.",
     ),
     "parent-canonical-association": (
-        "Canonical parent differs from the actual child/result response", "P2: spec/template modeling review",
-        "ApiManagement PrivateEndpointConnection uses ApiManagementServiceResource as the legacy resource argument; "
-        "RecoveryServices certificate uses Vault but returns VaultCertificateResponse. "
-        "The complete registered-alias graph also exposes SyncJob.create as a read association of SourceControl, "
-        "not an eligible create/update association for the SyncJob result. Existing canonical warnings compare to "
-        "the parent, not the original request/result or SyncJob PUT/GET pair. "
-        "Review child-resource/custom-operation modeling and preserve wire behavior; an extra equality warning is not the first fix.",
+        "Operation registered against parent resource instead of child/result model", "P2: spec/template modeling review",
+        "Three legacy operations (ApiManagement PrivateEndpointConnection, RecoveryServices VaultCertificate, Automation SyncJob) "
+        "are registered against a parent resource but return a child/result model. Fix their resource registration rather than weakening the rule.",
     ),
     "cross-method-entity-contract": (
-        "Genuine PUT/GET resource-shape difference", "P3: spec-owner follow-up; defer broad matcher",
-        "SyncJob's PUT response has read-only name/type/id; GET has writable id, omits name/type, and adds nested exception. "
-        "These are not merely differently named aliases. Establish whether the wire contract should share a model; "
-        "do not rewrite the spec if the service intentionally returns a summary versus detail. "
-        "One observed route does not justify a general recursive, version/visibility-aware cross-operation structural comparator.",
+        "PUT and GET return genuinely different models (Automation SyncJob)", "P3: spec-owner follow-up; defer broad matcher",
+        "Automation SyncJob returns SourceControlSyncJob on PUT and SourceControlSyncJobById on GET (different fields). "
+        "Needs spec-owner confirmation; one route does not justify a generic cross-method structural schema comparator.",
     ),
     "supported-polymorphism": (
-        "Deliberate polymorphism with unresolved canonical request association", "Preserve hierarchy; assess registration",
-        "ThreatIntelligenceIndicatorModel derives from the kind-discriminated ThreatIntelligenceInformation response base. "
-        "The generic response predicate accepts discriminated ancestor/descendant resources, but the request predicate "
-        "still requires effective identity with the declared canonical resource. The frozen PUT is unassociated, "
-        "so its absent request warning is not observed request-polymorphism acceptance. Preserve the intended hierarchy "
-        "and establish the canonical resource before changing registration; do not claim corresponding warning parity "
-        "or rewrite the DTOs merely to satisfy strict identity.",
+        "Unregistered PUT using a discriminated subtype of the response resource", "Preserve hierarchy; assess registration",
+        "SecurityInsights ThreatIntelligenceIndicator PUT uses a subtype of a discriminated resource base without create/update registration. "
+        "Keep the polymorphic hierarchy and add proper resource registration rather than matching arbitrary unregistered PUTs.",
     ),
 }
 

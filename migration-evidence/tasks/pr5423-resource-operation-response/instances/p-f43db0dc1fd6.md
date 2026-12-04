@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-dcb16038cea11cc9"></a>
-
 ## PutGetPatchResponseSchema: dcb16038cea11cc9
 
 **Route/document:** `/providers/Microsoft.Marketplace/privateStores/{privateStoreId}`; `projects/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/swagger/stable/2025-01-01/Marketplace.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/swagger/stable/2025-01-01/Marketplace.json",
-          "pointer": ["definitions", "PrivateStore"]
+          "pointer": [
+            "definitions",
+            "PrivateStore"
+          ]
         },
         "topLevelResolvedSchemaSha256": "75b87691af50259c47e25ebb9cf372bc1d9063f7318afa2834ab25db9594a697",
         "xmsResourceInHierarchy": true
@@ -46,7 +48,10 @@
           },
           "reference": {
             "document": "projects/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/swagger/stable/2025-01-01/Marketplace.json",
-            "pointer": ["definitions", "PrivateStore"]
+            "pointer": [
+              "definitions",
+              "PrivateStore"
+            ]
           },
           "topLevelResolvedSchemaSha256": "75b87691af50259c47e25ebb9cf372bc1d9063f7318afa2834ab25db9594a697",
           "xmsResourceInHierarchy": true
@@ -73,7 +78,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Marketplace.PrivateStore"],
+          "canonicalResources": [
+            "Microsoft.Marketplace.PrivateStore"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -127,7 +134,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Marketplace.PrivateStore"],
+          "canonicalResources": [
+            "Microsoft.Marketplace.PrivateStore"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -193,7 +202,7 @@
             "name": "TypeSpec.Http.OkResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_c95db64e92e6f8d7b88825a57c1df638/node_modules/@typespec/http/lib/main.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_dbeb93cdc616968af869f60584c138db/node_modules/@typespec/http/lib/main.tsp",
               "line": 54,
               "column": 7
             },
@@ -219,7 +228,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -319,7 +330,7 @@
             "name": "Azure.ResourceManager.ArmResponse<Microsoft.Marketplace.PrivateStore>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 19,
               "column": 7
             },
@@ -356,7 +367,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.Marketplace.PrivateStore"],
+              "canonicalResources": [
+                "Microsoft.Marketplace.PrivateStore"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -494,14 +507,15 @@
       "column": 3
     }
   ],
-  "rawObservationIds": ["PutGetPatchResponseSchema:18"]
+  "rawObservationIds": [
+    "PutGetPatchResponseSchema:18"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Keep schema consistency separate from response existence. Review no-response-body and authored suppressions, and repair the spec only against the actual wire contract. Its current implementation checks the first ordinary response and skips some template operations; source ownership alone is not measured coverage. The focused owner-predicate results are linked in gap-analysis.md.
+**Gap analysis and decision:** Swagger flags an empty 200 response as a schema mismatch against the request or GET/PATCH response. TypeSpec separates body presence from schema matching: no-response-body already catches these empty 200 responses, but the specs currently #suppress no-response-body. Review those suppressions rather than duplicating the check here.
 
 <a id="s-e6c42278fc611fee"></a>
-
 ## PutRequestResponseSchemeArm: e6c42278fc611fee
 
 **Route/document:** `/providers/Microsoft.Marketplace/privateStores/{privateStoreId}`; `projects/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/swagger/stable/2025-01-01/Marketplace.json`.
@@ -523,7 +537,10 @@
         },
         "reference": {
           "document": "projects/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/swagger/stable/2025-01-01/Marketplace.json",
-          "pointer": ["definitions", "PrivateStore"]
+          "pointer": [
+            "definitions",
+            "PrivateStore"
+          ]
         },
         "topLevelResolvedSchemaSha256": "75b87691af50259c47e25ebb9cf372bc1d9063f7318afa2834ab25db9594a697",
         "xmsResourceInHierarchy": true
@@ -552,7 +569,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Marketplace.PrivateStore"],
+          "canonicalResources": [
+            "Microsoft.Marketplace.PrivateStore"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -606,7 +625,9 @@
           },
           "registeredResource": true,
           "resolvedResource": true,
-          "canonicalResources": ["Microsoft.Marketplace.PrivateStore"],
+          "canonicalResources": [
+            "Microsoft.Marketplace.PrivateStore"
+          ],
           "nativeResource": true,
           "nativeResourceDeclarations": [
             {
@@ -672,7 +693,7 @@
             "name": "TypeSpec.Http.OkResponse",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_c95db64e92e6f8d7b88825a57c1df638/node_modules/@typespec/http/lib/main.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@typespec+http@file+..+evid_dbeb93cdc616968af869f60584c138db/node_modules/@typespec/http/lib/main.tsp",
               "line": 54,
               "column": 7
             },
@@ -698,7 +719,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -790,8 +813,11 @@
       "column": 3
     }
   ],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:109"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:109"
+  ]
 }
 ```
 
-**Gap analysis and decision:** Keep schema consistency separate from response existence. Review no-response-body and authored suppressions, and repair the spec only against the actual wire contract. Its current implementation checks the first ordinary response and skips some template operations; source ownership alone is not measured coverage. The focused owner-predicate results are linked in gap-analysis.md.
+**Gap analysis and decision:** Swagger flags an empty 200 response as a schema mismatch against the request or GET/PATCH response. TypeSpec separates body presence from schema matching: no-response-body already catches these empty 200 responses, but the specs currently #suppress no-response-body. Review those suppressions rather than duplicating the check here.
+

@@ -71,7 +71,7 @@
           "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.Network.DnssecConfig>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 317,
             "column": 7
           },
@@ -108,7 +108,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.Network.DnssecConfig"],
+            "canonicalResources": [
+              "Microsoft.Network.DnssecConfig"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -161,7 +163,7 @@
           "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.Network.DnssecConfig, { location: string, retryAfter: int32 }>",
           "kind": "Model",
           "declaration": {
-            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
             "line": 337,
             "column": 7
           },
@@ -198,7 +200,9 @@
             },
             "registeredResource": true,
             "resolvedResource": true,
-            "canonicalResources": ["Microsoft.Network.DnssecConfig"],
+            "canonicalResources": [
+              "Microsoft.Network.DnssecConfig"
+            ],
             "nativeResource": true,
             "nativeResourceDeclarations": [
               {
@@ -337,7 +341,10 @@
               },
               "reference": {
                 "document": "projects/specification/dns/resource-manager/Microsoft.Network/Dns/swagger/preview/2023-07-01-preview/dns.json",
-                "pointer": ["definitions", "DnssecConfig"]
+                "pointer": [
+                  "definitions",
+                  "DnssecConfig"
+                ]
               },
               "topLevelResolvedSchemaSha256": "20d71a11afa416dcaf693ec729b4b688654001fc1e71534097876d6855964bbb",
               "xmsResourceInHierarchy": true
@@ -348,7 +355,10 @@
               },
               "reference": {
                 "document": "projects/specification/dns/resource-manager/Microsoft.Network/Dns/swagger/preview/2023-07-01-preview/dns.json",
-                "pointer": ["definitions", "DnssecConfig"]
+                "pointer": [
+                  "definitions",
+                  "DnssecConfig"
+                ]
               },
               "topLevelResolvedSchemaSha256": "20d71a11afa416dcaf693ec729b4b688654001fc1e71534097876d6855964bbb",
               "xmsResourceInHierarchy": true
@@ -362,3 +372,4 @@
 ```
 
 **Gap analysis and decision:** Additional body-existence policy; the Swagger selector skips missing bodies. Review the wire contract rather than inventing a request for count parity.
+

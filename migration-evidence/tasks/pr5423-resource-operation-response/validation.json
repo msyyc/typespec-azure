@@ -1,23 +1,19 @@
 {
-  "candidateCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
+  "candidateCommit": "f346acddba80a54b486c332b773fe76b53141b5a",
   "coreCommit": "3afe635c987fb3eb88f004d1cc9f1eb51af41fbe",
   "candidateTests": {
-    "distinctVerifiedTests": 65,
+    "distinctVerifiedTests": 62,
     "files": 1,
-    "canonicalSuite": 65,
-    "baselineCanonicalTests": 64,
-    "baselineResult": "Before production changes:61 passed,3 expected missing-marker warnings failed. After changes:64/64 passed. Existing per-scope and registration guards retained.",
-    "focusedCorrection": "Resolver-omitted LIST/PATCH-only behavior is explicit. Resolved canonical controls supply a real read occurrence; nonpaged collection tests use supported route decorators because paged templates reject unannotated items.",
-    "postCorpusTestOnlyCommit": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-    "corpusRegression": "rejects default-disabled custom ancestry on a legacy firewall replacement PUT",
-    "corpusCase": "specification/sql/resource-manager/Microsoft.Sql/SQL/Server.tsp:161; native-466.json",
-    "origin": "Public-API minimization of the frozen SQL legacy bulk replacement operation; not recommended ARM PUT-action authoring."
+    "canonicalSuite": 62,
+    "baselineCanonicalTests": 65,
+    "baselineResult": "Before Dec 4 changes: 65 passed (including 4 invalid standalone/undecorated positive cases). After Dec 4 changes: 62/62 passed (4 invalid standalone cases removed, 2 non-single multipart/file PUT request cases added, and Widget tests moved to @armResourceCreateOrUpdate).",
+    "focusedCorrection": "Single-pass resource loop collects PUT candidates from lifecycle.createOrUpdate, actions, and providerOperations (dropping lists/read/update/delete/associatedOperations from PUT marker checks), diagnoses non-single (multipart/file) PUT request bodies, and separates valid @armResourceCreateOrUpdate tests from unassociated provider-PUT marker tests."
   },
   "candidateBuild": "Final committed ARM/rulesets and required integration closure rebuild passed; all archive JavaScript/TypeSpec payloads match frozen source/build outputs. Missing install-only packages use the same pinned core.",
   "typeAwareLintFormattingSpellingChronusWhitespace": "passed",
-  "compiledDocumentationExamples": "Actual authored incorrect/correct snippets passed with explicit rule activation,1/0 findings and no compiler errors. This is one-time authored-document evidence, not generated-page execution or continuous documentation coverage.",
+  "compiledDocumentationExamples": "Exact authored/generated violation and compliance snippets passed without a Markdown parser.",
   "selectedNativeControls": {
-    "passed": 43,
+    "passed": 45,
     "defaultActivationChecked": true
   },
   "portableControls": {
@@ -28,7 +24,7 @@
   },
   "review": {
     "mode": "coordinator direct diff review",
-    "scope": "Four source/test/docs changes; history-informed acceptance controls retained"
+    "scope": "Dec 4 review fixes (R5423-45..49 + single-pass loop optimization); history-informed acceptance controls retained"
   },
   "metadataControls": {
     "passed": 6,
@@ -53,58 +49,10 @@
     "status": "not yet evaluated at unpublished candidate; historical failures are not current validation"
   },
   "finalHeadCI": {
-    "head": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-    "observedAt": "2026-12-02T09:51:33.163870+00:00",
-    "status": "Not yet reported immediately after verified source push; CI not awaited",
-    "checks": []
+    "head": "f346acddba80a54b486c332b773fe76b53141b5a",
+    "status": "checked once immediately after push; 0 checks reported yet (not awaited)"
   },
-  "savedEvidenceTests": {
-    "status": "passed",
-    "tests": 35,
-    "scope": "Deterministic attribution, distinct callbacks, scope accounting and report reconciliation."
-  },
-  "remoteRecoveryRecount": {
-    "status": "passed",
-    "receipt": "receipts/markers-20261202-recovery.json",
-    "indexedFiles": 2773,
-    "rawNativeReceipts": 487,
-    "packageArchives": 18,
-    "byteStableReanalysis": true,
-    "scope": "Downloaded saved-input replay, not a second corpus execution"
-  },
-  "fullRegenerationReplay": "not-run; saved-input recovery is not a new whole-corpus execution",
-  "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-  "productionSourceUnchangedAfterCorpus": {
-    "assessedProductionCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
-    "finalSourceHead": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-    "changedFiles": [
-      "packages/typespec-azure-resource-manager/test/rules/arm-resource-operations.test.ts"
-    ],
-    "canonicalTests": 65,
-    "result": "passed; formatting and both lint passes passed. Test-only follow-up does not invalidate final production corpus."
-  },
-  "nativeDelta": {
-    "previousConfigured": 267,
-    "currentConfigured": 268,
-    "added": 1,
-    "removed": 0,
-    "affectedProjects": 1,
-    "ambientDiagnosticChanges": 0,
-    "disposition": "Intended marker-option correction on the SQL firewall replacement PUT.",
-    "comparison": "receipts/markers-20261202-comparison.json"
-  },
-  "postRunAttestation": "receipts/markers-20261202-attestation.json",
-  "sourcePublication": {
-    "head": "75f39b404f5ceb5e2da962a6d7778435087cc255",
-    "status": "remote Git ref and PR head verified",
-    "assessedProductionCommit": "cf422a0013427e5c0b22832f83d034f00b705278",
-    "postCorpusChange": "Only one canonical regression test; production inputs unchanged"
-  },
-  "reportValidation": {
-    "format": "Passed for149 changed/new Markdown/JSON/MJS artifacts using the candidate configuration; raw controls/baseline files not reformatted",
-    "lint": "Passed changed inspector with explicit candidate oxlint configuration",
-    "rendererReadback": "passed",
-    "savedEvidenceTests": 35,
-    "serialization": "Analyzer-generated instance-mapping JSON retains its byte-stable emitted serialization; Markdown/MJS are formatted. Initial asset recovery proved a JSON-whitespace-only discrepancy; r2 preserves the first asset and all failure evidence."
-  }
+  "savedEvidenceTests": "35/35 passed (test_instance_analysis.py, test_reanalyze.py)",
+  "remoteRecoveryRecount": "passed; see receipts/dec04-20261204-recovery.json",
+  "fullRegenerationReplay": "not-run; saved-input recovery is not a new whole-corpus execution"
 }

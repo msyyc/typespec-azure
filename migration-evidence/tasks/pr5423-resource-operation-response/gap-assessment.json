@@ -29,9 +29,9 @@
     },
     {
       "decision": "custom-lifecycle-registration",
-      "title": "Custom lifecycle registration/modeling gap",
+      "title": "Custom PUT template missing resource create/update registration",
       "priority": "P2: spec/template triage",
-      "recommendation": "The PUT lacks an eligible resolved create/update association despite a registered selected response. Review the low-level/custom template or its resource argument before adding explicit lifecycle registration. Verify emitted paths, operation IDs and wire schemas do not change; do not infer a canonical model from HTTP PUT alone. The separate three-decorator follow-up is Azure/azure-rest-api-specs#47952; its modified specs are not frozen-corpus coverage.",
+      "recommendation": "The PUT uses a custom template without a resource create/update registration even though the response is a registered resource. Review the custom template or its resource parameter before adding registration, keeping wire schemas and routes unchanged. Three specs are addressed in separate draft PR Azure/azure-rest-api-specs#47952 (not counted in this frozen run).",
       "memberChecks": 3,
       "rawObservations": 3,
       "distinctProjectRoutes": 3,
@@ -41,9 +41,9 @@
     },
     {
       "decision": "upstream-identity-bug",
-      "title": "Confirmed Swagger false positive",
+      "title": "Swagger validator bug: reports identical 200 and 201 $ref schemas as different",
       "priority": "Do not port",
-      "recommendation": "Identical 200/201 references were compared by resolved JavaScript object identity. Do not reproduce this bug or count its absence as a missing useful diagnostic.",
+      "recommendation": "The Swagger validator compares resolved JS objects with !== and flags identical 200 and 201 $ref targets as different. Intentionally not ported.",
       "memberChecks": 15,
       "rawObservations": 15,
       "distinctProjectRoutes": 15,
@@ -53,9 +53,9 @@
     },
     {
       "decision": "existing-success-schema-owner",
-      "title": "Genuine schema difference with an existing native owner",
+      "title": "Different 200 and 201 models (already caught by response-schema-problem)",
       "priority": "P2: owner/suppression review",
-      "recommendation": "Quota deliberately models a quota resource at 200 and a submission-status envelope at 201. Azure Core response-schema-problem already compares non-error success payload identities; the source explicitly suppresses it. Use that owner and review the legacy-contract exception instead of adding a duplicate ARM warning. The final LRO result is separately modeled as the quota resource; initial-envelope and final-result policies are different.",
+      "recommendation": "Quota intentionally returns the resource at 200 and a status envelope at 201. Azure Core response-schema-problem already flags this and is suppressed in the spec. Keep that rule as the owner instead of duplicating the check.",
       "memberChecks": 0,
       "rawObservations": 0,
       "distinctProjectRoutes": 0,
@@ -63,9 +63,9 @@
     },
     {
       "decision": "response-resource-policy",
-      "title": "Unpaired native response-resource comparison",
+      "title": "Unmatched PUT resource-response check",
       "priority": "P2: inspect exact native correspondence",
-      "recommendation": "The consolidated native resource-response check has no proven corresponding diagnostic here. Inspect resolver exposure, selected status, native declaration metadata, source/latest-version body identity and actual callbacks before suppression. Do not infer native resource identity from emitted extensions or invent credit from an unrelated warning.",
+      "recommendation": "No matching TypeSpec warning was confirmed for this PUT response. Inspect whether resolveArmResources exposes the operation and check its response model ancestry directly.",
       "memberChecks": 0,
       "rawObservations": 0,
       "distinctProjectRoutes": 0,
@@ -73,9 +73,9 @@
     },
     {
       "decision": "native-resource-representation",
-      "title": "Native resource identity differs from emitted marker presence",
+      "title": "TypeSpec resource metadata differs from emitted x-ms-azure-resource",
       "priority": "Keep native semantics",
-      "recommendation": "The exact source and selected body have qualifying resource-base metadata or a true custom-resource option, while frozen Swagger lacks its marker. Registration, virtual declarations and custom-option presence alone are no longer sufficient. Inspect the retained source/version/reference and ancestry binding; the TypeSpec check does not read OpenAPI overrides or establish emitted-marker equivalence.",
+      "recommendation": "The response model has TypeSpec resource-base metadata or CustomAzureResource<true>, while the saved Swagger lacks x-ms-azure-resource. Inspect the version/ancestry binding; the TypeSpec rule does not inspect OpenAPI extension overrides.",
       "memberChecks": 0,
       "rawObservations": 0,
       "distinctProjectRoutes": 0,
@@ -83,9 +83,9 @@
     },
     {
       "decision": "resolver-operation-gap",
-      "title": "Marker-ineligible PUTs are omitted by the resolver",
+      "title": "PUT operations omitted by resolveArmResources (Network, Compute, GuestConfiguration, SQL)",
       "priority": "API/modeling prerequisite; no fallback",
-      "recommendation": "The selected response bodies lack resource-base metadata and true custom-resource options. Their operations are project-owned in ARM namespaces, but appear in neither resolved resources nor providerOperations: the resource scan cannot discover complete resource registrations for their targets, while provider enumeration excludes annotated operations. Fresh source/selected metadata covers Network, Compute, GuestConfiguration and SQL; the earlier marked/unmarked controls explain the shared discovery mechanism. Azure/typespec-azure#5995 requests explicit prerequisite diagnostics or an unresolved-operation representation; do not promote DTOs into resources or bypass the resolver. This differs from #5994's registered-model LIST/PATCH-only omission and #5899's split identities.",
+      "recommendation": "These PUTs return models without a standard resource base or CustomAzureResource<true>, so they should fail the marker check, but resolveArmResources does not return them in resources or providerOperations because their target models lack complete ARM resource registrations while their decorators exclude them from unassociated provider operations. Tracked in Azure/typespec-azure#5995; we rely on resolveArmResources rather than adding a separate HTTP fallback scan.",
       "memberChecks": 18,
       "rawObservations": 116,
       "distinctProjectRoutes": 18,
@@ -95,9 +95,9 @@
     },
     {
       "decision": "standalone-operation-prerequisite",
-      "title": "Standalone PUT is outside required ARM interface authoring",
+      "title": "Standalone PUT outside an ARM interface",
       "priority": "Fix authoring prerequisite",
-      "recommendation": "The selected non-resource body belongs to a standalone operation. resolveArmResources does not expose it, and use-interface owns the interface requirement. That prerequisite is not credited as a diagnostic of the response-body predicate. Move the operation into compliant ARM authoring before assessing that predicate; do not add a direct HTTP-enumeration fallback.",
+      "recommendation": "This PUT is a standalone operation outside an interface, so resolveArmResources does not return it. The use-interface rule owns interface placement; fix authoring before assessing the response body.",
       "memberChecks": 0,
       "rawObservations": 0,
       "distinctProjectRoutes": 0,
@@ -105,9 +105,9 @@
     },
     {
       "decision": "body-policy-owner",
-      "title": "Empty 200: real response-body issue, not two unequal payload models",
+      "title": "Empty 200 response (already caught by no-response-body, suppressed in spec)",
       "priority": "P2: existing owner/spec fix",
-      "recommendation": "Keep schema consistency separate from response existence. Review no-response-body and authored suppressions, and repair the spec only against the actual wire contract. Its current implementation checks the first ordinary response and skips some template operations; source ownership alone is not measured coverage. The focused owner-predicate results are linked in gap-analysis.md.",
+      "recommendation": "Swagger flags an empty 200 response as a schema mismatch against the request or GET/PATCH response. TypeSpec separates body presence from schema matching: no-response-body already catches these empty 200 responses, but the specs currently #suppress no-response-body. Review those suppressions rather than duplicating the check here.",
       "memberChecks": 25,
       "rawObservations": 53,
       "distinctProjectRoutes": 16,
@@ -118,9 +118,9 @@
     },
     {
       "decision": "bodyless-comparator-overreach",
-      "title": "Swagger schema-comparison false positive / policy overreach",
+      "title": "Swagger compares bodyless 202/204 responses as schema mismatches",
       "priority": "Recommend not porting",
-      "recommendation": "The comparison treats a correctly bodyless 202 or 204 as an unequal resource schema. Do not invent a response body or add a resource-schema warning merely to match that result. This does not establish that the operation's status set is ARM-compliant: arm-put-response-codes owns that separate question. This is a recommended intentional difference, not approved retirement or existing migration credit.",
+      "recommendation": "Swagger treats a bodyless 202 or 204 response as a schema mismatch against a body-bearing PUT/GET/PATCH response. We recommend not porting this; status-code rules (arm-put-operation-response-codes) own valid status sets.",
       "memberChecks": 15,
       "rawObservations": 15,
       "distinctProjectRoutes": 15,
@@ -130,9 +130,9 @@
     },
     {
       "decision": "collection-comparator-overreach",
-      "title": "Swagger collection-shape comparison false positive",
+      "title": "Swagger compares list envelope to resource item model (same item type)",
       "priority": "Recommend not porting",
-      "recommendation": "The compared payloads are an entity/array/list-envelope role difference, not evidence of different resource item models. The saved schemas show matching item identity. Keep list envelope/item validation separate; do not compare wrapper reference names across collection and item-like methods. This recommendation is not approved retirement or existing migration credit.",
+      "recommendation": "Swagger compares a collection wrapper/array name directly against the item model name even though the item type matches the resource. We recommend not porting this false positive.",
       "memberChecks": 4,
       "rawObservations": 4,
       "distinctProjectRoutes": 4,
@@ -142,9 +142,9 @@
     },
     {
       "decision": "custom-collection-request",
-      "title": "Bulk/collection request contract, not ordinary resource replacement",
+      "title": "PUT sends or returns a list/collection instead of a single resource",
       "priority": "Defer blanket equality",
-      "recommendation": "Annotations creates an item but returns an array; FirewallRules_Replace supplies a list to a collection operation. These shapes are not automatically equivalent, but HTTP PUT alone does not establish a single-resource replacement contract. Require spec-owner intent before extending the canonical-resource rule; do not claim these are confirmed compliant APIs.",
+      "recommendation": "Annotations creates an item and returns an array; SQL FirewallRules_Replace sends a list to replace all rules. These are bulk/collection operations rather than standard single-resource PUTs; defer until spec owners confirm intent.",
       "memberChecks": 2,
       "rawObservations": 2,
       "distinctProjectRoutes": 2,
@@ -154,9 +154,9 @@
     },
     {
       "decision": "custom-command-request",
-      "title": "Action-like PUT contract",
+      "title": "Custom action-like PUT whose input is a command payload, not the parent resource",
       "priority": "Defer blanket equality",
-      "recommendation": "Gateway API association and storage migration use command/association inputs rather than the parent resource model. GatewayApi is registered as action, has a different ApiContract response and explicitly suppresses the current ARM rule. Do not compare its input to the Gateway parent simply because its verb is PUT. Review API design and justified exceptions separately rather than widening this resource listener.",
+      "recommendation": "Gateway API association and storage migration use command/association inputs rather than replacing the parent resource. Do not assume every @put action takes the parent resource model as its request body.",
       "memberChecks": 2,
       "rawObservations": 2,
       "distinctProjectRoutes": 2,
@@ -166,9 +166,9 @@
     },
     {
       "decision": "unregistered-entity-request",
-      "title": "Unregistered body-bearing request/response mismatch",
+      "title": "PUT on non-resource DTOs with different request and response models",
       "priority": "P2: contract/modeling investigation",
-      "recommendation": "The differing request and response are observable, but no eligible canonical create/update contract for the returned DTO is established. TestJob's Runbooks.create is resolved as a Runbook action, not a TestJob resource create/update operation. ExportConfiguration, TestJob, ConnectionMonitor and PacketCapture need owner review of read-only fields, visibility and actual contract before a modeling repair. These are four checked PUTs, not their repeated raw finding total. Do not add a generic recursive schema comparator for these legacy DTOs.",
+      "recommendation": "Four legacy PUTs (ExportConfiguration, TestJob, ConnectionMonitor, PacketCapture) operate on plain non-resource models with no resource create/update registration. Review their models and visibility rather than adding a generic structural schema matcher.",
       "memberChecks": 4,
       "rawObservations": 34,
       "distinctProjectRoutes": 4,
@@ -178,9 +178,9 @@
     },
     {
       "decision": "parent-canonical-association",
-      "title": "Canonical parent differs from the actual child/result response",
+      "title": "Operation registered against parent resource instead of child/result model",
       "priority": "P2: spec/template modeling review",
-      "recommendation": "ApiManagement PrivateEndpointConnection uses ApiManagementServiceResource as the legacy resource argument; RecoveryServices certificate uses Vault but returns VaultCertificateResponse. The complete registered-alias graph also exposes SyncJob.create as a read association of SourceControl, not an eligible create/update association for the SyncJob result. Existing canonical warnings compare to the parent, not the original request/result or SyncJob PUT/GET pair. Review child-resource/custom-operation modeling and preserve wire behavior; an extra equality warning is not the first fix.",
+      "recommendation": "Three legacy operations (ApiManagement PrivateEndpointConnection, RecoveryServices VaultCertificate, Automation SyncJob) are registered against a parent resource but return a child/result model. Fix their resource registration rather than weakening the rule.",
       "memberChecks": 3,
       "rawObservations": 3,
       "distinctProjectRoutes": 3,
@@ -190,9 +190,9 @@
     },
     {
       "decision": "cross-method-entity-contract",
-      "title": "Genuine PUT/GET resource-shape difference",
+      "title": "PUT and GET return genuinely different models (Automation SyncJob)",
       "priority": "P3: spec-owner follow-up; defer broad matcher",
-      "recommendation": "SyncJob's PUT response has read-only name/type/id; GET has writable id, omits name/type, and adds nested exception. These are not merely differently named aliases. Establish whether the wire contract should share a model; do not rewrite the spec if the service intentionally returns a summary versus detail. One observed route does not justify a general recursive, version/visibility-aware cross-operation structural comparator.",
+      "recommendation": "Automation SyncJob returns SourceControlSyncJob on PUT and SourceControlSyncJobById on GET (different fields). Needs spec-owner confirmation; one route does not justify a generic cross-method structural schema comparator.",
       "memberChecks": 1,
       "rawObservations": 1,
       "distinctProjectRoutes": 1,
@@ -202,9 +202,9 @@
     },
     {
       "decision": "supported-polymorphism",
-      "title": "Deliberate polymorphism with unresolved canonical request association",
+      "title": "Unregistered PUT using a discriminated subtype of the response resource",
       "priority": "Preserve hierarchy; assess registration",
-      "recommendation": "ThreatIntelligenceIndicatorModel derives from the kind-discriminated ThreatIntelligenceInformation response base. The generic response predicate accepts discriminated ancestor/descendant resources, but the request predicate still requires effective identity with the declared canonical resource. The frozen PUT is unassociated, so its absent request warning is not observed request-polymorphism acceptance. Preserve the intended hierarchy and establish the canonical resource before changing registration; do not claim corresponding warning parity or rewrite the DTOs merely to satisfy strict identity.",
+      "recommendation": "SecurityInsights ThreatIntelligenceIndicator PUT uses a subtype of a discriminated resource base without create/update registration. Keep the polymorphic hierarchy and add proper resource registration rather than matching arbitrary unregistered PUTs.",
       "memberChecks": 1,
       "rawObservations": 1,
       "distinctProjectRoutes": 1,
@@ -1122,7 +1122,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/batch/resource-manager/Microsoft.Batch/Batch:0"],
+      "mappedWarningIds": [
+        "specification/batch/resource-manager/Microsoft.Batch/Batch:0"
+      ],
       "mappedPredicateIds": [
         "specification/batch/resource-manager/Microsoft.Batch/Batch:predicate:0"
       ],
@@ -1137,7 +1139,9 @@
       "route": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/transfers/{transferName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/billing/resource-manager/Microsoft.Billing/Billing:0"],
+      "mappedWarningIds": [
+        "specification/billing/resource-manager/Microsoft.Billing/Billing:0"
+      ],
       "mappedPredicateIds": [
         "specification/billing/resource-manager/Microsoft.Billing/Billing:predicate:0"
       ],
@@ -1152,7 +1156,9 @@
       "route": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/transfers/{transferName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/billing/resource-manager/Microsoft.Billing/Billing:1"],
+      "mappedWarningIds": [
+        "specification/billing/resource-manager/Microsoft.Billing/Billing:1"
+      ],
       "mappedPredicateIds": [
         "specification/billing/resource-manager/Microsoft.Billing/Billing:predicate:1"
       ],
@@ -1184,8 +1190,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Cdn/profiles/{profileName}/endpoints/{endpointName}/customDomains/{customDomainName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/cdn/resource-manager/Microsoft.Cdn/Cdn:1"],
-      "mappedPredicateIds": ["specification/cdn/resource-manager/Microsoft.Cdn/Cdn:predicate:1"],
+      "mappedWarningIds": [
+        "specification/cdn/resource-manager/Microsoft.Cdn/Cdn:1"
+      ],
+      "mappedPredicateIds": [
+        "specification/cdn/resource-manager/Microsoft.Cdn/Cdn:predicate:1"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -1948,7 +1958,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/IotHubs/{resourceName}/eventHubEndpoints/{eventHubEndpointName}/ConsumerGroups/{name}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/iothub/resource-manager/Microsoft.Devices/IoTHub:1"],
+      "mappedWarningIds": [
+        "specification/iothub/resource-manager/Microsoft.Devices/IoTHub:1"
+      ],
       "mappedPredicateIds": [
         "specification/iothub/resource-manager/Microsoft.Devices/IoTHub:predicate:1"
       ],
@@ -1963,7 +1975,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}/keys/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:3"],
+      "mappedWarningIds": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:3"
+      ],
       "mappedPredicateIds": [
         "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:predicate:3"
       ],
@@ -1978,7 +1992,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:0"],
+      "mappedWarningIds": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:0"
+      ],
       "mappedPredicateIds": [
         "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:predicate:0"
       ],
@@ -1993,7 +2009,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/keys/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:2"],
+      "mappedWarningIds": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:2"
+      ],
       "mappedPredicateIds": [
         "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:predicate:2"
       ],
@@ -2008,7 +2026,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/secrets/{secretName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:1"],
+      "mappedWarningIds": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:1"
+      ],
       "mappedPredicateIds": [
         "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:predicate:1"
       ],
@@ -2131,7 +2151,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Nginx.NginxPlus/nginxDeployments/{deploymentName}/apiKeys/{apiKeyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:0"],
+      "mappedWarningIds": [
+        "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:0"
+      ],
       "mappedPredicateIds": [
         "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:predicate:0"
       ],
@@ -2146,7 +2168,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Nginx.NginxPlus/nginxDeployments/{deploymentName}/configurations/{configurationName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:1"],
+      "mappedWarningIds": [
+        "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:1"
+      ],
       "mappedPredicateIds": [
         "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus:predicate:1"
       ],
@@ -2436,7 +2460,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Cache/redis/{name}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/redis/resource-manager/Microsoft.Cache/Redis:0"],
+      "mappedWarningIds": [
+        "specification/redis/resource-manager/Microsoft.Cache/Redis:0"
+      ],
       "mappedPredicateIds": [
         "specification/redis/resource-manager/Microsoft.Cache/Redis:predicate:0"
       ],
@@ -2451,7 +2477,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Cache/redis/{name}/linkedServers/{linkedServerName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/redis/resource-manager/Microsoft.Cache/Redis:1"],
+      "mappedWarningIds": [
+        "specification/redis/resource-manager/Microsoft.Cache/Redis:1"
+      ],
       "mappedPredicateIds": [
         "specification/redis/resource-manager/Microsoft.Cache/Redis:predicate:1"
       ],
@@ -2662,8 +2690,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}/extensions/{extensionName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:0"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:0"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:0"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:0"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2675,8 +2707,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:2"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:2"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:2"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:2"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2688,8 +2724,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}/rules/{ruleId}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:4"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:4"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:4"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:4"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2738,8 +2778,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/dnsAliases/{dnsAliasName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:6"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:6"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:6"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:6"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2751,8 +2795,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:1"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:1"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:1"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:1"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2764,8 +2812,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}/rules/{ruleId}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:3"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:3"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:3"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:3"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -2777,7 +2829,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/storage/resource-manager/Microsoft.Storage/Storage:0"],
+      "mappedWarningIds": [
+        "specification/storage/resource-manager/Microsoft.Storage/Storage:0"
+      ],
       "mappedPredicateIds": [
         "specification/storage/resource-manager/Microsoft.Storage/Storage:predicate:0"
       ],
@@ -2928,7 +2982,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/extensions/MSDeploy",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:6"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:6"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:6"
       ],
@@ -2943,7 +2999,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/instances/{instanceId}/extensions/MSDeploy",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:7"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:7"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:7"
       ],
@@ -2971,7 +3029,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/extensions/MSDeploy",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:8"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:8"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:8"
       ],
@@ -2986,7 +3046,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/instances/{instanceId}/extensions/MSDeploy",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:9"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:9"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:9"
       ],
@@ -3001,7 +3063,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/customDomains/{domainName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:1"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:1"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:1"
       ],
@@ -3418,7 +3482,9 @@
       "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Datadog/agreements/default",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/datadog/resource-manager/Microsoft.Datadog/Datadog:0"],
+      "mappedWarningIds": [
+        "specification/datadog/resource-manager/Microsoft.Datadog/Datadog:0"
+      ],
       "mappedPredicateIds": [
         "specification/datadog/resource-manager/Microsoft.Datadog/Datadog:predicate:0"
       ],
@@ -3485,7 +3551,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/accessPolicies/{operationKind}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:4"],
+      "mappedWarningIds": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:4"
+      ],
       "mappedPredicateIds": [
         "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:predicate:4"
       ],
@@ -3681,8 +3749,12 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/firewallRules",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:9"],
-      "mappedPredicateIds": ["specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:9"],
+      "mappedWarningIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:9"
+      ],
+      "mappedPredicateIds": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL:predicate:9"
+      ],
       "ownerReports": [],
       "ownerConfiguredReports": [],
       "coverageStatus": "corresponding-mapped-warning"
@@ -3720,7 +3792,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/appsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:18"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:18"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:18"
       ],
@@ -3735,7 +3809,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/authsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:19"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:19"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:19"
       ],
@@ -3750,7 +3826,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/azurestorageaccounts",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:20"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:20"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:20"
       ],
@@ -3765,7 +3843,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/backup",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:21"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:21"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:21"
       ],
@@ -3780,7 +3860,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/connectionstrings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:22"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:22"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:22"
       ],
@@ -3795,7 +3877,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/metadata",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:23"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:23"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:23"
       ],
@@ -3810,7 +3894,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/pushsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:24"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:24"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:24"
       ],
@@ -3825,7 +3911,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/extensions/onedeploy",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:25"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:25"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:25"
       ],
@@ -3840,7 +3928,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/functions/{functionName}/keys/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:32"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:32"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:32"
       ],
@@ -3855,7 +3945,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/host/default/{keyType}/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:26"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:26"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:26"
       ],
@@ -3870,7 +3962,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/migrate",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:27"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:27"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:27"
       ],
@@ -3885,7 +3979,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/appsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:10"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:10"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:10"
       ],
@@ -3900,7 +3996,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/authsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:11"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:11"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:11"
       ],
@@ -3915,7 +4013,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/azurestorageaccounts",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:12"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:12"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:12"
       ],
@@ -3930,7 +4030,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/backup",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:13"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:13"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:13"
       ],
@@ -3945,7 +4047,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/connectionstrings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:14"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:14"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:14"
       ],
@@ -3960,7 +4064,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/metadata",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:15"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:15"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:15"
       ],
@@ -3975,7 +4081,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/pushsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:16"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:16"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:16"
       ],
@@ -3990,7 +4098,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/functions/{functionName}/keys/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:3"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:3"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:3"
       ],
@@ -4005,7 +4115,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/host/default/{keyType}/{keyName}",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:17"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:17"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:17"
       ],
@@ -4020,7 +4132,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/builds/{environmentName}/config/appsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:28"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:28"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:28"
       ],
@@ -4035,7 +4149,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/builds/{environmentName}/config/functionappsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:29"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:29"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:29"
       ],
@@ -4050,7 +4166,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/config/appsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:30"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:30"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:30"
       ],
@@ -4065,7 +4183,9 @@
       "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/config/functionappsettings",
       "rawObservations": 1,
       "decision": "corroborated",
-      "mappedWarningIds": ["specification/web/resource-manager/Microsoft.Web/AppService:31"],
+      "mappedWarningIds": [
+        "specification/web/resource-manager/Microsoft.Web/AppService:31"
+      ],
       "mappedPredicateIds": [
         "specification/web/resource-manager/Microsoft.Web/AppService:predicate:31"
       ],

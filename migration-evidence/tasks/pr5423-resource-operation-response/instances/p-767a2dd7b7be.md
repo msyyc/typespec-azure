@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-a93ba334f29ff387"></a>
-
 ## PutRequestResponseSchemeArm: a93ba334f29ff387
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}`; `projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-          "pointer": ["definitions", "StorageSyncServiceCreateParameters"]
+          "pointer": [
+            "definitions",
+            "StorageSyncServiceCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "772354ec246c18af4ab0096ba9f345d2ec66ea9f083c1f6a063168810e6585aa",
         "xmsResourceInHierarchy": true
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-            "pointer": ["definitions", "StorageSyncService"]
+            "pointer": [
+              "definitions",
+              "StorageSyncService"
+            ]
           },
           "topLevelResolvedSchemaSha256": "430cbcb8be977229f0e5cba6eb5070dc72d87f95b9263811a647cd9afcc10784",
           "xmsResourceInHierarchy": true
@@ -185,7 +190,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.StorageSync.StorageSyncService>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -222,7 +227,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.StorageSync.StorageSyncService"],
+              "canonicalResources": [
+                "Microsoft.StorageSync.StorageSyncService"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -301,7 +308,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -386,14 +395,15 @@
     "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync:predicate:0"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:198"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:198"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-2fd98161d8adcfd3"></a>
-
 ## PutRequestResponseSchemeArm: 2fd98161d8adcfd3
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/registeredServers/{serverId}`; `projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json`.
@@ -415,7 +425,10 @@
         },
         "reference": {
           "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-          "pointer": ["definitions", "RegisteredServerCreateParameters"]
+          "pointer": [
+            "definitions",
+            "RegisteredServerCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "9023f3c81db7fcb1fb3456b1cd4521d2cd0a6408e08e64cf3e40192f34906232",
         "xmsResourceInHierarchy": true
@@ -427,7 +440,10 @@
           },
           "reference": {
             "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-            "pointer": ["definitions", "RegisteredServer"]
+            "pointer": [
+              "definitions",
+              "RegisteredServer"
+            ]
           },
           "topLevelResolvedSchemaSha256": "4c49771587849d2ca5735428db4e3438d154d0b8f2a98dbd96d4ef8a0dae5aaa",
           "xmsResourceInHierarchy": true
@@ -612,7 +628,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.StorageSync.RegisteredServer"],
+              "canonicalResources": [
+                "Microsoft.StorageSync.RegisteredServer"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -691,7 +709,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -776,14 +796,15 @@
     "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync:predicate:4"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:199"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:199"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-9beeadcf7b7fa3a0"></a>
-
 ## PutRequestResponseSchemeArm: 9beeadcf7b7fa3a0
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}`; `projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json`.
@@ -805,7 +826,10 @@
         },
         "reference": {
           "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-          "pointer": ["definitions", "SyncGroupCreateParameters"]
+          "pointer": [
+            "definitions",
+            "SyncGroupCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "93935836a1d27476aafff16789aad2e077c5f69d87ba0fed3e8c69aef1ac47ba",
         "xmsResourceInHierarchy": true
@@ -817,7 +841,10 @@
           },
           "reference": {
             "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-            "pointer": ["definitions", "SyncGroup"]
+            "pointer": [
+              "definitions",
+              "SyncGroup"
+            ]
           },
           "topLevelResolvedSchemaSha256": "f47e5912758decc5504cba2ba652d900c92e2c31cde3aeaaf283c63609fca7ba",
           "xmsResourceInHierarchy": true
@@ -1001,7 +1028,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.StorageSync.SyncGroup"],
+              "canonicalResources": [
+                "Microsoft.StorageSync.SyncGroup"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1131,14 +1160,15 @@
     "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync:predicate:1"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:200"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:200"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-c66d4b452c9ef375"></a>
-
 ## PutRequestResponseSchemeArm: c66d4b452c9ef375
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/cloudEndpoints/{cloudEndpointName}`; `projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json`.
@@ -1160,7 +1190,10 @@
         },
         "reference": {
           "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-          "pointer": ["definitions", "CloudEndpointCreateParameters"]
+          "pointer": [
+            "definitions",
+            "CloudEndpointCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "4418e75bfbb1ccf137b3efc5151a4072c663b87ef4043f89fca59f191f315fc9",
         "xmsResourceInHierarchy": true
@@ -1172,7 +1205,10 @@
           },
           "reference": {
             "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-            "pointer": ["definitions", "CloudEndpoint"]
+            "pointer": [
+              "definitions",
+              "CloudEndpoint"
+            ]
           },
           "topLevelResolvedSchemaSha256": "8af50280514d4503ed4afcd554ab5482ecd946d4f58b10498e89af76d5c5b450",
           "xmsResourceInHierarchy": true
@@ -1357,7 +1393,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.StorageSync.CloudEndpoint"],
+              "canonicalResources": [
+                "Microsoft.StorageSync.CloudEndpoint"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1436,7 +1474,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -1521,14 +1561,15 @@
     "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync:predicate:2"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:201"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:201"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
 
 <a id="s-5347141e830697b7"></a>
-
 ## PutRequestResponseSchemeArm: 5347141e830697b7
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.StorageSync/storageSyncServices/{storageSyncServiceName}/syncGroups/{syncGroupName}/serverEndpoints/{serverEndpointName}`; `projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json`.
@@ -1550,7 +1591,10 @@
         },
         "reference": {
           "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-          "pointer": ["definitions", "ServerEndpointCreateParameters"]
+          "pointer": [
+            "definitions",
+            "ServerEndpointCreateParameters"
+          ]
         },
         "topLevelResolvedSchemaSha256": "f0d7e663b5cc3d4977b70085d98bde43ca809ffcf5268b0d9343443c28518a41",
         "xmsResourceInHierarchy": true
@@ -1562,7 +1606,10 @@
           },
           "reference": {
             "document": "projects/specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync/swagger/stable/2025-12-01/storagesync.json",
-            "pointer": ["definitions", "ServerEndpoint"]
+            "pointer": [
+              "definitions",
+              "ServerEndpoint"
+            ]
           },
           "topLevelResolvedSchemaSha256": "679641829292b7272c9e5cc0daf3cbfa625bcb443ab18abdd6f35c04d0df69f6",
           "xmsResourceInHierarchy": true
@@ -1747,7 +1794,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.StorageSync.ServerEndpoint"],
+              "canonicalResources": [
+                "Microsoft.StorageSync.ServerEndpoint"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -1826,7 +1875,9 @@
               }
             ]
           },
-          "bodies": [null]
+          "bodies": [
+            null
+          ]
         },
         {
           "statusCodes": "*",
@@ -1911,8 +1962,11 @@
     "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync:predicate:3"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:202"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:202"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
+

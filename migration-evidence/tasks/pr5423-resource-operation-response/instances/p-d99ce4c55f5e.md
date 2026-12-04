@@ -3,7 +3,6 @@
 [All project differences](../instance-correspondence.md#differing-projects).
 
 <a id="s-a8fe35091a27ad02"></a>
-
 ## PutRequestResponseSchemeArm: a8fe35091a27ad02
 
 **Route/document:** `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AAD/domainServices/{domainServiceName}/ouContainer/{ouContainerName}`; `projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json`.
@@ -25,7 +24,10 @@
         },
         "reference": {
           "document": "projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json",
-          "pointer": ["definitions", "ContainerAccount"]
+          "pointer": [
+            "definitions",
+            "ContainerAccount"
+          ]
         },
         "topLevelResolvedSchemaSha256": "2110526e5caa8ab50117d29e3a152bedd8eec2c5ee5ce5b93c873c1512178b96",
         "xmsResourceInHierarchy": false
@@ -37,7 +39,10 @@
           },
           "reference": {
             "document": "projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json",
-            "pointer": ["definitions", "OuContainer"]
+            "pointer": [
+              "definitions",
+              "OuContainer"
+            ]
           },
           "topLevelResolvedSchemaSha256": "2e089de284b2542638c0aa9217ae9b6eeb2d16f99b150841d086578b71971b27",
           "xmsResourceInHierarchy": true
@@ -48,7 +53,10 @@
           },
           "reference": {
             "document": "projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json",
-            "pointer": ["definitions", "OuContainer"]
+            "pointer": [
+              "definitions",
+              "OuContainer"
+            ]
           },
           "topLevelResolvedSchemaSha256": "2e089de284b2542638c0aa9217ae9b6eeb2d16f99b150841d086578b71971b27",
           "xmsResourceInHierarchy": true
@@ -59,7 +67,10 @@
           },
           "reference": {
             "document": "projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json",
-            "pointer": ["definitions", "OuContainer"]
+            "pointer": [
+              "definitions",
+              "OuContainer"
+            ]
           },
           "topLevelResolvedSchemaSha256": "2e089de284b2542638c0aa9217ae9b6eeb2d16f99b150841d086578b71971b27",
           "xmsResourceInHierarchy": true
@@ -158,7 +169,7 @@
             "name": "Azure.ResourceManager.ArmResourceUpdatedResponse<Microsoft.AAD.OuContainer>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 317,
               "column": 7
             },
@@ -195,7 +206,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.AAD.OuContainer"],
+              "canonicalResources": [
+                "Microsoft.AAD.OuContainer"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -248,7 +261,7 @@
             "name": "Azure.ResourceManager.ArmResourceCreatedResponse<Microsoft.AAD.OuContainer, { location: string, retryAfter: int32 }>",
             "kind": "Model",
             "declaration": {
-              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_19c45daa4968bb9a94d6117da8935e06/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1beb8447195f0d535e4141434bb17fbe/node_modules/@azure-tools/typespec-azure-resource-manager/lib/responses.tsp",
               "line": 337,
               "column": 7
             },
@@ -285,7 +298,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.AAD.OuContainer"],
+              "canonicalResources": [
+                "Microsoft.AAD.OuContainer"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -375,7 +390,9 @@
               },
               "registeredResource": true,
               "resolvedResource": true,
-              "canonicalResources": ["Microsoft.AAD.OuContainer"],
+              "canonicalResources": [
+                "Microsoft.AAD.OuContainer"
+              ],
               "nativeResource": true,
               "nativeResourceDeclarations": [
                 {
@@ -505,8 +522,11 @@
     "specification/domainservices/resource-manager/Microsoft.AAD/DomainServices:predicate:0"
   ],
   "ownerReports": [],
-  "rawObservationIds": ["PutRequestResponseSchemeArm:94"]
+  "rawObservationIds": [
+    "PutRequestResponseSchemeArm:94"
+  ]
 }
 ```
 
 **Gap analysis and decision:** No rule change for this observed pairing; retain compliant and violating controls.
+
