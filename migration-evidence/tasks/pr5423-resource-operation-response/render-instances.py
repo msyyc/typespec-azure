@@ -441,7 +441,7 @@ See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ) for the full
 - **Inputs:** Source `{task['candidateCommit'][:9]}`, core `{task['coreCommit'][:9]}`, frozen specs `{task['specsCommit'][:9]}`. Reuses the pinned latest-version Swagger baseline and ARM staging supplement (no Swagger regeneration). [Provenance and recovery](evidence-details.md#assessment-boundary).
 - **Counting:** Active warnings, exclusions, and pre-suppression sibling warnings (inspected across the affected project union, not all 487 projects) are preserved in [instance-correspondence.md](instance-correspondence.md) and [diagnostic-count-components.json](diagnostic-count-components.json).
 - **Validation:** Unit tests, build, lint, docs, injected controls, and 487-project corpus results are recorded in [validation.json](validation.json). [Recovery & CI limits](evidence-details.md#validation-and-ci).
-- **Separate follow-ups:** [Closed public suppression PR #48087](https://github.com/Azure/azure-rest-api-specs/pull/48087), [private draft companion (access required)](https://github.com/Azure/azure-rest-api-specs-pr/pull/31526), and [draft registration PR #47952](https://github.com/Azure/azure-rest-api-specs/pull/47952) are tracked separately and not counted in frozen results. [Companion details](companion-suppressions.md).
+- **Separate follow-ups:** [Public suppression PR #48087 (draft)](https://github.com/Azure/azure-rest-api-specs/pull/48087), [private draft companion (access required)](https://github.com/Azure/azure-rest-api-specs-pr/pull/31526), and [draft registration PR #47952](https://github.com/Azure/azure-rest-api-specs/pull/47952) are tracked separately and not counted in frozen results. [Companion details](companion-suppressions.md).
 """
 
     lines = [
