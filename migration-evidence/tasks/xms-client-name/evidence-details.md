@@ -59,3 +59,18 @@ node --import tsx/esm test\harness\native-coverage.ts `
   --output <new-empty-output-dir> `
   --concurrency 4
 ```
+
+## Review History and Remaining Findings
+
+- **PR:** https://github.com/Azure/typespec-azure/pull/6261 (head `784796c3957b5c2b260e2f26dbb1ed69793a5dac`)
+- **Cycle 0 Checkpoint A:** Clean on Round 5 (`6237409064`, head `05c6d4e3c43592716ec761071e0c10fedace577c`, 0 comments; 11 findings fixed across Rounds 1-4).
+- **Cycle 0 Checkpoint B:** Local readiness review caught dotted `@service` namespace prefix bug; Copilot review `6237563245` returned 2 findings (`4838558101`, `4838558161`) -> triggered Repair Cycle 1/3.
+- **Cycle 1 Checkpoint A:** Clean on Round 2 (`6238049456`, head `d7a2faeb260ca1232e50bd75dbe104f3d7b6e8b0`, 0 comments; 1 finding fixed in Round 1).
+- **Cycle 1 Checkpoint B:** Local readiness review clean; Copilot review `6238226619` returned 3 findings (`4839080302`, `4839080374`, `4839080472`) -> triggered Repair Cycle 2/3.
+- **Cycle 2 Checkpoint A:** Clean on Round 3 (`6239032385`, head `e923615cd289f0b263cd84cea0d6671be1178c59`, 0 comments; 2 findings fixed across Rounds 1-2).
+- **Cycle 2 Checkpoint B:** Local readiness review clean; Copilot review `6239188812` returned 2 findings (`4839815460`, `4839815528`) -> triggered Repair Cycle 3/3.
+- **Cycle 3 Checkpoint A:** Clean on Round 1 (`6239494783`, head `784796c3957b5c2b260e2f26dbb1ed69793a5dac`, 0 comments).
+- **Cycle 3 Checkpoint B:** Local readiness review clean; Copilot review `6239646399` returned 3 unresolved findings (repair cap `3/3` exhausted; stopped as `partially-succeeded`):
+  1. `4840140308` (`PRRT_kwDOKoCXvs7BKFvv`, `no-unnecessary-client-name.ts:131-133`): Indirect `context.call($clientName, ...)` writes from custom decorators are not visible in `type.decorators`.
+  2. `4840140365` (`PRRT_kwDOKoCXvs7BKFwT`, `no-unnecessary-client-name.ts:230`): Return `ListenerFlow.NoRecursion` for previously visited types in `collectDependentFriendlyNames` to avoid quadratic traversal.
+  3. `4840140419` (`PRRT_kwDOKoCXvs7BKFw5`, `no-unnecessary-client-name.ts:730-731`): Check only resolved JavaScript names (not raw `typeName`) in `changesJsReservedDisambiguation` when `@friendlyName` renames a reserved-word operation.
