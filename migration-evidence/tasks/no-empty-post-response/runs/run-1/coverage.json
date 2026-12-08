@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T11:15:16Z",
+  "baselineId": "swagger-arm-20261117-6eeeaa99",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "candidateCommit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "validatorRules": [
+    "PostResponseCodes"
+  ],
+  "tspRules": [
+    "@azure-tools/typespec-azure-resource-manager/no-empty-post-response"
+  ],
+  "assessedProjects": 490,
+  "failedProjects": 0,
+  "defaultConfiguredDiagnostics": 0,
+  "totals": {
+    "swaggerRaw": 1187,
+    "swaggerFileIndependent": 726,
+    "swaggerByMember": {
+      "PostResponseCodes": 1187
+    },
+    "nativeRawScoped": 82,
+    "nativeRawUnfiltered": 82,
+    "nativeUniqueLocationMessage": 82,
+    "swaggerProjects": 116,
+    "nativeProjects": 35,
+    "overlapProjects": 35,
+    "swaggerOnlyProjects": 81,
+    "nativeOnlyProjects": 0,
+    "rawDifference": 1105
+  },
+  "projects": [
+    {
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 4,
+      "nativeUniqueLocationMessageCount": 4,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 4
+    },
+    {
+      "project": "specification/automation/resource-manager/Microsoft.Automation/Automation",
+      "validatorRawCount": 10,
+      "validatorFileIndependentCount": 10,
+      "nativeRawCount": 9,
+      "nativeUniqueLocationMessageCount": 9,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto",
+      "validatorRawCount": 8,
+      "validatorFileIndependentCount": 8,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 8
+    },
+    {
+      "project": "specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 4
+    },
+    {
+      "project": "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/batch/resource-manager/Microsoft.Batch/Batch",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/cdn/resource-manager/Microsoft.Cdn/Cdn",
+      "validatorRawCount": 12,
+      "validatorFileIndependentCount": 12,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 12
+    },
+    {
+      "project": "specification/chaos/resource-manager/Microsoft.Chaos/Chaos",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 6
+    },
+    {
+      "project": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/communication/resource-manager/Microsoft.Communication/Communication",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 4
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+      "validatorRawCount": 42,
+      "validatorFileIndependentCount": 41,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 40
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/computebulkactions/ComputeBulkActions.Management",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+      "validatorRawCount": 9,
+      "validatorFileIndependentCount": 8,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 9
+    },
+    {
+      "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge",
+      "validatorRawCount": 7,
+      "validatorFileIndependentCount": 7,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 7
+    },
+    {
+      "project": "specification/datadog/resource-manager/Microsoft.Datadog/Datadog",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "validatorRawCount": 14,
+      "validatorFileIndependentCount": 12,
+      "nativeRawCount": 6,
+      "nativeUniqueLocationMessageCount": 6,
+      "rawDifference": 8
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "validatorRawCount": 9,
+      "validatorFileIndependentCount": 8,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 9
+    },
+    {
+      "project": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+      "validatorRawCount": 7,
+      "validatorFileIndependentCount": 7,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 7
+    },
+    {
+      "project": "specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter",
+      "validatorRawCount": 10,
+      "validatorFileIndependentCount": 10,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 10
+    },
+    {
+      "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+      "validatorRawCount": 25,
+      "validatorFileIndependentCount": 25,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 24
+    },
+    {
+      "project": "specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "validatorRawCount": 9,
+      "validatorFileIndependentCount": 9,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 9
+    },
+    {
+      "project": "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/education/resource-manager/Microsoft.Education/Education",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/elastic/resource-manager/Microsoft.Elastic/Elastic",
+      "validatorRawCount": 8,
+      "validatorFileIndependentCount": 8,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/fabric/resource-manager/Microsoft.Fabric/Fabric",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "validatorRawCount": 11,
+      "validatorFileIndependentCount": 9,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 10
+    },
+    {
+      "project": "specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 4
+    },
+    {
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+      "validatorRawCount": 17,
+      "validatorFileIndependentCount": 17,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 14
+    },
+    {
+      "project": "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/netapp/resource-manager/Microsoft.NetApp/NetApp",
+      "validatorRawCount": 26,
+      "validatorFileIndependentCount": 26,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 26
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "validatorRawCount": 458,
+      "validatorFileIndependentCount": 37,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 458
+    },
+    {
+      "project": "specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud",
+      "validatorRawCount": 27,
+      "validatorFileIndependentCount": 27,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 27
+    },
+    {
+      "project": "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "validatorRawCount": 11,
+      "validatorFileIndependentCount": 11,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 11
+    },
+    {
+      "project": "specification/oracle/resource-manager/Oracle.Database/OracleDatabase",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/peering/resource-manager/Microsoft.Peering/Peering",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 4
+    },
+    {
+      "project": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 6
+    },
+    {
+      "project": "specification/purview/resource-manager/Microsoft.Purview/Purview",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+      "validatorRawCount": 12,
+      "validatorFileIndependentCount": 12,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 12
+    },
+    {
+      "project": "specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery",
+      "validatorRawCount": 46,
+      "validatorFileIndependentCount": 46,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 46
+    },
+    {
+      "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/redis/resource-manager/Microsoft.Cache/Redis",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise",
+      "validatorRawCount": 9,
+      "validatorFileIndependentCount": 9,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 9
+    },
+    {
+      "project": "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+      "validatorRawCount": 4,
+      "validatorFileIndependentCount": 4,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "validatorRawCount": 5,
+      "validatorFileIndependentCount": 5,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 5
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 6
+    },
+    {
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 1,
+      "nativeUniqueLocationMessageCount": 1,
+      "rawDifference": 0
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus",
+      "validatorRawCount": 6,
+      "validatorFileIndependentCount": 6,
+      "nativeRawCount": 5,
+      "nativeUniqueLocationMessageCount": 5,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters",
+      "validatorRawCount": 18,
+      "validatorFileIndependentCount": 18,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 16
+    },
+    {
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/solutions/resource-manager/Microsoft.Solutions/Solutions",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "validatorRawCount": 36,
+      "validatorFileIndependentCount": 36,
+      "nativeRawCount": 6,
+      "nativeUniqueLocationMessageCount": 6,
+      "rawDifference": 30
+    },
+    {
+      "project": "specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine",
+      "validatorRawCount": 3,
+      "validatorFileIndependentCount": 3,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 3
+    },
+    {
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "validatorRawCount": 9,
+      "validatorFileIndependentCount": 9,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 7
+    },
+    {
+      "project": "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+      "validatorRawCount": 25,
+      "validatorFileIndependentCount": 16,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 23
+    },
+    {
+      "project": "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync",
+      "validatorRawCount": 8,
+      "validatorFileIndependentCount": 8,
+      "nativeRawCount": 2,
+      "nativeUniqueLocationMessageCount": 2,
+      "rawDifference": 6
+    },
+    {
+      "project": "specification/subscription/resource-manager/Microsoft.Subscription/Subscription",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    },
+    {
+      "project": "specification/vmware/resource-manager/Microsoft.AVS/AVS",
+      "validatorRawCount": 2,
+      "validatorFileIndependentCount": 2,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 2
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "validatorRawCount": 78,
+      "validatorFileIndependentCount": 66,
+      "nativeRawCount": 3,
+      "nativeUniqueLocationMessageCount": 3,
+      "rawDifference": 75
+    },
+    {
+      "project": "specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService",
+      "validatorRawCount": 1,
+      "validatorFileIndependentCount": 1,
+      "nativeRawCount": 0,
+      "nativeUniqueLocationMessageCount": 0,
+      "rawDifference": 1
+    }
+  ]
+}
