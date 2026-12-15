@@ -3,7 +3,7 @@
 ## 1. Multi-file Swagger emission
 
 - `specification/network/resource-manager/Microsoft.Network/Network/Network`: `3513` raw `LroErrorContent` diagnostics collapse to `334` file-independent `(path, verb, response)` entries (`+3179` multi-file duplicates).
-- Total across all 58 Swagger-firing projects: `4178` raw vs. `993` file-independent (`+3179` multi-file duplicates).
+- Total across all 58 Swagger-firing projects: `4178` raw vs. `999` file-independent (`+3179` multi-file duplicates).
 
 ## 2. Broader native scope (all ARM operations)
 
