@@ -1,94 +1,47 @@
 # ARM scope-path standard name migration
 
-## 1. Conclusion and scope
+## 1. Scope
 
-The TypeSpec rule `@azure-tools/typespec-azure-resource-manager/use-scope-path-standard-name` combines Swagger linter
-[`PathContainsResourceGroup`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-resource-group.md) and
-[`PathContainsSubscriptionId`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-subscription-id.md).
-**The admitted ARM scope-path naming checks are functionally equivalent for the
-assessed policy**, with different severity and diagnostic units. Subscription
-behavior is established by discriminating controls; the frozen historical corpus
-contains no subscription findings. This is not a claim of unchanged emission.
-Native source, immutable inputs and fresh-checkout recovery are verified. Independent local development and local readiness reviews are clean; both distinct Balanced GitHub checkpoints are clean on the unchanged native commit.
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-scope-path-standard-name` is assessed against Swagger linter rules:
 
-## 2. Actual coverage
+- [`PathContainsResourceGroup`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-resource-group.md) — [member report](members/PathContainsResourceGroup/migration.md)
+- [`PathContainsSubscriptionId`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-subscription-id.md) — [member report](members/PathContainsSubscriptionId/migration.md)
 
-All **487 production ARM projects** were assessed by fresh TypeSpec compilation,
-with **no failures or unassessed projects**. Reported diagnostics are individual
-findings, not project counts.
+Original migration linter PR: [Azure/typespec-azure#5859](https://github.com/Azure/typespec-azure/pull/5859).
+
+## 2. Coverage
+
+Assessed across all **487 / 487** frozen production ARM projects (`0` failed or unassessed projects; rule enabled in ARM `all` and disabled in `@azure-tools/typespec-azure-rulesets/resource-manager`). Reported diagnostics are individual occurrences in source mode with authored suppressions retained (no suppression capture beyond configured output; `0` default-configured findings).
 
 | Count | Swagger linter | TypeSpec linter |
 | --- | ---: | ---: |
 | Reported diagnostics | 43 | 31 |
-| After analysis: affected HTTP operation/member checks | 31 | 31 |
 
-The after-analysis row uses independently checked member policy + exact project +
-case-preserved full path + HTTP method, not renamed raw counts. It preserves two
-independently actionable naming failures at one operation.
+**Analysis:** **Assessed coverage:** All **487** projects have `0` Swagger-only and `0` TypeSpec-only projects; **485 / 487** projects have equal raw counts (`2` matching non-zero projects with `2` diagnostics each, plus `483` zero-finding projects). Only two projects (`DataMigration` and `Network`) differ in raw diagnostic count. Using independently verified `(member policy, project, case-preserved full path, HTTP method)` contexts, both linters cover the exact same **31** affected operation/member checks for `PathContainsResourceGroup`. The frozen historical corpus contains `0` `PathContainsSubscriptionId` observations, so subscription naming is verified by discriminating controls rather than corpus-positive observations, and per-member TypeSpec raw attribution remains unassessed. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
-## 3. Function-level coverage
+## 3. Why diagnostic counts differ
 
-| Behavior | Result |
-| --- | --- |
-| Resource-group naming | Missing, wrong, and literal values detected; canonical or absent segment accepted |
-| Subscription naming | Independently detected; canonical or absent segment accepted, including supported template customizations |
-| Both naming failures | Two distinguishable warnings on the same authored operation under one public ID |
-| Full-path and serialized names | Case-insensitive canonical-occurrence exception preserved; serialized `@path` overrides checked in both directions |
-| Applicability | Concrete ARM provider GET/PUT/PATCH/DELETE operations; POST/HEAD, non-ARM services and generic declarations excluded |
-| Registered activation | ARM `all` enabled; Azure resource-manager ruleset disabled; one suppression covers both checks |
+Grouped Swagger counts below use verified `(project, case-preserved full path, HTTP method)` check contexts (preserving two independent naming failures on one operation if both occur). Grouping preserves distinct checks and does not assert universal equivalent-defect normalization. Both columns retain section 2's inclusion and suppression policy.
 
-## 4. Why diagnostic counts differ
+| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
+| --- | --- | ---: | --- |
+| [`DataMigration`: per-path vs. per-operation multiplicity](runs/combined-native-20261029-cycle0/evidence-details.md#datamigration-method-multiplicity) | 11 / 26 | 26 | `11` Swagger linter path findings cover `26` eligible HTTP operations (GET/PUT/PATCH/DELETE), each reported once by the TypeSpec linter (`-15`). **Coverage status:** covered. **Proposed action:** none (expected path vs. operation reporting granularity). |
+| [`Network`: repeated Swagger reference chains](runs/combined-native-20261029-cycle0/evidence-details.md#network-reference-multiplicity) | 30 / 3 | 3 | `30` Swagger linter observations repeat `2` owning paths across verified reference chains; those `2` paths contain the `3` eligible operations reported by the TypeSpec linter (`+27`). **Coverage status:** covered. **Proposed action:** none (expected reference-chain multiplicity). |
 
-Only two projects differ; there are no one-sided projects.
+**Raw-count reconciliation:** `43 - 31 = +12 = +27` (`Network` reference-chain multiplicity: `30 - 3`) `- 15` (`DataMigration` per-operation vs. per-path multiplicity: `11 - 26`) `+ 0` (unresolved). The remaining `2` Swagger linter and `2` TypeSpec linter diagnostics match 1-for-1 across equal-count projects. Per-project directional excesses are `+27` Swagger-higher and `-15` TypeSpec-higher (`42` absolute discrepancy).
 
-- **[DataMigration](runs/combined-native-20261029-cycle0/evidence-details.md#datamigration-method-multiplicity):**
-  11 Swagger linter path findings cover 26 eligible operations, each reported by
-  the TypeSpec linter.
-- **[Network](runs/combined-native-20261029-cycle0/evidence-details.md#network-reference-multiplicity):**
-  30 Swagger linter observations repeat two owning paths through verified
-  reference chains; those paths contain the three reported TypeSpec operations.
+## 4. Function-level coverage
 
-Every differing path/method group is accounted for in the linked appendix.
+| Behavior | Result | analysis |
+| --- | --- | --- |
+| Resource-group path segment naming (`PathContainsResourceGroup`) | Covered | Missing, wrong, and literal values detected; canonical `{resourceGroupName}` or absent segment accepted. Verified across 487 ARM projects and [member report](members/PathContainsResourceGroup/migration.md). |
+| Subscription path segment naming (`PathContainsSubscriptionId`) | Covered by controls; zero corpus observations | Independently detected including supported template customizations; canonical `{subscriptionId}` or absent segment accepted. No corpus-positive example in frozen snapshot; see [member report](members/PathContainsSubscriptionId/migration.md). |
+| Both naming failures on one operation | Covered | Emits two distinguishable warnings on the same authored operation under one public rule ID. |
+| Full-path canonical occurrence exception & serialized `@path` overrides | Covered | Case-insensitive canonical-occurrence exception preserved; serialized `@path` overrides checked in both directions. |
+| Operation applicability and activation | Covered | Concrete ARM provider GET/PUT/PATCH/DELETE operations checked; POST/HEAD, non-ARM services, and generic declarations excluded. Enabled in ARM `all`, disabled in `resource-manager`; one `#suppress` covers both checks. |
 
 ## NOTES
 
-- **Historical comparison:** shared baseline `swagger-arm-20261026-2cd3c5dd`,
-  source `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`, frozen-reference policy,
-  source-program scope, no filter or limit. Backward compatibility is an explicit
-  assumption, not byte-identical Swagger or dependency equivalence. A separate
-  selected-version HTTP metadata audit verifies every affected operation; it is
-  not a projected lint rerun. No Swagger was generated or revalidated.
-- **Counting:** raw Swagger-higher excess **27**, TypeSpec-higher excess **15**,
-  total absolute discrepancy **42**; 485 projects have equal raw counts.
-  Comparable operation/member checks agree in all 487 projects. TypeSpec raw
-  per-member attribution remains **unassessed**; no member percentage is inferred
-  from diagnostic messages. Metadata-based semantic controls distinguish members.
-- **Validation:** 38 focused rule cases, 682 full ARM tests, nine ruleset tests,
-  nine actual injected controls, four normalization controls, four actual final
-  documentation snippets, builds, package/root lint, explicit generated-doc
-  formatting, and Chronus status passed. Earlier expected TDD failures,
-  missing-prerequisite lint failure and Chronus parser failure are preserved.
-- **Activation:** Swagger errors become TypeSpec warnings. ARM `all` activation
-  is preserved; Azure resource-manager ruleset activation remains disabled.
-  Opting into this one public ID controls both checks.
-- **Members:** [resource group](members/PathContainsResourceGroup/migration.md)
-  and [subscription](members/PathContainsSubscriptionId/migration.md) retain
-  independent semantic evidence and the zero-observation limitation.
-
-  | Member | Swagger raw | Material semantics | TypeSpec member raw |
-  | --- | ---: | --- | --- |
-  | PathContainsResourceGroup | 43 | Covered by corpus and discriminating controls | Unassessed |
-  | PathContainsSubscriptionId | 0 | Covered by discriminating controls; no corpus-positive example | Unassessed |
-
-- **Evidence/recovery:** [current appendix](runs/combined-native-20261029-cycle0/evidence-details.md),
-  [automatic report](runs/combined-native-20261029-cycle0/coverage.md),
-  [claim map](runs/combined-native-20261029-cycle0/claim-map.json), and
-  [published assets](runs/combined-native-20261029-cycle0/receipts/assets-publication.json).
-  Native commit `991c7ec6bd093ab253ab4a4af27e3425525c99d2` has [verified source equality](runs/combined-native-20261029-cycle0/receipts/native-committed-source-equality.json); immutable asset downloads and [independent local development review](runs/combined-native-20261029-cycle0/receipts/local-development-review.json) passed. [Fresh-checkout recovery](runs/combined-native-20261029-cycle0/receipts/fresh-checkout-recovery.json) passed, including sealed baseline, exact package files, source commits and saved-data replay. Both [applicable review checkpoints and local readiness](https://github.com/msyyc/typespec-azure/blob/evidence/path-contains-resource-group-20261027/migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/reviews/final-review-summary.json) are **clean**, with retained raw API collections and pre/post-sanitization hashes.
-  The [earlier resource-group-only report](migration-resource-group-only-before-combination-20261029.md),
-  runs and their review/recovery receipts remain
-  historical evidence, not reviews of this combined candidate.
-
-- **Final reviews:** A request `34556224237` / review `5693922620`; B request `34557402613` / review `5694070332`, each Balanced and 1/5 rounds. Both actual states are `COMMENTED` with Approval recommended, zero REST comments and zero unresolved Copilot threads. Local readiness is separate from local development. Reviews apply to native `991c7ec6bd093ab253ab4a4af27e3425525c99d2` and reviewed evidence `eefbb2b927c0c502245352abf32a377d35c690c8`; this final evidence append changes review/status metadata only. Ordinary draft corrections **3/3**, coordinator reserve **3/3 exhausted**, semantic repairs **0/3**; all other counters preserved in the linked receipt. The human combination-request thread remains open with the existing friendly reply. Final evidence identity/readback is recorded externally after publication, not claimed circularly here.
-
-- **Final evidence authoring:** two existing release-readiness draft corrections (2/3) restored original UTF-8 appendix labels, made newly added review links location-independent, and enforced explicit LF for final JSON metadata; no production, diagnostics, package, baseline or native-document content changed. Publication-configuration correction remains 0/1. The original ad-hoc run/task report comparison mismatch is separately retained, not counted as a failed required renderer gate.
+- **Inputs:** Report-only rewrite reusing verified observations at source `991c7ec6bd093ab253ab4a4af27e3425525c99d2` (PR [#5859](https://github.com/Azure/typespec-azure/pull/5859), rule unchanged on `main`), shared Swagger baseline `swagger-arm-20261026-2cd3c5dd` (specs `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`), `--baseline-policy frozen-reference`, source-program scope.
+- **Counting evidence:** [Evidence appendix](runs/combined-native-20261029-cycle0/evidence-details.md), [coverage report](runs/combined-native-20261029-cycle0/coverage.md), [claim map](runs/combined-native-20261029-cycle0/claim-map.json), [PathContainsResourceGroup member](members/PathContainsResourceGroup/migration.md) (43 raw Swagger), [PathContainsSubscriptionId member](members/PathContainsSubscriptionId/migration.md) (0 raw Swagger; TypeSpec per-member raw attribution unassessed). Historical pre-combination report retained at [migration-resource-group-only-before-combination-20261029.md](migration-resource-group-only-before-combination-20261029.md).
+- **Validation:** 38 focused rule tests, 682 ARM tests, 9 ruleset tests, 9 injected controls, 4 normalization controls, 4 compiled doc snippets, fresh-checkout recovery, and clean local/GitHub review checkpoints A & B passed; see [final-review-summary.json](runs/combined-native-20261029-cycle0/reviews/final-review-summary.json) and [fresh-checkout-recovery.json](runs/combined-native-20261029-cycle0/receipts/fresh-checkout-recovery.json).
