@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "taskId": "avoid-additional-properties",
+  "mode": "evidence-only-batch",
+  "candidateRepository": "Azure/typespec-azure",
+  "candidateCommit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "specsRepository": "Azure/azure-rest-api-specs",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "specsPreservationRepository": "msyyc/azure-rest-api-specs",
+  "specsPreservationRef": "evidence/shared-swagger-baseline-20261117-source",
+  "baselineId": "swagger-arm-20261117-6eeeaa99",
+  "baselineMetadataCommit": "2c35e1f6a7139768b03234983ad201d8fefa4d0b",
+  "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "baselinePolicy": "frozen-reference",
+  "toolingBranch": "feat/native-coverage-batch-evidence",
+  "toolingCommit": "9355a41850",
+  "validators": [
+    "AvoidAdditionalProperties"
+  ],
+  "tspRules": [
+    "@azure-tools/typespec-azure-resource-manager/arm-no-record"
+  ],
+  "assessableProjects": 490,
+  "selectedProjects": 490,
+  "files": [
+    {
+      "file": "migration.md",
+      "sha256": "c82bbdaba6241e2a909add0cfdd0dcf9ce26d43c96ac92ca84bcec2dfb126744"
+    },
+    {
+      "file": "evidence-details.md",
+      "sha256": "cb25257e5731b47ffa5a1671b1dc2418f2e8f8935f2c3cf1fdd25cbc7d89cace"
+    },
+    {
+      "file": "runs/batch-20261215/coverage.json",
+      "sha256": "2e0baa2833ad0563174a40d6a7c432c0aa7a16e2380c1b6be87f67fafcc40754"
+    }
+  ]
+}
