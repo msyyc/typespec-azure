@@ -2,75 +2,29 @@
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties`
-is assessed against the Swagger linter
-[UnSupportedPatchProperties](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md).
-Original migration linter PR: [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294).
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties` is assessed against Swagger linter rule [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md) as part of the 4-member ARM PATCH consolidation in [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294). See the [group migration report](../../migration.md).
 
 ## 2. Coverage
 
-The final source-fix run completed all 487 frozen projects with no failed or
-unassessed projects. Its `immutable` family contains 138 findings: 62 for this
-member's reserved fields plus 76 for other resource-lifecycle restrictions.
-The latter are outside this Swagger rule's name-based selector and excluded,
-not credited as member coverage. Removing one evidenced out-of-version reserved
-finding leaves **61**. All 62 original reserved-field observations were
-reproduced exactly, including repeated source targets.
+Assessed across all **487 / 487** frozen ARM projects (`0` failed or unassessed; profile: `production`). Per-member TypeSpec linter raw diagnostic attribution is unassessed separately from the consolidated 4-rule run (`1,429` combined TypeSpec diagnostics across `133` projects).
 
-Other owning and suppressed diagnostics were not captured; their additional
-count is unknown, not zero. An owning-rule suppression is not replacement
-coverage. [Current check/population ledger](../../runs/20261124-qualified/accepted-assessment.json).
+| Count | Swagger linter | TypeSpec linter |
+| --- | ---: | ---: |
+| Reported diagnostics | 110 | Unassessed (per-member; 1,429 group total) |
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            110 |              61 |
-
-**Analysis:** Original-policy observations remain 110 / 61: 50 excluded-input
-Swagger reports versus one additional TypeSpec route finding, with 60 shared
-accounting-key occurrences on each side. A lifecycle-only replacement lost 52
-reserved-field warnings; the final implementation restores them while adding
-the separate generic check. Neither the 76 broader warnings nor the restored
-warnings are an additional row in this member's reconciliation.
-[Corpus-driven qualification](../../runs/20261124-qualified/assessment.md#reserved-field-policy).
-
-**Assessed coverage:** Exposed immutable input and compliant controls are
-covered for tested authored shapes. Nine of the 50 excluded-input Swagger reports involve read-only reference siblings. Version alignment and per-defect correspondence are not established.
-
-See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Analysis:** **Assessed coverage:** `UnSupportedPatchProperties` fires **110** raw Swagger linter observations across **45** projects; `no-unsafe-patch-body-properties` reports findings in **40 / 45** of those projects (**5** Swagger-only projects). Covers reserved immutable root fields and generic lifecycle immutability (`138` `immutable` diagnostics); all 5 Swagger-only projects involve Read/Create-only properties excluded from effective PATCH input (`provisioningState` and `ConfidentialLedger` `location`). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Groups use project, exact PATCH route, check family and encoded property-path
-text. Reserved-field findings have no reporting-stage collapse; every historical
-occurrence is present in the final run. Equal keys are not proof of equivalent
-defects. Zeros describe additional captured selected-rule findings, not
-unmeasured owning diagnostics. The broader generic lifecycle warnings remain
-outside this table. [Attribution](../../scoped-assessment.md#reported-diagnostic-attribution).
-
-| Difference (with evidence)                                                                    | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis                                                                                                                                            |
-| --------------------------------------------------------------------------------------------- | ------------------: | --------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Excluded input and reference siblings](../../fresh-examples.md#read-only-reference-siblings) |                  50 |                                       0 | TypeSpec excludes the input or an ancestor. Nine reports involve read-only reference siblings; the captured control explains the resolver boundary. |
-| [Source/operation alignment](../../scoped-assessment.md#count-reconciliation)                 |                   0 |                                       1 | One diagnostic has no identical saved PATCH route; selected-version/operation alignment remains pending. Retain the finding.                        |
-
-**Raw-count reconciliation:** `110 - 61 = 50 - 1 = 49`.
-Other owning-rule or suppressed warnings remain unmeasured.
-[Scoped accounting](../../scoped-accounting.json).
+Full signed raw-count reconciliation across all four consolidated PATCH rules (`2,289 - 1,429 = +860`) is maintained in the [group migration report](../../migration.md#3-why-diagnostic-counts-differ) and [evidence-details.md](../../evidence-details.md).
 
 ## 4. Function-level coverage
 
-| Behavior                                                                 | Result                                  | analysis                                                                                                                                                                                                                                                           |
-| ------------------------------------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Root `id`, `name`, `type`, `location` and `properties.provisioningState` | Reserved-field safeguard retained       | The ARM guideline does not become optional when resource annotations are missing, incorrectly Update-visible, or no counterpart exists. Reduced corpus cases protect this boundary. [Evidence](../../runs/20261124-qualified/assessment.md#reserved-field-policy). |
-| Unrelated nested names and ordinary Read/Create input                    | Covered under the TypeSpec input policy | Compliant nested names are accepted and excluded inputs are not treated as PATCH input. [Evidence](../../fresh-examples.md#excluded-input).                                                                                                                        |
-| Emitted read-only reference siblings                                     | Different observed behavior             | The Swagger callback can lose the raw sibling annotation at resolution. Policy and exact correspondence remain review decisions. [Evidence](../../detailed-analysis.md#recursive-reference-boundary).                                                              |
-| Other resource properties lacking Update visibility                      | Broader TypeSpec policy, excluded here  | The 76 new warnings concern modeled resource/PATCH contract conflicts, not this Swagger selector or 76 established service defects. [Examples and action](../../runs/20261124-qualified/assessment.md#generic-lifecycle-policy).                                   |
+| Behavior | Result | analysis |
+| --- | --- | --- |
+| Core `UnSupportedPatchProperties` semantics within consolidated PATCH rule | Covered (see group report for exact boundaries) | Covers reserved immutable root fields and generic lifecycle immutability (`138` `immutable` diagnostics); all 5 Swagger-only projects involve Read/Create-only properties excluded from effective PATCH input (`provisioningState` and `ConfidentialLedger` `location`). Full behavior matrix in [group report](../../migration.md#4-function-level-coverage) and [evidence-details.md](../../evidence-details.md). |
 
 ## NOTES
 
-- **Inputs and validation:** Current source `9e413f4725`, core `ce2f9bcdb494`,
-  frozen specs `2cd3c5dd6d00`. The final full run and 112 canonical tests passed;
-  18 exact assertions compare original, rejected and corrected predicates.
-  [Current receipts](../../runs/20261124-qualified/assessment.md);
-  [shared attribution and limits](../../scoped-assessment.md).
-- **Historical evidence:** The earlier [standalone report](https://github.com/msyyc/typespec-azure/blob/0cc1c2d73f30d0d0e57d1b1a7dc64bb932040da3/packages/typespec-lintdiff/test/fixtures/UnSupportedPatchProperties/migration.md)
-  uses a different population and is not the current group result.
+- **Inputs:** Shared with [group migration report](../../migration.md#notes) (PR [#5294](https://github.com/Azure/typespec-azure/pull/5294), 487 frozen ARM projects, specs `2cd3c5dd6d00`).
+- **Counting evidence:** [summary.json](../../runs/20261204-consolidated-4-rules/summary.json), [coverage.md](../../runs/20261204-consolidated-4-rules/coverage.md), [differences.md](../../runs/20261204-consolidated-4-rules/differences.md).

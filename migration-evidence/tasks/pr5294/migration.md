@@ -2,135 +2,56 @@
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties`
-is assessed against all four ARM PATCH Swagger linters:
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties` is assessed against four ARM PATCH Swagger linter rules:
 
-- [`PatchBodyParametersSchema`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-body-parameters-schema.md)
-- [`ConsistentPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/consistent-patch-properties.md)
-- [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md)
-- [`PatchPropertiesCorrespondToPutProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-properties-correspond-to-put-properties.md) (explicit ARM Spectral staging rule, absorbed from [Azure/typespec-azure#5481](https://github.com/Azure/typespec-azure/pull/5481))
+- [`PatchBodyParametersSchema`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-body-parameters-schema.md) — [member report](members/PatchBodyParametersSchema/migration.md)
+- [`ConsistentPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/consistent-patch-properties.md) — [member report](members/ConsistentPatchProperties/migration.md)
+- [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md) — [member report](members/UnSupportedPatchProperties/migration.md)
+- [`PatchPropertiesCorrespondToPutProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-properties-correspond-to-put-properties.md) (ARM Spectral staging supplement, absorbed from [Azure/typespec-azure#5481](https://github.com/Azure/typespec-azure/pull/5481)) — [member report](members/PatchPropertiesCorrespondToPutProperties/migration.md)
 
-Consolidated migration PR: [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294).
-The existing `@azure-tools/typespec-azure-resource-manager/arm-resource-patch` rule remains
-unchanged on `main` (and `no-unsafe-patch-body-properties` remains disabled by default in the
-shared `resource-manager` ruleset).
+Original migration linter PR: [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294).
 
 ## 2. Coverage
 
-The consolidated 4-rule corpus run assessed all **487 / 487** frozen ARM projects (`2cd3c5dd6d00`)
-successfully (`0` failed, `0` unassessed). Swagger reuses the unchanged sealed production baseline
-(`aceebb4ebf1a`) plus the immutable `arm-staging-spectral` staging supplement (`e0a2c22b857b`)
-with no Swagger regeneration. TypeSpec runs `no-unsafe-patch-body-properties` in `target-only` mode
-on the unprojected source program. [Raw coverage summary](runs/20261204-consolidated-4-rules/coverage.md);
-[structured receipt](runs/20261204-consolidated-4-rules/summary.json).
+Assessed across all **487 / 487** frozen ARM projects (`2cd3c5dd6d00`; `0` failed or unassessed projects; rule disabled by default in `@azure-tools/typespec-azure-rulesets/resource-manager`, existing `arm-resource-patch` unchanged). Swagger linter counts combine the sealed production baseline (`975` observations across the three production rules) and the immutable `arm-staging-spectral` supplement (`1,314` observations for `PatchPropertiesCorrespondToPutProperties`) with no Swagger regeneration. TypeSpec linter counts are individual `target-only` source-mode occurrences with authored suppressions retained; exhaustive pre-suppression capture across all 487 projects was not run (no suppression impact expected because the rule is disabled by default).
 
-| Measure | Swagger linters (4 rules) | TypeSpec linter |
+| Count | Swagger linter | TypeSpec linter |
 | --- | ---: | ---: |
-| Projects with findings (overlap / native-only) | 361 | 133 (133 overlap / 0 native-only) |
-| Raw reported diagnostics | 2,289 | 1,429 |
-| Unique paths / unique source targets | 1,171 | 1,020 |
+| Reported diagnostics | 2,289 | 1,429 |
 
-### Per-member Swagger observations (487 projects)
-
-| Swagger validator | Profile | Raw observations | Projects | Covered by TypeSpec (projects) | Validator-only projects |
-| --- | --- | ---: | ---: | ---: | ---: |
-| `PatchBodyParametersSchema` | production | 715 | 97 | 95 | 2 |
-| `ConsistentPatchProperties` | production | 150 | 26 | 26 | 0 |
-| `UnSupportedPatchProperties` | production | 110 | 45 | 40 | 5 |
-| `PatchPropertiesCorrespondToPutProperties` | staging | 1,314 | 335 | 111 | 224 |
-| **Combined (all 4 rules, unnormalized)** | **prod + staging** | **2,289** | **361** | **133** | **228** |
-
-### TypeSpec diagnostics by check kind
-
-| Check kind | Raw diagnostics | Unique source+message | Projects |
-| --- | ---: | ---: | ---: |
-| `required` | 478 | 398 | 78 |
-| `default` | 443 | 390 | 71 |
-| `missing` | 361 | 230 | 33 |
-| `immutable` | 138 | 130 | 42 |
-| `incompatibleType` *(new from #5481)* | 4 | 1 | 1 |
-| `missingBody` *(new from #5481)* | 2 | 2 | 2 |
-| `nonObjectBody` *(new from #5481)* | 2 | 2 | 2 |
-| `emptyBody` *(new from #5481)* | 1 | 1 | 1 |
-| `visibility` | 0 | 0 | 0 |
-| **Total** | **1,429** | **1,020** | **133** |
-
-**Analysis:** Consolidating #5481 into `no-unsafe-patch-body-properties` added **+16 raw diagnostics**
-over the prior 3-rule PR #5294 run (`1,413 -> 1,429`, `131 -> 133` projects, `0` dropped projects,
-`0` native-only projects). Every one of the 16 additions is a verified true positive:
-
-- **4 `incompatibleType`** (`1` unique source target): `MachineLearningServices` `models.tsp:5735`
-  (`PartialManagedServiceIdentity.userAssignedIdentities: Record<unknown>` vs resource
-  `Record<UserAssignedIdentity>`, shared by 4 resources).
-- **2 `missingBody`**: `ProviderHub` (`ProviderMonitorSetting.tsp:42`, `PatchModel = void`) and
-  `Quota` (`GroupQuotaSubscriptionId.tsp:98`, `PatchModel = void`).
-- **2 `nonObjectBody`**: `MachineLearningServices` (`InferenceEndpoint.tsp:143`, `PatchModel = Record<unknown>`)
-  and `OffAzure` (`TomcatWebApplications.tsp:40`, `PatchModel = Record<unknown>`).
-- **1 `emptyBody`**: `NetApp` (`Snapshot.tsp:116`, `model SnapshotPatch {}`).
-- **7 `default`** *(bonus fix from inherited interface traversal)*: `OracleDatabase` (`models/common.tsp`,
-  `vmcluster.tsp`, `networkAnchor.tsp` — 7 falsy boolean defaults `= false` on resources whose PATCH
-  operation is inherited via `interface ... extends ResourceUpdateAsync<T, TProperties>`).
-
-Compared against standalone PR #5481's final corpus run, the consolidated rule catches every genuine
-correspondence/body/type finding while eliminating **61 false positives** from PR #5481's earlier
-type-compatibility draft (45 `armResourceIdentifier` vs `string` same-wire-base mismatches, 12
-partial update models inside `Array`/`Record`, and 4 RFC 7396 nullable `Record<T | null>` tag/identity
-maps), preserving leaf-level `missing` reporting, and keeping `arm-resource-patch`'s 23 `tags` checks
-completely separate. [Full delta and project table](runs/20261204-consolidated-4-rules/differences.md).
+**Analysis:** **Assessed coverage:** Across the 487 projects, `no-unsafe-patch-body-properties` reports `1,429` diagnostics (`1,020` unique source+message targets) in `133` projects — **100% project overlap with Swagger (`133` overlap, `0` TypeSpec-only projects)** and `228` Swagger-only projects (`224` from staging `_.isEqual` metadata/readOnly overchecks, `5` from `UnSupportedPatchProperties` Read/Create-only effective input, and `2` from `PatchBodyParametersSchema`). Across the three production rules alone (`975` Swagger observations), TypeSpec covers `95/97` `PatchBodyParametersSchema`, `26/26` `ConsistentPatchProperties`, and `40/45` `UnSupportedPatchProperties` projects; for staging `PatchPropertiesCorrespondToPutProperties` (`1,314` observations across `335` projects), TypeSpec covers `111` projects including all genuine body-shape and type-incompatibility findings while intentionally rejecting `1,132` `_.isEqual` false positives. Per-member project matrices and TypeSpec check-kind breakdowns are retained in [evidence-details.md](evidence-details.md). Because cross-rule Swagger observations overlap without a single universal defect unit, full-corpus equivalent-defect percentages remain unassessed. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Swagger's 2,289 raw observations span two disjoint rule groups: **975** production observations
-(`PatchBodyParametersSchema`, `ConsistentPatchProperties`, `UnSupportedPatchProperties`) and
-**1,314** staging observations (`PatchPropertiesCorrespondToPutProperties`, which overlaps heavily
-with `ConsistentPatchProperties`/`UnSupportedPatchProperties` and compares whole schemas via `_.isEqual`).
-Because raw cross-validator counts are not normalized for overlap across the four Swagger rules,
-the table below reconciles the production and staging gaps cleanly by root cause:
+Swagger's `2,289` raw observations partition cleanly into **`975` production observations** (3 rules) and **`1,314` staging observations** (`PatchPropertiesCorrespondToPutProperties`). TypeSpec's `1,429` raw diagnostics partition cleanly into **`1,008` matched core PATCH key/property checks**, **`9` newly absorbed #5481 body/type checks**, and **`412` stricter/broader TypeSpec source-scope detections**. Both columns retain section 2's inclusion and suppression policy.
 
-| Category | Swagger (4 rules) | TypeSpec | Root cause & disposition |
-| --- | ---: | ---: | --- |
-| **Swagger false positives: `PatchPropertiesCorrespondToPutProperties` metadata / `_.isEqual` overchecks** | 1,132 | 0 | **Do not port.** Swagger compares whole leaf JSON schemas with `_.isEqual` and fires on description-only, readOnly-in-PUT, or benign partial-schema differences across 224 validator-only staging projects (including 110 `awsconnector` projects). [Staging evidence](runs/20261204-consolidated-4-rules/coverage.md). |
-| **Swagger false positives: Read/Create-only effective input** | 138 | 0 | **Intentional TypeSpec input policy.** TypeSpec excludes `@visibility(Lifecycle.Read)` / `@visibility(Lifecycle.Create)` properties from effective PATCH payloads (explaining all 5 `UnSupportedPatchProperties` validator-only projects on `properties.provisioningState` and `ConfidentialLedger`'s `location`). [Attribution](scoped-assessment.md#reported-diagnostic-attribution). |
-| **Known deferred gaps: format/bounds constraints & synthetic discriminators** | 32 | 0 | **Deferred / boundary.** 29 staging `PatchPropertiesCorrespondToPutProperties` value/format/bounds records (no full JSON Schema constraint solver) + 3 production synthetic-discriminator/optionality reports (plus 1 mixed report). |
-| **Newly absorbed #5481 checks (`incompatibleType`, `missingBody`, `nonObjectBody`, `emptyBody`)** | 5 | 9 | **Covered (exact match + 3 real gaps Swagger missed).** 3 Swagger identity-map occurrences -> 4 raw / 1 unique `incompatibleType` (`MachineLearningServices`); 2 Swagger missing bodies -> 2 `missingBody` (`ProviderHub`, `Quota`); plus 2 `nonObjectBody` (`MachineLearningServices`, `OffAzure`) and 1 `emptyBody` (`NetApp`). |
-| **Parent-vs-leaf granularity, cross-rule overlap, and Spectral reporting multiplicity** | 1,034 | 1,008 | **Matched core defects with different reporting granularity.** Encompasses 834 shared production key checks (781 Swagger reports + 52 Spectral multiplicity + 1 mixed report), 52 missing-parent Swagger reports vs 175 TypeSpec leaf diagnostics, and 148 staging membership observations overlapping with `ConsistentPatchProperties`/`UnSupportedPatchProperties`. |
-| **Intentional TypeSpec strictness & broader source scope** | 0 | 412 | **Retained by design / source scope.** 192 falsy/array defaults Swagger's truthiness check misses (185 prior + 7 newly caught in `OracleDatabase` via inherited `ResourceUpdateAsync`), 76 generic resource-lifecycle immutability findings outside the reserved-field list, 24 recursive-reference descendants Swagger cannot walk, 91 client-only/other-version source declarations (version projection deferred to [#5875](https://github.com/Azure/typespec-azure/issues/5875)), 21 representation-policy findings, and 7 route/version scope findings. |
+| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
+| --- | --- | ---: | --- |
+| Staging `PatchPropertiesCorrespondToPutProperties` metadata / `_.isEqual` false positives ([details](evidence-details.md#staging-false-positives-and-overlaps)) | 1,132 / 1,132 | 0 | Swagger linter compares whole leaf schemas with `_.isEqual`, firing on description-only, readOnly-in-PUT, or benign partial-schema differences across `224` Swagger-only staging projects (including `110` `awsconnector` projects). **Coverage status:** intentional non-porting of Swagger false positives. **Proposed action:** do not port. |
+| Production `UnSupportedPatchProperties` / `PatchBodyParametersSchema` Read/Create-only effective input ([attribution](scoped-assessment.md#reported-diagnostic-attribution)) | 138 / 138 | 0 | TypeSpec excludes `@visibility(Lifecycle.Read)` / `@visibility(Lifecycle.Create)` properties from effective PATCH payloads (explaining all `5` `UnSupportedPatchProperties` Swagger-only projects on `provisioningState` and `ConfidentialLedger` `location`). **Coverage status:** intentional TypeSpec input policy. **Proposed action:** none. |
+| Deferred format/bounds constraints & synthetic discriminators ([details](evidence-details.md#deferred-gaps)) | 32 / 32 | 0 | `29` staging value/format/bounds records (no JSON Schema constraint solver) + `3` production synthetic-discriminator/optionality reports. **Coverage status:** missing / deferred. **Proposed action:** defer; track discriminator/projection limits in [#5875](https://github.com/Azure/typespec-azure/issues/5875). |
+| Absorbed #5481 body-shape and type-compatibility checks (`incompatibleType`, `missingBody`, `nonObjectBody`, `emptyBody`) ([details](evidence-details.md#typespec-diagnostics-by-check-kind)) | 5 / 5 | 9 | `3` Swagger identity-map occurrences -> `4` raw / `1` unique `incompatibleType` (`MachineLearningServices`); `2` Swagger missing bodies -> `2` `missingBody` (`ProviderHub`, `Quota`); plus `2` `nonObjectBody` and `1` `emptyBody` missed by Swagger (`-4`). **Coverage status:** covered. **Proposed action:** none. |
+| Core matched PATCH checks: parent-vs-leaf granularity, cross-rule staging overlap, and Spectral multiplicity ([details](evidence-details.md#per-member-swagger-observations-487-projects)) | 982 / 834 | 1,008 | Combines `834` production key checks (`781` Swagger + `52` Spectral multiplicity + `1` mixed, including `52` missing-parent reports vs. `175` TypeSpec leaf diagnostics) plus `148` staging membership observations overlapping `ConsistentPatchProperties` / `UnSupportedPatchProperties` (`834 + 148 = 982` raw Swagger vs. `1,008` TypeSpec, `-26`). **Coverage status:** covered with granularity/overlap difference. **Proposed action:** none. |
+| Intentional TypeSpec strictness & broader source scope ([details](evidence-details.md#typespec-strictness-and-source-scope)) | 0 / 0 | 412 | `192` falsy/array defaults missed by Swagger truthiness check (incl. `7` inherited `ResourceUpdateAsync` findings in `OracleDatabase`), `76` generic lifecycle immutability findings, `24` recursive descendants, `91` client-only/other-version declarations ([#5875](https://github.com/Azure/typespec-azure/issues/5875)), `21` representation-policy findings, and `8` route/version scope findings (`-412`). **Coverage status:** stricter TypeSpec coverage / source scope. **Proposed action:** retain check; track version projection in #5875. |
 
-*(Note: Individual rows group diagnostics by root-cause family; Swagger's 148 staging membership
-observations overlap with production `ConsistentPatchProperties`/`UnSupportedPatchProperties`
-checks, so raw totals `975 + 1,314 = 2,289` vs `1,429` are not a 1:1 defect ratio. The exact
-production-only raw reconciliation `975 - 1,246 = -271` from the prior 3-rule ledger remains preserved
-in [runs/20261124-qualified/accepted-assessment.json](runs/20261124-qualified/accepted-assessment.json).)*
+**Raw-count reconciliation:** `2,289 - 1,429 = +860 = (+1,132) + (+138) + (+32) + (5 - 9 = -4) + (982 - 1,008 = -26) + (0 - 412 = -412) + 0` (unresolved). *(Swagger raw partition check: `1,132 + 138 + 32 + 5 + 982 = 2,289`; TypeSpec raw partition check: `0 + 0 + 0 + 9 + 1,008 + 412 = 1,429`.)*
 
 ## 4. Function-level coverage
 
-| Behavior | Result | Analysis |
+| Behavior | Result | analysis |
 | --- | --- | --- |
-| Required/default PATCH input and optional default-free controls | Covered | Covers authored input including falsy defaults (`= false`, `= 0`, `= ""`) and array defaults; inherited `ResourceUpdateAsync` interfaces are now traversed (`+7` findings in `OracleDatabase`). |
+| Required/default PATCH input and optional default-free controls | Covered | Covers authored input including falsy defaults (`= false`, `= 0`, `= ""`), array defaults, and inherited `ResourceUpdateAsync` interfaces. |
 | Read/Create-only input and explicit visibility overrides | Covered under TypeSpec input policy | Excludes Read/Create-only input from effective PATCH payloads while checking authored `Lifecycle.Update` visibility. |
-| Reserved root immutable fields & generic resource lifecycle immutability | Covered | Retains reserved ARM root field safeguards (`id`, `name`, `type`, `location`, `systemData`, `provisioningState`) plus generic `@visibility`-based resource immutability checks. |
-| Partial encoded layout, inheritance, and nested models/arrays/records | Covered | Walks named properties, arrays, and records recursively; validates named PATCH keys against resource `Record<T>` value types without crashing or false-positiving on partial models inside collections. |
-| Resource-property type compatibility (`incompatibleType`) | Narrowly covered | Uses `@typespec/compiler/typekit` (`compatibleType`) with standard scalar base alignment, RFC 7396 `null` allowed on properties and `Record` values (rejected in `Array`), and partial plain-object recursion; catches `Record<unknown>` vs `Record<UserAssignedIdentity>` with zero false positives. Format/bounds constraints remain intentionally out of scope. |
-| ARM PATCH body shape (`missingBody`, `nonObjectBody`, `emptyBody`) | Covered (ARM-gated) | Strictly gated on ARM resource PATCH operations so non-ARM/multipart/custom-action PATCH operations are unaffected. Catches `void`, `Record<unknown>`/scalar/array, and empty `{}` PATCH models. |
-| Synthesized emitted discriminators, non-trivial unions, and version projection | Partial / deferred | Synthesized emitted-only discriminator fields and multi-version projection remain deferred ([#5875](https://github.com/Azure/typespec-azure/issues/5875)). |
-| Existing `arm-resource-patch` `tags` requirement | Preserved separately | Kept untouched in `arm-resource-patch` (23 findings) with zero overlap with `no-unsafe-patch-body-properties`. |
+| Reserved root immutable fields & generic resource lifecycle immutability | Covered | Checks ARM root fields (`id`, `name`, `type`, `location`, `systemData`, `provisioningState`) plus generic `@visibility`-based immutability. |
+| Partial encoded layout, inheritance, and nested models/arrays/records | Covered | Walks named properties, arrays, and records recursively; validates named PATCH keys against resource `Record<T>` value types without false positives on partial models inside collections. |
+| Resource-property type compatibility (`incompatibleType`) | Narrowly covered | Uses `@typespec/compiler/typekit` (`compatibleType`) with standard scalar base alignment, RFC 7396 `null` on properties/`Record` values (rejected in `Array`), and partial plain-object recursion; format/bounds constraints deferred. |
+| ARM PATCH body shape (`missingBody`, `nonObjectBody`, `emptyBody`) | Covered (ARM-gated) | Gated on ARM resource PATCH operations; flags `void`, `Record<unknown>`/scalar/array, and empty `{}` PATCH models. |
+| Synthesized emitted discriminators, non-trivial unions, and version projection | Partial / deferred | Tracked in [#5875](https://github.com/Azure/typespec-azure/issues/5875). |
+| Existing `arm-resource-patch` `tags` requirement | Preserved separately | Kept untouched in `arm-resource-patch` (`23` findings) with zero overlap with `no-unsafe-patch-body-properties`. |
 
 ## NOTES
 
-- **Inputs:** Published PR #5294 head [`e8d3f5585b`](https://github.com/Azure/typespec-azure/commit/e8d3f5585b94d6ae05f0c16f0a7a8b2d0f3a3ce8)
-  (consolidation commit [`7dbbd95555`](https://github.com/Azure/typespec-azure/commit/7dbbd9555574809160add98fb8fb43bf0e6d1c58)),
-  core `d27e499be722`, specs `2cd3c5dd6d00`, pinned Swagger baseline `aceebb4ebf1a`,
-  and immutable staging supplement `e0a2c22b857b` (`arm-staging-spectral`).
-- **Artifacts:** [Consolidated 4-rule summary](runs/20261204-consolidated-4-rules/summary.json),
-  [487-project coverage report](runs/20261204-consolidated-4-rules/coverage.md),
-  [project/delta differences](runs/20261204-consolidated-4-rules/differences.md), and preserved prior
-  3-rule ledger [runs/20261124-qualified/accepted-assessment.json](runs/20261124-qualified/accepted-assessment.json).
-- **Local validation:** **138 / 138** unit tests passing (`test/rules/no-unsafe-patch-body-properties.test.ts`
-  and `test/rules/patch-operations.test.ts`), ARM build passing, root `pnpm format` and `pnpm lint`
-  passing with zero warnings.
-- **Companion suppression proposals (historical references from #5481):** public
-  [Azure/azure-rest-api-specs#48325](https://github.com/Azure/azure-rest-api-specs/pull/48325)
-  and private [Azure/azure-rest-api-specs-pr#31523](https://github.com/Azure/azure-rest-api-specs-pr/pull/31523)
-  (access required). Because `no-unsafe-patch-body-properties` remains disabled by default in
-  `resource-manager.ts`, enabling it repo-wide is a separate follow-up.
-
+- **Inputs:** Report-only rewrite reusing verified 487-project consolidated run at PR #5294 head [`e8d3f5585b`](https://github.com/Azure/typespec-azure/commit/e8d3f5585b94d6ae05f0c16f0a7a8b2d0f3a3ce8) (consolidation commit `7dbbd95555`, core `d27e499be722`), specs `2cd3c5dd6d00`, sealed baseline `aceebb4ebf1a`, and immutable `arm-staging-spectral` supplement `e0a2c22b857b`.
+- **Counting evidence:** [evidence-details.md](evidence-details.md), [consolidated summary](runs/20261204-consolidated-4-rules/summary.json), [coverage report](runs/20261204-consolidated-4-rules/coverage.md), [project differences](runs/20261204-consolidated-4-rules/differences.md), prior 3-rule ledger [accepted-assessment.json](runs/20261124-qualified/accepted-assessment.json), and member notes ([PatchBodyParametersSchema](members/PatchBodyParametersSchema/migration.md), [ConsistentPatchProperties](members/ConsistentPatchProperties/migration.md), [UnSupportedPatchProperties](members/UnSupportedPatchProperties/migration.md), [PatchPropertiesCorrespondToPutProperties](members/PatchPropertiesCorrespondToPutProperties/migration.md)).
+- **Validation:** 138 / 138 unit tests passing (`no-unsafe-patch-body-properties.test.ts` and `patch-operations.test.ts`), ARM build passing, root `pnpm format` and `pnpm lint` passing with 0 warnings.
+- **Follow-ups:** Historical companion suppression proposals from #5481: public [Azure/azure-rest-api-specs#48325](https://github.com/Azure/azure-rest-api-specs/pull/48325) and private [Azure/azure-rest-api-specs-pr#31523](https://github.com/Azure/azure-rest-api-specs-pr/pull/31523) (access required); enabling `no-unsafe-patch-body-properties` by default in `resource-manager.ts` is a separate follow-up.
