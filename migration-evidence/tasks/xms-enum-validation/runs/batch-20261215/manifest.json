@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "taskId": "xms-enum-validation",
+  "mode": "evidence-only-batch",
+  "candidateRepository": "Azure/typespec-azure",
+  "candidateCommit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "specsRepository": "Azure/azure-rest-api-specs",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "specsPreservationRepository": "msyyc/azure-rest-api-specs",
+  "specsPreservationRef": "evidence/shared-swagger-baseline-20261117-source",
+  "baselineId": "swagger-arm-20261117-6eeeaa99",
+  "baselineMetadataCommit": "2c35e1f6a7139768b03234983ad201d8fefa4d0b",
+  "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "baselinePolicy": "frozen-reference",
+  "toolingBranch": "feat/native-coverage-batch-evidence",
+  "toolingCommit": "9355a41850",
+  "validators": [
+    "XmsEnumValidation"
+  ],
+  "tspRules": [
+    "@azure-tools/typespec-azure-core/no-enum",
+    "@azure-tools/typespec-azure-core/no-closed-literal-union"
+  ],
+  "assessableProjects": 490,
+  "selectedProjects": 490,
+  "files": [
+    {
+      "file": "migration.md",
+      "sha256": "1942d0c785716660abc84515148c921766c64e2d123b2c20c4fe45cfa328f0ff"
+    },
+    {
+      "file": "evidence-details.md",
+      "sha256": "3fc5d9da25f459a3b2fb97e4e26e125be0c0dd396bcb86156fb795ac1dbc682e"
+    },
+    {
+      "file": "runs/batch-20261215/coverage.json",
+      "sha256": "bd319afd4bf0a0f25bd501cd303eb480b985a16d7d6ef120d82c22ce4eb01225"
+    }
+  ]
+}
