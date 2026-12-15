@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "taskId": "api-version-parameter-required",
+  "mode": "evidence-only-batch",
+  "candidateRepository": "Azure/typespec-azure",
+  "candidateCommit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "specsRepository": "Azure/azure-rest-api-specs",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "specsPreservationRepository": "msyyc/azure-rest-api-specs",
+  "specsPreservationRef": "evidence/shared-swagger-baseline-20261117-source",
+  "baselineId": "swagger-arm-20261117-6eeeaa99",
+  "baselineMetadataCommit": "2c35e1f6a7139768b03234983ad201d8fefa4d0b",
+  "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "baselinePolicy": "frozen-reference",
+  "toolingBranch": "feat/native-coverage-batch-evidence",
+  "toolingCommit": "9355a41850",
+  "validators": [
+    "ApiVersionParameterRequired"
+  ],
+  "tspRules": [
+    "@azure-tools/typespec-azure-core/operation-missing-api-version",
+    "@azure-tools/typespec-azure-resource-manager/use-api-version"
+  ],
+  "assessableProjects": 490,
+  "selectedProjects": 490,
+  "files": [
+    {
+      "file": "migration.md",
+      "sha256": "730e9ddb1bdeaea95a91c069b9fa8193e453da9cfcf35dfdd304b5d6b3449560"
+    },
+    {
+      "file": "evidence-details.md",
+      "sha256": "d48e0451b9d2da6b5308d5c63b7a0e4dd7d990f0eabfb3d6b40446e6cee33d13"
+    },
+    {
+      "file": "runs/batch-20261215/coverage.json",
+      "sha256": "c653809ec1a9347741a77103326928823a64da7fbb0bf8e1942a5668bfa4c9a3"
+    }
+  ]
+}
