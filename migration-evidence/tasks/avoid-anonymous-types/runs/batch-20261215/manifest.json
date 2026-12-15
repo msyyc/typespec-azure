@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "taskId": "avoid-anonymous-types",
+  "mode": "evidence-only-batch-refresh",
+  "candidateCommit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "baselineId": "swagger-arm-20261117-6eeeaa99",
+  "baselineMetadataCommit": "2c35e1f6a7139768b03234983ad201d8fefa4d0b",
+  "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "baselinePolicy": "frozen-reference",
+  "toolingBranch": "feat/native-coverage-batch-evidence",
+  "toolingCommit": "9355a41850",
+  "validators": [
+    "AvoidAnonymousParameter",
+    "AvoidAnonymousTypes"
+  ],
+  "tspRules": [
+    "@azure-tools/typespec-azure-core/no-unnamed-types"
+  ],
+  "assessableProjects": 490,
+  "selectedProjects": 490,
+  "files": [
+    {
+      "file": "migration.md",
+      "sha256": "480ff6ad91f43f0b171b949f775062e32c18eb5e198ce525cfcc076bbcd96171"
+    },
+    {
+      "file": "members/AvoidAnonymousParameter/migration.md",
+      "sha256": "74b83a0d811938f94a3cad0ccc774e1c3355610721fb10f00ea3f780b26127e6"
+    },
+    {
+      "file": "members/AvoidAnonymousTypes/migration.md",
+      "sha256": "d00c1c7589ed4bf1d289985be0f82ab6a94023a3ba9a84412c4659e0716cfcff"
+    },
+    {
+      "file": "runs/batch-20261215/coverage.json",
+      "sha256": "ef046c63ad35c015138754fcdb1684f4e9047a2d6f27865efef58f4239d94e38"
+    }
+  ]
+}
