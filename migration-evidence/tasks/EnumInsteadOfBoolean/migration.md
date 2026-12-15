@@ -1,132 +1,45 @@
-# EnumInsteadOfBoolean migration report
+# EnumInsteadOfBoolean migration
 
-## 1. Conclusion and scope
+## 1. Scope
 
-**Standard Boolean checks are covered, with broad real-project overlap.**
-The native `@azure-tools/typespec-azure-core/no-boolean` rule covers ordinary
-Boolean properties, parameters and direct bodies. It detects findings in
-**312 of the 313 Swagger-affected projects (99.68%)**, supporting the migration
-approach.
+The TypeSpec linter `@azure-tools/typespec-azure-core/no-boolean` is assessed against Swagger linter rule [`EnumInsteadOfBoolean`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/enum-instead-of-boolean.md).
+Original migration linter PR: [Azure/typespec-azure#5265](https://github.com/Azure/typespec-azure/pull/5265).
 
-The remaining semantic gaps are five Boolean representation corner cases,
-not absence of the core check. Full Swagger parity requires addressing these
-cases and retaining validation for opaque external JSON. The evidence supports
-the standard-case behavior, not yet complete replacement.
+## 2. Coverage
 
-This compares `EnumInsteadOfBoolean` with the official native rule on production
-ARM APIs, using each project's latest emitted API version in the frozen snapshot.
-Native activation was forced for analysis; production defaults remain unchanged.
-[Frozen inputs and policies](evidence-details.md#mapping-and-frozen-inputs).
+Assessed across all **487 / 487** frozen production ARM projects (`0` failed or unassessed projects; rule disabled by default in `@azure-tools/typespec-azure-rulesets/resource-manager`, explicitly enabled for analysis). Reported diagnostics are individual occurrences in source mode with authored suppressions retained; exhaustive pre-suppression capture was not run (no default-enabled `#suppress` impact). An additional latest-version emitted-API alignment view (`4,680` of `4,823` raw TypeSpec diagnostics, excluding `143` removed/unemitted source declarations) is preserved in [evidence-details.md](evidence-details.md#real-service-cardinality-and-projection-examples).
 
-## 2. Actual coverage
+| Count | Swagger linter | TypeSpec linter |
+| --- | ---: | ---: |
+| Reported diagnostics | 8,338 | 4,823 |
 
-| Measure                                           |                 Result |
-| ------------------------------------------------- | ---------------------: |
-| Projects assessed / selected; execution failures  |       **487 / 487; 0** |
-| Swagger diagnostic events                         |              **8,338** |
-| Native findings: raw / aligned to emitted API     |      **4,823 / 4,680** |
-| Swagger-affected projects also detected by native | **312 / 313 (99.68%)** |
-| Swagger-only / native-only projects               |              **1 / 0** |
+**Analysis:** **Assessed coverage:** `@azure-tools/typespec-azure-core/no-boolean` covers ordinary `boolean` model properties, parameters, and direct bodies, matching **312 / 313 (99.68%)** Swagger-firing ARM projects (`1` Swagger-only project: `BatchPricingsAPI` with `2` opaque external JSON boolean fields; `0` TypeSpec-only projects). Project overlap is not defect correspondence: `4,069` of `8,338` Swagger linter events lack source-document attribution, so exact matched-defect coverage remains **unassessed**. A targeted six-representation stress audit shows **5 missing Boolean representations** (`true` literal, nullable `boolean | null`, derived Boolean scalar, `boolean[]` array element, and `Record<boolean>` dictionary value), including verified real-service misses in `MachineLearningServices` (`Docker.privileged?: boolean | null`) and `Purview` (`BatchFeatureStatus.features?: Record<boolean>`). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
-**99.68% is project overlap, not functional equivalence.** Swagger events and
-native semantic targets are different counting units; `4,680 / 8,338` is not
-diagnostic coverage. Exact matched-diagnostic coverage remains **unassessed**:
-4,069 Swagger events lack document attribution.
+## 3. Why diagnostic counts differ
 
-[Full results](runs/full-4/coverage.md) |
-[Independent counts and all 487 project rows](runs/full-4/audit/project-counts.csv).
+Swagger linter raw counts (`8,338`) and TypeSpec linter raw source counts (`4,823`) use different counting domains, and `4,069` Swagger events lack source-document attribution. Consequently, full per-cause allocation of the `+3,515` net difference remains partially unresolved; verified per-project directional excesses are `+4,037` Swagger-higher and `-522` TypeSpec-higher (raw source) / `-379` TypeSpec-higher (latest-version aligned `4,680`). Both columns retain section 2's inclusion and suppression policy.
 
-## 3. Function-level coverage
+| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
+| --- | ---: | ---: | --- |
+| [Reference traversal multiplying Swagger observations (e.g., `SQL`)](evidence-details.md#gap-example-reference-traversal-multiplies-validator-observations) | 2,224 (SQL witness) | 157 (SQL witness) | Shared referenced definitions are re-traversed across Swagger inputs (`+2,067` in SQL alone; `4,069` Swagger events corpus-wide lack originating-file attribution). **Coverage status:** core `boolean` checks covered; exact corpus-wide duplication partition unassessed. **Proposed action:** preserve raw observations; do not duplicate source warnings. |
+| [Distinct TypeSpec semantic targets sharing locations (e.g., `Billing`)](evidence-details.md#gap-example-the-largest-native-higher-outlier-has-distinct-semantic-targets) | 75 (Billing witness) | 145 (Billing witness) | Independent traversal confirms `145` distinct TypeSpec property targets in `Billing` (`-70`). **Coverage status:** covered (distinct semantic targets). **Proposed action:** none. |
+| [Opaque external Swagger JSON boundary (`BatchPricingsAPI`)](evidence-details.md#gap-example-an-opaque-external-swagger-model-has-no-native-property) | 2 | 0 | Boolean field exists only in referenced external JSON, not authored TypeSpec (`+2`, sole Swagger-only project). **Coverage status:** outside TypeSpec source boundary. **Proposed action:** retain Swagger validation for external JSON. |
+| [Five missing Boolean representations (real-service witnesses: `MachineLearningServices`, `Purview`)](evidence-details.md#gap-example-a-real-nullable-boolean-is-missed) | >= 2 (witnessed; corpus total unmeasured) | 0 | `boolean | null` (`Docker.privileged`), `Record<boolean>` (`BatchFeatureStatus.features`), `boolean[]`, derived Boolean scalars, and Boolean literals compile and emit `"type": "boolean"` without triggering `no-boolean`. **Coverage status:** missing behavior. **Proposed action:** extend `no-boolean` to cover these five representations (or obtain explicit policy-narrowing approval); see [required rule changes](evidence-details.md#required-typespec-rule-changes). |
+| [Unemitted / removed older-version TypeSpec declarations (e.g., `Advisor`)](evidence-details.md#gap-example-an-older-version-boolean-is-not-emitted) | 0 | 143 (raw minus aligned: `4,823 - 4,680`) | Older API-version declarations absent from latest emitted Swagger account for `-143` raw TypeSpec diagnostics (`Advisor`: `3 -> 2` aligned vs. `2` Swagger). **Coverage status:** expected source vs. latest-version scope difference. **Proposed action:** none. |
 
-**Core behavior is covered; the targeted corner-case audit exposes five gaps.**
-The five passing native tests cover ordinary Boolean model properties, path
-parameters, request bodies, response bodies and a compliant string union.
+**Raw-count reconciliation:** `8,338 - 4,823 = +3,515 = (+2,067 SQL witness) + (+2 BatchPricingsAPI external JSON) + (-70 Billing witness) + (-143 unemitted older-version source declarations) + (+1,659 unresolved net residual across remaining projects where 4,069 Swagger events lack source-document attribution and five missing Boolean corner-case frequencies are unmeasured)`. Complete 487-project counts are preserved in [project-counts.csv](runs/full-4/audit/project-counts.csv).
 
-The separate six-shape stress test detects **1 / 6 representations (16.7%)**.
-It deliberately tests alternatives to a direct Boolean scalar; its equally
-weighted cases are **not a production coverage estimate**. "Corner case"
-describes representation, not proven rarity. Nullable and dictionary forms
-occur in real specs; their overall frequency remains unmeasured.
+## 4. Function-level coverage
 
-All six shapes compile and emit Boolean schemas. **Compiler-prevented: 0;
-approved retirements: 0; unassessed within this inventory: 0.**
+| Behavior | Result | analysis |
+| --- | --- | --- |
+| Standard `boolean` model properties, path/query parameters, request bodies, and response bodies | Covered | Verified by 5 canonical unit tests, compiled controls ([results.json](controls/results.json)), and 312 / 313 Swagger-firing projects ([semantic evidence](evidence-details.md#semantic-and-activation-evidence)). |
+| Compliant string-union control & Delete-only visibility exclusion | Compliant | Accepted by both linters; Delete-only property omitted from GET output excluded from aligned findings ([controls](controls/results.json)). |
+| Boolean literal (`true`), nullable (`boolean | null`), derived Boolean scalar, array item (`boolean[]`), and dictionary value (`Record<boolean>`) | Missing coverage (5 representations) | All 5 compile and emit OpenAPI `boolean` schemas; Swagger flags all 5 while `no-boolean` reports 0 ([Boolean literal](evidence-details.md#gap-example-boolean-literal), [nullable](evidence-details.md#gap-example-nullable-boolean), [derived scalar](evidence-details.md#gap-example-derived-boolean-scalar), [array](evidence-details.md#gap-example-array-item), [dictionary](evidence-details.md#gap-example-dictionary-value); real-service witnesses in `MachineLearningServices` and `Purview`). |
+| Opaque external referenced Swagger JSON models | Outside TypeSpec source boundary | `BatchPricingsAPI` (`2` Swagger findings); retain Swagger validation for external JSON ([witness](evidence-details.md#gap-example-an-opaque-external-swagger-model-has-no-native-property)). |
 
-| Audited behavior            | Native / Swagger findings | Result and example                                                                    |
-| --------------------------- | ------------------------: | ------------------------------------------------------------------------------------- |
-| Standard `boolean` property |                     1 / 1 | [Core case covered](evidence-details.md#semantic-and-activation-evidence)             |
-| Boolean literal `true`      |                     0 / 1 | [Corner case: literal type](evidence-details.md#gap-example-boolean-literal)          |
-| Nullable `boolean \| null`  |                     0 / 1 | [Corner case: union type](evidence-details.md#gap-example-nullable-boolean)           |
-| Derived Boolean scalar      |                     0 / 1 | [Corner case: scalar subtype](evidence-details.md#gap-example-derived-boolean-scalar) |
-| `boolean[]` item            |                     0 / 1 | [Corner case: array element](evidence-details.md#gap-example-array-item)              |
-| `Record<boolean>` value     |                     0 / 1 | [Corner case: dictionary value](evidence-details.md#gap-example-dictionary-value)     |
+## NOTES
 
-The compliant string-union control is accepted by both engines. A Delete-only
-property omitted from GET output is correctly excluded from aligned findings.
-[Compiled controls and results](controls/results.json) |
-[Source, predicates and surface tests](evidence-details.md#semantic-and-activation-evidence).
-
-## 4. Why diagnostic counts differ
-
-Raw per-project differences total **4,037 Swagger-higher events and 379
-native-higher findings**. Opposing differences must not cancel.
-The examples below explain distinct causes, not a complete count partition.
-
-| Cause                                                                                                                         | Verified observation                                                            | Disposition                                                                                       |
-| ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Reference traversal](evidence-details.md#gap-example-reference-traversal-multiplies-validator-observations)                  | SQL: 2,224 Swagger events / 157 native findings                                 | Preserve events; missing source attribution prevents exact target assignment.                     |
-| [Native target multiplicity](evidence-details.md#gap-example-the-largest-native-higher-outlier-has-distinct-semantic-targets) | Billing: 75 / 145; independent traversal confirms 145 distinct property objects | Not duplicate rule execution; do not merge distinct targets sharing a location.                   |
-| [External JSON boundary](evidence-details.md#gap-example-an-opaque-external-swagger-model-has-no-native-property)             | BatchPricingsAPI: 2 / 0                                                         | Boolean field exists only in referenced JSON; retain Swagger validation.                          |
-| [Removed source declaration](evidence-details.md#gap-example-an-older-version-boolean-is-not-emitted)                         | Advisor: native raw 3 becomes aligned 2; Swagger 2                              | Correct version exclusion of one native finding, not evidence that Swagger misses can be ignored. |
-
-**No findings were waived as obsolete.** Swagger was freshly generated from the
-same frozen specs, not borrowed from an old legacy report. Retiring a requirement
-would need an explicit policy decision or version-removal proof for that target.
-Unresolved correspondence remains visible; no blanket normalization is claimed.
-[Code-backed explanations and residuals](evidence-details.md#real-service-cardinality-and-projection-examples).
-
-## 5. Examples and required action
-
-**Working core check (compiled control):**
-
-```typespec
-plain: boolean;
-```
-
-Both engines report one finding for its emitted `{"type":"boolean"}` schema.
-[Source, output and paired results](evidence-details.md#semantic-and-activation-evidence).
-
-**Machine Learning, `2026-09-01`:** `Docker.privileged` remains authorable:
-
-```typespec
-privileged?: boolean | null;
-```
-
-It emits `{"type":"boolean","x-nullable":true}`. Swagger flags it; native does
-not. Its suppression targets `no-nullable`, not `no-boolean`.
-[Exact source and schema](evidence-details.md#gap-example-a-real-nullable-boolean-is-missed).
-
-**Purview, `2024-04-01-preview`:** `BatchFeatureStatus.features` uses:
-
-```typespec
-features?: Record<boolean>;
-```
-
-The emitted `additionalProperties.type` is `boolean`. Swagger flags that value;
-native does not. Its suppression targets `arm-no-record`, not `no-boolean`.
-[Exact source and schema](evidence-details.md#gap-example-a-real-boolean-dictionary-value-is-missed).
-
-The five corner-case links in section 3 each open a small source/schema example
-with the observed engine behavior. The two real-service examples above show
-why these cases remain relevant, despite the positive standard-case results.
-
-For full parity, update the production rule and its tests for the five missing
-representations, preserving compliant controls and avoiding duplicate warnings.
-[Required production changes](evidence-details.md#required-typespec-rule-changes).
-An approved narrower policy would support a scoped conclusion, not strict
-legacy equivalence. This report changes neither the rule nor its enablement.
-
-[Reproduction instructions](evidence-details.md#reproduce-the-recorded-comparison) |
-[Preserved specs source](evidence-details.md#preserved-specs-source) |
-[Assets and verification receipt](publication.json).
-Local baseline reuse and download-only analysis replay are verified; full
-fresh-machine CLI regeneration remains unverified.
+- **Inputs:** Report-only rewrite reusing verified 487-project observations for `@azure-tools/typespec-azure-core/no-boolean` (merged in [Azure/typespec-azure#5265](https://github.com/Azure/typespec-azure/pull/5265), rule unchanged on `main`). [Frozen inputs and policies](evidence-details.md#mapping-and-frozen-inputs), [preserved specs source](evidence-details.md#preserved-specs-source).
+- **Counting evidence:** [Full coverage report](runs/full-4/coverage.md), [all 487 project counts](runs/full-4/audit/project-counts.csv), [code-backed gap examples](evidence-details.md#real-service-cardinality-and-projection-examples). `4,069` Swagger events lack source-document attribution; exact matched-defect totals remain unassessed.
+- **Validation:** Canonical unit tests and 6-shape compiled controls recorded in [controls/results.json](controls/results.json) and [publication.json](publication.json). Local baseline reuse and download-only reanalysis replay are verified; full fresh-machine CLI regeneration remains unverified ([reproduction](evidence-details.md#reproduce-the-recorded-comparison)).
