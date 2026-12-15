@@ -2,7 +2,7 @@
 
 ## 1. `Network` multi-file Swagger emission
 
-- `specification/network/resource-manager/Microsoft.Network/Network/Network`: `359` raw Swagger `ParametersInPointGet` diagnostics collapse to `26` file-independent `(path, verb, message)` entries (`+390` multi-file duplicates).
+- `specification/network/resource-manager/Microsoft.Network/Network/Network`: `359` raw Swagger `ParametersInPointGet` diagnostics collapse to `25` file-independent `(project, rule, path)` entries (`+334` multi-file duplicates in `Network`, plus `+56` across other multi-file projects, totaling `+390`: `551` raw vs. `161` file-independent).
 
 ## 2. Duplicate-location native GET diagnostics
 
