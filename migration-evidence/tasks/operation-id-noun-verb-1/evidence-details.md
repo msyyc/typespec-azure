@@ -46,7 +46,7 @@ TypeSpec), absolute and relative differences for every project.
   regular expression, with an optional terminal `s`. The pinned upstream source
   was inspected; this is not a claim that the newer upstream source was executed.
 - TypeSpec linter:
-  `@azure-tools/typespec-client-generator-core/no-redundant-operation-group-name`.
+  `@azure-tools/typespec-client-generator-core/no-repeated-client-name`.
   It reads the actual immediate common SDK owning subclient and common method name.
   It compares literal text, case-sensitively, after removing one terminal lowercase
   `s` from the group. Root clients and unowned operations are exempt.
@@ -356,7 +356,7 @@ common-SDK policy, not exact serialized-ID parity.
 ## Semantic conclusion and member coverage
 
 The singleton mapping is `OperationIdNounVerb` to
-`@azure-tools/typespec-client-generator-core/no-redundant-operation-group-name`.
+`@azure-tools/typespec-client-generator-core/no-repeated-client-name`.
 The original policy audience is common ARM/data-plane SDK naming; this run
 assesses only the frozen ARM corpus. All 487 projects compiled and were assessed;
 no source/projection/worker failures were discarded.
