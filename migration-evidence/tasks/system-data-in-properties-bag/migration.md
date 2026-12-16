@@ -2,48 +2,37 @@
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-reserved-resource-property` is assessed against Swagger linter rule [`SystemDataInPropertiesBag`](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/system-data-in-properties-bag.md).
-Original migration linter PR: [Azure/typespec-azure#5892](https://github.com/Azure/typespec-azure/pull/5892).
+- **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/no-reserved-resource-property` (`systemData` reserved-property check)
+- **Original Swagger linter:** [`SystemDataInPropertiesBag`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/system-data-in-properties-bag.md)
+- **Original migration PR:** [Azure/typespec-azure#5892](https://github.com/Azure/typespec-azure/pull/5892) (merged to canonical `main`)
 
 ## 2. Coverage
 
-Assessed across all **487 / 487** frozen ARM projects (`0` failed or unassessed projects; rule enabled in both ARM `all` and `@azure-tools/typespec-azure-rulesets/resource-manager`). Reported diagnostics are individual `systemData` check occurrences in source mode with authored suppressions retained (the shared rule's `billingData` check contributes `0` diagnostics; exhaustive pre-suppression capture across all 487 projects was not run, and pre-suppression companion proposal annotations are excluded from these frozen counts).
+Refreshed on merged canonical `main` (`216ccf8e69`, identical on `origin/main` `38067df8fc`) across **490 / 490 frozen ARM projects** (`0` failures/exclusions) against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`0` configured + `1` suppressed = **`1`**; `0` unmatched configured findings).
 
-| Count | Swagger linter | TypeSpec linter |
+| Count | Swagger linter | TypeSpec linter (`systemData`) |
 | --- | ---: | ---: |
 | Reported diagnostics | 0 | 1 |
 
-**Analysis:** **Assessed coverage:** Immediate and inherited authored-name `systemData` checks inside recognized ARM resource `properties` bags are verified by canonical tests, actual-package controls, and **1** real source/schema-verified direct-bag violation in `DataBoxEdge` (`486` equal-zero projects, `1` TypeSpec-only project, `0` Swagger-only projects). Arbitrary recursive nested-object search, JSON-encoded aliases, and non-resource `properties` bags remain outside the approved TypeSpec linter policy (one older recursive embedded-envelope finding in `AzureDataTransfer` was intentionally retired). Comparable cross-engine defect totals and coverage percentages remain **unassessed** because the frozen corpus has `0` Swagger-positive observations (the pinned Swagger helper's first-child early-return bug missed `DataBoxEdge`). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** All **490 / 490** projects assessed (`489 / 490` equal at `0`, `0` Swagger-only, `1` TypeSpec-only: `Microsoft.DataBoxEdge/DataBoxEdge`). TypeSpec catches a real `systemData` property inside a resource property bag (`DataBoxEdge/models.tsp:1448`, captured via pre-suppression) that Swagger misses due to a bug in `azure-openapi-validator` (`utils.ts:302-305`).
 
 ## 3. Why diagnostic counts differ
 
-The TypeSpec linter column counts observed diagnostics from the `systemData` check on the exact authored target; no grouping or normalization is applied. Both columns retain section 2's inclusion and suppression policy.
-
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
+| Difference (with evidence) | Swagger | TypeSpec | Analysis |
 | --- | ---: | ---: | --- |
-| [`DataBoxEdge` direct bag metadata (`DataBoxEdgeDeviceProperties.systemData`)](differences.md#databoxedge-direct-bag-metadata) | 0 | 1 | Direct `systemData` property exists in the selected `2023-12-01` resource bag and response schema. Pinned [Swagger helper](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/functions/utils.ts#L293-L308) treats an empty search-result array as truthy and returns early after its first nonmatching child (confirmed code-backed false negative). **Coverage status:** covered by TypeSpec linter. **Proposed action:** retain check (do not reproduce Swagger bug); preserve published API via separate companion suppression. |
+| [`DataBoxEdge` `models.tsp:1448` (`systemData` inside resource `properties` bag)](databoxedge-witness.json) | 0 | 1 | **Confirmed Swagger false negative:** `azure-openapi-validator` `utils.ts:302-305` tests `if (result)` on an empty array `[]` (truthy in JS) and returns early after checking only the first child entry, missing `DataBoxEdge`'s `systemData` property. TypeSpec flags it cleanly (`0` configured + `1` suppressed). |
 
-**Raw-count reconciliation:** `0 - 1 = -1 = -1` (`DataBoxEdge` direct-bag violation missed by Swagger linter's early-return helper bug) `+ 0` (unresolved). Directional per-project excesses are `0` Swagger-higher and `1` TypeSpec-higher (`486` equal-zero projects).
+**Raw-count reconciliation:** **`0 - 1 = -1`** (`489 / 490` equal at `0`, `0` unresolved residual).
 
 ## 4. Function-level coverage
 
-| Behavior | Result | analysis |
+| Behavior | Result | Analysis |
 | --- | --- | --- |
-| Immediate `systemData` in a recognized ARM resource `properties` bag | Covered | Verified by [canonical tests][tests], [actual-package controls][controls], and the [`DataBoxEdge` source/schema witness](differences.md#databoxedge-direct-bag-metadata). |
-| Inherited resource bag members & case-insensitive authored names | Covered (broader casing than Swagger) | Three casing variants and inherited bag members report on the offending property ([tests][tests], [controls][controls]). |
-| Standard resource envelope metadata & existing `billingData` check | Compliant / preserved | Standard `TrackedResource` envelope `systemData` accepted; existing `billingData` restriction preserved separately and not credited as `systemData` coverage. |
-| Nested objects, collection elements, and embedded resource envelopes | Approved scope exclusion | Non-recursive by approved policy; see [retired `AzureDataTransfer` finding](differences.md#azuredatatransfer-embedded-connection-envelope). |
-| JSON aliases (`@encodedName`) and non-resource `properties` bags | Outside approved policy | Authored-name ARM-resource policy excludes JSON-only aliases and arbitrary non-resource models ([controls][controls], [rule][rule]). |
-| Authored suppression and default activation | Covered | Enabled in ARM `all` and `resource-manager`; suppressing `systemData` preserves `billingData` warnings ([controls][controls]). |
-| Swagger recursive first-child search and emitted-definition counting | Intentionally not reproduced | Approved non-recursive scope and upstream helper bug preclude full output parity. |
+| Disallow case-insensitive `systemData` in immediate or inherited ARM resource `properties` bags | Covered (`no-reserved-resource-property`) | Verified by `DataBoxEdge/models.tsp:1448`, unit tests, `8` actual-package controls, and `37` portable controls ([controls.json](controls.json)). |
+| Nested non-root objects/collections, `@encodedName` JSON aliases, and non-resource `properties` bags | **Intentionally out of scope (approved in PR `#5892`)** | Rule intentionally scopes to immediate + inherited authored properties of recognized ARM resources (`getArmResource`). |
 
 ## NOTES
 
-- **Inputs:** Report-only rewrite reusing verified 487-project run at PR head [`ad01897b`](https://github.com/Azure/typespec-azure/commit/ad01897b347c00a353dbb3791671253f1916361d) (merged in [#5892](https://github.com/Azure/typespec-azure/pull/5892); core `8574d545`), frozen specs `2cd3c5dd`, sealed baseline `aceebb4ebf1a`; source scope, configured mode, explicit target activation. [Manifest](runs/fix5892-20261110/manifest.json), [inputs](runs/fix5892-20261110/inputs.json), [producer audit](producer-audit.json).
-- **Counting evidence:** [Complete coverage](runs/fix5892-20261110/coverage.json), [observations](runs/fix5892-20261110/observations.json), [recount](runs/fix5892-20261110/summary.json), [diagnostic families](runs/fix5892-20261110/diagnostic-families.json), [per-project comparison](runs/fix5892-20261110/comparison.json).
-- **Validation:** 147 focused tests across 5 suites, 8 actual-package controls, 37 applicable portable controls, builds, docs regeneration, format/lint, Chronus, and fresh recovery verification passed; see [local-validation.json](runs/fix5892-20261110/local-validation.json), [fresh-recovery.json](runs/fix5892-20261110/fresh-recovery.json), and [recovery.md](recovery.md).
-- **Follow-ups:** Separate draft companion suppression proposal [Azure/azure-rest-api-specs#48080](https://github.com/Azure/azure-rest-api-specs/pull/48080) proposes 1 property-level suppression for `DataBoxEdgeDeviceProperties.systemData` from separate CI population (604/605 passing); not counted in frozen results ([causality report](companion-suppressions-20261110.md)).
-
-[rule]: https://github.com/Azure/typespec-azure/blob/ad01897b347c00a353dbb3791671253f1916361d/packages/typespec-azure-resource-manager/src/rules/no-reserved-resource-property.ts
-[tests]: https://github.com/Azure/typespec-azure/blob/ad01897b347c00a353dbb3791671253f1916361d/packages/typespec-azure-resource-manager/test/rules/no-reserved-resource-property.test.ts
-[controls]: runs/fix5892-20261110/controls.json
+- **Inputs:** Merged candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Ruleset status:** Enabled in `@azure-tools/typespec-azure-rulesets/resource-manager` (hence `DataBoxEdge`'s `1` finding is captured as suppressed).
+- **Receipts:** [evidence-details.md](evidence-details.md), [controls.json](controls.json), [databoxedge-witness.json](databoxedge-witness.json), [`runs/wave1-20261216/manifest.json`](runs/wave1-20261216/manifest.json).
