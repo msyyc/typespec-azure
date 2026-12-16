@@ -1,7 +1,7 @@
-# NoErrorCodeResponses member report
+# Member Report: NoErrorCodeResponses
 
-- **Group report:** [migration.md](../../migration.md)
-- **Swagger linter:** [`NoErrorCodeResponses`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/no-error-code-responses.md)
-- **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/use-standard-response-codes` (`defines disallowed response status` + consolidated GET/PATCH checks)
-- **Swagger findings (`swagger-arm-20261117-6eeeaa99`):** `155` raw (`153` file-independent) across `22` projects.
-- **TypeSpec findings:** `122` disallowed-status diagnostics; all `22 / 22` Swagger projects are covered (`+2` multi-file duplicates, `+36` consolidated under GET/PATCH checks, `-5` additional native detections).
+Part of umbrella report [NoErrorCodeResponses + GetResponseCodes migration](../../migration.md).
+
+- **Profile:** Production (`490 / 490`, baseline `swagger-arm-20261117-6eeeaa99`).
+- **Coverage:** **155** Swagger observations (`155` file-independent); **100.0% project overlap** under the full `use-standard-response-codes` rule (`31 / 31` combined, `0` Swagger-only).
+- **Important accounting note:** `BillingBenefits` (`PATCH .../savingsPlans/{savingsPlanId}` returning `404`) and `11` `AppService` PATCH findings are caught by `use-standard-response-codes`'s PATCH policy (`syncPatch`/`lroPatch`); excluding PATCH-policy messages makes `BillingBenefits` appear Swagger-only even though the rule catches it. Multi-code operations (`AppService`, `DataFactory`, `Solutions`, `Advisor`, `ContainerApps`) emit `1` operation-level policy diagnostic instead of `N` per-code diagnostics.
