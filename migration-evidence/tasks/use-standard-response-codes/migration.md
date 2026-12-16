@@ -1,45 +1,44 @@
-# NoErrorCodeResponses + GetResponseCodes migration
+# NoErrorCodeResponses and GetResponseCodes migration
 
 ## 1. Scope
 
-- **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/use-standard-response-codes`
-- **Original Swagger linters:**
-  - [`GetResponseCodes`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/get-response-codes.md) — [member report](members/GetResponseCodes/migration.md)
-  - [`NoErrorCodeResponses`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/no-error-code-responses.md) — [member report](members/NoErrorCodeResponses/migration.md)
-- **Original migration PR:** [Azure/typespec-azure#5556](https://github.com/Azure/typespec-azure/pull/5556)
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-standard-response-codes` is assessed against Swagger linters [`GetResponseCodes`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/get-response-codes.md) and [`NoErrorCodeResponses`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/no-error-code-responses.md). Original migration linter PR: [Azure/typespec-azure#5556](https://github.com/Azure/typespec-azure/pull/5556).
 
 ## 2. Coverage
 
-Assessed **490 / 490 frozen ARM projects** (`0` failures/exclusions) against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`0` unmatched configured findings).
+All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are combined individual occurrences across both mapped Swagger linters (`96` `GetResponseCodes` + `155` `NoErrorCodeResponses` = `251`, all `251` file-independent) versus the full `use-standard-response-codes` rule (`398` configured + `0` suppressed = `398`; exhaustive pre-suppression capture across all 490 programs with `0` unmatched configured findings). Note: `180` of the `398` TypeSpec diagnostics come from ARM `PATCH` policy messages (`syncPatch`/`lroPatch`), `12` of which overlap directly with `NoErrorCodeResponses` (`BillingBenefits` `1` + `AppService` `11`); excluding all `180` `PATCH` messages yields `218` non-`PATCH` diagnostics across `30 / 31` projects.
 
-| View | Swagger (`GetResponseCodes` + `NoErrorCodeResponses`) | TypeSpec (`use-standard-response-codes`) | Project Overlap |
-| --- | ---: | ---: | --- |
-| **Full rule (all message kinds)** | **251** (`96` + `155`; `251` fi) | **398** (`398` conf + `0` supp) | **31 / 31 (100.0%)**, `0` SW-only, `47` TS-only |
-| **Excluding `180` PATCH-policy messages** | **251** (`96` + `155`; `251` fi) | **218** (`218` conf + `0` supp) | **30 / 31 (96.8%)**, `1` SW-only (`BillingBenefits` `PATCH 404`) |
+| Count                | Swagger linter | TypeSpec linter |
+| -------------------- | -------------: | --------------: |
+| Reported diagnostics |            251 |             398 |
 
-**Assessed coverage:** Under the full rule (`398` diagnostics), TypeSpec achieves **31 / 31 (100.0%)** project overlap with **0 Swagger-only projects**. `use-standard-response-codes` handles `GET` and ARM `PATCH` operations via dedicated policy checks (`servicePolicies.get`, `patchPolicies`) before falling through to the generic `default` disallowed-status check (`lines 97-132`). Filtering out PATCH-policy messages removes `180` diagnostics across `47+` projects, including `1` `BillingBenefits` `PATCH 404` and `11` `AppService` PATCH findings that `NoErrorCodeResponses` flags.
+**Assessed coverage:** **31 / 31 (100.0%)** Swagger project overlap under the full rule (`0` Swagger-only projects; `47` TypeSpec-only projects from broader `PATCH` response-code policy; `426 / 490` equal). Per-member assessments are recorded in [GetResponseCodes](members/GetResponseCodes/migration.md) (`96 / 96`) and [NoErrorCodeResponses](members/NoErrorCodeResponses/migration.md).
+
+**Analysis:** `use-standard-response-codes` catches all `31 / 31` violating ARM projects—including `BillingBenefits` `PATCH 404` under its `PATCH` policy—while consolidating multi-code GET/PATCH operations into `1` operation-level diagnostic instead of `N` per-code Swagger diagnostics and adding `168` broader ARM `PATCH` policy checks. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-| Difference (with evidence) | Swagger | TypeSpec (full / non-PATCH) | Analysis |
-| --- | ---: | ---: | --- |
-| [ARM PATCH response-code policy (`syncPatch` / `lroPatch`)](evidence-details.md) | 12 (`BillingBenefits` 1 + `AppService` 11) | 180 / 0 | `use-standard-response-codes` also enforces standard ARM PATCH response-code sets (`180` total across `47+` projects; `12` overlap directly with `NoErrorCodeResponses` such as `BillingBenefits` `PATCH .../savingsPlans/{savingsPlanId}` `404`, and `168` are broader PATCH-policy checks). |
-| [Multi-code per-operation consolidation (`AppService`, `DataFactory`, `Solutions`, `Advisor`, `ContainerApps`)](members/NoErrorCodeResponses/migration.md) | 194 | 164 / 153 | When one GET/PATCH operation declares multiple disallowed status codes (e.g., `400` + `404`), Swagger `NoErrorCodeResponses` emits `1` diagnostic per status code (`N`), whereas TypeSpec's operation-level policy emits `1` diagnostic per operation (`AppService` `+10` full / `+21` non-PATCH, `DataFactory` `+7`, `Solutions` `+4`, `Advisor` `+2`, `ContainerApps` `+2`). |
-| [Unemitted / source-only operations (`Search` `-4`, `deploymentStacks` `-1`)](evidence-details.md) | 6 | 11 / 11 | TypeSpec inspects source operations absent from latest emitted Swagger (`-5` net). |
+Both columns use the section 2 full-rule scope (`251` Swagger vs. `398` TypeSpec) and exhaustive pre-suppression policy.
 
-**Raw-count reconciliation:**
-- **Full rule:** `251 - 398 = -147` (`+24` Swagger-higher excess, `-171` TypeSpec-higher excess, `426 / 490` equal, `0` unresolved).
-- **Non-PATCH view:** `251 - 218 = +33` (`+38` Swagger-higher excess including `BillingBenefits` `+1`, `-5` TypeSpec-higher excess, `481 / 490` equal, `0` unresolved).
+| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
+| --- | ---: | ---: | --- |
+| [Broader ARM `PATCH` response-code policy (`syncPatch` / `lroPatch` across `47+` projects)](evidence-details.md) | 0 | 168 | `use-standard-response-codes` also enforces standard ARM `PATCH` response-code sets beyond `NoErrorCodeResponses` (`180` total `PATCH` diagnostics minus `12` that directly overlap `NoErrorCodeResponses` in `BillingBenefits` `1` and `AppService` `11`). **Coverage status:** broader TypeSpec `PATCH` policy. **Proposed action:** retain current rule scope. |
+| [Multi-code per-operation consolidation (`AppService`, `DataFactory`, `Solutions`, `Advisor`, `ContainerApps`)](members/NoErrorCodeResponses/migration.md) | 194 | 170 | When one GET/PATCH operation declares multiple disallowed status codes (e.g., `400` + `404`), Swagger emits `1` diagnostic per status code (`N`), whereas TypeSpec's operation-level policy emits `1` diagnostic per operation (`AppService` `+10`, `DataFactory` `+7`, `Solutions` `+4`, `Advisor` `+2`, `ContainerApps` `+1`). **Coverage status:** covered (granularity difference). **Proposed action:** no code change recommended. |
+| [Unemitted / source-only operations (`Search` `-4`, `deploymentStacks` `-1`)](evidence-details.md) | 6 | 11 | TypeSpec evaluates source operations absent from latest emitted Swagger (`-5` net). **Coverage status:** source-scope population difference. **Proposed action:** retain current check. |
+
+*(The remaining `51` Swagger diagnostics and `49` TypeSpec diagnostics across matched projects include `+0` net beyond the `12` matched `PATCH` findings and `39` matched 1:1 GET/default findings.)*
+
+**Raw-count reconciliation:** **`251 - 398 = (0 - 168) + (194 - 170) + (6 - 11) + (51 - 49) = -168 + 24 - 5 + 2`** — exact per-project signed sum is **Swagger-higher excess `+24`** minus **TypeSpec-higher excess `171` = `-147`** (`426 / 490` equal; `0` unresolved residual; non-`PATCH` view `251 - 218 = +33`; [evidence-details.md](evidence-details.md)).
 
 ## 4. Function-level coverage
 
-| Behavior | Result | Analysis |
+| Behavior | Result | analysis |
 | --- | --- | --- |
-| GET operations must include `200` and only allow `{200, 202, default}` (`GetResponseCodes`) | Covered (`servicePolicies.get`) | Exact **96 / 96** coverage across all violating GET operations. |
-| Disallow explicit error/non-standard status codes outside `{200, 201, 202, 204, default}` (`NoErrorCodeResponses`) | Covered (`default` + `get`/`patch` policies) | All `31 / 31` violating ARM projects caught (including `BillingBenefits` `PATCH 404` under PATCH policy); multi-code GET/PATCH operations emit `1` consolidated policy diagnostic instead of `N`. |
+| GET operations must include `200` and allow only `{200, 202, default}` (`GetResponseCodes`) | Covered | `servicePolicies.get` achieves `96 / 96` coverage across all violating GET operations ([member note](members/GetResponseCodes/migration.md)). |
+| Disallow explicit status codes outside `{200, 201, 202, 204, default}` (`NoErrorCodeResponses`) | Covered | All `31 / 31` violating ARM projects caught via `default` and `get`/`patch` policies (including `BillingBenefits` `PATCH 404`); multi-code GET/PATCH operations emit `1` consolidated policy diagnostic ([member note](members/NoErrorCodeResponses/migration.md)). |
 
 ## NOTES
 
 - **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Ruleset status:** Enabled in ARM `all`; currently disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Receipts:** [GetResponseCodes](members/GetResponseCodes/migration.md), [NoErrorCodeResponses](members/NoErrorCodeResponses/migration.md), [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/coverage.md`](runs/run-1/coverage.md), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
+- **Counting evidence:** [GetResponseCodes](members/GetResponseCodes/migration.md), [NoErrorCodeResponses](members/NoErrorCodeResponses/migration.md), [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
+- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); rule enabled in ARM `all` and currently disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
