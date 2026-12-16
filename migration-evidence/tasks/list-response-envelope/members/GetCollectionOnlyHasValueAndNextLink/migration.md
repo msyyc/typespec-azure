@@ -1,31 +1,19 @@
-# GetCollectionOnlyHasValueAndNextLink migration
+# Member Report: GetCollectionOnlyHasValueAndNextLink
+
+Part of umbrella report [list-response-envelope migration](../../migration.md).
 
 ## 1. Scope
+- **Swagger rule:** [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/get-collection-only-has-value-and-next-link.md) (`az-arm.ts:382-394`) — checks collection GET `200` response schemas contain only `value` and `nextLink`.
+- **TypeSpec check:** `@azure-tools/typespec-azure-resource-manager/list-response-envelope` (`invalidEnvelope`).
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/list-response-envelope` is assessed against Swagger linter rule [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/get-collection-only-has-value-and-next-link.md).
-Original migration linter PR: [Azure/typespec-azure#5358](https://github.com/Azure/typespec-azure/pull/5358) (consolidated in [Azure/typespec-azure#6044](https://github.com/Azure/typespec-azure/pull/6044)). See the [group migration report](../../migration.md).
+## 2. Corpus Coverage (`490 / 490` projects, baseline `6eeeaa99`)
+- **Swagger observations:** `436` raw across `65` projects.
+- **Unmatched Swagger-only projects (`3` projects, `30` hits) — all verified Swagger false positives:**
+  - `DataProtection` (`15` hits): `BackupVaultResourceList extends DppResourceList` (`models.tsp:595, 1075`) inherits `@nextLink nextLink?: string`; Swagger ignores `allOf` inheritance.
+  - `RecoveryServicesBackup` (`13` hits): `BackupEngineBaseResourceList extends ResourceList` (`models.tsp:2854, 1913`) inherits `@nextLink nextLink?: string`; Swagger ignores `allOf` inheritance.
+  - `BatchPricingsAPI` (`2` hits): external sibling `pricings.json` dragged in via `@useRef("./pricings.json#/definitions/PricingProperties")` (`models.tsp:11`).
+- **True-defect project recall:** **62 / 62 (100%)** of real violating ARM projects are matched by `list-response-envelope`.
 
-## 2. Coverage
-
-Assessed across all **490 / 490** frozen ARM projects (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed).
-
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | ---: |
-| Reported diagnostics | 436 | Unassessed separately (612 consolidated group total) |
-
-**Analysis:** **Assessed coverage:** `GetCollectionOnlyHasValueAndNextLink` reports **436** raw (`311` file-independent) Swagger linter occurrences across **65** projects. Consolidated TypeSpec rule reports 322 exact `value`/`nextLink` envelope diagnostics. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
-
-## 3. Why diagnostic counts differ
-
-Full signed raw-count reconciliation (`900 - 612 = +288`) across all three consolidated members is maintained in the [group migration report](../../migration.md#3-why-diagnostic-counts-differ) and [evidence-details.md](../../evidence-details.md).
-
-## 4. Function-level coverage
-
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| `GetCollectionOnlyHasValueAndNextLink` checks within `list-response-envelope` | Covered (with 3 group-level Swagger-only edge projects) | Consolidated TypeSpec rule reports 322 exact `value`/`nextLink` envelope diagnostics. Full matrix in [group report](../../migration.md#4-function-level-coverage). |
-
-## NOTES
-
-- **Inputs:** Shared with [group migration report](../../migration.md#notes) (`216ccf8e69c96faa956791399edc4fe648bd70d9`, `swagger-arm-20261117-6eeeaa99`).
-- **Counting evidence:** [coverage.md](../../runs/run-1/coverage.md), [coverage.json](../../runs/run-1/coverage.json), [evidence-details.md](../../evidence-details.md).
+## 3. Semantic Boundaries
+- Flattens TypeSpec model inheritance cleanly (eliminating the `28` `allOf` Swagger FPs above).
+- `isCollectionPath` checks `endsWith("/default")` rather than Swagger's `endsWith("default")` and does not exclude `/operations` paths.
