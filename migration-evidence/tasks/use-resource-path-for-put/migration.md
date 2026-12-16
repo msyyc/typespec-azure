@@ -3,36 +3,38 @@
 ## 1. Scope
 
 - **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/use-resource-path-for-put`
-- **Original Swagger linter:** [`EvenSegmentedPathForPutOperation`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/even-segmented-path-for-put-operation.md)
-- **Original migration linter PR:** [Azure/typespec-azure#5550](https://github.com/Azure/typespec-azure/pull/5550)
+- **Original Swagger linter:** [`EvenSegmentedPathForPutOperation`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/even-segmented-path-for-put-operation.md)
+- **Original migration PR:** [Azure/typespec-azure#5550](https://github.com/Azure/typespec-azure/pull/5550)
 
 ## 2. Coverage
 
-Assessed across all **490 / 490** ARM TypeSpec projects in the frozen shared Swagger baseline (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed projects; `0` diagnostics under default project configuration because the rule is enabled in ARM `all` and disabled in `@azure-tools/typespec-azure-rulesets/resource-manager`).
+Assessed **490 / 490 frozen ARM projects** (`0` failures/exclusions) against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`93` configured + `0` suppressed = **`93`**; `0` unmatched configured findings).
 
-| Count | Swagger linter | TypeSpec linter |
+| Count | Swagger linter (raw / file-indep) | TypeSpec linter |
 | --- | ---: | ---: |
-| Reported diagnostics | 95 | 93 |
+| Reported diagnostics | 95 / 87 | 93 |
 
-**Analysis:** **Assessed coverage:** **100.0% (23 / 23)** Swagger project overlap (`0` Swagger-only projects), with **22 / 23** projects matching 1:1 in exact raw diagnostic count (`86` Swagger vs. `86` TypeSpec). The sole Swagger-higher project is `Network` (`9` raw Swagger across 9 emitted files for the exact same `1` path -> `1` TypeSpec diagnostic, `+8`). TypeSpec additionally flags `6` PUT paths across `4` native-only projects (`Search` 3, `ManagementGroups` 1, `PostgreSql` 1, `policy` 1) that Swagger's segment-parity regex misses. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** **23 / 23 (100.0%)** exact project overlap (`0` Swagger-only projects, `4` TypeSpec-only projects, `485 / 490` equal counts). All `87` unique Swagger paths are matched by TypeSpec. Both rules test the **identical** regex (`/.*\/providers\/\w+\.\w+(\/\w+\/(default|\{\w+\}))+$/`); all `6` additional TypeSpec diagnostics are verified unemitted source operations (`client.tsp`, `back-compatible.tsp`, or `@removed`).
 
 ## 3. Why diagnostic counts differ
 
-| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | Analysis |
-| --- | --- | ---: | --- |
-| Multi-file Swagger emission of 1 PUT path in `Network` ([details](evidence-details.md#1-network-multi-file-swagger-emission)) | 9 / 1 | 1 | Grouped by unique `(project, path)`. `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/connections/{virtualNetworkGatewayConnectionName}/sharedkey` is emitted into 9 separate Swagger files (`9` raw Swagger -> `1` TypeSpec source operation). **Coverage status:** covered. **Proposed action:** none (expected source vs. emitted-file multiplicity). |
-| Additional TypeSpec detections in 4 native-only projects ([details](evidence-details.md#2-native-only-projects)) | 0 / 0 | 6 | `Search` (`3`), `ManagementGroups` (`1`, `/{extensionProvider}/{groupId}/{subscriptionId}`), `PostgreSql` (`1`), and `policy` (`1`, `/{policyAssignmentId}`) declare non-resource PUT paths that pass Swagger's raw even-segment-count check or custom scope path handling but violate ARM's `/{resourceType}/{resourceName}` PUT path rule. **Coverage status:** stricter native semantic check. **Proposed action:** retain native check (suppress in specs if back-compat required). |
+| Difference (with evidence) | Swagger raw (file-indep) | TypeSpec | Analysis |
+| --- | ---: | ---: | --- |
+| [`Network` multi-file Swagger duplication](evidence-details.md) | 9 (`1`) | 1 | Swagger duplicates `1` violating PUT path across `9` Network Swagger files (`+8` raw excess); file-independent counts match **1 vs. 1**. |
+| [Unemitted `client.tsp` / `back-compatible.tsp` / `@removed` PUT operations (`4` TS-only projects)](evidence-details.md) | 0 (`0`) | 6 | Both linters use the identical regex; none of these `6` operations exist in latest emitted Swagger at `6eeeaa99`: `Search` (`3`: `client.tsp:192, 459, 652` client-only `@put` overrides), `policy` (`1`: `client.tsp:46-48` `@scope` client-only `createById`), `ManagementGroups` (`1`: `back-compatible.tsp:162` `putSubscriptionCustomized`), and `PostgreSql` (`1`: `routes.tsp:166, 184` + `models.tsp:4286-4287` `@removed(Versions.v2026_10_01) @singleton("Default") DbAgent`). |
 
-**Signed reconciliation (`Swagger - TypeSpec`):** `95 - 93 = +2` = `+8` (`Network` 9 emitted files for 1 PUT path) `- 6` (4 native-only projects: `Search` `-3`, `ManagementGroups` `-1`, `PostgreSql` `-1`, `policy` `-1`) `+ 0` (unresolved).
+**Raw-count reconciliation:** **`95 - 93 = +8 - 6 = +2`** (file-independent: `87 - 93 = -6`; `485 / 490` equal; `0` unresolved residual).
 
 ## 4. Function-level coverage
 
 | Behavior | Result | Analysis |
 | --- | --- | --- |
-| Require ARM PUT paths to end in repeated `/{resourceType}/{resourceName}` pairs (even-segmented resource paths) | Covered | Matches 23 / 23 Swagger projects (22 exact 1:1 counts + 1 deduplicated multi-file `Network` path) and unit tests in `use-resource-path-for-put.test.ts`. |
-| Detect odd-segmented or unrooted scope PUT paths missed by simple segment parity | Covered | Catches 6 additional non-resource PUT paths across 4 projects (`Search`, `ManagementGroups`, `PostgreSql`, `policy`). |
+| Enforce `/providers/{ns}(/{type}/{name}\|/{type}/default)+$` on ARM `PUT` paths | Covered (`use-resource-path-for-put`) | Uses the exact same regex as Swagger `az-arm.ts:618-633`, matching `87 / 87` unique Swagger paths and `23 / 23` violating ARM projects. |
+| Shared regex boundaries (case-sensitive `default`, single-dot provider namespace `\w+\.\w+`, no hyphens) | Exact parity with Swagger | Both rules share identical regex constraints (`use-resource-path-for-put.ts:11` vs. `az-arm.ts:630`). |
+| Source-only (`client.tsp` / `back-compatible.tsp` / `@removed`) PUT paths | Broader source scope in TypeSpec | Expected unprojected source-mode behavior (`6` extra findings across `4` projects). |
 
 ## NOTES
 
-- **Assessed revision & baseline:** `Azure/typespec-azure` `main` @ `216ccf8e69c96faa956791399edc4fe648bd70d9` (`core` @ `c2b1bf62972de761df5aefe4337d611dc5e25c34`, merged rule PR [#5550](https://github.com/Azure/typespec-azure/pull/5550)), pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` (`msyyc/azure-rest-api-specs` `evidence/shared-swagger-baseline` @ `2c35e1f6a7139768b03234983ad201d8fefa4d0b`, specs commit `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`), `--baseline-policy frozen-reference`.
-- **Supporting evidence:** [evidence-details.md](evidence-details.md), [coverage.md](runs/run-1/coverage.md), [coverage.json](runs/run-1/coverage.json), [manifest.json](runs/run-1/manifest.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Ruleset status:** Enabled in ARM `all`; currently disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
+- **Receipts:** [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/coverage.md`](runs/run-1/coverage.md), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
