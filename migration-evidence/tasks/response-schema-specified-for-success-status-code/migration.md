@@ -1,0 +1,46 @@
+# ResponseSchemaSpecifiedForSuccessStatusCode migration
+
+## 1. Scope
+
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-response-body` (specifically its `default` non-empty `2xx` response check) is assessed against Swagger linter [ResponseSchemaSpecifiedForSuccessStatusCode](https://github.com/Azure/azure-openapi-validator/blob/main/docs/response-schema-specified-for-success-status-code.md). Sibling empty-body checks (`shouldBeEmpty200`/`202`/`204`) on the same shared TypeSpec rule are covered separately in [`DeleteResponseBodyEmpty`](https://github.com/msyyc/typespec-azure/blob/evidence/delete-response-body-empty/migration-evidence/tasks/delete-response-body-empty-20261028-170743/migration.md) and [`DeleteResponseCodes`](https://github.com/MaryGao/lint-migration-skills/blob/main/migration-evidence/tasks/arm-delete-operation-response-codes-6346/migration.md).
+
+## 2. Coverage
+
+The frozen ARM comparison assessed **490 / 490 projects** with **zero compilation failures or exclusions**, reusing the pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`.
+
+| Count                | Swagger linter | TypeSpec linter |
+| -------------------- | -------------: | --------------: |
+| Reported diagnostics |             23 |              66 |
+
+These are individual diagnostic occurrences scoped to the **`default` non-empty `2xx` response family** of `no-response-body` (`0` configured + `66` captured suppressed = `66` across **18** projects, with exact pre-suppression multiset reconciliation across all 490 programs). Unfiltered `no-response-body` reported **379** suppressed diagnostics (`0` configured); **313** empty-body diagnostics (`260` `shouldBeEmpty202`, `41` `shouldBeEmpty200`, `12` `shouldBeEmpty204`) are excluded from this scorecard because they enforce the opposite empty-body policy (`DeleteResponseBodyEmpty` / `DeleteResponseCodes`) and are retained in [evidence-details.md](evidence-details.md).
+
+**Assessed coverage:** All 490/490 projects were evaluated. **6 / 6 (100%)** Swagger-affected projects (`Automation`, `HDInsight`, `Marketplace`, `Network`, `RecoveryServicesBackup`, `SQL`) overlap with `no-response-body`'s `default` family (`0` Swagger-only projects), and **all 9 / 9 (100%) unique Swagger PUT operations** match 1:1 with captured TypeSpec diagnostics. **12** projects are TypeSpec-only (`50` findings).
+
+**Analysis:** Every single Swagger `ResponseSchemaSpecifiedForSuccessStatusCode` corpus violation is caught 1:1 by `no-response-body`. The raw count gap (`23 - 66 = -43`) decomposes cleanly with zero unexplained residual into two causes: (1) `Network` repeats 1 unique PUT operation across 15 Swagger files (`+14`), and (2) `no-response-body` checks all non-`HEAD` verbs (`GET`, `PATCH`, non-`200` `POST`/`DELETE`, and `client.tsp` helpers) rather than `PUT` alone (`-57`). Source review also identifies one subtle edge-case limitation (`responses.find(...)` only inspects the first non-`202`/`204` response). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+
+## 3. Why diagnostic counts differ
+
+Both columns use the suppression-inclusive **`default` non-empty `2xx`** scope from section 2 (`313` `shouldBeEmpty*` diagnostics excluded).
+
+| Difference (with evidence)                                                                                                      | Swagger diagnostics (raw / paths) | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------: | --------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`Network`: 1 PUT operation repeated across 15 Swagger files](evidence-details.md#detailed-causal-notes-and-witnesses)          |                            15 / 1 |                                       1 | `SwapResource.tsp:129` (`cloudServiceSlots/{singletonResource}.put`) is caught 1:1 by TypeSpec (`1`), while Swagger validates the same path across 15 emitted files (`+14`).                                                    |
+| [Exact 1:1 PUT matches across the other 5 Swagger projects (`Automation`, `HDInsight`, `Marketplace`, `RecoveryServicesBackup`, `SQL`)](evidence-details.md#detailed-causal-notes-and-witnesses) |                             8 / 8 |                                       8 | Every unique PUT violation matches 1:1 (`Automation` 1, `HDInsight` 4, `Marketplace` 1, `RecoveryServicesBackup` 1, `SQL` 1; `0` difference).                                                                                  |
+| [57 broader TypeSpec findings on non-`PUT` verbs (`@get`, `@patch`, `@delete`) and `client.tsp` (`RecoveryServicesBackup` 2, `SQL` 5, 12 TypeSpec-only projects 50)](evidence-details.md#detailed-causal-notes-and-witnesses) |                             0 / 0 |                                      57 | Swagger `ResponseSchemaSpecifiedForSuccessStatusCode` inspects only `PUT` `200`/`201`, whereas TypeSpec `no-response-body` enforces non-empty `2xx` bodies across `GET`, `PATCH`, non-`200` `POST`/`DELETE`, and `client.tsp` (all 57 suppressed; `-57`). |
+
+**Raw-count reconciliation (`default`-family scope):** **`23 - 66 = (15 - 1) + (8 - 8) + (0 - 57) = +14 + 0 - 57 = -43`**. Across all 490 projects in the `default`-family scope, Swagger-higher excess is **14** (100% `Network`), TypeSpec-higher excess is **57** (14 projects), and **475 / 490** projects have equal raw counts (`472` zero/zero + `3` exact positive matches). **Zero unexplained residual.**
+
+## 4. Function-level coverage
+
+| Behavior                                                                         | Result                                        | analysis                                                                                                                                                                                             |
+| -------------------------------------------------------------------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ARM `PUT` operation with empty `200` or `201` response body                      | Covered (`no-response-body` `default`)        | 6/6 Swagger projects and 9/9 unique PUT operations matched 1:1 ([source](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/no-response-body.ts)). |
+| Non-`PUT` operations (`GET`, `PATCH`, non-`200` `POST`/`DELETE`) with empty `2xx` | Covered in TypeSpec (broader than Swagger)    | Accounts for all 57 TypeSpec-higher `default` findings (`AppService` 28, `EventGrid` 6, `SQL` 5, `CosmosDB` 4, `RecoveryServicesBackup` 2, etc.; all suppressed).                                    |
+| Operation defining multiple non-`202`/`204` responses (e.g., non-empty `200` + empty `201`, or error response listed before `200`/`201`) | Potential edge-case gap (`responses.find(...)`) | `no-response-body.ts:29` uses `responses.find((v) => v.statusCodes !== 204 && v.statusCodes !== 202)`, checking only the *first* match instead of looping over all `2xx` non-`202`/`204` responses. Zero corpus misses observed; consider iterating all `2xx` responses in a follow-up. |
+| Empty-body checks (`202`, `204`, DELETE `200`)                                   | Outside Swagger scope (excluded: `313`)       | Covered by [`DeleteResponseBodyEmpty`](https://github.com/msyyc/typespec-azure/blob/evidence/delete-response-body-empty/migration-evidence/tasks/delete-response-body-empty-20261028-170743/migration.md) and [`DeleteResponseCodes`](https://github.com/MaryGao/lint-migration-skills/blob/main/migration-evidence/tasks/arm-delete-operation-response-codes-6346/migration.md). |
+
+## NOTES
+
+- **Inputs:** Candidate `Azure/typespec-azure` `main` at `216ccf8e69` (core `c2b1bf6297`, Azure `0.74.0`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`). Fresh 490/490 pre-suppression run (`target-only`, `captureSuppressed: true`).
+- **Mixed-rule accounting:** Unfiltered `no-response-body` = `379` (`0` configured + `379` suppressed). Included `default` (`2xx` non-empty) = `66` (`0` configured + `66` suppressed). Excluded empty-body families = `313` (`260` `shouldBeEmpty202` + `41` `shouldBeEmpty200` + `12` `shouldBeEmpty204`).
+- **Validation:** 490/490 projects assessed with zero compile failures and exact pre-suppression multiset reconciliation. Full receipts: [evidence-details.md](evidence-details.md) and [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json).
