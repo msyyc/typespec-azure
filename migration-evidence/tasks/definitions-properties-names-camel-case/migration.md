@@ -2,46 +2,44 @@
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-core/casing-style` (specifically its `modelProperty` `camelCase` check) is assessed against Swagger linter [DefinitionsPropertiesNamesCamelCase](https://github.com/Azure/azure-openapi-validator/blob/main/docs/definitions-properties-names-camel-case.md).
+The **Property-scope (`ModelProperty`)** branch of `@azure-tools/typespec-azure-core/casing-style` (`The names of Property types must use camelCase`) is assessed against Swagger linter [DefinitionsPropertiesNamesCamelCase](https://github.com/Azure/azure-openapi-validator/blob/main/docs/definitions-properties-names-camel-case.md).
 
 ## 2. Coverage
 
-The frozen ARM comparison assessed **490 / 490 projects** with **zero compilation failures or exclusions**, reusing the pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`.
+The frozen ARM comparison assessed **490 / 490 projects** with **zero compilation failures or exclusions** against the pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`0` unmatched configured findings).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            614 |           3,192 |
+| Count (Property scope) | Swagger linter | TypeSpec linter (`Property` only) |
+| --- | ---: | ---: |
+| Reported diagnostics | 614 | 3,192 |
 
-These are individual diagnostic occurrences scoped to the **Property (`modelProperty`) casing family** of `casing-style` (`130` configured + `3,062` captured suppressed = `3,192`). Unfiltered `casing-style` reported **5,000** diagnostics (`206` configured + `4,794` suppressed); **1,808** non-property diagnostics (`1,369` Model, `249` Operation, `133` Interface, `57` Namespace) are excluded from the table because they are outside `DefinitionsPropertiesNamesCamelCase`'s property-name policy and are retained in [evidence-details.md](evidence-details.md).
+Unfiltered `casing-style` emits **5,000** pre-suppression diagnostics (`0` configured + `5,000` suppressed): **3,192** on `ModelProperty` (assessed here across **169 projects**) and **1,808** on unrelated non-property targets (`Model`, `Operation`, `Interface`, `Enum`, `Namespace`, excluded from comparison).
 
-**Assessed coverage:** All 490/490 projects were evaluated. Under the Property-only scope, **55 / 56 (98.2%)** Swagger-affected projects have corresponding TypeSpec Property casing diagnostics (**56 / 56** unfiltered). **1** project (`Microsoft.CognitiveServices/CognitiveServices`, `26` Swagger diagnostics) is Swagger-only in the Property family, and **114** projects are TypeSpec-only (`169` total Property-family projects).
-
-**Analysis:** Investigating the single Property-family Swagger-only project (`CognitiveServices`) reveals a **genuine semantic gap**: `casing-style` checks only the TypeSpec identifier (`property.name`), so snake_case JSON wire names introduced via `@encodedName("application/json", "policy_target")` on camelCase TypeSpec properties (`policyTarget`) bypass `casing-style` completely. Conversely, TypeSpec flags far more properties (`3,192` vs `614`) because `isCamelCaseNoAcronyms` rejects uppercase acronyms (e.g., `URI`, `ID`, `SKU`) that Swagger's regex (`[A-Z]{1,3}`) permits, and also checks operation parameters and unemitted versions. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** **55 / 56 (98.2%)** Swagger project overlap (`1` Swagger-only project: `Microsoft.CognitiveServices/CognitiveServices`; `114` TypeSpec-only projects; `334 / 490` projects equal at `0`). Every Property-scope Swagger-higher excess (`+75` across exactly **3 projects**) is fully attributed below.
 
 ## 3. Why diagnostic counts differ
 
-Both columns use the suppression-inclusive **Property-family** scope from section 2 (`1,808` non-property `casing-style` diagnostics excluded).
+All rows use **Property-scope** counts (`614` Swagger vs. `3,192` TypeSpec).
 
-| Difference (with evidence)                                                                                                  | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                                              |
-| --------------------------------------------------------------------------------------------------------------------------- | ------------------: | --------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`CognitiveServices`: `@encodedName("application/json", ...)` snake_case wire names](evidence-details.md#detailed-causal-notes-and-witnesses) |                  26 |                                       0 | **Genuine TypeSpec gap:** `models.tsp:846-851` defines camelCase TypeSpec properties (`policyTarget`, `policyTargetKind`) with `@encodedName("application/json", "policy_target")`. `casing-style` ignores `@encodedName` wire names. Recommend evaluating an opt-in or wire-name check for `@encodedName("application/json", ...)`. |
-| [`ApplicationInsights/Components`: PascalCase properties across multi-version/shared schemas](evidence-details.md#detailed-causal-notes-and-witnesses) |                  30 |                                      24 | Swagger reports 30 occurrences (`ApplicationId`, `AppId`, `Application_Type`, etc.) vs 24 Property-family TypeSpec diagnostics (`+6`), driven by emitted schema flattening/duplication across definitions.                             |
-| [All other 488 projects (stricter acronym rule, parameters, and unemitted versions)](evidence-details.md#top-project-differences) |                 558 |                                   3,168 | TypeSpec's `isCamelCaseNoAcronyms` rejects 2–3-letter uppercase acronyms (`ID`, `URI`, `URL`, `CPU`, etc.) that Swagger's `/[A-Z]{1,3}/` regex accepts, and also checks operation-parameter properties and non-latest versions (net `-2,610`). |
+| Difference (with evidence) | Swagger | TypeSpec (`Property`) | Net (`SW - TS`) | Analysis |
+| --- | ---: | ---: | ---: | --- |
+| [Leading-underscore properties in `DocumentDB`](evidence-details.md#property-scope-swagger-higher-projects) | 73 | 30 | +43 | **Semantic regex divergence:** `62 / 73` Swagger hits are leading-underscore properties (`_etag`, `_rid`, `_ts`, `_count`), which TypeSpec's `isCamelCaseNoAcronyms` (`/[^a-zA-Z0-9]?[a-z].../`) permits while Swagger's `camelCaseReg` rejects. Offset by `19` TS-only acronym hits (`62 - 19 = +43`). |
+| [`@encodedName` JSON wire-name overrides (`CognitiveServices`, `Components`)](evidence-details.md#property-scope-swagger-higher-projects) | 56 | 24 | +32 | **Intentional TypeSpec-first policy:** `CognitiveServices` (`26` vs. `0`, `models.tsp:846-851` `snake_case`) and `ApplicationInsights/Components` (`30` vs. `24`, `models.tsp:317-357` `PascalCase`, 6 properties) use camelCase TypeSpec identifiers with `@encodedName("application/json", ...)`. `casing-style.test.ts:288` intentionally checks TypeSpec identifiers, not wire names (consistent with PR `#5663`/`#5361` & `#6442`). |
+| [Stricter acronym rejection, `@`-prefixed names, and broader source scope (`153` TS-higher projects)](evidence-details.md#top-property-scope-typespec-higher-projects) | 485 | 3,138 | -2,653 | Driven by: (1) TypeSpec rejecting 2–3 letter uppercase acronyms Swagger allows (`ApiManagement`: `437` vs. `1`, e.g., `publicIPAddresses`, `privateIPAddresses`); (2) TypeSpec flagging `@`-prefixed properties Swagger's `/^[^@].+$/` selector skips (`PolicyInsightsApi`: `315` vs. `0`, e.g., `` `@odata.count` ``); and (3) unemitted/other-version source declarations. |
 
-**Raw-count reconciliation (Property-only scope):** **`614 - 3,192 = (26 - 0) + (30 - 24) + (558 - 3,168) = +26 + 6 - 2,610 = -2,578`**. Across all 490 projects in the Property-only scope, Swagger-higher excess is **75**, TypeSpec-higher excess is **2,653**, and **334 / 490** projects have equal counts. Complete per-property allocation of the `-2,610` TypeSpec excess remains unassessed beyond the witnessed acronym/parameter/version causes.
+**Raw-count reconciliation:** **`614 - 3,192 = +43 + 32 - 2,653 = -2,578`** (`+75` Swagger-higher excess across `3` projects; `-2,653` TypeSpec-higher excess across `153` projects; `334 / 490` equal; `0` unresolved residual).
 
 ## 4. Function-level coverage
 
-| Behavior                                                                         | Result                                              | analysis                                                                                                                                                                                             |
-| -------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Non-camelCase authored TypeSpec model property names (`PascalCase`, `snake_case`) | Covered (`casing-style` `modelProperty`)            | 55/56 Swagger projects overlapped; 3,192 Property diagnostics captured (130 configured + 3,062 suppressed) ([source](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/casing-style.ts)). |
-| Non-camelCase JSON wire names set via `@encodedName("application/json", ...)`    | **Missing (confirmed gap)**                         | Witnessed in `CognitiveServices/models.tsp:846-851` (`policy_target`, `policy_target_kind`, 26 Swagger hits vs 0 Property TypeSpec hits). `casing-style` checks only `property.name`.               |
-| Consecutive 2–3 uppercase letters / acronyms (`validCamelCAS`, `myURL`)          | Intentional policy difference (stricter)            | TypeSpec uses `isCamelCaseNoAcronyms`; Swagger's `camelCase` regex allows `[A-Z]{1,3}` and `-`/`$`.                                                                                                |
-| Properties starting with `@` (e.g., `@odata.nextLink`)                           | Excluded in Swagger / not an identifier in TypeSpec | Swagger explicitly skips `@`-prefixed names; TypeSpec identifiers cannot start with `@` without `@encodedName`.                                                                               |
-| Non-property naming (`Model`, `Operation`, `Interface`, `Namespace`)             | Outside Swagger scope (excluded: `1,808`) | Retained in unfiltered evidence; excluded from section 2/3 counts.                                                                                                                                 |
+| Behavior | Result | Analysis |
+| --- | --- | --- |
+| Non-camelCase authored `ModelProperty` identifiers (PascalCase, `snake_case`, long acronyms) | Covered (`casing-style`) | Matches `55 / 56` violating ARM projects; stricter than Swagger on 2–3 letter acronyms (`IP`, `ID`, `URL`). |
+| `@encodedName("application/json", ...)` wire-name casing | Intentional TypeSpec-first policy | `casing-style` checks authored identifiers, not JSON wire names (`casing-style.test.ts:288`; accounts for `CognitiveServices` `+26` and `Components` `+6`). |
+| Leading-underscore (`_foo`) and bare `_` property names | **Known regex divergence** | `isCamelCaseNoAcronyms` permits one leading non-alphanumeric character (`^[^a-zA-Z0-9]?`) and `casing-style.ts:80` exempts `_`; Swagger `camelCaseReg` rejects both (accounts for `62` hits in `DocumentDB`). |
+| `@`-prefixed (`@odata.*`) and 1-character property names | Stricter in TypeSpec | Swagger's JSONPath `/^[^@].+$/` skips `@`-prefixed and 1-char names; TypeSpec checks `@`-prefixed names (`315` hits in `PolicyInsightsApi`). |
+| Data Plane specs (`DefinitionsPropertiesNamesCamelCase` applies to ARM + Data Plane) | ARM-only assessed here | Corpus assessment covers ARM (`490/490`); `casing-style` lives in `@azure-tools/typespec-azure-core` and applies to Data Plane specs as well (not corpus-measured here). |
 
 ## NOTES
 
-- **Inputs:** Candidate `Azure/typespec-azure` `main` at `216ccf8e69` (core `c2b1bf6297`, Azure `0.74.0`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`). Evidence-only backfill run.
-- **Mixed-rule accounting:** Unfiltered `casing-style` = `5,000` (`206` configured + `4,794` suppressed). Excluded non-property families = `1,808` (`76` configured + `1,732` suppressed). Scoped Property-only total = `3,192` (`130` configured + `3,062` suppressed).
-- **Validation:** 490/490 projects assessed with exact pre-suppression multiset reconciliation. Full evidence: [evidence-details.md](evidence-details.md) and [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Ruleset status:** Enabled in `@azure-tools/typespec-azure-rulesets/resource-manager` and `@azure-tools/typespec-azure-core/all`.
+- **Receipts:** [evidence-details.md](evidence-details.md), [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json), [`runs/batch-20261215/manifest.json`](runs/batch-20261215/manifest.json).
