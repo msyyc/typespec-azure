@@ -2,41 +2,43 @@
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-empty-post-response` is assessed against Swagger linter rule [`PostResponseCodes`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/post-response-codes.md).
-Original migration linter PR: [Azure/typespec-azure#5638](https://github.com/Azure/typespec-azure/pull/5638).
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-empty-post-response` (synchronous ARM `POST 200` missing-body check, alongside `arm-post-operation-response-codes` and `no-response-body`) is assessed against Swagger linter [`PostResponseCodes`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/post-response-codes.md). Original migration linter PR: [Azure/typespec-azure#5638](https://github.com/Azure/typespec-azure/pull/5638).
 
 ## 2. Coverage
 
-Assessed across all **490 / 490** frozen ARM TypeSpec projects in the shared Swagger baseline (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed projects; `0` diagnostics under default project configuration because the rule is enabled in ARM `all` and disabled in `@azure-tools/typespec-azure-rulesets/resource-manager`).
-Reported diagnostics are individual occurrences in source mode with authored suppressions retained; exhaustive pre-suppression capture across all 490 projects was not run in this report-only refresh (no `#suppress` impact is expected because the rule is disabled by default).
+All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics compare **all** Swagger `PostResponseCodes` checks (`1,187` raw; `726` file-independent, including `540` raw / `387` file-independent `POST 200` without schema) against `no-empty-post-response` (`82` configured + `0` suppressed = `82` across `35` projects; `0` failures).
 
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | ---: |
-| Reported diagnostics | 1,187 | 82 |
+| Count                | Swagger linter | TypeSpec linter |
+| -------------------- | -------------: | --------------: |
+| Reported diagnostics |          1,187 |              82 |
 
-**Analysis:** **Assessed coverage:** `no-empty-post-response` intentionally implements **one targeted slice** of Swagger linter `PostResponseCodes` — requiring a response body on **synchronous POST `200` responses** (`82` diagnostics across `35` projects, `0` TypeSpec-only projects). The remaining `1,105` raw Swagger linter occurrences split into: `647` raw (`375` file-independent) findings from other `PostResponseCodes` sub-checks owned by `arm-post-operation-response-codes` and `lro-missing-polling-metadata`; `153` multi-file Swagger emission duplicates within the `200 without schema` sub-check (`540` raw vs. `387` file-independent); and `305` file-independent LRO POST `200` without-schema occurrences outside this rule's synchronous-POST contract. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** `no-empty-post-response` covers **35 / 116** projects with Swagger `200`-without-schema hits (`82` TypeSpec vs. `387` file-independent Swagger `200`-without-schema hits). Source inspection confirms a real coverage blind spot: `no-empty-post-response.ts:17` currently calls deprecated `getArmResources(program)`, skipping all custom, provider-level, and non-resource synchronous `POST 200` operations (tracked in [Azure/typespec-azure#6443](https://github.com/Azure/typespec-azure/issues/6443)). Exact separation between synchronous custom POST `200` misses and LRO POST `200` hits across the `81` Swagger-only projects remains unassessed until `#6443` merges.
+
+**Analysis:** `PostResponseCodes` bundles 7 distinct checks (status-code sets, LRO markers, `200`/`202`/`204` bodies) that TypeSpec intentionally distributes across multiple rules (`arm-post-operation-response-codes` for status-code sets & LRO `200` body, `no-response-body` for `204` empty body, `lro-missing-polling-metadata` for LRO metadata, and `no-empty-post-response` for synchronous `POST 200` body). Fixing `#6443` will close the custom/provider synchronous `POST 200` blind spot; refresh this report after `#6443` is resolved. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Grouped Swagger counts below use file-independent `(project, rule, JSON path)` keys partitioned by Swagger message category (`647 -> 375` for non-`200-schema` sub-checks; `540 -> 387` for `200 without schema`). Grouping preserves distinct checks and does not assert equivalent defects. Both columns retain the section 2 inclusion and suppression policy.
+Both columns use the section 2 full `PostResponseCodes` scope (`1,187` Swagger vs. `82` `no-empty-post-response`). Grouped Swagger counts show **file-independent paths** (`raw / file-independent`, total `726`).
 
 | Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
-| --- | --- | ---: | --- |
-| Other `PostResponseCodes` sub-checks owned by existing ARM rules ([details](evidence-details.md#1-swagger-postresponsecodes-message-breakdown)) | 647 / 375 | 0 | `362` LRO POST response-code sets + `235` LRO POST `202` with schema + `34` sync POST response-code sets + `15` async POST missing `x-ms-long-running-operation: true` + `1` `204` with schema (`375` file-independent + `272` multi-file Swagger duplicates). Owned by `arm-post-operation-response-codes` and `lro-missing-polling-metadata`, not `no-empty-post-response`. **Coverage status:** delegated to existing ARM rules. **Proposed action:** none (preserve rule boundaries). |
-| `200 without schema` sub-check: LRO POST `200` outside sync-POST contract and multi-file Swagger emission ([details](evidence-details.md#2-200-without-schema-sub-check-sync-vs-lro-and-multi-file-emission)) | 540 / 387 | 82 | Swagger's `200 return code does not have a schema specified` fires `540` raw times (`387` file-independent + `153` multi-file Swagger duplicates, led by `Network`). `no-empty-post-response` intentionally targets synchronous POST `200` without body (`82` diagnostics across `35` projects, `0` TypeSpec-only), leaving `305` file-independent LRO POST `200` findings outside this rule's contract. **Coverage status:** sync POST `200` covered; LRO POST `200` outside contract. **Proposed action:** retain narrow sync-POST contract; track LRO POST `200` separately under `arm-post-operation-response-codes` if desired. |
+| --- | ---: | ---: | --- |
+| [Status-code sets, `202`/`204` bodies, and LRO checks owned by other TypeSpec rules](evidence-details.md) | 647 / 339 | 0 | Owned outside `no-empty-post-response`: `arm-post-operation-response-codes` checks registered resource status-code sets & LRO `POST 200` body (`arm-post-response-codes.ts:57-63`); `no-response-body` checks empty `204` bodies (`no-response-body.ts:53`); `lro-missing-polling-metadata` (disabled by default) checks polling metadata. Note `arm-post-operation-response-codes` also relies on `getArmResources` and rejects LRO `204`. **Coverage status:** delegated to sibling rules (custom routes partially uncovered). **Proposed action:** retain rule split; verify custom routes after `#6443`. |
+| [`POST 200` missing schema: multi-file duplication + custom/provider POST blind spot (`81` Swagger-only projects)](evidence-details.md) | 540 / 387 | 82 | `153` raw Swagger duplicates (`540 - 387`) plus `+305` file-independent excess combining LRO `POST 200` (owned by `arm-post-operation-response-codes`) and **custom/provider synchronous `POST 200` operations missed by `no-empty-post-response.ts:17`'s `getArmResources` traversal** (acknowledged in `no-empty-post-response.md:64-65`). **Coverage status:** partial — custom/provider synchronous `POST 200` missing. **Proposed action:** tracked in [Azure/typespec-azure#6443](https://github.com/Azure/typespec-azure/issues/6443). |
 
-**Raw-count reconciliation:** `1,187 - 82 = +1,105 = +647` (other `PostResponseCodes` sub-checks owned by existing ARM rules: `375` file-independent + `272` multi-file duplicates) `+ 153` (multi-file Swagger duplicates within `200 without schema`: `540 - 387`) `+ 305` (file-independent LRO POST `200` without schema outside sync-POST contract: `387 - 82`) `+ 0` (unresolved).
+**Raw-count reconciliation:** **`1,187 - 82 = (647 - 0) + (540 - 82) = +647 + 458 = +1,105`** (file-independent: `726 - 82 = +644`; exact split between LRO `POST 200` and custom sync `POST 200` within the `+305` excess is unassessed pending `#6443`; [evidence-details.md](evidence-details.md)).
 
 ## 4. Function-level coverage
 
 | Behavior | Result | analysis |
 | --- | --- | --- |
-| Flag synchronous ARM POST operations with a `200` response that has no body | Covered | Reports `82` diagnostics across `35` ARM projects with `0` TypeSpec-only projects and unit tests in `no-empty-post-response.test.ts`. |
-| Allow synchronous POST `204` (no body) and `200` with body; exclude LRO POST operations | Covered | Verified across 455 compliant ARM projects and unit tests. |
-| LRO POST `202`/`200`/`204` response-code sets, `202`/`204` body prohibition, and LRO extension checks | Delegated / partial | Owned by `arm-post-operation-response-codes` and `lro-missing-polling-metadata`; not duplicated by `no-empty-post-response`. |
+| Synchronous ARM resource `POST 200` must have a non-void body | Covered (`no-empty-post-response`) | Covers registered `getArmResources` POST actions (`82` findings across `35` projects; `no-empty-post-response.test.ts`). |
+| Synchronous custom/provider/non-resource ARM `POST 200` must have a non-void body | Missing — open issue ([Azure/typespec-azure#6443](https://github.com/Azure/typespec-azure/issues/6443)) | `no-empty-post-response.ts:17` iterates deprecated `getArmResources(program)` only. |
+| `204` response must not have a body | Delegated (`no-response-body`) | Owned by `@azure-tools/typespec-azure-core/no-response-body` (`response204`, `no-response-body.ts:53`), NOT `arm-post-operation-response-codes`. |
+| Status-code sets & LRO `POST 200` body | Delegated (`arm-post-operation-response-codes`) | Checked on registered resources in `arm-post-response-codes.ts:57-63` (differs from Swagger by also rejecting LRO `204`). |
 
 ## NOTES
 
-- **Inputs:** Report-only rewrite reusing verified 490-project observations at `Azure/typespec-azure` `main` @ `216ccf8e69c96faa956791399edc4fe648bd70d9` (`core` @ `c2b1bf62972de761df5aefe4337d611dc5e25c34`, rule unchanged since PR [#5638](https://github.com/Azure/typespec-azure/pull/5638)), shared Swagger baseline `swagger-arm-20261117-6eeeaa99` (`msyyc/azure-rest-api-specs` `evidence/shared-swagger-baseline` @ `2c35e1f6a7139768b03234983ad201d8fefa4d0b`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`), `--baseline-policy frozen-reference`.
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [coverage.md](runs/run-1/coverage.md), [coverage.json](runs/run-1/coverage.json), [manifest.json](runs/run-1/manifest.json).
-- **Validation:** Rule implementation and unit tests (`no-empty-post-response.test.ts`) merged in [Azure/typespec-azure#5638](https://github.com/Azure/typespec-azure/pull/5638); 490/490 frozen ARM projects compiled with 0 failures in [manifest.json](runs/run-1/manifest.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/coverage.md`](runs/run-1/coverage.md), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
+- **Validation:** 490/490 projects assessed; rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
+- **Follow-ups:** [Azure/typespec-azure#6443](https://github.com/Azure/typespec-azure/issues/6443); refresh this report after the linked issue is resolved.
