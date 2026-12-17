@@ -2,41 +2,43 @@
 
 ## 1. Scope
 
-The TypeSpec library diagnostic `@azure-tools/typespec-azure-core/no-operation-at-original-uri` (a `$lib.diagnostics` warning emitted by `getLroMetadata`, not a `$linter.rules` rule) is assessed against Swagger linter [LroWithOriginalUriAsFinalState](https://github.com/Azure/azure-openapi-validator/blob/main/docs/lro-with-original-url-as-final-state.md).
+The TypeSpec diagnostic `@azure-tools/typespec-azure-core/no-operation-at-original-uri` (alongside `@azure-tools/typespec-azure-core/invalid-final-state`) is assessed against Swagger linter [`LroWithOriginalUriAsFinalState`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/lro-with-original-uri-as-final-state.md).
 
 ## 2. Coverage
 
-The frozen ARM comparison assessed **490 / 490 projects** with **zero compilation failures or exclusions**, reusing the pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`.
+All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`0` configured + `1` suppressed = `1`; `0` unmatched configured findings).
 
 | Count                | Swagger linter | TypeSpec linter |
 | -------------------- | -------------: | --------------: |
 | Reported diagnostics |              0 |               1 |
 
-TypeSpec comprises **0 configured + 1 captured suppressed** diagnostic across **1 project** (`Microsoft.Security/Security/AlertsAPI`). Because `no-operation-at-original-uri` is emitted inside `Azure.Core.getLroMetadata(program, op)` (and is not called by `azure-core`'s `$onValidate`), the coverage worker invoked `getLroMetadata` over every non-template operation in each compiled program while checking actual compiler suppression handling.
+**Assessed coverage:** All **490 / 490** projects were evaluated (`489 / 490` equal at `0`; `0` Swagger-only; `1` TypeSpec-only). Because Swagger has `0` positive corpus hits, recall and semantic boundaries are verified directly by source inspection (`packages/typespec-azure-core/src/lro-helpers.ts:478-491`, `state/final-state.ts:39-48`) and 4 executed synthetic controls in section 4.
 
-**Assessed coverage:** All 490/490 projects were evaluated (**489 / 490** equal at `0`). Zero projects trigger `LroWithOriginalUriAsFinalState` in the frozen Swagger baseline; the single TypeSpec finding (`AlertsAPI/routes.tsp:55`, `simulate`) is a **`@post`** operation with `@useFinalStateVia("original-uri")` and no sibling `GET` (explicitly suppressed in source).
-
-**Analysis:** The `-1` count difference is 100% explained by HTTP verb scope: Swagger `LroWithOriginalUriAsFinalState` checks only `[put, patch, delete]` (delegating `post` to `LroPostMustNotUseOriginalUriAsFinalState`), whereas TypeSpec's `no-operation-at-original-uri` checks all verbs including `@post`. Note one important activation nuance: in normal TypeSpec usage, `no-operation-at-original-uri` fires only when something calls `getLroMetadata` (e.g., `@azure-tools/typespec-autorest` during emit, or ARM LRO linter rules). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Analysis:** Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` without a sibling `GET` is caught by `no-operation-at-original-uri` (`Control 2`), and `@useFinalStateVia("original-uri")` on `DELETE` is rejected upfront by `invalid-final-state` (`Control 3` — correcting the prior report's inaccurate `DELETE` attribution). Three real boundaries remain documented with no code change planned (`0` Swagger hits across 490 ARM specs): implicit/computed `original-uri` resource `PUT`s without `@useFinalStateVia` (`Control 4`), raw `@TypeSpec.OpenAPI.extension` overrides, and `--no-emit` invocations where no enabled `resource-manager` rule calls `getLroMetadata` on `PUT`/`PATCH`. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-| Difference (with evidence)                                                                                                  | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                                 |
-| --------------------------------------------------------------------------------------------------------------------------- | ------------------: | --------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [`Security/AlertsAPI`: `@post` with `@useFinalStateVia("original-uri")` and no sibling `GET`](evidence-details.md#detailed-causal-notes-and-witnesses) |                   0 |                                       1 | `AlertsAPI/routes.tsp:50-55` (`simulate`) is a `@post` operation explicitly suppressing `no-operation-at-original-uri` and `invalid-final-state`. Swagger's `LroWithOriginalUriAsFinalState` selector matches only `[put, patch, delete]`, so it does not flag `@post`. Broader TypeSpec check; no defect. |
+Both columns use the section 2 source scope and exhaustive pre-suppression policy.
 
-**Raw-count reconciliation:** **`0 - 1 = -1`** (Swagger-higher excess `0`, TypeSpec-higher excess `1`, `489 / 490` projects equal at `0`). **Zero unexplained residual.**
+| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
+| --- | ---: | ---: | --- |
+| [Source-only / suppressed explicit `@useFinalStateVia("original-uri")` finding](evidence-details.md#detailed-causal-notes-and-witnesses) | 0 | 1 | `1` TypeSpec-only finding captured via pre-suppression (`0` Swagger hits in the frozen corpus). **Coverage status:** covered for explicit `@useFinalStateVia("original-uri")`. **Proposed action:** retain current check; accept documented implicit-`PUT` and `--no-emit` boundaries with no code change planned. |
+
+**Raw-count reconciliation:** **`0 - 1 = -1`** (`489 / 490` projects equal at `0`; Swagger-higher excess `0`; TypeSpec-higher excess `1`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
 
 ## 4. Function-level coverage
 
-| Behavior                                                                                     | Result                                     | analysis                                                                                                                                                                                             |
-| -------------------------------------------------------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH`/`DELETE` without sibling `GET` | Covered (`no-operation-at-original-uri`)   | Verified by canonical `azure-core` tests and injected-package worker control (`native-coverage-worker.test.ts`, both unsuppressed and `#suppress`-ed) ([source](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/lro-helpers.ts)). |
-| Explicit `@useFinalStateVia("original-uri")` on `POST` without sibling `GET`                 | Covered in TypeSpec (broader than Swagger) | Witnessed in `Security/AlertsAPI/routes.tsp:55` (suppressed). Swagger handles `POST` separately under `LroPostMustNotUseOriginalUriAsFinalState`.                                                  |
-| Implicit computed `original-uri` final state (without `@useFinalStateVia("original-uri")`)   | Intentional narrowing                      | `lro-helpers.ts` checks `finalStateOverride === FinalStateValue.originalUri` so only explicit opt-in triggers the warning; natural computed resource-PUT `original-uri` is exempt.                   |
-| Execution timing (library diagnostic vs `$onValidate` / `$linter.rules`)                     | Activation boundary                        | Fires only when `getLroMetadata` is invoked (during AutoRest emission or ARM LRO lint rules), not under bare `tsp compile --no-emit` with lint disabled.                                             |
+Verified against `packages/typespec-azure-core/src/lro-helpers.ts:478-491, 688, 730, 1074`, `state/final-state.ts:39-48`, and 4 executed synthetic controls on `@azure-tools/typespec-azure-core` (`216ccf8e69`):
+
+| Behavior | Result | analysis |
+| --- | --- | --- |
+| Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` with sibling `GET` at the same path | Compliant (`0` warnings) | Control 1 (`@put @pollingOperation(poll) @useFinalStateVia("original-uri")` with sibling `@get`) emits `0` diagnostics. |
+| Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` without sibling `GET` | Covered (`no-operation-at-original-uri`) | Control 2 emits `@azure-tools/typespec-azure-core/no-operation-at-original-uri` (`lro-helpers.ts:482`). |
+| Explicit `@useFinalStateVia("original-uri")` on `DELETE` | Rejected upfront (`invalid-final-state`) | Control 3 emits `@azure-tools/typespec-azure-core/invalid-final-state` (`state/final-state.ts:39-48`: `original-uri` is restricted to `PUT`/`PATCH`/`POST`); `no-operation-at-original-uri` itself does not fire on `DELETE`. |
+| Implicit/computed `original-uri` on LRO resource `PUT` without `@useFinalStateVia` and without sibling `GET` | Missing Swagger scope (accepted boundary) | Control 4 (`@put @pollingOperation(poll)` without `@useFinalStateVia` and without sibling `@get`) emits `0` diagnostics because `lro-helpers.ts:482` checks `finalStateOverride` only, even though `typespec-autorest` (`openapi.ts:643-654`) can emit `final-state-via: original-uri` on resource PUTs; raw `@extension("x-ms-long-running-operation-options", ...)` is also uncovered, and no enabled `resource-manager` rule invokes `getLroMetadata` on `PUT`/`PATCH` under `--no-emit`. |
 
 ## NOTES
 
-- **Inputs:** Candidate `Azure/typespec-azure` `main` at `216ccf8e69` (core `c2b1bf6297`, Azure `0.74.0`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`). Evidence-only backfill run.
-- **Target kind & provenance:** `@azure-tools/typespec-azure-core/no-operation-at-original-uri` is a `$lib.diagnostics` warning (`severity: "warning"`), evaluated via `explicit-getLroMetadata` over all non-template operations across all 490 programs.
-- **Validation:** 490/490 projects assessed; injected-package unsuppressed + `#suppress`-ed controls passed in `native-coverage-worker.test.ts`. Full evidence: [evidence-details.md](evidence-details.md) and [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json), [`runs/batch-20261215/manifest.json`](runs/batch-20261215/manifest.json).
+- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); 4 synthetic `@azure-tools/typespec-azure-core` controls executed directly against built package.
