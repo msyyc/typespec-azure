@@ -1,47 +1,44 @@
-# ParametersInPointGet + ValidQueryParametersForPointOperations migration
+# ParametersInPointGet migration
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-query-in-point-op` is assessed against Swagger linter rules:
-
-- [`ParametersInPointGet`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/parameters-in-point-get.md) — [member report](members/ParametersInPointGet/migration.md)
-- [`ValidQueryParametersForPointOperations`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/valid-query-parameters-for-point-operations.md) (`stagingOnly: true` in Swagger Spectral ruleset) — [member report](members/ValidQueryParametersForPointOperations/migration.md)
-
-Original migration linter PR: [Azure/typespec-azure#5273](https://github.com/Azure/typespec-azure/pull/5273).
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-query-in-point-op` is assessed against Swagger linters [`ParametersInPointGet`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/parameters-in-point-get.md) and [`ValidQueryParametersForPointOperations`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/valid-query-parameters-for-point-operations.md). Original migration linter PR: [Azure/typespec-azure#5273](https://github.com/Azure/typespec-azure/pull/5273).
 
 ## 2. Coverage
 
-Assessed across all **490 / 490** frozen ARM TypeSpec projects in the shared Swagger baseline (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed projects; `0` diagnostics under default project configuration because the rule is enabled in ARM `all` and disabled in `@azure-tools/typespec-azure-rulesets/resource-manager`).
-Reported diagnostics are individual occurrences in source mode with authored suppressions retained; exhaustive pre-suppression capture across all 490 projects was not run in this report-only refresh (no `#suppress` impact is expected because the rule is disabled by default).
-Because `ValidQueryParametersForPointOperations` is `stagingOnly: true` and not evaluated in the production Swagger baseline, the scorecard scopes TypeSpec linter diagnostics to `Point operation 'get'` (`418` of `877` unfiltered diagnostics), excluding `459` `put`/`patch`/`delete` diagnostics (`delete`: 372, `put`: 68, `patch`: 19) whose Swagger linter counterpart is unassessed in production.
+All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared production Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics in the table below cover production `ParametersInPointGet` (`551` raw; `161` file-independent across `42` projects) versus the `GET`-verb subset of `no-query-in-point-op` (`418` configured + `0` suppressed = `418` across `42` projects; `459` additional `PUT`/`PATCH`/`DELETE` diagnostics are outside `ParametersInPointGet`'s `GET`-only scope). `ValidQueryParametersForPointOperations` is `stagingOnly` and is unassessed on `6eeeaa99` because no staging supplement exists for this baseline ([member note](members/ValidQueryParametersForPointOperations/migration.md)).
 
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | ---: |
-| Reported diagnostics | 551 | 418 |
+| Count                | Swagger linter | TypeSpec linter |
+| -------------------- | -------------: | --------------: |
+| Reported diagnostics |            551 |             418 |
 
-**Analysis:** **Assessed coverage:** For `ParametersInPointGet`, `@azure-tools/typespec-azure-resource-manager/no-query-in-point-op` matches all **42 / 42** Swagger-firing ARM projects (`0` Swagger-only projects, `0` GET-only TypeSpec-only projects) across all 490 projects. Raw Swagger linter counts (`551`) exceed scoped GET TypeSpec linter counts (`418`) by `+133` because multi-file Swagger emission repeats the `161` file-independent Swagger occurrences `+390` times (mostly `Network`: `359` raw vs. `25` file-independent, `+334`), while TypeSpec reports `210` unique `(sourceFile, line, column, message)` locations (`-49` vs. `161` file-independent Swagger) plus `208` repeated-location diagnostics from shared parameter/template instantiations (`418 - 210`). Coverage of `ValidQueryParametersForPointOperations` (`put`/`patch`/`delete`, `459` TypeSpec linter diagnostics) is **unassessed** against production Swagger because that rule is `stagingOnly`. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** **42 / 42 (100.0%)** project overlap on `ParametersInPointGet` (`0` Swagger-only; `0` TypeSpec-only). However, **~208 of the `418` `GET` TypeSpec diagnostics are confirmed duplicate warnings** caused by a missing `isTemplateDeclarationOrInstance(operation)` guard in `no-query-in-point-op.ts:24` (tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438)). Per-member notes: [ParametersInPointGet](members/ParametersInPointGet/migration.md) and [ValidQueryParametersForPointOperations](members/ValidQueryParametersForPointOperations/migration.md).
+
+**Analysis:** Every templated point operation (such as `ArmResourceRead` in `WorkbooksApi/Workbook.tsp:64-73`) currently fires **twice** on the exact same `parameter.property` location—once on the concrete alias and once on the instantiated template source—inflating `~210` unique `GET` findings to `418`. A minor case-sensitivity divergence (`toLowerCase() === "api-version"` vs. Swagger's case-sensitive check) also exists. This report should be refreshed once [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438) merges. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Grouped Swagger counts below use file-independent `(project, rule, JSON path)` keys across all 42 firing projects. Grouping preserves distinct checks and does not assert equivalent defects. Both columns retain the section 2 inclusion and suppression policy.
+Both columns use the section 2 production `ParametersInPointGet` (`GET`-only) scope (`551` Swagger vs. `418` TypeSpec). Grouped Swagger counts show **file-independent paths** (`raw / file-independent`).
 
 | Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
-| --- | --- | ---: | --- |
-| Multi-file Swagger emission across projects (primarily `Network`) ([details](evidence-details.md#1-network-multi-file-swagger-emission)) | 551 / 161 | 161 (file-indep baseline) | `551` raw Swagger linter diagnostics collapse to `161` file-independent entries (`+390` multi-file duplicates, led by `Network` `359 -> 25`, `+334`, plus `+56` across `AppService`, `SQL`, `Consumption`, etc.). **Coverage status:** covered. **Proposed action:** none (expected source vs. emitted-file multiplicity). |
-| Source vs. emitted granularity and template-instantiation reporting ([details](evidence-details.md#2-duplicate-location-native-get-diagnostics)) | 161 / 161 | 418 | Across the 42 affected projects, `161` file-independent Swagger linter entries correspond to `210` unique TypeSpec `(sourceFile, line, column, message)` locations (`-49`), and shared parameter models/templates emit `208` additional diagnostics at identical source locations across operation instantiations (`418 - 210 = 208`, e.g., `DevTestLabs` `20 -> 40`, `AppService` `13 -> 26`). **Coverage status:** covered (with template-instantiation multiplicity). **Proposed action:** optional future deduplication by `(operation, parameter)` if noisy; no coverage gap. |
+| --- | ---: | ---: | --- |
+| [Multi-file Swagger duplication (`SQL`, `Network`, etc.)](evidence-details.md) | 390 / 0 | 0 | `551 - 161 = +390` raw Swagger occurrences are repeated across multiple emitted Swagger files for the same path. **Coverage status:** covered. **Proposed action:** no code change recommended. |
+| [Duplicate TypeSpec diagnostics from missing `isTemplateDeclarationOrInstance` guard (`~38` projects, e.g. `WorkbooksApi/Workbook.tsp:64-73`)](evidence-details.md) | 0 / 0 | 208 | `no-query-in-point-op.ts:24` has no template guard while targeting project-owned `parameter.property`, firing twice on every templated point `GET` (`1` Swagger hit -> `2` TypeSpec hits at `1` unique location). **Coverage status:** confirmed TypeSpec linter bug. **Proposed action:** tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+| [Matched `GET` findings + unemitted/source-only `GET` operations (`161` file-independent Swagger vs. `~210` unique TypeSpec)](evidence-details.md) | 161 / 161 | 210 | Net `-49`: `161` file-independent Swagger findings matched across all `42 / 42` projects plus `~49` source-only/multi-version/client `GET` operations (exact post-fix deduplicated count to be re-measured after `#6438` is resolved). **Coverage status:** covered / source scope. **Proposed action:** refresh after `#6438` is resolved. |
 
-**Raw-count reconciliation:** `551 - 418 = +133 = +390` (multi-file Swagger emission: `551 - 161`) `- 49` (file-independent Swagger `161` vs. unique TypeSpec GET locations `210`) `- 208` (TypeSpec repeated-location instantiations: `418 - 210`) `+ 0` (unresolved).
+**Raw-count reconciliation:** **`551 - 418 = +390 - 208 - 49 = +133`** (file-independent: `161 - 418 = -257`; exact unique-vs-duplicate split will be re-verified after `#6438` is resolved; [evidence-details.md](evidence-details.md)).
 
 ## 4. Function-level coverage
 
 | Behavior | Result | analysis |
 | --- | --- | --- |
-| Reject non-`api-version` query parameters on ARM point `GET` operations (`ParametersInPointGet`) | Covered | Matches 42 / 42 Swagger-firing projects (`0` Swagger-only, `0` GET TypeSpec-only) and unit tests in `no-query-in-point-op.test.ts`. |
-| Reject non-`api-version` query parameters on ARM point `PUT`, `PATCH`, and `DELETE` operations (`ValidQueryParametersForPointOperations`) | Covered in TypeSpec unit tests; Swagger parity unassessed in production baseline | Reports `459` TypeSpec linter diagnostics (`delete`: 372, `put`: 68, `patch`: 19) across 490 projects; Swagger counterpart is `stagingOnly: true` and not evaluated in `swagger-arm-20261117-6eeeaa99`. |
-| Allow `api-version` query parameter and list/collection GET query parameters (`$filter`, `$top`, etc.) | Covered | Verified across 448 GET-compliant ARM projects and unit tests. |
+| Flag query parameters other than `api-version` on ARM point `GET` operations (`ParametersInPointGet`) | Covered (with duplicate bug `#6438`) | Matches `42 / 42` violating ARM projects (`no-query-in-point-op.ts:24-49`); duplicate template-alias diagnostics tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+| Case sensitivity of `api-version` parameter name | Minor divergence | TypeSpec compares `parameter.options.name.toLowerCase() === "api-version"` (case-insensitive), whereas Swagger checks `!== "api-version"` (case-sensitive). |
+| `PUT`/`PATCH`/`DELETE` point operations (`ValidQueryParametersForPointOperations`, `stagingOnly`) | Unassessed on `6eeeaa99` | Rule emits `459` non-`GET` diagnostics (`~half` duplicated by `#6438`), but no `stagingOnly` supplement exists for `6eeeaa99` ([member note](members/ValidQueryParametersForPointOperations/migration.md)). |
 
 ## NOTES
 
-- **Inputs:** Report-only rewrite reusing verified 490-project observations at `Azure/typespec-azure` `main` @ `216ccf8e69c96faa956791399edc4fe648bd70d9` (`core` @ `c2b1bf62972de761df5aefe4337d611dc5e25c34`, rule unchanged since PR [#5273](https://github.com/Azure/typespec-azure/pull/5273)), shared Swagger baseline `swagger-arm-20261117-6eeeaa99` (`msyyc/azure-rest-api-specs` `evidence/shared-swagger-baseline` @ `2c35e1f6a7139768b03234983ad201d8fefa4d0b`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`), `--baseline-policy frozen-reference`.
-- **Counting evidence:** Unfiltered TypeSpec linter total is `877` across `67` projects (`418` `get` in-scope + `459` `put`/`patch`/`delete` excluded because `ValidQueryParametersForPointOperations` is `stagingOnly: true`). Supporting files: [ParametersInPointGet](members/ParametersInPointGet/migration.md), [ValidQueryParametersForPointOperations](members/ValidQueryParametersForPointOperations/migration.md), [evidence-details.md](evidence-details.md), [coverage.md](runs/run-1/coverage.md), [coverage.json](runs/run-1/coverage.json), [manifest.json](runs/run-1/manifest.json).
-- **Validation:** Rule implementation and unit tests (`no-query-in-point-op.test.ts`) merged in [Azure/typespec-azure#5273](https://github.com/Azure/typespec-azure/pull/5273); 490/490 frozen ARM projects compiled with 0 failures in [manifest.json](runs/run-1/manifest.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Counting evidence:** [ParametersInPointGet](members/ParametersInPointGet/migration.md), [ValidQueryParametersForPointOperations](members/ValidQueryParametersForPointOperations/migration.md), [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
+- **Validation:** 490/490 projects assessed; rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
+- **Follow-ups:** [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438); refresh this report after the linked issue is resolved.
