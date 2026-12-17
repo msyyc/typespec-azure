@@ -2,36 +2,41 @@
 
 ## 1. Scope
 
-- **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/scope-path-segment-casing`
-- **Original Swagger linter:** [`SubscriptionsAndResourceGroupCasing`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/subscriptions-and-resource-group-casing.md)
-- **Original migration linter PR:** [Azure/typespec-azure#5681](https://github.com/Azure/typespec-azure/pull/5681)
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/scope-path-segment-casing` is assessed against Swagger linter [`SubscriptionsAndResourceGroupCasing`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/subscriptions-and-resource-group-casing.md). Original migration linter PR: [Azure/typespec-azure#5681](https://github.com/Azure/typespec-azure/pull/5681).
 
 ## 2. Coverage
 
-Assessed across all **490 / 490** ARM TypeSpec projects in the frozen shared Swagger baseline (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed projects; `0` diagnostics under default project configuration because the rule is enabled in ARM `all` and disabled in `@azure-tools/typespec-azure-rulesets/resource-manager`).
+All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`49` configured + `0` suppressed = `49`; `0` unmatched configured findings).
 
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | ---: |
-| Reported diagnostics | 34 | 49 |
+| Count                | Swagger linter | TypeSpec linter |
+| -------------------- | -------------: | --------------: |
+| Reported diagnostics |             34 |              49 |
 
-**Analysis:** **Assessed coverage:** **100.0% (7 / 7)** exact project overlap (`0` Swagger-only projects, `0` TypeSpec-only projects) across all 490 ARM projects. Every path flagged by Swagger (`34` unique paths) is flagged by TypeSpec. The `15` additional TypeSpec diagnostics come strictly from per-operation reporting on paths that define multiple HTTP verbs (GET/PUT/DELETE/PATCH on the same `/resourcegroups/` path), whereas Swagger validates each `$.paths` key once. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Assessed coverage:** **7 / 7 (100.0%)** exact project overlap (`0` Swagger-only; `0` TypeSpec-only; `483 / 490` equal at `0`). Every violating path (`34` unique paths) is flagged by TypeSpec, with `15` additional per-operation diagnostics on multi-verb paths.
+
+**Analysis:** `scope-path-segment-casing` fixes two bugs in Swagger's `path-segment-casing.ts` (avoiding prefix false positives like `/SubscriptionsHistory` and checking repeated segments beyond the first occurrence). One template-traversal bug (`scope-path-segment-casing.ts` lacks `isTemplateDeclarationOrInstance`, causing duplicate warnings on concrete aliases and false warnings when an alias overrides a bad template route) is tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | Analysis |
-| --- | --- | ---: | --- |
-| Per-path (Swagger) vs. per-operation (TypeSpec) reporting on multi-verb paths ([details](evidence-details.md#1-per-path-vs-per-operation-multiplicity)) | 22 / 22 | 37 | Across 4 projects (`resources`: 7 paths -> 15 ops, `-8`; `deploymentScripts`: 4 paths -> 7 ops, `-3`; `deployments`: 8 paths -> 11 ops, `-3`; `SerialConsole`: 3 paths -> 4 ops, `-1`), Swagger reports once per `$.paths` key while TypeSpec reports once per HTTP operation sharing that path. The other 3 projects (`Maintenance` 7, `PolicyInsightsApi` 3, `AlertRulesIncidentsApi` 2) match 1:1. **Coverage status:** covered. **Proposed action:** none (expected source-operation vs. emitted-path granularity). |
+Both columns use the section 2 source scope and exhaustive pre-suppression policy.
 
-**Signed reconciliation (`Swagger - TypeSpec`):** `34 - 49 = -15` = `-15` (per-operation vs. per-path multiplicity across 4 projects: `resources` `-8`, `deploymentScripts` `-3`, `deployments` `-3`, `SerialConsole` `-1`) `+ 0` (unresolved).
+| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
+| --- | ---: | ---: | --- |
+| [Per-path (Swagger) vs. per-operation (TypeSpec) reporting on multi-verb paths (`4` projects)](evidence-details.md#1-per-path-vs-per-operation-multiplicity) | 22 | 37 | Across `resources` (`7` paths -> `15` ops, `-8`), `deploymentScripts` (`4` -> `7`, `-3`), `deployments` (`8` -> `11`, `-3`), and `SerialConsole` (`3` -> `4`, `-1`), Swagger reports once per `$.paths` key while TypeSpec reports once per HTTP operation sharing that path. The other `3` violating projects (`Maintenance` `7`, `PolicyInsightsApi` `3`, `AlertRulesIncidentsApi` `2`) match 1:1 (`12` vs. `12`). **Coverage status:** covered (granularity difference). **Proposed action:** no code change for granularity; track template-guard fix in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+
+**Raw-count reconciliation:** **`34 - 49 = (22 - 37) + (12 - 12) = -15`** (`486 / 490` equal counts; Swagger-higher excess `0`; TypeSpec-higher excess `15`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
 
 ## 4. Function-level coverage
 
-| Behavior | Result | Analysis |
+| Behavior | Result | analysis |
 | --- | --- | --- |
-| Require exact lower-camel-case `subscriptions` and `resourceGroups` path segments | Covered | Matches 7 / 7 violating ARM projects and 483 / 483 compliant ARM projects (`0` false positives). |
-| Report each violating HTTP operation with expected segment casing | Covered | Verified across all 49 diagnostics and unit tests in `scope-path-segment-casing.test.ts`. |
+| Enforce exact lower-camel-case `subscriptions` and `resourceGroups` path segments | Covered | Splits `httpOperation.path` on `/` and checks exact segments case-insensitively (`scope-path-segment-casing.ts:29-42`), matching `7 / 7` violating ARM projects. |
+| Avoid prefix-segment FPs (`/SubscriptionsHistory`), check repeated segments, and ignore path parameter identifiers (`/{Subscriptions}`) | Improved over Swagger | Verified by `scope-path-segment-casing.test.ts` (fixes Swagger `indexOf` substring and first-match bugs). |
+| Project-defined operation templates & overridden alias routes | Open issue ([Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438)) | `scope-path-segment-casing.ts` lacks `isTemplateDeclarationOrInstance(operation)` (warns twice on template aliases and still warns on overridden source routes). |
 
 ## NOTES
 
-- **Assessed revision & baseline:** `Azure/typespec-azure` `main` @ `216ccf8e69c96faa956791399edc4fe648bd70d9` (`core` @ `c2b1bf62972de761df5aefe4337d611dc5e25c34`, merged rule PR [#5681](https://github.com/Azure/typespec-azure/pull/5681)), pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99` (`msyyc/azure-rest-api-specs` `evidence/shared-swagger-baseline` @ `2c35e1f6a7139768b03234983ad201d8fefa4d0b`, specs commit `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`), `--baseline-policy frozen-reference`.
-- **Supporting evidence:** [evidence-details.md](evidence-details.md), [coverage.md](runs/run-1/coverage.md), [coverage.json](runs/run-1/coverage.json), [manifest.json](runs/run-1/manifest.json).
+- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
+- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/coverage.md`](runs/run-1/coverage.md), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
+- **Validation:** 490/490 projects assessed; rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
+- **Follow-ups:** [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438); refresh this report after the linked issue is resolved.
