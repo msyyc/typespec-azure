@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "status": "completed",
+  "generatedAt": "2026-12-17T05:24:22Z",
+  "entryId": "lro-missing-polling-metadata",
+  "candidate": {
+    "repository": "https://github.com/Azure/typespec-azure",
+    "commit": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+    "originMainChecked": "c626402264",
+    "coreCommit": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+    "compilerVersion": "1.18.1",
+    "azurePackagesVersion": "0.74.0"
+  },
+  "specs": {
+    "repository": "https://github.com/Azure/azure-rest-api-specs",
+    "commit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc"
+  },
+  "baseline": {
+    "id": "swagger-arm-20261117-6eeeaa99",
+    "policy": "frozen-reference",
+    "projectsTotal": 490,
+    "projectsAssessed": 490,
+    "projectsFailed": 0
+  },
+  "execution": {
+    "scope": "source",
+    "nativeMode": "target-only",
+    "captureSuppressed": true,
+    "unmatchedConfiguredCount": 0,
+    "validatorRules": [
+      "LroExtension",
+      "XMSLongRunningOperationProperty"
+    ],
+    "tspRules": [
+      "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata"
+    ]
+  },
+  "summary": {
+    "swaggerRaw": 47,
+    "lroExtensionRaw": 41,
+    "xmsLroPropertyRaw": 6,
+    "typespecConfigured": 20,
+    "typespecSuppressed": 0,
+    "delegatedArmResponseCodesProjectsCovered": 14,
+    "delegatedArmResponseCodesProjectsTotal": 15
+  }
+}
