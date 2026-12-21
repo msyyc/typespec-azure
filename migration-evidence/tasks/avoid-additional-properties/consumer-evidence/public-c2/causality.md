@@ -10,6 +10,12 @@ This is an **unvalidated annotation-only proposal**, not green CI or merge readi
 - Exact C2 checkout, successful build/pack, actual local ARM tarball override and dependency installation are observed. CI did not emit a tarball SHA-256 or installed-JavaScript equality proof; this is narrower than byte attestation.
 - Actual integration configuration lists client.tsp before main.tsp; client uses --no-emit. Available entrypoints are visited in order and the helper returns on the first failure. The compile command includes --warn-as-error, promoting the rule's warning severity to error. Individual diagnostics do not identify their entrypoint or API-version projection.
 
+## Verified public companion proposal
+
+[Azure/azure-rest-api-specs#49184](https://github.com/Azure/azure-rest-api-specs/pull/49184) is **draft OPEN**, targeting `typespec-next` from `Azure:fix/arm-no-record-6460-suppressions`. Its actual head is `41c5c5932aee2ab5d3001949d4a9d4f5da8ef892`, tree `b32b262dd1b131727347fce9dab72cfb5bc0a004`. The coordinator verified135annotations across46TypeSpec files, zero deleted source rows and all other source bytes unchanged.
+
+This records publication of the annotation-only compatibility proposal, **not green CI or merge readiness**. Local consumer installation/compile/validation and CI requests/waiting/repair were not performed. The155raw diagnostics,135authored identities, source/configuration hashes and original causality limits below are unchanged.
+
 ## Diagnostic and proposal accounting
 
 | Unit | Observed / proposed |
@@ -245,8 +251,8 @@ The actual C2 run still reports this independent named target. It is **not** dro
 - The actual suite's candidate package content is not independently hashed in CI. Successful exact-head build/pack and override/install evidence is narrower than a byte-equivalence proof.
 - This is an unvalidated consumer proposal, not green-CI or merge readiness.
 - Local consumer installation, compilation, build, tests, emission, formatting and suppression CI were intentionally not run. The existing natural CI validation/cleanliness failures remain failures.
-- Public companion creation/materialization belongs to the coordinator. No companion URL or passing companion CI is claimed by these reports.
-- Private acquisition is limited; no private payload, identity, diagnostic count, path or companion proposal is included.
+- The coordinator published and verified [draft public companion49184](https://github.com/Azure/azure-rest-api-specs/pull/49184); no local consumer validation, passing companion CI or merge-readiness result is claimed.
+- Private acquisition was limited before candidate build; no usable diagnostic evidence or private proposal is included.
 - The native A review remains procedurally paused at the source-fixers4/3 correction deviation; no A/B-clean or overall workflow-completion claim is made.
 
 ## Original input identities
