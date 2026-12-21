@@ -1,0 +1,682 @@
+[
+  {
+    "id": "resource-properties-fallback",
+    "project": "specification/chaos/resource-manager/Microsoft.Chaos/Chaos",
+    "source": "specification/chaos/resource-manager/Microsoft.Chaos/Chaos/target.models.tsp",
+    "sourceSha256": "337c0fa89516b5f68a777efdd9a88ff8877590f8307bcd3968c659f885915626",
+    "sourceStartLine": 18,
+    "sourceExcerpt": " * Model that represents a Target resource.\n */\nmodel Target is Azure.ResourceManager.ProxyResource<Record<unknown>, false> {\n  ...ResourceNameParameter<\n    Resource = Target,\n    KeyName = \"targetName\",\n    SegmentName = \"targets\",",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/chaos/resource-manager/Microsoft.Chaos/Chaos",
+        "swaggerFile": "projects/specification/chaos/resource-manager/Microsoft.Chaos/Chaos/swagger/stable/2026-11-01/openapi.json",
+        "path": [
+          "definitions",
+          "Target",
+          "properties",
+          "properties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {},
+          "description": "The properties of the target resource.",
+          "x-ms-client-flatten": true
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "dictionary-spread",
+    "project": "specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer",
+    "source": "specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer/models.tsp",
+    "sourceSha256": "46c8d2333bb96e599816fc346b3d5a664a5fb5183dd314f9d146d5ba760e56b0",
+    "sourceStartLine": 868,
+    "sourceExcerpt": "model InternalMetadataProperties {\n  ...Record<unknown>;\n",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer",
+        "swaggerFile": "projects/specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer/swagger/preview/2026-06-29-preview/azuredatatransfer.json",
+        "path": [
+          "definitions",
+          "InternalMetadataProperties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {},
+          "description": "Internal metadata of the connection inside pipeline."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "nullable-dictionary",
+    "project": "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions",
+    "source": "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions/models.tsp",
+    "sourceSha256": "87da8adefcb0ba38e7c4ce137c2c325c4f280c4d5e5d5605bcd7c96a4735f711",
+    "sourceStartLine": 157,
+    "sourceExcerpt": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-nullable\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  configurationSettings?: Record<string> | null;\n\n  /**\n   * Configuration settings that are sensitive, as name-value pairs for configuring this extension.\n   */\n  #suppress \"@azure-tools/typespec-azure-core/no-nullable\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  configurationProtectedSettings?: Record<string> | null;\n",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions",
+        "swaggerFile": "projects/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions/swagger/stable/2025-03-01/extensions.json",
+        "path": [
+          "definitions",
+          "ExtensionProperties",
+          "properties",
+          "configurationSettings"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Configuration settings, as name-value pairs for configuring this extension."
+        }
+      },
+      {
+        "project": "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions",
+        "swaggerFile": "projects/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions/swagger/stable/2025-03-01/extensions.json",
+        "path": [
+          "definitions",
+          "PatchExtensionProperties",
+          "properties",
+          "configurationSettings"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Configuration settings, as name-value pairs for configuring this extension."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "dictionary-array",
+    "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+    "source": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor/models.tsp",
+    "sourceSha256": "65ec6af6363fd132f3d2b6ecb2f82d07ceee8946e4a6b5cfa77cbb3ad2900880",
+    "sourceStartLine": 734,
+    "sourceExcerpt": "   */\n  @identifiers(#[])\n  actions?: Record<unknown>[];",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+        "swaggerFile": "projects/specification/advisor/resource-manager/Microsoft.Advisor/Advisor/swagger/stable/2026-10-01/openapi.json",
+        "path": [
+          "definitions",
+          "RecommendationProperties",
+          "properties",
+          "actions",
+          "items"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {}
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "selector-collision",
+    "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+    "source": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/models.tsp",
+    "sourceSha256": "89643200d9cb48da445dc2d1c6e863f571f0fce42b5ccae9a0e0c4ce99433bdb",
+    "sourceStartLine": 7144,
+    "sourceExcerpt": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-nullable\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  additionalProperties?: Record<string> | null;\n}",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "swaggerFile": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "RecommendationProperties",
+          "properties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "additionalProperties": {
+            "type": "object",
+            "description": "Collection of additional properties for the recommendation.",
+            "x-nullable": true,
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of the recommendation."
+          }
+        }
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "swaggerFile": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "RecommendationProperties",
+          "properties",
+          "additionalProperties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Collection of additional properties for the recommendation."
+        }
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "swaggerFile": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "RecommendedSuggestion",
+          "properties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "additionalProperties": {
+            "type": "object",
+            "description": "Collection of additional properties for the suggestion.",
+            "x-nullable": true,
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of the suggestion."
+          }
+        }
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "swaggerFile": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "RecommendedSuggestion",
+          "properties",
+          "additionalProperties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Collection of additional properties for the suggestion."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "patch-multiplicity",
+    "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+    "source": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters/hcpCluster-models.tsp",
+    "sourceSha256": "bd35e0647f5c9bc974f65c12ebf6b4d2e448820586ddb2ddb9da79dac5df9076",
+    "sourceStartLine": 574,
+    "sourceExcerpt": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"operator name to user assigned identity pairings\"\n  @visibility(Lifecycle.Read, Lifecycle.Create, Lifecycle.Update)\n  controlPlaneOperators: Record<UserAssignedIdentityResourceId>;\n\n  /** The set of Azure User-Assigned Managed Identities leveraged for the Data Plane\n   * operators of the cluster. The set of required managed identities is dependent on the\n   * Cluster's OpenShift version. */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"operator name to user assigned identity pairings\"\n  @visibility(Lifecycle.Read, Lifecycle.Create, Lifecycle.Update)\n  dataPlaneOperators: Record<UserAssignedIdentityResourceId>;",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+        "swaggerFile": "projects/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters/swagger/stable/2026-10-01/openapi.json",
+        "path": [
+          "definitions",
+          "UserAssignedIdentitiesProfile",
+          "properties",
+          "controlPlaneOperators"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/UserAssignedIdentityResourceId"
+          },
+          "description": "The set of Azure User-Assigned Managed Identities leveraged for the Control Plane\noperators of the cluster. The set of required managed identities is dependent on the\nCluster's OpenShift version."
+        }
+      },
+      {
+        "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+        "swaggerFile": "projects/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters/swagger/stable/2026-10-01/openapi.json",
+        "path": [
+          "definitions",
+          "UserAssignedIdentitiesProfile",
+          "properties",
+          "dataPlaneOperators"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/UserAssignedIdentityResourceId"
+          },
+          "description": "The set of Azure User-Assigned Managed Identities leveraged for the Data Plane\noperators of the cluster. The set of required managed identities is dependent on the\nCluster's OpenShift version."
+        }
+      },
+      {
+        "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+        "swaggerFile": "projects/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters/swagger/stable/2026-10-01/openapi.json",
+        "path": [
+          "definitions",
+          "UserAssignedIdentitiesProfileUpdate",
+          "properties",
+          "controlPlaneOperators"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/UserAssignedIdentityResourceId"
+          },
+          "description": "The set of Azure User-Assigned Managed Identities leveraged for the Control Plane\noperators of the cluster. The set of required managed identities is dependent on the\nCluster's OpenShift version."
+        }
+      },
+      {
+        "project": "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+        "swaggerFile": "projects/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters/swagger/stable/2026-10-01/openapi.json",
+        "path": [
+          "definitions",
+          "UserAssignedIdentitiesProfileUpdate",
+          "properties",
+          "dataPlaneOperators"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/UserAssignedIdentityResourceId"
+          },
+          "description": "The set of Azure User-Assigned Managed Identities leveraged for the Data Plane\noperators of the cluster. The set of required managed identities is dependent on the\nCluster's OpenShift version."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "external-reference",
+    "project": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+    "source": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/models.tsp",
+    "sourceSha256": "117d01e0b4c2414ef64fc70c7107a07387a8ca0e44f601afb93d8f65d6da0e27",
+    "sourceStartLine": 16,
+    "sourceExcerpt": "#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"The batch resource intentionally reuses the public pricing model from the sibling generated Swagger.\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/no-empty-model\" \"The schema is supplied by the external pricing model reference.\"\n@useRef(\"./pricings.json#/definitions/PricingProperties\")\nmodel PricingPropertiesReference {}",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+        "swaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/pricings.json",
+        "path": [
+          "definitions",
+          "Extension",
+          "properties",
+          "additionalExtensionProperties"
+        ],
+        "truthy": true,
+        "nameExempt": false,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {},
+          "description": "Property values associated with the extension."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "removed-version-source",
+    "project": "specification/batch/resource-manager/Microsoft.Batch/Batch",
+    "source": "specification/batch/resource-manager/Microsoft.Batch/Batch/models.tsp",
+    "sourceSha256": "b27e0239be8fcfd32c84059d62eb57b5cea27f2c66ad4bd59136982016c7c5ad",
+    "sourceStartLine": 2247,
+    "sourceExcerpt": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"legacy design\"\n  @removed(Versions.v2025_06_01)\n  @summary(\"The user-specified tags associated with the pool.\")\n  resourceTags?: Record<string>;",
+    "retainedSwaggerNodes": [],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  },
+  {
+    "id": "immediate-name-exemption",
+    "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+    "source": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/models.tsp",
+    "sourceSha256": "90d84c9469031c3fb433b709bcaef0f28d0a11855a858fbbaebca386855d026f",
+    "sourceStartLine": 1671,
+    "sourceExcerpt": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @visibility(Lifecycle.Read)\n  tags?: Record<string>;",
+    "retainedSwaggerNodes": [
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "DeletedManagedHsmProperties",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags of the original managed HSM."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "DeletedVaultProperties",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags of the original vault."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "Key",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Resource tags"
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "KeyCreateParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the key."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "MHSMPrivateEndpointConnection",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Resource tags."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "ManagedHsm",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Resource tags."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "ManagedHsmKey",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Resource tags"
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "ManagedHsmKeyCreateParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the key."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "PrivateEndpointConnection",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags assigned to the key vault resource."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "PrivateLinkResource",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags assigned to the key vault resource."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "Secret",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags assigned to the key vault resource."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "SecretCreateOrUpdateParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the secret."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "SecretPatchParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the secret."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "Vault",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Tags assigned to the key vault resource."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "VaultCreateOrUpdateParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the key vault."
+        }
+      },
+      {
+        "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "swaggerFile": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+        "path": [
+          "definitions",
+          "VaultPatchParameters",
+          "properties",
+          "tags"
+        ],
+        "truthy": true,
+        "nameExempt": true,
+        "schemaExcerpt": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The tags that will be assigned to the key vault."
+        }
+      }
+    ],
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "wireEnumerationIsNotCorrespondence": true
+  }
+]

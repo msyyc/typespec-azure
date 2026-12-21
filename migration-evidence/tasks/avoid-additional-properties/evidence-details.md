@@ -1,82 +1,353 @@
-# AvoidAdditionalProperties migration — Supporting Evidence
+# AvoidAdditionalProperties supporting evidence
 
-## Frozen Run Provenance
+This is a **completed-run report draft**, not a publication receipt. It reuses pinned Swagger observations without regeneration. The final manifest completed at `2026-12-18T09:44:29.572Z`; post-verification and saved-observation replay passed. Final source commit [`5afcb971e768`](https://github.com/Azure/typespec-azure/commit/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2) has the tested tree/content and was pushed/read back; evidence approval remains pending.
 
-| Field | Value |
+## Differing project groups
+
+The following is a configured rule-ID audit, **not** the original-policy scorecard. TypeSpec totals include every configured and captured suppressed warning, including confirmed unrelated policy checks. Same-check subsets are identified separately in the [per-diagnostic ledger](evidence-data/scoped-accounting.json). Matching projects are preserved in the [complete 490-project inventory](evidence-data/projects.json), rather than included as difference groups.
+
+| Differing group | Swagger raw | TypeSpec unfiltered | Signed difference | Same-check assessment / proposed action |
+| --- | ---: | ---: | ---: | --- |
+| [SQL](#multi-file-attribution-limit) | 341 | 26 | +315 | Exact correspondence remains unassessed; retain input-fallback and multiplicity limits, not an invented normalization. |
+| [Network](#multi-file-attribution-limit) | 94 | 30 | +64 | Same attribution limit; source arrays are now diagnosed, but exact emitted occurrence/source pairing is not established. |
+| [DeviceRegistry](#deviceregistry) | 31 | 28 | +3 | 26 original-check findings plus two unrelated findings; original-policy difference is +5. No further missing authored dictionary check was identified in the independent investigation. |
+| [SecurityInsights](#selector-collision) | 35 | 33 | +2 | Two extra Swagger parent-map selector hits; propose not duplicating them in TypeSpec. This is not an approved retirement decision. |
+| [HCP OpenShift](#patch-multiplicity) | 4 | 2 | +2 | Normal/Update multiplicity for two authored operator dictionaries; no additional source warning proposed. |
+| [BatchPricings](#external-reference) | 2 | 1 | +1 | Original-check TypeSpec count is zero; its unrelated `tags` warning is excluded. External-file coverage must not be credited by project overlap. |
+| [All 212 TypeSpec-higher projects](#source-scope-and-unattributed-findings) | 766 | 1,582 | -816 | Original-policy subset remains unassessed; source/version policy and exact-name exceptions are investigated, not blanket exclusions. |
+
+This accounts for all **218 differing projects**, in both directions. The [complete difference index](evidence-data/differing-projects.md) retains each project's configured/suppressed components, signed/absolute/relative gap and unresolved same-check status. Every target remains available in the source-excerpt and scope ledgers; no unmatched warning is silently dropped.
+
+## Unfiltered count accounting
+
+| Unit | Swagger linter | TypeSpec linter |
+| --- | ---: | ---: |
+| Individual configured observations, before adding captured suppressions | 1,535 | 131 |
+| Captured suppressed observations | Not separately applicable to this pinned Swagger policy | 1,833 |
+| Unfiltered diagnostic total | 1,535 | 1,964 |
+| Conservative file-independent/source-location summary | 1,121 | 1,865 |
+| Affected projects | 275 | 374 |
+
+Distinct Swagger occurrence locations number 1,508, not 1,535; these are a location summary and do not remove the other 27 diagnostic occurrences. Likewise 1,865 TypeSpec locations do not replace 1,964 diagnostics. Distinct checks/semantic targets can share locations.
+
+The 272 equal-count projects contribute `262 - 262 = 0`. The six Swagger-higher projects contribute `507 - 120 = +387`; the 212 TypeSpec-higher projects contribute `766 - 1,582 = -816`. Therefore:
+
+`1,535 - 1,964 = (507 - 120) + (262 - 262) + (766 - 1,582) = +387 - 816 = -429`.
+
+The total absolute project gap is `387 + 816 = 1,203`; opposite gaps are not canceled as evidence of correspondence. The full source-mode project-set overlap is `275`, with zero Swagger-only and 99 TypeSpec-only projects. BatchPricings demonstrates why that overlap cannot establish matching-check recall.
+
+The original-policy ledger currently retains **62 included**, **3 excluded**, and **1,899 unassessed** TypeSpec observations. Included capture is `1 configured + 61 suppressed`; excluded capture is `3 suppressed`; unassessed capture is `130 configured + 1,769 suppressed`. This is a fully enumerated scope-accounting limit, not a claim that only 62 original-policy findings exist.
+
+All 490 worker reconciliations have zero unmatched configured findings. Target-only execution assesses the selected rule; per-project default activation is not assessed and is covered separately by injected configured controls.
+
+## Assessed inputs and history
+
+| Identity | Value / scope |
 | --- | --- |
-| Task ID | `avoid-additional-properties` |
-| Swagger linter(s) | `AvoidAdditionalProperties` |
-| TypeSpec linter target(s) | `@azure-tools/typespec-azure-resource-manager/arm-no-record` |
-| Candidate commit (`Azure/typespec-azure:main`) | `216ccf8e69c96faa956791399edc4fe648bd70d9` |
-| Core submodule commit | `c2b1bf62972de761df5aefe4337d611dc5e25c34` |
-| Frozen specs commit (`Azure/azure-rest-api-specs`) | `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` |
-| Specs preservation ref (`msyyc/azure-rest-api-specs`) | `evidence/shared-swagger-baseline-20261117-source` |
-| Shared Swagger baseline ID | `swagger-arm-20261117-6eeeaa99` |
-| Baseline discovery metadata commit | `2c35e1f6a7139768b03234983ad201d8fefa4d0b` |
-| Baseline content identity | `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8` |
-| Baseline reuse policy | `frozen-reference` (Swagger reused without regeneration) |
-| Execution mode | Single-pass `--batch-manifest`, `--scope source`, `--native-mode target-only`, `--capture-suppressed true` |
-| Tooling branch / commit | `Azure/typespec-azure:feat/native-coverage-batch-evidence` (`9355a41850`) |
-| Assessed projects | `490 / 490` (`0` unassessed, `0` compile failures) |
+| Mapping | `AvoidAdditionalProperties` → `@azure-tools/typespec-azure-resource-manager/arm-no-record` |
+| Candidate source tree | `c8d430676400243bc9c7c141b1a3b407bc039ed4`; committed source [`5afcb971e768`](https://github.com/Azure/typespec-azure/commit/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2) |
+| Rule TypeScript SHA-256 | `6d838c5f493f1a0433b1ef451522d193abaa9557100108ec31fb0af5c507d7c2` |
+| Loaded rule JavaScript SHA-256 | `a2d2132c38c3ff4841cbd081109a73dbb8065f127ba8f2549a669c86b9f7136f` |
+| Candidate compiler / core | `1.19.0` / `b2a2faf41ffed43c2cb790c14691709c2b090c2a` |
+| Candidate artifacts | 20 tarballs; 19 unchanged subtree/payload reuses, only ARM rebuilt; source-to-payload receipt remains required |
+| Frozen specs | `Azure/azure-rest-api-specs` at `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` |
+| Source preservation | `msyyc/azure-rest-api-specs:evidence/shared-swagger-baseline-20261117-source` at the same SHA |
+| Shared Swagger baseline | `swagger-arm-20261117-6eeeaa99` |
+| Descriptor metadata commit | `2c35e1f6a7139768b03234983ad201d8fefa4d0b` |
+| Baseline identity | `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8` |
+| Policy | `frozen-reference`; retained latest-emitted API-version Swagger versus unprojected TypeSpec `source` mode |
+| Execution | `target-only`, suppression capture enabled, concurrency 4, native-stage budget 7,200 seconds excluding baseline preparation/post-I/O |
+| Native PR/base | [Azure/typespec-azure#6460](https://github.com/Azure/typespec-azure/pull/6460), user-required `release/december-2026` |
 
-## Quantitative Summary (Suppression-Inclusive)
+The older baseline producer and candidate compiler/library closure differ. Frozen-reference reuse assumes backward compatibility; it neither proves identical Swagger emission nor relabels old Swagger as candidate output.
 
-| Metric | Value |
-| --- | ---: |
-| Swagger raw diagnostics | 1535 |
-| Swagger file-independent JSON paths | 1121 |
-| TypeSpec configured diagnostics | 0 |
-| TypeSpec captured suppressed diagnostics | 1755 |
-| TypeSpec suppression-inclusive total | 1755 |
-| Swagger affected projects | 275 |
-| TypeSpec suppression-inclusive projects | 363 |
-| Same-project overlap (suppression-inclusive) | 266 |
-| Swagger-only projects | 9 |
-| TypeSpec-only projects | 97 |
-| Projects with equal raw counts | 265 / 490 |
-| Sum of Swagger-higher project excesses | 533 |
-| Sum of TypeSpec-higher project excesses | 753 |
+Historical observations remain distinct:
 
-## Detailed Causal Notes and Witnesses
+- The existing `batch-20261215` committed run contains 1,535 Swagger and 1,755 unfiltered TypeSpec findings on the older compiler/source closure. The old report also had inconsistent project-count prose; its immutable [historical note](https://github.com/msyyc/typespec-azure/blob/062d03512b89851055284df9727acc3e7e6f60a7/migration-evidence/tasks/avoid-additional-properties/migration.md) and underlying run files must be retained, not treated as this source assessment.
+- `full-native-001` assessed snapshot `64d4989436ccf90466dbb6031e02e46a5016d7e8`: 490 completed projects; `127 + 1,833 = 1,960` TypeSpec findings; 274 overlaps, one Swagger-only Chaos project; directional excesses `+388/-813`. It exposed the remaining resource-template body bug and does not validate the repaired source.
+- Completed `full-native-002` workers contain four additional configured findings, one each in ApiManagement `ContentItemContract`, Chaos `Target`, DataFactory `GlobalParameterResource`, and IoTHub `EventHubConsumerGroupInfo`. All four are project resource models supplying a dictionary through `ProxyResource<...>`. The [actual additions](evidence-data/new-findings-versus-001.json) retain exact source and capture identities.
 
-- **All 9 Swagger-only projects (21 raw Swagger diagnostics, 0 TypeSpec diagnostics):**
-  1. `Microsoft.AzureDataTransfer/AzureDataTransfer` (3): `models.tsp:868` `model InternalMetadataProperties { ...Record<unknown>; }` (spread populates `model.indexer`, not `baseModel`/`sourceModel`).
-  2. `Microsoft.Chaos/Chaos` (1): `definitions.Target.properties.properties` (`additionalProperties: {}`).
-  3. `Microsoft.KubernetesConfiguration/extensions` (6): `models.tsp:160,167` `configurationSettings?: Record<string> | null` — even carries `#suppress "@azure-tools/typespec-azure-resource-manager/arm-no-record"` that never fired.
-  4. `Microsoft.KubernetesConfiguration/operations` (1): `OperationStatusResult.properties.properties` (`additionalProperties: { type: "string" }`).
-  5. `Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi` (5): `models.tsp:634` `model ComponentEventDetails { ...Record<unknown>; }`.
-  6. `Microsoft.ResourceGraph/ResourceGraph/ResourceChanges` (1): `ResourceGraphCommon.ErrorDetails` (shared common model using `...Record<unknown>`).
-  7. `Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi` (1): `ResourceGraphCommon.ErrorDetails`.
-  8. `Microsoft.ResourceGraph/ResourceGraph/ResourceHistory` (2): `ResourceGraphCommon.ErrorDetails` and `ResourcesHistoryResult`.
-  9. `Microsoft.Resources/resourceValidator` (1): `ResourceValidationRequestResource` (`additionalProperties: {}`).
-- **Proposed follow-up action (not applied in this evidence-only run):** Update `packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts` to also inspect `model.indexer` (excluding `Record` itself) and union variants inside `modelProperty`.
+The legacy broad gist/category report is not the population baseline for this repair. No new claim is inferred from its migration-disposition categories or its aggregate population; the historical per-rule coverage and the frozen shared baseline supply this assessment's observations.
 
-## Top Project Differences
+## Original and TypeSpec check contracts
 
-| Project | Swagger raw | Swagger paths | TypeSpec configured | TypeSpec suppressed | TypeSpec total | Swagger - TypeSpec |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `specification/sql/resource-manager/Microsoft.Sql/SQL` | 341 | 11 | 0 | 26 | 26 | +315 |
-| `specification/network/resource-manager/Microsoft.Network/Network/Network` | 94 | 11 | 0 | 27 | 27 | +67 |
-| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory` | 121 | 121 | 0 | 60 | 60 | +61 |
-| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices` | 78 | 78 | 0 | 37 | 37 | +41 |
-| `specification/billing/resource-manager/Microsoft.Billing/Billing` | 2 | 2 | 0 | 38 | 38 | -36 |
-| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup` | 22 | 22 | 0 | 48 | 48 | -26 |
-| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB` | 5 | 5 | 0 | 27 | 27 | -22 |
-| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure` | 2 | 2 | 0 | 23 | 23 | -21 |
-| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault` | 0 | 0 | 0 | 17 | 17 | -17 |
-| `specification/automation/resource-manager/Microsoft.Automation/Automation` | 24 | 24 | 0 | 38 | 38 | -14 |
-| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions` | 3 | 3 | 0 | 17 | 17 | -14 |
-| `specification/portalservices/resource-manager/Microsoft.PortalServices/extensions` | 4 | 4 | 0 | 18 | 18 | -14 |
-| `specification/batch/resource-manager/Microsoft.Batch/Batch` | 0 | 0 | 0 | 13 | 13 | -13 |
-| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid` | 2 | 2 | 0 | 15 | 15 | -13 |
-| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter` | 5 | 5 | 0 | 17 | 17 | -12 |
+The installed `@microsoft.azure/openapi-validator-rulesets` `2.2.6` `dist/spectral/az-arm.js:255-267` was read directly and agrees with [upstream pinned implementation](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/az-arm.ts#L304-L321):
 
-_Showing top 15 of 225 differing projects; full 490-project breakdown is in [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json)._
+```text
+given: $.definitions..[?(@property !== 'tags' && @property !== 'delegatedResources' && @property !== 'userAssignedIdentities' && @ && @.additionalProperties)]
+resolved: false
+formats: OAS2
+then: falsy
+```
 
-## Replay and Recovery
+The predicate selects truthy `additionalProperties`, including `{}`; `false` is not selected. Exact case-sensitive immediate keys are exempt anywhere under `definitions`; their whole descendant subtrees are not exempt. Thus a dictionary at `tags.nonTags` may still be selected.
 
-1. Recover the immutable shared Swagger baseline descriptor at `msyyc/azure-rest-api-specs` commit `2c35e1f6a7139768b03234983ad201d8fefa4d0b` (`.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json`) and fetch its checksummed release asset `swagger-arm-20261117-6eeeaa99.tar.gz` via `shared_baseline.py fetch`.
-2. Check out `Azure/azure-rest-api-specs` at `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` (or `msyyc/azure-rest-api-specs` ref `evidence/shared-swagger-baseline-20261117-source`).
-3. Build and pack the 20-package official Azure (`0.74.0`) + core (`1.18.1`) closure from `Azure/typespec-azure` commit `216ccf8e69c96faa956791399edc4fe648bd70d9` (core `c2b1bf62972de761df5aefe4337d611dc5e25c34`).
-4. Run `native-coverage.ts` from `packages/typespec-lintdiff` (on `feat/native-coverage-batch-evidence` at `9355a41850`) with `--baseline-run <verified-baseline> --baseline-policy frozen-reference --scope source --native-mode target-only --capture-suppressed true`.
-5. Raw per-project counts and member observations are preserved in [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json).
+The assessed TypeSpec source `packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts` was read directly with its tests:
+
+- `containsRecord` uses standard/compiler type identity, anonymous unions and array element types; ordinary named models own their findings rather than repeating them at every use.
+- `checkModel` walks model-is/spread source models, retains named owners and dictionary-spread diagnostics, and limits the resource fallback to a project ARM resource with library-located `properties` and a dictionary type.
+- Operation returns, model properties/parameters, named union variants, model-is/base sources and dictionary spreads retain their actual message families.
+- Library-managed tags/identity remain compliant controls, but no blanket name exemption for authored `tags`, `delegatedResources` or `userAssignedIdentities` is introduced.
+
+This explains policy differences; it is not a full Swagger-equivalence claim or approval to retire external-schema behavior.
+
+## Repaired dictionary shapes
+
+These are actual pinned excerpts and retained schema fragments, not invented examples. [Code-backed witness records](evidence-data/code-backed-witnesses.json) retain source hashes, lines and exact selected schema paths. Routine matching controls belong in the test inventory, not difference totals.
+
+### Dictionary spread
+
+- **Classification/status:** formerly missing TypeSpec authored shape; repaired in controls and captured worker observations.
+- **Project/source:** `Microsoft.AzureDataTransfer/AzureDataTransfer`, `models.tsp:868-869`.
+
+```typespec
+model InternalMetadataProperties {
+  ...Record<unknown>;
+```
+
+The retained `definitions.InternalMetadataProperties` schema has truthy `additionalProperties: {}`. The historical zero-warning project had three Swagger findings; current workers capture three TypeSpec findings. This is observed shape coverage, not an inference that arbitrary equal totals are paired defects.
+
+### Nullable and array-wrapped dictionaries
+
+`Microsoft.KubernetesConfiguration/extensions/models.tsp:160` contains:
+
+```typespec
+configurationSettings?: Record<string> | null;
+```
+
+It already had an authored `arm-no-record` suppression; the old implementation never produced the corresponding warning. Current workers capture six suppressed dictionary findings in this project. Saved schema paths include the dictionary `configurationSettings` nodes.
+
+`Microsoft.Advisor/Advisor/models.tsp:734-736` contains:
+
+```typespec
+@identifiers(#[])
+actions?: Record<unknown>[];
+```
+
+The retained `RecommendationProperties.properties.actions.items` node is an object with `additionalProperties`. The current worker records the array-target dictionary warning. No property-name-only pairing is used to generalize this example to all source/emission instances.
+
+**Coverage status:** the formerly missing spread/anonymous-union/array families have violating and compliant executed controls plus these real-source witnesses. **Analysis/proposed action:** retain the focused repair and canonical regressions; no count-equalization edit is proposed. All nine historically zero-warning projects now have captured findings, including the Chaos witness below; these project observations do not establish exhaustive defect correspondence.
+
+## Resource-properties fallback
+
+- **Classification/status:** missing authored resource-body dictionary in the first candidate; repaired in controls and captured workers.
+- **Project/API/source:** `Microsoft.Chaos/Chaos`, `2026-11-01`, `target.models.tsp:20`.
+
+```typespec
+model Target is Azure.ResourceManager.ProxyResource<Record<unknown>, false> {
+```
+
+Retained `definitions.Target.properties.properties` excerpt:
+
+```json
+{
+  "type": "object",
+  "additionalProperties": {},
+  "description": "The properties of the target resource.",
+  "x-ms-client-flatten": true
+}
+```
+
+| Engine | Observed result |
+| --- | --- |
+| Swagger linter | One dictionary diagnostic. |
+| First TypeSpec candidate | Zero; the project resource's dictionary type retained the library field's location. |
+| Current completed worker | One configured finding on authored `Target`; no suppression is fabricated. |
+
+**Coverage status:** this resource-body surface is covered by the narrow fallback. **Analysis/proposed action:** retain project/resource/location restrictions and controls for Proxy/Tracked resource arguments, defined properties, named ownership, copies, independent resources, suppression and configured activation. Do not traverse or diagnose all library properties globally. The other three added real findings retain their exact dictionary resource argument in source; generic source traversal is independently reviewed and tested.
+
+## DeviceRegistry
+
+- **Classification/status:** count-only source/update/copy multiplicity; no further missing authored dictionary check found in the independent investigation.
+- **Project/API:** `Microsoft.DeviceRegistry/DeviceRegistry`, `2026-11-02-preview`.
+
+`common/deviceAttributeTypes.tsp:111`:
+
+```typespec
+compatibilityProperties?: Record<string>;
+```
+
+Retained `definitions.AgentInfo.properties.compatibilityProperties` excerpt:
+
+```json
+{
+  "type": "object",
+  "additionalProperties": { "type": "string" },
+  "description": "Properties used to determine compatibility with available updates."
+}
+```
+
+The investigated 21 dictionary sites produce **31** Swagger diagnostics: 21 authored sites plus ten Update occurrences. TypeSpec workers capture **26** original-check warnings: 21 source sites plus five copied-source warnings. The five repeated source locations are `assets.tsp:99`, `properties/ns_assetProperties.tsp:78`, `properties/ns_deviceProperties.tsp:53`, `properties/ns_discoveredAssetsProperties.tsp:70`, and `properties/ns_discoveredDeviceProperties.tsp:40`. They are preserved as distinct diagnostics, not deduplicated because locations agree.
+
+Two additional captured `tags` findings are outside this original comparison: `SchemaProperties.tags` is immediate-key exempt, while the removed `PolicyUpdate.tags` declaration is absent from retained Swagger. Hence original-policy difference `31 - 26 = +5`; configured audit difference `31 - (26 + 2) = +3`. **Analysis/proposed action:** preserve source/update/copy units, keep all observations, and do not add a check to equalize raw totals.
+
+## Selector collision
+
+- **Classification/status:** Swagger selector artifact; proposed non-duplication, not an approved rule retirement.
+- **Project/API/source:** `Microsoft.SecurityInsights/SecurityInsights`, `2025-10-01-preview`, `models.tsp:7147,7180`.
+
+```typespec
+additionalProperties?: Record<string> | null;
+```
+
+The actual `RecommendationProperties` and `RecommendedSuggestion` schemas each contain a properties-map key literally named `additionalProperties`, whose schema itself contains truthy `additionalProperties`. The saved paths include both:
+
+```text
+definitions.RecommendationProperties.properties
+definitions.RecommendationProperties.properties.additionalProperties
+definitions.RecommendedSuggestion.properties
+definitions.RecommendedSuggestion.properties.additionalProperties
+```
+
+The recursive predicate therefore selects the two containing maps as well as the two dictionary schemas. Current workers capture 33 suppressed dictionary findings; Swagger reports 35, with the two extra map hits. **Coverage status:** authored dictionary checks are observed; parent-map duplication is not an additional authored defect. **Analysis/proposed action:** do not manufacture a duplicate TypeSpec warning for these selector hits; reviewers retain the policy decision.
+
+## PATCH multiplicity
+
+- **Classification/status:** count-only normal/Update schema emission; no additional source check proposed.
+- **Project/API/source:** `Microsoft.RedHatOpenShift/hcpopenshiftclusters`, `2026-10-01`, `hcpCluster-models.tsp:576,583`.
+
+```typespec
+controlPlaneOperators: Record<UserAssignedIdentityResourceId>;
+```
+
+```typespec
+dataPlaneOperators: Record<UserAssignedIdentityResourceId>;
+```
+
+Both use `@visibility(Lifecycle.Read, Lifecycle.Create, Lifecycle.Update)`. Retained `UserAssignedIdentitiesProfile` and `UserAssignedIdentitiesProfileUpdate` each contain both dictionary properties with `additionalProperties: {"$ref":"#/definitions/UserAssignedIdentityResourceId"}`.
+
+| Engine | Observed result |
+| --- | --- |
+| Swagger linter | Four diagnostics: two fields in normal plus Update schemas. |
+| TypeSpec linter | Two captured suppressed diagnostics on the authored fields. |
+
+**Coverage status:** both authored operator dictionary checks are observed. **Analysis/proposed action:** retain `4 - 2 = +2` as emission multiplicity; no additional TypeSpec diagnostic is required solely for the standard PATCH-generated schemas.
+
+## External reference
+
+- **Classification/status:** external Swagger findings without an authored dictionary counterpart; original-check coverage is not demonstrated.
+- **Project/API/source:** `Microsoft.Security/Security/BatchPricingsAPI`, `2026-07-01`, `models.tsp:18-19`.
+
+```typespec
+@useRef("./pricings.json#/definitions/PricingProperties")
+model PricingPropertiesReference {}
+```
+
+The retained referenced `pricings.json` contains `Extension.additionalExtensionProperties`:
+
+```json
+{
+  "type": "object",
+  "additionalProperties": {},
+  "description": "Property values associated with the extension."
+}
+```
+
+| Engine | Observed result |
+| --- | --- |
+| Swagger linter | Two occurrences of this external dictionary. |
+| TypeSpec linter for the same check | Zero: the authored placeholder has no dictionary field. |
+| Separate captured TypeSpec finding | One suppressed `Security/Common/main.tsp:319` `tags` warning; unrelated and excluded. |
+
+**Coverage status:** not demonstrated by the empty placeholder; project overlap receives no original-check coverage credit. **Analysis/proposed action:** retain external-file findings and this attribution limit. There is no evidence for adding JSON/reference parsing to the TypeSpec production rule. Any narrower policy or separate external-schema responsibility requires reviewer ownership/approval, not automatic retirement.
+
+## Multi-file attribution limit
+
+- **Classification/status:** observed repeated input occurrences with unresolved exact source correspondence.
+- **Projects/API:** SQL `2026-08-01-preview`; Network `2026-03-01`.
+
+SQL has **341** raw observations across **111** recorded input files and **11** file-independent paths; 330 observations have `sourceAttribution: input-fallback`. For example:
+
+```typespec
+results: Record<string[][]>;
+```
+
+This is actual SQL source at `models.tsp:6753` (also another independently located target at `:6781`), not an asserted unique source pairing for all occurrences of `DatabaseSqlVulnerabilityAssessmentBaselineSetProperties.results`. Its retained schema describes an object whose additional values are arrays of string arrays.
+
+Network has **94** observations across **11** recorded input files and **11** file-independent paths; 83 observations use input-fallback attribution. Its source at `models.tsp:19444` contains:
+
+```typespec
+context?: Record<string>[];
+```
+
+Retained `ConnectivityIssue.properties.context.items` contains `{"type":"object","additionalProperties":{"type":"string"}}`; that path occurs 16 times in observations. Current TypeSpec workers capture 26 SQL and 30 Network unfiltered warnings.
+
+**Coverage status:** dictionary predicates and repeated emitted occurrences are observed, but exact source-to-each-input correspondence remains unassessed. **Analysis/proposed action:** preserve all `+315`/`+64` configured project gaps and fallback identities. Neither the repeated property names nor the 11-path summaries prove that all occurrences are equivalent defects. No universal deduplication or count-equalization fix is proposed.
+
+## Immediate-name exemption
+
+- **Classification/status:** stricter TypeSpec authored-name policy; original-check attribution must not be inferred wholesale.
+- **Project/source:** `Microsoft.KeyVault/KeyVault/models.tsp:1673`.
+
+```typespec
+tags?: Record<string>;
+```
+
+Retained schemas include `tags` nodes with `additionalProperties: {"type":"string"}`; the Swagger selector excludes the immediate `tags` node. The TypeSpec worker records this authored dictionary warning under its existing rule policy. This is not original Swagger check coverage merely because both rules are mapped.
+
+**Coverage status:** actual policy difference, with no blanket authored-name exemption added. **Analysis/proposed action:** retain TypeSpec policy and ledger evidence; do not automatically classify every source line named `tags` as an excluded emitted node without checking the source/version/encoding relationship. The exact case-sensitive exemption does not exempt deeper descendants such as `tags.nonTags`.
+
+## Source scope and unattributed findings
+
+All **99 TypeSpec-only projects**, totaling **230** captured diagnostics, are retained in the population/source ledgers. Their source-line syntax hints are 180 `tags`, 27 `userAssignedIdentities`, and 23 other targets. These hints are not a correspondence algorithm or a blanket exclusion ledger. The saved wire enumeration found no eligible dictionary nodes for these projects, but wire-node enumeration does not pair source findings to Swagger diagnostics.
+
+Representative actual source/version gap:
+
+```typespec
+@removed(Versions.v2025_06_01)
+@summary("The user-specified tags associated with the pool.")
+resourceTags?: Record<string>;
+```
+
+This is `Microsoft.Batch/Batch/models.tsp:2248-2250`. The unprojected TypeSpec program retains the declaration; the latest retained Swagger comparison has no corresponding `resourceTags` dictionary node. The version decorator, rather than a fabricated emitted schema excerpt, is the evidence for why this source needs version-scope treatment.
+
+Other non-name-hint findings include shared `Insights/Common/main.tsp` dictionaries imported by several programs, Migrate Waves common models, a named HealthBot identity dictionary, an Edge type-changed property, Relay source flattening, SecurityConnectorsDevOps source models and StorageMover's `ArbitraryProperties`. Their exact source snippets remain available for every observation. Same-project zero Swagger observations are real configured results, not inferred compilation failures.
+
+**Coverage status:** source-policy reach is observed; full original-policy warning attribution remains unassessed. **Analysis/proposed action:** preserve all 1,899 unknown-scope findings, their opposing differences and recorded source/version evidence. Do not label all unmatched findings defects, compliant behavior, approved retirement or out of scope. Missing exact attribution does not by itself justify a production edit or another corpus run.
+
+## Validation and test mapping
+
+The following are coordinator-confirmed results at the assessed source content; public raw/sanitized receipts must be bound before publication. These are not claims about later PR CI or consumer repositories.
+
+| Gate | Actual result / scope |
+| --- | --- |
+| Owning package | All 1,504 tests passed in the authorized final rerun, including 40 target-rule cases, at the original 10-second test/hook limits and `--maxWorkers=1`. |
+| Original required failure | Earlier run had 1,503 passes and one unchanged `no-unsafe-patch-body-properties` beforeEach hook timeout. Preserve the failure; no environmental cause is established. |
+| Explicitly authorized diagnostic | Measured maximum hook 6,057 ms; no hook increase was justified. The ignored compiler testing probe was restored byte-exact. |
+| Injected final controls | 22 actual cases passed, preserving configured/suppressed counts and installed rule JavaScript hash. |
+| Portable controls | 41 passed; six predeclared resource-group-framework nonapplicable fixtures are excluded, not credited as passes. |
+| Other package gates | ARM build, root lint/format, eight actual documentation examples, 33 ruleset tests and Chronus passed. |
+| Independent semantic review | Retained reviewer cleared generic source traversal and the narrowly library-located resource-body fallback. Final evidence/source review is still required. |
+| Corpus finalization | 490 successful worker receipts, zero worker failures/unmatched configured findings; final manifest and post-verification passed. |
+
+Canonical committed tests: [direct/is/extends/library tags](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L39-L214); [spread and anonymous wrappers](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L221-L283); [ordinary models and diagnostic ownership](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L285-L369); [library identity and operation templates](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L371-L410); [generic source ownership](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L412-L468); [resource-body fallback and controls](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L470-L559). All anchors come from the committed source; no tests were rerun for binding.
+
+## Recovery and publication plan
+
+No evidence has been staged, committed, uploaded or pushed. The stable report branch/path remains:
+
+`msyyc/typespec-azure:evidence/avoid-additional-properties`, `migration-evidence/tasks/avoid-additional-properties/migration.md`.
+
+The prepared archive `arm-no-record-6460-full-native-002-5afcb971e768.tar.gz` contains sanitized complete diagnostic shards, actual candidate/control receipts and 20 package tarballs. Its proposed release `evidence-arm-no-record-6460-20261221-5afcb971e768` is not created/uploaded. [Exact artifact/input metadata](runs/full-native-002/artifacts.json) distinguishes local checksums from download success. It must not include the copied baseline dataset, dependencies, machine-specific paths, raw `log.txt`/`rawlog.txt`, secrets or private consumer evidence. Raw originals remain retained locally; raw hashes and LF-normalized published hashes must be recorded separately and checked against actual Git blob bytes.
+
+Recovery has three separate claims:
+
+1. **Read saved evidence:** retrieve the committed report and checksummed downloadable observations.
+2. **Reanalyze saved observations:** use the dependency-free helper with recovered `manifest.json`, actual `coverage.json` and all 490 `native-<index>.json` shards. The helper has no original development/session path dependency. Historical and final 490-worker saved-observation arithmetic checks passed; final fresh-checkout/download recovery has not yet been performed.
+3. **Regenerate coverage:** retain exact tooling, source/core/compiler, specs, package, dependency/profile and command identities. No further full TypeSpec or Swagger execution is authorized or claimed. A saved-observation replay does not validate another full generation.
+
+After coordinator approval, publication must reconcile the exact remote evidence head, verify staged inventory/whitespace and committed blob hashes, upload a uniquely identified immutable archive without uncertain automatic retry, perform a fresh downloaded-evidence checkout/reanalysis and exact cleanup, run the authoritative committed-link report validator, push without force and read back stable/immutable URLs. Any initial remote publication needed to make fresh recovery possible must be explicitly marked recovery-pending; publish the successful recovery receipt only afterward. Source C, evidence E, release tag/asset URL and replay success must not be fabricated.
+
+## Gap analysis and decision
+
+The focused repair has code-backed control and real-source evidence for the formerly missed authored dictionary shapes, generic source ownership and resource-body fallback. Current workers close the historically zero-warning Chaos project and preserve distinct source diagnostics. These observations support review of the focused source repair, not an unconditional migration verdict.
+
+Swagger selector collisions and normal/Update emission explain investigated count differences without requiring extra authored dictionary checks. BatchPricings remains an external-schema case without an authored counterpart, and SQL/Network exact occurrence attribution and the full original-policy TypeSpec subset remain unassessed. No unapproved restriction is presented as retirement, no unknown finding is silently excluded, and no known required failure is discarded.
+
+Reviewers retain acceptance, policy ownership and any external-schema disposition. Runner post-verification and final saved-observation replay passed. Final source binding passed. Required reviews, uploaded-archive/fresh-checkout recovery, committed-link report validation and publication remain incomplete gates.
+
+## Content-bound publication metadata
+
+Large source/member diagnostic arrays and the complete scope ledger are retained in the checksummed downloadable-asset payload, not committed as multi-megabyte Git files. Relative JSON links are explicit download/member indexes, with exact member size/hash and record counts; they do not impersonate the archived diagnostic arrays. The compact ledger retains every assessed included/excluded observation ID and aggregate unknown-scope count; the complete 1,964-row ledger is archived. No scope decision or raw diagnostic was removed from evidence.
+
+[Source binding](runs/full-native-002/source-binding.json) retains C, the assessed working-tree base/diff/four file hashes, exact Git blobs and package payload identity. [Public validation receipts](runs/full-native-002/validation/final-package-gate.json) preserve original limits and separate historical failure. Initial evidence E is explicitly recovery-pending. A verified remote download/fresh checkout, arithmetic replay, verification checkpoint and exact cleanup must precede recovery receipt E2. Neither E/E2 nor upload/download success is asserted by this prepared bundle.
