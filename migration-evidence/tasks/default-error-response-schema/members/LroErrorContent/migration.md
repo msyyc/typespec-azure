@@ -63,4 +63,4 @@ sum **3,210**; 477 projects have equal counts. See the [complete ledger](../../r
 
 - **Inputs:** [Candidate/source closure](../../runs/issue-6446-20261221/candidate.json), [frozen run](../../runs/issue-6446-20261221/manifest.json); no Swagger validation was rerun.
 - **Counting evidence:** [All investigated causes](../../runs/issue-6446-20261221/investigation-summary.json), [unmarked gaps](../../runs/issue-6446-20261221/unmarked-explicit-gaps.json), and [all TypeSpec-only LRO findings](../../runs/issue-6446-20261221/native-only-lro.json).
-- **Validation:** [Checks and remaining publication/review gates](../../runs/issue-6446-20261221/validation.json). The shared TypeSpec warnings are counted only once in the group report.
+- **Validation:** [Checks, reviews and CI scope](../../runs/issue-6446-20261221/validation.json). The shared TypeSpec warnings are counted only once in the group report.

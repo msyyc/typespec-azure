@@ -57,4 +57,4 @@ The [complete ledger](../../runs/issue-6446-20261221/project-accounting.csv) ret
 
 - **Inputs:** [Shared candidate](../../runs/issue-6446-20261221/candidate.json), [baseline/run](../../runs/issue-6446-20261221/manifest.json); source/latest-version populations are not identical.
 - **Counting evidence:** [Shared investigation](../../runs/issue-6446-20261221/investigation-summary.json) and full retained observations in [assets](../../runs/issue-6446-20261221/assets.json); source annotation reuse is hash-verified against current diagnostics.
-- **Validation:** [Current package, artifact, example and review status](../../runs/issue-6446-20261221/validation.json). These member counts must not be added to the shared rule's LRO counts.
+- **Validation:** [Checks, reviews and CI scope](../../runs/issue-6446-20261221/validation.json). These member counts must not be added to the shared rule's LRO counts.
