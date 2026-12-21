@@ -1,6 +1,6 @@
 {
   "sourceTree": "777b0fec3ee3bce20042c0ef76b9baf55110bf38",
-  "status": "All required local source/package/artifact/full-population/report/recovery checks passed; native publication and independent A/B GitHub checkpoints pending.",
+  "status": "Required local source/package/artifact/full-population/report/recovery checks and native draft publication verified; independent A/B GitHub checkpoints pending.",
   "permanentTests": {
     "newDefinitions": 6,
     "newExecutions": 9,
@@ -120,7 +120,7 @@
     "development-review": "not-run",
     "release-readiness-review": "not-run"
   },
-  "consumerCi": "Not claimed; coordinator-owned initial CI/companion assessment follows actual native PR publication.",
+  "consumerCi": "Public External Integration was in progress at initial handoff; coordinator owns attribution and public/private companion assessment. No private dispatch/evidence or green consumer CI claimed.",
   "supplemental": {
     "repositoryWideBuildAndTests": "not-run; targeted native contract selected",
     "websiteBuild": "not-run; authoritative CI job"
@@ -205,5 +205,15 @@
       "sha256": "c791c2d6437e1bef2e203c37de5cf388875f534ab74e387f8dbe44c7672bfcba",
       "location": "Ignored local task storage; raw machine-specific execution logs are not published."
     }
-  ]
+  ],
+  "nativePublication": {
+    "url": "https://github.com/Azure/typespec-azure/pull/6478",
+    "repository": "Azure/typespec-azure",
+    "base": "main",
+    "headRepository": "Azure/typespec-azure",
+    "headRef": "fix/use-standard-error-project-target-6446",
+    "headSha": "c162e34ba4f2f9550a4c0c9dbd213bd96194b264",
+    "draft": true,
+    "state": "open"
+  }
 }
