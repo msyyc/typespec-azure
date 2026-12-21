@@ -87,12 +87,14 @@
     "reportPath": "migration-evidence/tasks/avoid-additional-properties/migration.md",
     "sourcePR": "https://github.com/Azure/typespec-azure/pull/6460",
     "base": "release/december-2026",
-    "status": "source C pushed/read back; evidence not staged/committed/uploaded/pushed; content approval pending"
+    "status": "E1 and C1 archive published/recovered; A changes recommended; this E2 metadata update is pending approval",
+    "initialEvidenceCommit": "9add5707a63e55630509e05a5be53f6a03413d7d"
   },
   "recovery": {
-    "read": "pending fresh remote checkout/download",
-    "reanalysis": "local final observations passed; fresh-checkout replay pending",
-    "regeneration": "not executed or authorized"
+    "read": "passed from fresh remote E1 and actual asset download/hash",
+    "reanalysis": "passed with committed helper/expected counts; exact cleanup passed",
+    "regeneration": "not executed or authorized",
+    "receipt": "runs/full-native-002/recovery.json"
   },
   "ordinaryCorrectionBudget": {
     "used": 10,
@@ -101,5 +103,35 @@
   "supplementalCorrectionBudget": {
     "used": 1,
     "limit": 1
+  },
+  "remainingGates": [
+    "coordinator approval of this exact E2 metadata diff",
+    "E2 committed blob/report validation, normal push and readback",
+    "coordinator-owned applicable GitHub A/B reviews and consumer assessment"
+  ],
+  "publicReview": {
+    "A": {
+      "round": 1,
+      "reviewId": 6434109146,
+      "sourceCommit": "5afcb971e768ad8e5fc5dd5e4b91530a73412fa2",
+      "requestTimelineEventId": 40065620415,
+      "apiState": "COMMENTED",
+      "generatedRecommendation": "Changes recommended",
+      "restMappedComments": 3,
+      "localFixerAssessment": "pending; not valid/fixed verdict",
+      "clean": false,
+      "receipt": "runs/full-native-002/review-A-round1.json"
+    },
+    "B": {
+      "complete": false,
+      "state": "not credited by evidence publisher"
+    }
+  },
+  "assessmentState": "C1 fully run/recovered; A changes recommended; future C2 unassessed",
+  "futureSource": {
+    "commit": null,
+    "coverageRun": "003 only if coordinator confirms a semantic source fix",
+    "C1CountsRelabeled": false,
+    "sourceFixerAssessment": "pending"
   }
 }
