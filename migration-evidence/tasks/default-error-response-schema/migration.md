@@ -1,50 +1,77 @@
-# DefaultErrorResponseSchema migration
+# Standard ARM error coverage
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-standard-error` is assessed against Swagger linter [`DefaultErrorResponseSchema`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/default-error-response-schema.md). Original migration linter PR: [Azure/typespec-azure#5451](https://github.com/Azure/typespec-azure/pull/5451).
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-standard-error` is assessed against Swagger linters
+[`DefaultErrorResponseSchema`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/default-error-response-schema.md) and [`LroErrorContent`](https://github.com/Azure/azure-openapi-validator/blob/a970d991d2785184d2786b85e0a345dc3f37bc25/docs/lro-error-content.md).
+Original implementation: [Azure/typespec-azure#5451](https://github.com/Azure/typespec-azure/pull/5451);
+additional mapping: [Azure/typespec-azure#6178](https://github.com/Azure/typespec-azure/pull/6178).
 
 ## 2. Coverage
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual default-payload findings (`5,119` selected-rule diagnostics minus `450` `missingErrorResponse` and `40` explicit-only payload checks = `4,629`; rule is disabled by default in `resource-manager.ts`, with `0` suppressed diagnostics across the `144` inspected projects).
+All **490 / 490** frozen ARM projects compiled successfully; none failed or were excluded.
+The single fresh source-program run explicitly enabled the selected TypeSpec rule and captured
+pre-suppression diagnostics across all 490 projects. Its `5,161` emitted warnings contain
+`4,674` warnings for the combined assessed checks; `450` missing-marked-response warnings and
+`37` explicit-only payload warnings outside the comparison profile are excluded.
+There were **0 captured suppressed warnings**. Shared warnings are counted once, not once per mapping.
 
 | Count                | Swagger linter | TypeSpec linter |
 | -------------------- | -------------: | --------------: |
-| Reported diagnostics |            762 |           4,629 |
+| Reported diagnostics |          4,940 |           4,674 |
 
-**Assessed coverage:** The `762` Swagger observations occupy `273` project/path/method contexts. Captured TypeSpec structural-default diagnostics match **268 / 273 (98.2%)** contexts across **18 / 19** overlapping projects, with **5 / 5 remaining structural misses** caused by inherited library operations (`Legacy.Operations<..., CustomError>`, tracked in [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446)). The TypeSpec linter also reports `4,248` stricter custom-default findings and `113` source-only operations; `HEAD` exemptions and unmarked malformed defaults remain documented limits.
+**Assessed coverage:** All **273 / 273** malformed-default project/path/method contexts now have
+predicate-backed TypeSpec findings, covering **19 / 19** Swagger-bearing projects.
+For LRO error references, **990 / 999** project/path/method/response-status contexts are matched;
+the remaining **9** are unmarked explicit 400/404 payloads. These are context observations,
+not equivalent-defect percentages. See the separate
+[default-schema](members/DefaultErrorResponseSchema/migration.md) and
+[LRO-reference](members/LroErrorContent/migration.md) assessments.
 
-**Analysis:** Forensic context-level reconciliation accounts for 100% of the `762 - 4,629 = -3,867` count gap with zero residual. Landing [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446) closes all `5` inherited-operation misses (`273 / 273` = 100% contexts and `19 / 19` projects); refresh this report after `#6446` is resolved. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Analysis:** The repair retains **42 additional warnings across 42 projects**, with no historical
+warning removed: five close the previously observed structural-default misses, while 37 enforce
+the already-existing standard-model policy on inherited provider operations with structurally
+valid custom errors. Source/latest-version, marked-error and model-identity boundaries remain;
+no full equivalence or Swagger-linter retirement is established.
+See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Grouped Swagger contexts use exact `(project, path, HTTP method)` tuples; both columns use the section 2 default-payload scope.
+Grouped checks use `(Swagger rule, project, path, method, response status)`.
+Both columns retain individual diagnostic occurrences within section 2's scope.
+The [complete project/group ledger](runs/issue-6446-20261221/difference-groups.md) preserves every differing project
+and both count directions.
 
-| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [`Network` input-associated repetition](evidence-details.md#repeated-input-associated-swagger-observations) | 528 / 39 | 39 | Malformed defaults are recognized (`39` vs. `39`); `+489` additional observations are Swagger multi-file repetition. **Coverage status:** covered. **Proposed action:** no code change recommended. |
-| [Inherited provider library operations (`Legacy.Operations`, `5` real misses)](evidence-details.md#inherited-library-operations-are-not-lint-targets) | 5 / 5 | 0 | `WorkBookOperations`, `DeviceProvisioningServices`, `HDInsight`, `IoTHub`, and `subscriptions` supply custom errors to `Legacy.Operations`; library `locationContext` drops diagnostics on `target: operation`. **Coverage status:** missing TypeSpec coverage. **Proposed action:** tracked in [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446). |
-| [Stricter standard-model identity (`CommonTypes.ErrorResponse`)](evidence-details.md#full-population-accounting) | 0 / 0 | 4,248 | Custom default models contain required `error.code`/`error.message` properties (passing Swagger) but warn under TypeSpec's exact standard-model identity policy. **Coverage status:** stricter TypeSpec policy. **Proposed action:** retain standard-model check. |
-| [SDK override declarations (`client.tsp`)](residual-evidence.md#sdk-overrides) | 0 / 0 | 46 | Authored SDK customizations outside the emitted HTTP service graph. **Coverage status:** source-scope population difference. **Proposed action:** retain source-scope check. |
-| [Declarations unavailable in selected latest API version](residual-evidence.md#version-availability) | 0 / 0 | 67 | Older/removed API-version declarations evaluated in unprojected source mode. **Coverage status:** source-scope population difference. **Proposed action:** retain unprojected source check. |
+| Difference (with evidence)                                                                         | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                                 |
+| -------------------------------------------------------------------------------------------------- | ----------------------------------: | --------------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Repeated observations and shared authored checks](evidence-details.md#matched-check-multiplicity) |                       4,931 / 1,263 |                                   1,199 | Predicate-backed contexts are covered. Raw repetition contributes +3,668; 65 cross-member overlaps share a warning, while one context has an extra authored warning. Keep all raw observations; no code change proposed. |
+| [Unmarked explicit LRO payloads](evidence-details.md#unmarked-explicit-payloads)                   |                               9 / 9 |                                       0 | Missing original check scope: eight 400 validation results and one 404 wrapper are unmarked. Keep the approved policy unchanged in this repair; any broader policy or retirement decision remains with guideline owners. |
+| [Stricter standard-model identity](evidence-details.md#standard-model-identity)                    |                               0 / 0 |                                   3,359 | Saved checks pass but custom payload types still violate TypeSpec's existing identity requirement. Retain the TypeSpec authoring requirement.                                                                            |
+| [SDK-only source declarations](evidence-details.md#source-population)                              |                               0 / 0 |                                      47 | Source-program population difference, including one explicit-only SDK customization. Retain source checking; do not treat these as emitted Swagger counterparts.                                                         |
+| [Unavailable latest-version declarations](evidence-details.md#source-population)                   |                               0 / 0 |                                      67 | Older/removed source declarations are absent from selected latest Swagger. Retain the declared source-mode boundary.                                                                                                     |
+| [Bodyless marked LRO errors](evidence-details.md#bodyless-errors-and-lro-metadata)                 |                               0 / 0 |                                       2 | TypeSpec requires a standard marked payload; the reference-only Swagger selector skips responses without `schema.$ref`. Retain the existing TypeSpec policy.                                                             |
 
-*(Another `229` authored contexts have `1` diagnostic from each linter and cancel.)*
-
-**Raw-count reconciliation:** **`762 - 4,629 = (528 - 39) + (5 - 0) + (0 - 4,248) + (0 - 46) + (0 - 67) = +489 + 5 - 4,248 - 46 - 67 = -3,867`** (per-project Swagger-higher excess `4`; TypeSpec-higher excess `3,871`; `0` unresolved residual; [project-accounting.csv](project-accounting.csv)).
+**Raw-count reconciliation:** `4,940 - 4,674 = (4,931 - 1,199) + 9 - 3,359 - 47 - 67 - 2 = 266`.
+Equivalently: `3,668 + 65 - 1 + 9 - 3,359 - 47 - 67 - 2 = 266`.
+Per-project Swagger-higher excess is **3,256**, TypeSpec-higher excess **2,990**, and total absolute
+difference **6,246**; the net 266 does not cancel those opposing differences.
+There are no unexplained accounting residuals.
 
 ## 4. Function-level coverage
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Marked default response lacks schema or nested `error`/`code`/`message` | Covered for linted marked defaults | Discriminating controls and `268 / 273` matched corpus contexts ([evidence-details.md](evidence-details.md#predicate-and-member-matrix)). |
-| Standard `CommonTypes.ErrorResponse` and supported aliases/nullables | Compliant | Owning tests, injected ARM-template control, and documentation examples pass. |
-| Custom default has `error`/`code`/`message` properties | Stricter TypeSpec policy | Standard model identity is required (`4,248` stricter findings). |
-| Inherited library operation has a malformed default (`Legacy.Operations`) | Missing — open issue ([Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446)) | `5` real corpus misses. |
-| `HEAD` operations or unmarked malformed defaults | Missing Swagger scope | Control-verified limits ([evidence-details.md](evidence-details.md#predicate-and-member-matrix)). |
+| Behavior                                                                                      | Result                                     | analysis                                                                                                                                                               |
+| --------------------------------------------------------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Authored interface customizes an inherited provider operation with a nonstandard marked error | Repaired                                   | [Current source and 42-warning delta](evidence-details.md#inherited-provider-repair); all five previously missed malformed defaults now report at authored interfaces. |
+| Marked malformed default schema                                                               | Covered in observed contexts               | All 273 frozen contexts match current payload predicates; HEAD and unmarked-response exceptions are not waived.                                                        |
+| Marked LRO default/explicit payload must use standard error                                   | Covered within the recorded source profile | 990 matched response contexts; source LRO metadata and emitted-reference selection remain different profiles.                                                          |
+| Unmarked explicit LRO error payload                                                           | Missing original check scope               | Nine observed 400/404 checks remain outside this rule's marked-error predicate; default warnings on the same operation are not credited for them.                      |
+| Standard error, aliases and nullable standard payloads                                        | Compliant                                  | Canonical tests, injected controls and final documentation examples pass.                                                                                              |
+| Structurally valid custom error or marked bodyless error                                      | Stricter TypeSpec requirement              | Existing standard-model/body policy is retained, not newly introduced by this repair.                                                                                  |
+| HEAD, unmarked malformed defaults and historical source versions                              | Explicit limits                            | [Discriminating controls and population receipts](evidence-details.md#validation-and-claim-map); no full Swagger parity claim.                                         |
 
 ## NOTES
 
-- **Inputs:** Candidate snapshot ([candidate.json](candidate.json)) and pinned `6eeeaa99` baseline ([inputs.json](inputs.json)); rule identical on `origin/main` `c626402264`.
-- **Counting evidence:** [assessment.json](assessment.json), [assets.json](assets.json), [residual-evidence.md](residual-evidence.md), [project-accounting.csv](project-accounting.csv), [difference-groups.md](difference-groups.md).
-- **Validation:** 490/490 projects assessed (suppression inspection covered `144` affected projects); rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Follow-ups:** [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446); refresh this report after the linked issue is resolved.
+- **Inputs:** [Candidate/source/artifact identities](runs/issue-6446-20261221/candidate.json), [run and baseline](runs/issue-6446-20261221/manifest.json): specs `6eeeaa99`, core `0c32d530`, immutable source tree `777b0fec`. This is a fresh TypeSpec run against saved Swagger, not Swagger regeneration.
+- **Counting evidence:** [Assessment](runs/issue-6446-20261221/assessment.json), [full project CSV](runs/issue-6446-20261221/project-accounting.csv), [investigation](runs/issue-6446-20261221/investigation-summary.json), and [portable assets](runs/issue-6446-20261221/assets.json). Suppression capture covers all 490 projects; default activation does not.
+- **Validation:** [Detailed checks and outstanding publication/review gates](runs/issue-6446-20261221/validation.json). Resource-manager remains disabled by default; library `all` remains enabled. Existing/default users can still be affected when they explicitly enable the rule.
+- **Follow-up:** For [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446). Consumer CI and companion proposals are separate from frozen coverage and are not represented as green CI.

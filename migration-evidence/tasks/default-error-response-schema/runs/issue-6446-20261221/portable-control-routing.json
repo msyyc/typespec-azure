@@ -1,0 +1,14 @@
+{
+  "source": "packages/typespec-lintdiff/test/harness/native-coverage-worker.test.ts",
+  "originalSha256": "d6534e5d3072f0fbe53fe9dc73604f159bc69de82f2a8426d06dc0d08285490b",
+  "executionCopySha256": "c3ea586a6eb0221eb3ac529e98c1156214a2a76afac218714d3b953dffca05ba",
+  "workerSha256": "737898f09d99a07fdaf28d4bc6470532175d2974ec4878b778168038cda29ca3",
+  "changes": [
+    "Use an exclusively owned evidence-local runtime instead of a system temporary directory.",
+    "Link each injected candidate package separately; never junction an entire node_modules directory.",
+    "Remove only those package links after execution; retain raw fixture inputs and receipts for evidence."
+  ],
+  "assertionsAndFixtures": "Unmodified.",
+  "selection": "All portable cases except the six resource-group-path-parameter cases, whose unrelated rule is not registered in the candidate.",
+  "runnerSelection": "--testNamePattern=^(?!.*evaluates injected resource-group rule:)"
+}

@@ -1,0 +1,430 @@
+[
+  {
+    "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/IotHubs/{resourceName}",
+    "verb": "delete",
+    "status": "404",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Devices.IotHubDescriptions.delete",
+        "sourceFile": "IotHubDescription.tsp",
+        "line": 115,
+        "variant": {
+          "type": "{ statusCode: 404, body: Microsoft.Devices.ErrorDetails }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 404,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Devices.ErrorDetails",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "code",
+                    "details",
+                    "httpStatusCode",
+                    "message"
+                  ],
+                  "errorProperties": [],
+                  "nestedPropertyPresence": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "path": "/providers/Microsoft.Management/managementGroups/{groupId}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentExtendedManagementGroup.validateAtManagementGroupScope",
+        "sourceFile": "DeploymentExtended.tsp",
+        "line": 526,
+        "variant": {
+          "type": "{ statusCode: 400, body: Microsoft.Resources.DeploymentValidateResult }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "path": "/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentsExtendedTenant.validateAtTenantScope",
+        "sourceFile": "DeploymentExtended.tsp",
+        "line": 304,
+        "variant": {
+          "type": "{ statusCode: 400, body: Microsoft.Resources.DeploymentValidateResult }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentExtendedSubscriptionGroup.validateAtSubscriptionScope",
+        "sourceFile": "DeploymentExtended.tsp",
+        "line": 718,
+        "variant": {
+          "type": "{ statusCode: 400, body: Microsoft.Resources.DeploymentValidateResult }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.validate",
+        "sourceFile": "DeploymentExtended.tsp",
+        "line": 897,
+        "variant": {
+          "type": "{ statusCode: 400, body: Microsoft.Resources.DeploymentValidateResult }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "path": "/{scope}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.Deployments.validateAtScope",
+        "sourceFile": "DeploymentExtended.tsp",
+        "line": 149,
+        "variant": {
+          "type": "{ statusCode: 400, body: Microsoft.Resources.DeploymentValidateResult }",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+    "path": "/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Resources/deploymentStacks/{deploymentStackName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentStacks.DeploymentStacksAtManagementGroup.validateStack",
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "variant": {
+          "type": "Microsoft.Resources.DeploymentStacks.ValidationBadRequestResponse<Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult>",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "systemData",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+    "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Resources/deploymentStacks/{deploymentStackName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentStacks.DeploymentStacksAtSubscription.validateStack",
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "variant": {
+          "type": "Microsoft.Resources.DeploymentStacks.ValidationBadRequestResponse<Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult>",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "systemData",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentStacks/{deploymentStackName}/validate",
+    "verb": "post",
+    "status": "400",
+    "swaggerRaw": 1,
+    "source": [
+      {
+        "operation": "Microsoft.Resources.DeploymentStacks.DeploymentStacksAtResourceGroup.validateStack",
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "variant": {
+          "type": "Microsoft.Resources.DeploymentStacks.ValidationBadRequestResponse<Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult>",
+          "markedError": false,
+          "responseResolutionDiagnostics": [],
+          "responses": [
+            {
+              "statusCodes": 400,
+              "bodies": [
+                {
+                  "bodyKind": "single",
+                  "type": "Microsoft.Resources.DeploymentStacks.DeploymentStackValidateResult",
+                  "standard": false,
+                  "topLevelProperties": [
+                    "error",
+                    "id",
+                    "name",
+                    "properties",
+                    "systemData",
+                    "type"
+                  ],
+                  "errorProperties": [
+                    "additionalInfo",
+                    "code",
+                    "details",
+                    "message",
+                    "target"
+                  ],
+                  "nestedPropertyPresence": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "coverageStatus": "Original Swagger check is not implemented for unmarked variants; an unrelated default warning is not credited.",
+    "decision": "Keep the approved marked-error policy unchanged in this ownership repair; retain partial mapping. Any future policy/retirement decision belongs to guideline owners."
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "sourceTree": "777b0fec3ee3bce20042c0ef76b9baf55110bf38",
+  "status": "Source/package/artifact/full population/report gates passed, including same-reviewer correction verification; remote recovery/native publication/A/B pending.",
+  "permanentTests": {
+    "newDefinitions": 6,
+    "newExecutions": 9,
+    "strengthenedExisting": 1,
+    "canonicalRuleExecutions": 55,
+    "registeredLinterExecutions": 8,
+    "focused": {
+      "files": 2,
+      "passed": 63,
+      "timeouts": "checked-in defaults; no overrides"
+    },
+    "owningPackageFull": {
+      "files": 107,
+      "passed": 1482
+    },
+    "tdd": "On unmodified production, six intended violating executions failed and57passed after correcting local test-authoring errors; first failed draft retained separately."
+  },
+  "requiredCommands": [
+    {
+      "command": "mise exec -- pnpm -r --filter \"@azure-tools/typespec-azure-resource-manager...\" build",
+      "exit": 0
+    },
+    {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager test test/rules/use-standard-error.test.ts test/linter.test.ts",
+      "exit": 0,
+      "tests": 63
+    },
+    {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager test",
+      "exit": 0,
+      "tests": 1482
+    },
+    {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager lint",
+      "exit": 0
+    },
+    {
+      "command": "mise exec -- pnpm lint",
+      "exit": 0,
+      "priorFailure": "Missing vite/client in unprepared playground layer; frozen scripts-disabled filtered install reused115cached packages, no metadata changes; original check passed."
+    },
+    {
+      "command": "mise exec -- pnpm exec prettier --check <eight explicit source/test/doc/generated/change paths> --ignore-path <empty task-owned ignore>",
+      "exit": 0
+    },
+    {
+      "command": "mise exec -- pnpm exec chronus verify; chronus status; git diff --check",
+      "exit": 0
+    },
+    {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager regen-docs",
+      "exit": 0,
+      "warnings": "Unrelated existing missing diagnostic documentation; generated target page and manual existing ARM matrix row inspected."
+    }
+  ],
+  "artifacts": {
+    "packages": 15,
+    "nonManifestPayloadFiles": 3002,
+    "sourceZipGitBlobAndTreeVerification": "passed"
+  },
+  "documentationExamples": {
+    "actualPublishedSnippets": 4,
+    "targetCounts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "continuousTestCoverage": false
+  },
+  "injectedControls": {
+    "selected": 19,
+    "passed": 19,
+    "portable": 41,
+    "portablePassed": 41,
+    "inapplicable": 6,
+    "reason": "Unrelated resource-group-path-parameter is not registered; cases excluded by name before execution, never called passes."
+  },
+  "corpus": {
+    "projects": 490,
+    "successful": 490,
+    "failed": 0,
+    "raw": 5161,
+    "suppressed": 0,
+    "suppressionCaptureProjects": 490,
+    "semanticCaptures": 145,
+    "mode": "source,target-only",
+    "defaultActivationAcrossCorpus": "not-assessed"
+  },
+  "defaultActivationControls": {
+    "resourceManagerPreset": 0,
+    "explicitForced": 1,
+    "armLibraryAll": 1,
+    "authoredInterfaceSuppression": 0,
+    "capturedSuppressedControl": 1
+  },
+  "independentLocalReview": {
+    "source": "clean",
+    "artifact": "clean",
+    "finalReportAndRecovery": "Final report and reserve correction clean after actual same-retained-reviewer followup; remote recovery acceptance pending.",
+    "persistentSameReviewerFollowups": "verified"
+  },
+  "freshRecovery": {
+    "status": "pending; assets must be published before independent recovery"
+  },
+  "nativeCommitEquality": {
+    "status": "passed",
+    "commit": "c162e34ba4f2f9550a4c0c9dbd213bd96194b264",
+    "tree": "777b0fec3ee3bce20042c0ef76b9baf55110bf38",
+    "testedSnapshot": "b161711518cc071ea9b3f98bbd23d98ea2ba7878"
+  },
+  "githubReviews": {
+    "development-review": "not-run",
+    "release-readiness-review": "not-run"
+  },
+  "consumerCi": "Not claimed; coordinator-owned initial CI/companion assessment follows actual native PR publication.",
+  "supplemental": {
+    "repositoryWideBuildAndTests": "not-run; targeted native contract selected",
+    "websiteBuild": "not-run; authoritative CI job"
+  },
+  "monitoringLimitation": "A26m50s manual-heartbeat gap during baseline reuse was retained in the private task log; a continuous nine-minute observer then tracked actual PIDs/CPU/IO to completion.",
+  "rawReceiptRetention": [
+    {
+      "file": "issue-6446-tdd.log",
+      "bytes": 5954,
+      "sha256": "15e9af9f8c5689c8fcd89b2a55958632a83717ace3d40a190e4b11a24ccbdfd6",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-tdd-corrected.log",
+      "bytes": 5018,
+      "sha256": "c35f4f68b196cd77c541ec30d0e933706564ed24a01f936f0d32d9eec000689f",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-arm-full-tests.log",
+      "bytes": 268,
+      "sha256": "ceee7120366f1abcea6b466fbf46f6afa0800f8fde91858e3f0d20db32b3be6f",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-final-focused.log",
+      "bytes": 323,
+      "sha256": "14e8db9841256b736ae9d853e2e21cf9cd43a8540bb931113c9efebda99b506c",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-final-build.log",
+      "bytes": 9692,
+      "sha256": "7e09133aeb28a540f9980de4f5ea996627719c5a13404815b7a72558024f05fe",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-final-quality.log",
+      "bytes": 1928,
+      "sha256": "3368e35df5251d6173e7ed99298f7ffda49754b4b619a69ba3e7183896dcdb00",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-regen-docs.log",
+      "bytes": 6665,
+      "sha256": "a9129ab96be5800c0d428adbd8a7da4d1fc760d5732ccfad275ddaabf03d6cce",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-portable-controls.log",
+      "bytes": 1854,
+      "sha256": "2f50bdb06394cefe46c34423c16e72cea4eb6622044e1226a906e40c01a902ea",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-portable-controls-corrected.log",
+      "bytes": 5664,
+      "sha256": "78f7c5bdd83aac1e2c53c2e12b82fd7b1770aad2f067c7b3fc9e1212fdcdb19c",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-target-controls.log",
+      "bytes": 6001,
+      "sha256": "c880b49677021e45c6683c9184552f57c7611665418198027c20b1b8d9796c61",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-member-controls.log",
+      "bytes": 716,
+      "sha256": "6686f4de76cadaa1570cd8eff8523ffaa4a275dbf452918c293e6f4230fea576",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-full-native.log",
+      "bytes": 69392,
+      "sha256": "66c5a76f6f213d51a2b28aab245b3711b7543cf7c37136585847a98878ba8060",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    },
+    {
+      "file": "issue-6446-source-captures.log",
+      "bytes": 28384,
+      "sha256": "c791c2d6437e1bef2e203c37de5cf388875f534ab74e387f8dbe44c7672bfcba",
+      "location": "Ignored local task storage; raw machine-specific execution logs are not published."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+    "path": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/moveResources",
+    "verb": "post",
+    "status": "default",
+    "warningId": "specification/resources/resource-manager/Microsoft.Resources/resources:7",
+    "transform": [
+      {
+        "kind": "authored-legacy-parameter-rename",
+        "old": "resourceGroupName",
+        "new": "sourceResourceGroupName",
+        "annotation": {
+          "declaration": "moveResources",
+          "direct": true,
+          "decorator": "Azure.ResourceManager.Legacy.renamePathParameter",
+          "arguments": [
+            "\"resourceGroupName\"",
+            "\"sourceResourceGroupName\""
+          ],
+          "line": 159
+        }
+      }
+    ],
+    "savedCandidates": [
+      {
+        "swaggerDocument": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+        "path": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/moveResources",
+        "verb": "post",
+        "operationId": "Resources_MoveResources",
+        "schemaCause": "property-presence-valid",
+        "schema": {
+          "$ref": "#/definitions/CloudError"
+        },
+        "topLevelProperties": [
+          "error"
+        ],
+        "errorProperties": [
+          "additionalInfo",
+          "code",
+          "details",
+          "message",
+          "target"
+        ],
+        "referenceChain": [
+          {
+            "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+            "reference": "#/definitions/CloudError"
+          },
+          {
+            "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+            "reference": "#/definitions/ErrorResponse"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+    "path": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/validateMoveResources",
+    "verb": "post",
+    "status": "default",
+    "warningId": "specification/resources/resource-manager/Microsoft.Resources/resources:8",
+    "transform": [
+      {
+        "kind": "authored-legacy-parameter-rename",
+        "old": "resourceGroupName",
+        "new": "sourceResourceGroupName",
+        "annotation": {
+          "declaration": "validateMoveResources",
+          "direct": true,
+          "decorator": "Azure.ResourceManager.Legacy.renamePathParameter",
+          "arguments": [
+            "\"resourceGroupName\"",
+            "\"sourceResourceGroupName\""
+          ],
+          "line": 179
+        }
+      }
+    ],
+    "savedCandidates": [
+      {
+        "swaggerDocument": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+        "path": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/validateMoveResources",
+        "verb": "post",
+        "operationId": "Resources_ValidateMoveResources",
+        "schemaCause": "property-presence-valid",
+        "schema": {
+          "$ref": "#/definitions/CloudError"
+        },
+        "topLevelProperties": [
+          "error"
+        ],
+        "errorProperties": [
+          "additionalInfo",
+          "code",
+          "details",
+          "message",
+          "target"
+        ],
+        "referenceChain": [
+          {
+            "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+            "reference": "#/definitions/CloudError"
+          },
+          {
+            "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+            "reference": "#/definitions/ErrorResponse"
+          }
+        ]
+      }
+    ]
+  }
+]

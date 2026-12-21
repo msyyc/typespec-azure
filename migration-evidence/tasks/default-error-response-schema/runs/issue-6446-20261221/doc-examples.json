@@ -1,0 +1,50 @@
+{
+  "document": "packages/typespec-azure-resource-manager/src/rules/use-standard-error.md",
+  "sha256": "9600f53290a37613f73eec56243e521e36a5fd2228b6e83d60eff87fa16e702c",
+  "audience": "ARM resource authors; supported standard templates in primary pair, named Error customization for Legacy.Operations provider pair",
+  "selection": "Unambiguous semantic headings from actual final authored document; no positional fence selection",
+  "setup": "@service @armProviderNamespace @armCommonTypesVersion(CommonTypes.Versions.v5) namespace Microsoft.Contoso;\nmodel Widget is ProxyResource<{}> { ...ResourceNameParameter<Widget>; }\n",
+  "examples": [
+    {
+      "id": "arm-template-incorrect",
+      "source": "@error\nmodel CustomError {\n  code: string;\n  message: string;\n}\n\n@armResourceOperations\ninterface Widgets {\n  restart is ArmResourceActionAsync<Widget, void, void, Error = CustomError>;\n}",
+      "expected": 1,
+      "diagnostics": [
+        {
+          "code": "@azure-tools/typespec-azure-resource-manager/use-standard-error",
+          "message": "Error responses must have a body using `Azure.ResourceManager.CommonTypes.ErrorResponse` instead of a custom error payload.",
+          "targetKind": "Operation",
+          "line": 20,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "id": "arm-template-correct",
+      "source": "@armResourceOperations\ninterface Widgets {\n  restart is ArmResourceActionAsync<Widget, void, void>;\n}",
+      "expected": 0,
+      "diagnostics": []
+    },
+    {
+      "id": "provider-interface-incorrect",
+      "source": "@error\nmodel LegacyError {\n  code: string;\n  message: string;\n}\n\ninterface Operations extends Azure.ResourceManager.Legacy.Operations<Error = LegacyError> {}",
+      "expected": 1,
+      "diagnostics": [
+        {
+          "code": "@azure-tools/typespec-azure-resource-manager/use-standard-error",
+          "message": "Error responses must have a body using `Azure.ResourceManager.CommonTypes.ErrorResponse` instead of a custom error payload.",
+          "targetKind": "Interface",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "id": "provider-interface-correct",
+      "source": "interface Operations\n  extends Azure.ResourceManager.Legacy.Operations<Error = CommonTypes.ErrorResponse> {}",
+      "expected": 0,
+      "diagnostics": []
+    }
+  ],
+  "continuousDocumentationCoverage": false
+}

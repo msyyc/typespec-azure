@@ -1,0 +1,413 @@
+[
+  {
+    "warningId": "specification/app/resource-manager/Microsoft.App/ContainerApps:62",
+    "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+    "sourceFile": "ManagedCertificate.tsp",
+    "line": 65,
+    "fullName": "Microsoft.App.ManagedCertificates.createOrUpdate",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/managedEnvironments/{environmentName}/managedCertificates/{managedCertificateName}",
+    "verb": "put",
+    "cause": "marked-bodyless-explicit-error",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json",
+        "operationId": "ManagedCertificates_CreateOrUpdate",
+        "longRunningFlag": true,
+        "responses": {
+          "400": {
+            "description": "The server could not understand the request due to invalid syntax.",
+            "x-ms-error-response": true
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "../../../../../../../../../common-types/resource-management/v5/types.json#/definitions/ErrorResponse"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/batch/resource-manager/Microsoft.Batch/Batch:26",
+    "project": "specification/batch/resource-manager/Microsoft.Batch/Batch",
+    "sourceFile": "Certificate.tsp",
+    "line": 130,
+    "fullName": "Microsoft.Batch.Certificates.delete",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Batch/batchAccounts/{accountName}/certificates/{certificateName}",
+    "verb": "delete",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits:0",
+    "project": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+    "sourceFile": "SavingsPlanModel.tsp",
+    "line": 56,
+    "fullName": "Microsoft.BillingBenefits.SavingsPlanModels.update",
+    "path": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+    "verb": "patch",
+    "cause": "marked-bodyless-explicit-error",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits/swagger/stable/2026-06-01/billingbenefits.json",
+        "operationId": "SavingsPlan_Update",
+        "longRunningFlag": true,
+        "responses": {
+          "404": {
+            "description": "ARM not found response",
+            "x-ms-error-response": true
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "../../../../../../../../../common-types/resource-management/v6/types.json#/definitions/ErrorResponse"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/botservice/resource-manager/Microsoft.BotService/BotService:32",
+    "project": "specification/botservice/resource-manager/Microsoft.BotService/BotService",
+    "sourceFile": "routes.tsp",
+    "line": 93,
+    "fullName": "Microsoft.BotService.OperationResultsOperationGroup.get",
+    "path": "/subscriptions/{subscriptionId}/providers/Microsoft.BotService/operationresults/{operationResultId}",
+    "verb": "get",
+    "cause": "source-lro-metadata-versus-emitted-flag",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/botservice/resource-manager/Microsoft.BotService/BotService/swagger/preview/2023-09-15-preview/botservice.json",
+        "operationId": "OperationResults_Get",
+        "longRunningFlag": null,
+        "responses": {
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/Error"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance:24",
+    "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+    "sourceFile": "SandboxGroup.tsp",
+    "line": 175,
+    "fullName": "Microsoft.ContainerInstance.SandboxGroups.createOrUpdate",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/sandboxGroups/{sandboxGroupName}",
+    "verb": "put",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance:25",
+    "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+    "sourceFile": "SandboxGroup.tsp",
+    "line": 187,
+    "fullName": "Microsoft.ContainerInstance.SandboxGroups.update",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/sandboxGroups/{sandboxGroupName}",
+    "verb": "patch",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance:26",
+    "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+    "sourceFile": "SandboxGroup.tsp",
+    "line": 197,
+    "fullName": "Microsoft.ContainerInstance.SandboxGroups.delete",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/sandboxGroups/{sandboxGroupName}",
+    "verb": "delete",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:7",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "SqlDatabaseGetResults.tsp",
+    "line": 89,
+    "fullName": "Microsoft.DocumentDB.SqlResources.sqlDatabasePartitionMerge",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/partitionMerge",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:10",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 135,
+    "fullName": "Microsoft.DocumentDB.ThroughputSettingsGetResultsOperationGroup.sqlDatabaseRetrieveThroughputDistribution",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/throughputSettings/default/retrieveThroughputDistribution",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:11",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 152,
+    "fullName": "Microsoft.DocumentDB.ThroughputSettingsGetResultsOperationGroup.sqlDatabaseRedistributeThroughput",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/throughputSettings/default/redistributeThroughput",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:14",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 256,
+    "fullName": "Microsoft.DocumentDB.SqlResourcesThroughputSettingsGetResultsOperationGroup.sqlContainerRetrieveThroughputDistribution",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/containers/{containerName}/throughputSettings/default/retrieveThroughputDistribution",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:15",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 272,
+    "fullName": "Microsoft.DocumentDB.SqlResourcesThroughputSettingsGetResultsOperationGroup.sqlContainerRedistributeThroughput",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/containers/{containerName}/throughputSettings/default/redistributeThroughput",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:19",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 375,
+    "fullName": "Microsoft.DocumentDB.MongoDBResources.mongoDBDatabaseRetrieveThroughputDistribution",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/throughputSettings/default/retrieveThroughputDistribution",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:20",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 392,
+    "fullName": "Microsoft.DocumentDB.MongoDBResources.mongoDBDatabaseRedistributeThroughput",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/throughputSettings/default/redistributeThroughput",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:21",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 470,
+    "fullName": "Microsoft.DocumentDB.MongoDBResourcesThroughputSettingsGetResultsOperationGroup.mongoDBContainerRetrieveThroughputDistribution",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/collections/{collectionName}/throughputSettings/default/retrieveThroughputDistribution",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:22",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 488,
+    "fullName": "Microsoft.DocumentDB.MongoDBResourcesThroughputSettingsGetResultsOperationGroup.mongoDBContainerRedistributeThroughput",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/collections/{collectionName}/throughputSettings/default/redistributeThroughput",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:31",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 851,
+    "fullName": "Microsoft.DocumentDB.ViewCassandraResourcesThroughputSettingsGetResultsOperationGroup.migrateCassandraViewToAutoscale",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/cassandraKeyspaces/{keyspaceName}/views/{viewName}/throughputSettings/default/migrateToAutoscale",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:32",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "ThroughputSettingsGetResults.tsp",
+    "line": 866,
+    "fullName": "Microsoft.DocumentDB.ViewCassandraResourcesThroughputSettingsGetResultsOperationGroup.migrateCassandraViewToManualThroughput",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/cassandraKeyspaces/{keyspaceName}/views/{viewName}/throughputSettings/default/migrateToManualThroughput",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:37",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "SqlContainerGetResults.tsp",
+    "line": 89,
+    "fullName": "Microsoft.DocumentDB.SqlContainerGetResultsOperationGroup.listSqlContainerPartitionMerge",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/sqlDatabases/{databaseName}/containers/{containerName}/partitionMerge",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:48",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "MongoDBDatabaseGetResults.tsp",
+    "line": 95,
+    "fullName": "Microsoft.DocumentDB.MongoDBDatabaseGetResultsOperationGroup.mongoDBDatabasePartitionMerge",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/partitionMerge",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB:49",
+    "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+    "sourceFile": "MongoDBCollectionGetResults.tsp",
+    "line": 94,
+    "fullName": "Microsoft.DocumentDB.MongoDBCollectionGetResultsOperationGroup.listMongoDBCollectionPartitionMerge",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{accountName}/mongodbDatabases/{databaseName}/collections/{collectionName}/partitionMerge",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge:30",
+    "project": "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge",
+    "sourceFile": "client.tsp",
+    "line": 2413,
+    "fullName": "DataBoxEdgeDevicesCheckResourceCreationFeasibilityCustomized",
+    "path": "/{subscriptionId}/{resourceGroupName}/{provider}/{deviceName}",
+    "verb": "post",
+    "cause": "source-only-sdk-override",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection:25",
+    "project": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+    "sourceFile": "BackupInstanceResource.tsp",
+    "line": 209,
+    "fullName": "Microsoft.DataProtection.BackupInstanceResources.resumeProtectionPreview",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataProtection/backupVaults/{vaultName}/backupInstances/{backupInstanceName}/resumeProtectionPreview",
+    "verb": "post",
+    "cause": "version-unavailable-in-selected-snapshot",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub:2",
+    "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+    "sourceFile": "client.tsp",
+    "line": 365,
+    "fullName": "replaceManualFailover",
+    "path": "/{subscriptionId}/{iotHubName}/{resourceGroupName}/{provider}",
+    "verb": "post",
+    "cause": "source-only-sdk-override",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/network/resource-manager/Microsoft.Network/Network/Network:808",
+    "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+    "sourceFile": "ServiceGateway.tsp",
+    "line": 133,
+    "fullName": "Microsoft.Network.ServiceGateways.updateAddressLocationsLro",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/serviceGateways/{serviceGatewayName}/updateAddressLocations",
+    "verb": "post",
+    "cause": "source-lro-metadata-versus-emitted-flag",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/serviceGateway.json",
+        "operationId": "ServiceGateways_UpdateAddressLocations",
+        "longRunningFlag": null,
+        "responses": {
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "./common.json#/definitions/CloudError"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/network/resource-manager/Microsoft.Network/Network/Network:810",
+    "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+    "sourceFile": "ServiceGateway.tsp",
+    "line": 174,
+    "fullName": "Microsoft.Network.ServiceGateways.updateServicesLro",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/serviceGateways/{serviceGatewayName}/updateServices",
+    "verb": "post",
+    "cause": "source-lro-metadata-versus-emitted-flag",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/serviceGateway.json",
+        "operationId": "ServiceGateways_UpdateServices",
+        "longRunningFlag": null,
+        "responses": {
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "./common.json#/definitions/CloudError"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/search/resource-manager/Microsoft.Search/Search:47",
+    "project": "specification/search/resource-manager/Microsoft.Search/Search",
+    "sourceFile": "client.tsp",
+    "line": 654,
+    "fullName": "Customizations.SharedPrivateLinkResourcesCreateOrUpdateCustomization",
+    "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/{sharedPrivateLinkResourceName}",
+    "verb": "put",
+    "cause": "source-only-sdk-override",
+    "savedCandidates": []
+  },
+  {
+    "warningId": "specification/web/resource-manager/Microsoft.Web/AppService:420",
+    "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+    "sourceFile": "StaticSitesAsyncOperations.tsp",
+    "line": 46,
+    "fullName": "Microsoft.Web.StaticSitesAsyncOperations.getOperationResult",
+    "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Web/locations/{location}/staticSitesOperationResults/{operationId}",
+    "verb": "get",
+    "cause": "source-lro-metadata-versus-emitted-flag",
+    "savedCandidates": [
+      {
+        "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+        "operationId": "StaticSitesAsyncOperations_GetOperationResult",
+        "longRunningFlag": null,
+        "responses": {
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/DefaultErrorResponse"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "warningId": "specification/web/resource-manager/Microsoft.Web/AppService:822",
+    "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+    "sourceFile": "client.tsp",
+    "line": 681,
+    "fullName": "Customizations.webAppsInstallSiteExtensionSlotCustomized",
+    "path": "/{subscriptionId}/{resourceGroupName}/{provider}/{name}/{siteExtensionId}/{slot}",
+    "verb": "post",
+    "cause": "source-only-sdk-override",
+    "savedCandidates": []
+  }
+]
