@@ -37,4 +37,4 @@ The TypeSpec execution successfully assessed 490 / 490 frozen projects, with zer
 
 - **Inputs:** Same pinned specs/snapshot/current closure as [the main report](../../migration.md); no Swagger regenerated.
 - **Counting evidence:** [full fixed observations](../../runs/cycle-0-fixed/coverage.json), [shared analysis](../../evidence-details.md), and [production member](../ParametersInPointGet/migration.md). Shared findings are counted once, not once per member.
-- **Validation:** Required TypeSpec checks pass; final development local review is clean; A/B reviews and fresh recovery remain pending.
+- **Validation:** Required TypeSpec checks pass; final development local review is clean; fresh published-checkout recovery is complete ([receipt](../../receipts/fresh-recovery.json)); A/B reviews remain pending.
