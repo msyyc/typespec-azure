@@ -138,16 +138,33 @@
     "earlyDevelopmentSource": "clean",
     "retainedReviewer": "70308541-8afd-488f-a2ea-76890e389fcf",
     "finalDevelopmentLocal": "CLEAN for exact validated tree",
-    "checkpointA": "pending",
-    "checkpointB": "pending"
+    "checkpointA": "complete; one independently verified clean Balanced review at nativeCommit",
+    "checkpointB": "complete; separate independent local review and one clean Balanced review at nativeCommit"
   },
-  "publication": "Canonical source and stable evidence published; fresh recovery complete; native PR and A/B reviews pending.",
-  "privateConsumer": "No private diagnostic dispatch authorized or performed; no verified companion proposal.",
-  "publicConsumer": "Native PR does not yet exist; current-head external CI not yet available.",
+  "publication": "Canonical native draft and stable evidence published; both review checkpoints, native/public CI and fresh recovery complete. No automatic merge.",
+  "privateConsumer": "Private validation was not authorized or dispatched; coverage unassessed; no verified companion.",
+  "publicConsumer": "Existing current-head external CI passed; no evidenced PR-caused compatibility failure or empty companion.",
   "freshRecovery": {
     "status": "complete",
     "recoveredEvidenceCommit": "c44eb8516d109ba5efb023be36f2656cab3e9483",
     "receipt": "receipts/fresh-recovery.json",
     "temporaryOwnedCheckoutRemoved": true
+  },
+  "nativePr": "https://github.com/Azure/typespec-azure/pull/6482",
+  "temporaryValidationSnapshotCleanup": "Complete; receipts/temporary-validation-snapshot-cleanup.json",
+  "recoveryCountersAtCompletion": {
+    "cycle": 0,
+    "sourceRepairs": 0,
+    "orchestrationRetries": 0,
+    "developmentDraftCorrections": 10,
+    "readinessDraftCorrections": 0,
+    "coordinatorReserve": 7,
+    "nativeTimeoutDiagnostics": 1,
+    "setupHookDiagnostics": 1,
+    "setupHookCorrections": 1,
+    "utf8Corrections": 0,
+    "baselineComparisons": 0,
+    "publicationCorrections": 0,
+    "publicationRetries": 0
   }
 }

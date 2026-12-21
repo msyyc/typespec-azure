@@ -37,4 +37,6 @@ The TypeSpec execution successfully assessed 490 / 490 frozen projects, with zer
 
 - **Inputs:** Same pinned specs/snapshot/current closure as [the main report](../../migration.md); no Swagger regenerated.
 - **Counting evidence:** [full fixed observations](../../runs/cycle-0-fixed/coverage.json), [shared analysis](../../evidence-details.md), and [production member](../ParametersInPointGet/migration.md). Shared findings are counted once, not once per member.
-- **Validation:** Required TypeSpec checks pass; final development local review is clean; fresh published-checkout recovery is complete ([receipt](../../receipts/fresh-recovery.json)); A/B reviews remain pending.
+- **Validation:** Required package, rulesets, docs/examples and both full-population gates pass. Development and separate readiness local reviews, plus independent A/B Balanced reviews, are clean on the unchanged tested head ([reviews](../../receipts/review-checkpoints.json)). Fresh published-checkout recovery is complete ([receipt](../../receipts/fresh-recovery.json)). Current native/public external CI passed at the recorded head ([CI](../../receipts/ci-assessment.json)); it does not relabel the frozen counts or assess private consumers.
+
+- **Follow-ups:** Canonical repair draft [Azure/typespec-azure#6482](https://github.com/Azure/typespec-azure/pull/6482); private validation was not authorized or dispatched.
