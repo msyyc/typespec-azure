@@ -1,10 +1,10 @@
 # AvoidAdditionalProperties supporting evidence
 
-This completed assessment is preserved by [E1 `9add5707a63e`](https://github.com/msyyc/typespec-azure/blob/9add5707a63e55630509e05a5be53f6a03413d7d/migration-evidence/tasks/avoid-additional-properties/migration.md) and its immutable E1-anchored release. Final source `5afcb971e768ad8e5fc5dd5e4b91530a73412fa2` matches the assessed tree/content. Actual fresh remote read/download/hash/reanalysis and exact cleanup passed; this document proposes only recovery/publication metadata updates, not new linter execution. C1 is fully run/recovered but A round 1 recommends changes; local fixer assessment is pending and no future source is assessed here.
+This is a new completed `full-native-003` assessment of candidate tree `874f9e43a9423bd05436ea5e8b076262e8f31bc4`, not a relabel of C1. The manifest completed `2026-12-21T04:24:07.348Z`; all diagnostics were freshly executed. Actual committed/pushed C2 `5c78ca491d810a3fbefbcd8e4fc43b76031c82a4` matches the assessed tree/content. Publication preparation is separate. C1, its review/recovery and immutable asset remain directly linked as historical evidence.
 
 ## Differing project groups
 
-The following is a configured rule-ID audit, **not** the original-policy scorecard. TypeSpec totals include every configured and captured suppressed warning, including confirmed unrelated policy checks. Same-check subsets are identified separately in the [per-diagnostic ledger](evidence-data/scoped-accounting.json). Matching projects are preserved in the [complete 490-project inventory](evidence-data/projects.json), rather than included as difference groups.
+The following is a configured rule-ID audit, **not** the original-policy scorecard. TypeSpec totals include every configured and captured suppressed warning, including confirmed unrelated policy checks. Same-check subsets are identified separately in the [per-diagnostic ledger](evidence-data-003/scoped-accounting.json). Matching projects are preserved in the [complete 490-project inventory](evidence-data-003/projects.json), rather than included as difference groups.
 
 | Differing group | Swagger raw | TypeSpec unfiltered | Signed difference | Same-check assessment / proposed action |
 | --- | ---: | ---: | ---: | --- |
@@ -16,7 +16,7 @@ The following is a configured rule-ID audit, **not** the original-policy scoreca
 | [BatchPricings](#external-reference) | 2 | 1 | +1 | Original-check TypeSpec count is zero; its unrelated `tags` warning is excluded. External-file coverage must not be credited by project overlap. |
 | [All 212 TypeSpec-higher projects](#source-scope-and-unattributed-findings) | 766 | 1,582 | -816 | Original-policy subset remains unassessed; source/version policy and exact-name exceptions are investigated, not blanket exclusions. |
 
-This accounts for all **218 differing projects**, in both directions. The [complete difference index](evidence-data/differing-projects.md) retains each project's configured/suppressed components, signed/absolute/relative gap and unresolved same-check status. Every target remains available in the source-excerpt and scope ledgers; no unmatched warning is silently dropped.
+This accounts for all **218 differing projects**, in both directions. The [complete difference index](evidence-data-003/differing-projects.md) retains each project's configured/suppressed components, signed/absolute/relative gap and unresolved same-check status. Every target remains available in the source-excerpt and scope ledgers; no unmatched warning is silently dropped.
 
 ## Unfiltered count accounting
 
@@ -38,36 +38,31 @@ The total absolute project gap is `387 + 816 = 1,203`; opposite gaps are not can
 
 The original-policy ledger currently retains **62 included**, **3 excluded**, and **1,899 unassessed** TypeSpec observations. Included capture is `1 configured + 61 suppressed`; excluded capture is `3 suppressed`; unassessed capture is `130 configured + 1,769 suppressed`. This is a fully enumerated scope-accounting limit, not a claim that only 62 original-policy findings exist.
 
-All 490 worker reconciliations have zero unmatched configured findings. Target-only execution assesses the selected rule; per-project default activation is not assessed and is covered separately by injected configured controls.
+All 490 fresh 003 worker reconciliations have zero unmatched configured findings. The complete 002→003 occurrence multiset and array-order comparison is identical for every project/capture, with unchanged reported targets/messages/source excerpts and no deduplication. See [applicability receipt](evidence-data-003/comparison-002-to-003.json). Target-only execution assesses the selected rule; per-project default activation is not assessed and is covered separately by injected configured controls.
 
 ## Assessed inputs and history
 
-| Identity | Value / scope |
+| Identity | Assessed 003 value / limit |
 | --- | --- |
-| Mapping | `AvoidAdditionalProperties` → `@azure-tools/typespec-azure-resource-manager/arm-no-record` |
-| Candidate source tree | `c8d430676400243bc9c7c141b1a3b407bc039ed4`; committed source [`5afcb971e768`](https://github.com/Azure/typespec-azure/commit/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2) |
-| Rule TypeScript SHA-256 | `6d838c5f493f1a0433b1ef451522d193abaa9557100108ec31fb0af5c507d7c2` |
-| Loaded rule JavaScript SHA-256 | `a2d2132c38c3ff4841cbd081109a73dbb8065f127ba8f2549a669c86b9f7136f` |
-| Candidate compiler / core | `1.19.0` / `b2a2faf41ffed43c2cb790c14691709c2b090c2a` |
-| Candidate artifacts | 20 tarballs; 19 unchanged subtree/payload reuses, only ARM rebuilt; source-to-payload receipt remains required |
-| Frozen specs | `Azure/azure-rest-api-specs` at `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` |
-| Source preservation | `msyyc/azure-rest-api-specs:evidence/shared-swagger-baseline-20261117-source` at the same SHA |
-| Shared Swagger baseline | `swagger-arm-20261117-6eeeaa99` |
-| Descriptor metadata commit | `2c35e1f6a7139768b03234983ad201d8fefa4d0b` |
-| Baseline identity | `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8` |
-| Policy | `frozen-reference`; retained latest-emitted API-version Swagger versus unprojected TypeSpec `source` mode |
-| Execution | `target-only`, suppression capture enabled, concurrency 4, native-stage budget 7,200 seconds excluding baseline preparation/post-I/O |
-| Native PR/base | [Azure/typespec-azure#6460](https://github.com/Azure/typespec-azure/pull/6460), user-required `release/december-2026` |
+| Candidate source | Actual C2 [`5c78ca491d81`](https://github.com/Azure/typespec-azure/commit/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4); tree `874f9e43a9423bd05436ea5e8b076262e8f31bc4`; assessed working-tree base `5afcb971e768ad8e5fc5dd5e4b91530a73412fa2` |
+| Rule TypeScript SHA-256 | `6d2ffa7aaf4d0dc4e8cbf417da4039f3f01e5bb0ddb528f3a5bd3c94d70a6754` |
+| Loaded rule JavaScript SHA-256 | `1043bb27f3189fa21cbe21347a40506cb5c734d302a622590706ddae36361511` |
+| Documentation SHA-256 | `018327b168170f2d1f1b68a046e4a785347dff4dfacc408113a660096a6bcb6e` |
+| Compiler/core | `1.19.0` / `b2a2faf41ffed43c2cb790c14691709c2b090c2a` |
+| Artifact closure | 20 final003 tarballs; 19 unchanged subtree/payload reuses, ARM rebuilt |
+| Frozen specs / source retention | `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; `msyyc/azure-rest-api-specs:evidence/shared-swagger-baseline-20261117-source` |
+| Baseline | `swagger-arm-20261117-6eeeaa99`; identity `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`; metadata `2c35e1f6a7139768b03234983ad201d8fefa4d0b` |
+| Scope/profile | latest-emitted Swagger versus unprojected TypeSpec source; target-only; exhaustive suppression capture; frozen-reference reuse, no identical-emission proof |
+| Final execution | 490/490 successful, budget 7,200 seconds not exceeded; completed `2026-12-21T04:24:07.348Z` |
 
-The older baseline producer and candidate compiler/library closure differ. Frozen-reference reuse assumes backward compatibility; it neither proves identical Swagger emission nor relabels old Swagger as candidate output.
+Historical data is retained, not rewritten:
 
-Historical observations remain distinct:
+- [C1 assessment/recovery/review record at E2](https://github.com/msyyc/typespec-azure/blob/c703863feb29f601af1db600da7253ba652fcea0/migration-evidence/tasks/avoid-additional-properties/migration.md) binds source `5afcb971e768ad8e5fc5dd5e4b91530a73412fa2` and run002. [Immutable C1 release](https://github.com/msyyc/typespec-azure/releases/tag/evidence-arm-no-record-6460-20261221-5afcb971e768) preserves all observations, candidate tarballs, source proof, actual documentation receipt and public validation evidence.
+- The C1 archive remains SHA-256 `ceef407e042c783ed7c95d7d954b59b8d5aaece1619355aba18cecee50d47d99`, including 1,964 observations. The same 003 total is supported by fresh execution and full occurrence/target comparison, not old receipts relabeled as new source.
+- The C1 documentation receipt remains recoverable from committed sanitized evidence/archive even though the helper reused a session filename. C2 documentation uses the separately retained actual003 receipt and document SHA above.
+- The older `batch-20261215` and first repair `full-native-001` remain historical: 1,755 and 1,960 unfiltered findings respectively, with different source/closure identities. The [pre-repair report](https://github.com/msyyc/typespec-azure/blob/062d03512b89851055284df9727acc3e7e6f60a7/migration-evidence/tasks/avoid-additional-properties/migration.md) is not this assessment's source claim.
 
-- The existing `batch-20261215` committed run contains 1,535 Swagger and 1,755 unfiltered TypeSpec findings on the older compiler/source closure. The old report also had inconsistent project-count prose; its immutable [historical note](https://github.com/msyyc/typespec-azure/blob/062d03512b89851055284df9727acc3e7e6f60a7/migration-evidence/tasks/avoid-additional-properties/migration.md) and underlying run files must be retained, not treated as this source assessment.
-- `full-native-001` assessed snapshot `64d4989436ccf90466dbb6031e02e46a5016d7e8`: 490 completed projects; `127 + 1,833 = 1,960` TypeSpec findings; 274 overlaps, one Swagger-only Chaos project; directional excesses `+388/-813`. It exposed the remaining resource-template body bug and does not validate the repaired source.
-- Completed `full-native-002` workers contain four additional configured findings, one each in ApiManagement `ContentItemContract`, Chaos `Target`, DataFactory `GlobalParameterResource`, and IoTHub `EventHubConsumerGroupInfo`. All four are project resource models supplying a dictionary through `ProxyResource<...>`. The [actual additions](evidence-data/new-findings-versus-001.json) retain exact source and capture identities.
-
-The legacy broad gist/category report is not the population baseline for this repair. No new claim is inferred from its migration-disposition categories or its aggregate population; the historical per-rule coverage and the frozen shared baseline supply this assessment's observations.
+The legacy broad gist/categories are not the aligned baseline for this repair. Frozen-reference compatibility is an assumption, not identical-emission or full functional-equivalence proof.
 
 ## Original and TypeSpec check contracts
 
@@ -84,8 +79,8 @@ The predicate selects truthy `additionalProperties`, including `{}`; `false` is 
 
 The assessed TypeSpec source `packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts` was read directly with its tests:
 
-- `containsRecord` uses standard/compiler type identity, anonymous unions and array element types; ordinary named models own their findings rather than repeating them at every use.
-- `checkModel` walks model-is/spread source models, retains named owners and dictionary-spread diagnostics, and limits the resource fallback to a project ARM resource with library-located `properties` and a dictionary type.
+- `containsRecord` uses standard/compiler type identity, anonymous unions/arrays and cycle-safe source inspection. Anonymous copies of named dictionaries retain the named declaration's ownership rather than adding a copied-property warning.
+- `checkModel` walks base-model inheritance as well as model-is/spread source models, retains declaration-owned diagnostics, and limits the resource fallback to a project ARM resource with library-located `properties` and a dictionary type.
 - Operation returns, model properties/parameters, named union variants, model-is/base sources and dictionary spreads retain their actual message families.
 - Library-managed tags/identity remain compliant controls, but no blanket name exemption for authored `tags`, `delegatedResources` or `userAssignedIdentities` is introduced.
 
@@ -93,7 +88,7 @@ This explains policy differences; it is not a full Swagger-equivalence claim or 
 
 ## Repaired dictionary shapes
 
-These are actual pinned excerpts and retained schema fragments, not invented examples. [Code-backed witness records](evidence-data/code-backed-witnesses.json) retain source hashes, lines and exact selected schema paths. Routine matching controls belong in the test inventory, not difference totals.
+These are actual pinned excerpts and retained schema fragments, not invented examples. [Code-backed witness records](evidence-data-003/code-backed-witnesses.json) retain source hashes, lines and exact selected schema paths. Routine matching controls belong in the test inventory, not difference totals.
 
 ### Dictionary spread
 
@@ -305,59 +300,84 @@ Other non-name-hint findings include shared `Insights/Common/main.tsp` dictionar
 
 **Coverage status:** source-policy reach is observed; full original-policy warning attribution remains unassessed. **Analysis/proposed action:** preserve all 1,899 unknown-scope findings, their opposing differences and recorded source/version evidence. Do not label all unmatched findings defects, compliant behavior, approved retirement or out of scope. Missing exact attribution does not by itself justify a production edit or another corpus run.
 
+## C2 semantic regressions
+
+The new source-content regressions are verified against actual test/fixture receipts, not inferred from equal corpus totals. [Exact excerpts and validation identities](evidence-data-003/c2-regressions.json) preserve source positions and actual C2.
+
+### Spread-only generic inheritance
+
+```typespec
+model Base<T> extends Record<T> {}
+model Derived<T> extends Base<T> {}
+model Address { ...Derived<string>; }
+```
+
+The focused pre-fix reproducer had zero warnings. The new implementation visits `baseModel` and source models, reporting once on the authored dictionary owner. The new regression at test line371 and final injected control require the owner diagnostic; this is not credited solely by project overlap.
+
+### Anonymous named-dictionary copy
+
+```typespec
+model Dictionary { ...Record<string>; }
+model Properties { values: { ...Dictionary; }; }
+```
+
+The pre-fix reproducer warned on both Dictionary and values. The test at line389 now requires one owner warning; direct anonymous Record spreads remain violating controls. Declaration-target deduplication preserves independently authored fields/resources and does not justify collapsing distinct corpus observations at shared locations.
+
+The documentation now states the actual author-facing requirement: use explicitly defined property types instead of dictionaries so API/SDK shapes remain discoverable. All eight final incorrect/correct snippets were executed.
+
 ## Validation and test mapping
 
-The following are coordinator-confirmed results at the assessed source content; public raw/sanitized receipts must be bound before publication. These are not claims about later PR CI or consumer repositories.
-
-| Gate | Actual result / scope |
+| Gate | Actual 003 result / scope |
 | --- | --- |
-| Owning package | All 1,504 tests passed in the authorized final rerun, including 40 target-rule cases, at the original 10-second test/hook limits and `--maxWorkers=1`. |
-| Original required failure | Earlier run had 1,503 passes and one unchanged `no-unsafe-patch-body-properties` beforeEach hook timeout. Preserve the failure; no environmental cause is established. |
-| Explicitly authorized diagnostic | Measured maximum hook 6,057 ms; no hook increase was justified. The ignored compiler testing probe was restored byte-exact. |
-| Injected final controls | 22 actual cases passed, preserving configured/suppressed counts and installed rule JavaScript hash. |
-| Portable controls | 41 passed; six predeclared resource-group-framework nonapplicable fixtures are excluded, not credited as passes. |
-| Other package gates | ARM build, root lint/format, eight actual documentation examples, 33 ruleset tests and Chronus passed. |
-| Independent local review | Retained reviewer cleared generic source traversal, narrow resource fallback, exact final source tree and the corrected scope-export consistency. Applicable GitHub A/B reviews remain separate coordinator-owned gates. |
-| Corpus finalization | 490 successful worker receipts, zero worker failures/unmatched configured findings; final manifest and post-verification passed. |
+| Rule / owning package | 42 rule cases within all1,506/1,506 package tests,107files,maxWorkers1; original10,000ms test/hook limits; no skips added |
+| Final artifacts / controls | 25 actual injected controls passed against JavaScript1043bb27…; positive, compliant, independent-owner and suppression/configured activation cases retained |
+| Portable controls | 41 passed; six predeclared unrelated framework cases not applicable and not credited as passes |
+| Docs / build / lint | Eight actual documentation snippets passed; ARM build, package/type-aware/root lint, format, cspell and Chronus passed per same-owner receipts |
+| Full003 corpus | 490success,0failed,131configured+1,833suppressed; exact per-project/capture/target occurrence comparison against002 has no deltas |
+| Independent local review | Coordinator reports retained reviewer cleared actual two semantic fixes and doc requirement; actual C2 tree/content/normal push verified |
+| Historical failure | Earlier C1-era required package run had1,503passes and one10s beforeEach timeout; retained in immutable C1 evidence. Its cause is unproven; no timeout increase was used |
+| Review/recovery/publication gates | C1 A round1 comments classified valid and implemented in C2; A procedurally paused for source-fixer correction-limit overrun, not clean; B, consumer, new003 recovery and publication not claimed complete |
 
-Canonical committed tests: [direct/is/extends/library tags](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L39-L214); [spread and anonymous wrappers](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L221-L283); [ordinary models and diagnostic ownership](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L285-L369); [library identity and operation templates](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L371-L410); [generic source ownership](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L412-L468); [resource-body fallback and controls](https://github.com/Azure/typespec-azure/blob/5afcb971e768ad8e5fc5dd5e4b91530a73412fa2/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L470-L559). All anchors come from the committed source; no tests were rerun for binding.
+The actual source content manifest is `4f8cbc4c3e1f875c9bbcff2677582fec475f764292976b032e99ecd76b100d7d`; actual C2 matches the tested tree/payload. [Validation receipt summary](evidence-data-003/validation-summary-003.json) records exact parent gate, control, portable and documentation receipt hashes. The committed tests include the generic-chain regression at371 and anonymous-copy regression at389; source links are bound to actual C2.
 
 ## Public A review history on C1
 
-[Review `6434109146`](https://github.com/Azure/typespec-azure/pull/6460#pullrequestreview-6434109146) followed coordinator-verified request event `40065620415` on source `5afcb971e768ad8e5fc5dd5e4b91530a73412fa2`. The API state is `COMMENTED`; the generated recommendation is **Changes recommended**, not a clean review. Its generated summary lists **3 open issues**, and all three exact discussion links map to the three REST comments. [Linked review receipt](runs/full-native-002/review-A-round1.json) preserves collection hashes, original metadata, exact IDs/permalinks and pending disposition.
+[C1 review6434109146](https://github.com/Azure/typespec-azure/pull/6460#pullrequestreview-6434109146), following request40065620415, has API state COMMENTED and generated Changes recommended, with three generated/REST-mapped comments. [Immutable original review receipt](https://github.com/msyyc/typespec-azure/blob/c703863feb29f601af1db600da7253ba652fcea0/migration-evidence/tasks/avoid-additional-properties/runs/full-native-002/review-A-round1.json) retains the contemporaneous pending assessment, not a fictional clean review.
 
-| Public comment | Reported concern | Local assessment / disposition |
+| Comment | Concern | Current content evidence / limit |
 | --- | --- | --- |
-| [4996370770](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370770) | Spread-only generic inheritance-chain dictionary detection | Pending local fixer reproducer/assessment; not declared valid or fixed. |
-| [4996370802](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370802) | Duplicate warning for an anonymous copy of a named dictionary | Pending local fixer reproducer/assessment; not declared valid or fixed. |
-| [4996370829](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370829) | Author-facing documentation paragraph | Pending local fixer assessment; not declared valid or fixed. |
+| [4996370770](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370770) | Spread-only inherited generic dictionary | Valid-actionable; implemented in verified C2, with discriminating regression/control |
+| [4996370802](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370802) | Anonymous named-copy duplicate | Valid-actionable; owner-preserving fix and direct-anonymous controls implemented in verified C2 |
+| [4996370829](https://github.com/Azure/typespec-azure/pull/6460#discussion_r4996370829) | Author-facing documentation | Valid-actionable; requirement and eight snippets implemented/verified in C2 |
 
-C1's 490-project run, 1,964 unfiltered observations, scoped ledger, source/artifact identities and completed recovery remain immutable evidence for C1. They do **not** validate a future C2. If the coordinator confirms a source-semantic repair, the separate source owner and coordinator own new controls and fresh `003` coverage, followed by source binding and a coherent stable-report assessment refresh. No new findings, count revisions, acceptance verdict, source fix or consumer result is inferred by this status update.
+No applicable current-source A clean, B checkpoint, consumer or companion outcome is inferred from these checks. [Review/process audit](evidence-data-003/review-audit-003.json) preserves the source fixer's A1 correction ledger at4/3: path verifier258, generic dedup269, parser315→316, then unauthorized fourth post-commit verification318→321. This is a process deviation, not a semantic/package/corpus failure; source, original-limit1506 tests, fresh003 observations and normal push remain verified. The parent paused further A-loop/thread/re-review actions pending explicit user resumption; no erasure, budget reset or retroactive grant is implied.
 
-## Recovery and publication receipts
+## Recovery and publication plan for 003
 
-- **Published E1:** [`9add5707a63e55630509e05a5be53f6a03413d7d`](https://github.com/msyyc/typespec-azure/blob/9add5707a63e55630509e05a5be53f6a03413d7d/migration-evidence/tasks/avoid-additional-properties/migration.md); the stable branch/report URL is unchanged. E1 accurately recorded recovery pending at initial publication; it is not rewritten.
-- **Immutable release:** [evidence-arm-no-record-6460-20261221-5afcb971e768](https://github.com/msyyc/typespec-azure/releases/tag/evidence-arm-no-record-6460-20261221-5afcb971e768) targets actual E1. [Download `arm-no-record-6460-full-native-002-5afcb971e768.tar.gz`](https://github.com/msyyc/typespec-azure/releases/download/evidence-arm-no-record-6460-20261221-5afcb971e768/arm-no-record-6460-full-native-002-5afcb971e768.tar.gz) is `3645588` bytes, SHA-256 `ceef407e042c783ed7c95d7d954b59b8d5aaece1619355aba18cecee50d47d99`. Upload/readback and a fresh actual download/hash round trip passed.
-- **Fresh remote checkout:** 24 actual committed Git blobs/byte hashes matched E1. No unpublished local evidence seeded the checkout. The downloaded archive had 1,128 unique safe file members; all 1,127 payload-integrity entries passed.
-- **Saved-observation replay:** the committed dependency-free helper matched committed expected counts and the corrected per-observation scope ledger. [Recovery receipt](runs/full-native-002/recovery.json) retains the exact relative replay command, full numerical summary, identities and cleanup evidence.
-- **Cleanup:** a [verification checkpoint](runs/full-native-002/recovery-verification-checkpoint.json) was saved before cleanup, then only the exact physically contained task-owned checkout was removed after rejecting reparse escapes. The final receipt marks cleanup complete. Downloaded inputs remain retained in the persistent evidence role.
+This draft performs no stage/commit/upload/push. C1/E1/E2 and the existing archive are immutable historical evidence; their successful fresh recovery is not relabeled recovery of the new003 artifact.
 
-These are distinct claims: **read saved evidence** and **reanalyze saved observations** passed; **regenerate full coverage** was not executed. The existing verified pinned Swagger baseline recovery is reused without unpacking, duplicating or re-hashing its 99k-file dataset. No source/corpus/dependency or private-consumer work was performed by the evidence publisher.
+After exact content approval, publish a uniquely actual-C2-named immutable003 archive with all490 fresh diagnostic shards, complete source/member/scope observations,25actual controls,20final tarballs, source/tree/payload proof and actual1506/42/docs8/portable41receipts. Retain prior semantic examples and C1 review/failure/recovery audit by immutable links. Exclude the copied99k-file baseline dataset, dependencies, raw logs, machine paths, credentials and all private consumer evidence.
 
-To recover E1 later, fetch the immutable evidence commit from `msyyc/typespec-azure`, not a moving latest-source checkout; retrieve the exact release asset and verify its size/hash. Safely unpack verified file-only members, then run the committed helper from the recovered checkout with its archived `runs\full-native-002`, `integrity.json` and committed `replay-summary.json`. Exact relative command and the performed recovery limits are in the receipt. Re-running the linters would require the recorded closure, specs and separate authorized controls/execution, not this arithmetic replay.
+Publish E3 at the unchanged stable report path explicitly **new003 recovery pending**, followed by the approved unique C2-anchored asset. Recover actual remote E3 and download/hash the exact asset, validate safe members/integrity and run the committed stdlib saved-observation reanalysis. Save verification before exact contained cleanup, retain unique downloaded inputs, then propose separate E4 recovery/publication metadata for exact approval.
 
-[Publication audit](runs/full-native-002/publication.json) retains E1, stable/immutable report links, release/asset identities and actual Git blob hashes. E2 is only this proposed metadata refresh; its approval, committed validation, push and readback remain pending. A round 1 recommends changes on C1; local fixer assessment, applicable A/B reviews and consumer assessment remain separate coordinator-owned gates.
+Saved read/arithmetic replay is not a new linter run or proof of identical full regeneration. Reuse the already verified pinned baseline recovery without gratuitous duplication or re-hash. Actual C2 is bound; E3/E4/asset URLs and final review status remain unassigned until verified.
 
 ## Gap analysis and decision
 
-The focused repair has code-backed control and real-source evidence for the formerly missed authored dictionary shapes, generic source ownership and resource-body fallback. Current workers close the historically zero-warning Chaos project and preserve distinct source diagnostics. These observations support review of the focused source repair, not an unconditional migration verdict.
+The focused repair has code-backed control and real-source evidence for the formerly missed authored dictionary shapes, generic source ownership and resource-body fallback. Fresh003 workers retain the historically repaired Chaos resource-body finding and preserve distinct source diagnostics. These observations support review of the focused source repair, not an unconditional migration verdict.
 
 Swagger selector collisions and normal/Update emission explain investigated count differences without requiring extra authored dictionary checks. BatchPricings remains an external-schema case without an authored counterpart, and SQL/Network exact occurrence attribution and the full original-policy TypeSpec subset remain unassessed. No unapproved restriction is presented as retirement, no unknown finding is silently excluded, and no known required failure is discarded.
 
-Reviewers retain acceptance, policy ownership and any external-schema disposition. Runner post-verification and final saved-observation replay passed. Final source binding passed. Fresh remote asset/read/reanalysis recovery and exact cleanup passed. E1 committed-link validation and publication passed. This proposed E2 requires approval and its own committed validation/push; applicable GitHub A/B reviews and consumer assessment remain separate gates.
+Reviewers retain acceptance, policy ownership and any external-schema disposition. Runner post-verification and final saved-observation replay passed. Final source binding passed. C1 historical recovery/publication passed. Actual C2 source binding passed. Current-source A/B procedural review status, unique003 asset/fresh recovery and publication remain separate gates.
 
 ## Content-bound publication metadata
 
-Large source/member diagnostic arrays and the complete scope ledger are retained in the checksummed downloadable-asset payload, not committed as multi-megabyte Git files. Relative JSON links are explicit download/member indexes, with exact member size/hash and record counts; they do not impersonate the archived diagnostic arrays. The compact ledger retains every assessed included/excluded observation ID and aggregate unknown-scope count; the complete 1,964-row ledger is archived. No scope decision or raw diagnostic was removed from evidence.
+The new preparation will keep compact reviewed report/manifest/accounting indexes in Git and full observations/tarballs in a uniquely checksummed downloadable003 asset. Complete per-diagnostic scope decisions remain authoritative by observationId, with exported copies synchronized from that ledger. Git blob bytes and raw-versus-sanitized/LF identities must be verified before and after commit; historical receipt bytes are not normalized in place.
 
-[Source binding](runs/full-native-002/source-binding.json) retains C, the assessed working-tree base/diff/four file hashes, exact Git blobs and package payload identity. [Public validation receipts](runs/full-native-002/validation/final-package-gate.json) preserve original limits and separate historical failure. E1 was published explicitly recovery-pending; its immutable archive and initial assessment remain intact. The verified download/fresh checkout/arithmetic replay/checkpoint/cleanup support this proposed E2 recovery receipt. E2 itself is not yet approved or published.
+No publication commit or recovery success is guessed by this source-bound draft. Exact materialization/archive inventory and committed-link validation require parent approval.
+
+## Prepared003 publication inputs
+
+Prepared archive `arm-no-record-6460-full-native-003-5c78ca491d81.tar.gz` is 3,304,650 bytes, SHA-256 `664befed33f067f97ef681fcf39c19bf1f2f8be92da693d634319d39dabea105`, with proposed unique tag `evidence-arm-no-record-6460-003-20261221-5c78ca491d81`. It is not uploaded; actual E3/E4 remain unassigned. [Artifact metadata](runs/full-native-003/artifacts.json) and [source binding](runs/full-native-003/source-binding.json) distinguish assessed working-tree base/diff from final committed C2 and retain exact source/payload hashes. Large diagnostic arrays are explicit download/member indexes in Git; full records and scope decisions remain in the immutable asset payload. Local archive byte verification is not remote recovery. Exact Git inventory/content approval is required before materialization, staging or publication.
+
+[Generic-chain regression](https://github.com/Azure/typespec-azure/blob/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L371-L388) and [anonymous-owner regression](https://github.com/Azure/typespec-azure/blob/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4/packages/typespec-azure-resource-manager/test/rules/arm-no-record.test.ts#L389-L404) are linked to actual committed C2; the public A process pause is preserved separately and is not changed by these passing regressions.

@@ -1,0 +1,27 @@
+{
+  "genericSpreadInheritance": {
+    "testStartLine": 371,
+    "testExcerpt": "it(\"reports a dictionary inherited through a spread-only generic chain\", async () => {\n  await tester\n    .expect(\n      `\n      /*target*/model Base<T> extends Record<T> {}\n      model Derived<T> extends Base<T> {}\n      model Address { ...Derived<string>; }\n      model Counts { ...Derived<int32>; }\n    `,\n    )\n    .toEmitDiagnostics((result) => ({\n      code: recordDiagnostic.code,\n      message:\n        \"Models should not extend type Record. ARM requires Resource provider teams to define types explicitly.\",\n      pos: result.pos.target.pos,\n    }));\n});\n",
+    "reportedBefore": "zero warnings; missing inherited generic dictionary",
+    "reportedAfter": "one diagnostic at the Base<T> declaration"
+  },
+  "anonymousNamedCopy": {
+    "testStartLine": 389,
+    "testExcerpt": "it(\"does not repeat a named dictionary diagnostic through an anonymous spread copy\", async () => {\n  await tester\n    .expect(\n      `\n      /*target*/model Dictionary { ...Record<string>; }\n      model Properties { values: { ...Dictionary; }; }\n    `,\n    )\n    .toEmitDiagnostics((result) => ({\n      code: recordDiagnostic.code,\n      message:\n        \"Models should not spread type Record. ARM requires Resource provider teams to define types explicitly.\",\n      pos: result.pos.target.pos,\n    }));\n});\n",
+    "reportedBefore": "both named owner and copied anonymous property warned",
+    "reportedAfter": "one owner diagnostic; direct anonymous Record controls remain"
+  },
+  "documentation": {
+    "path": "packages/typespec-azure-resource-manager/src/rules/arm-no-record.md",
+    "sha256": "018327b168170f2d1f1b68a046e4a785347dff4dfacc408113a660096a6bcb6e",
+    "requirement": "ARM resource providers must use explicitly defined property types instead of dictionaries (`Record`). Concrete types make API shapes and generated SDKs easier for customers to discover and use."
+  },
+  "reviewComments": [
+    4996370770,
+    4996370802,
+    4996370829
+  ],
+  "fixerHandoffSha256": "2c6ff31b76d92023f8fcddb759f85bad18c75de284e295fad3e291e40b5342ac",
+  "implementationCommitStatus": "all three valid-actionable comments implemented in actual committed C2; not a clean-review verdict",
+  "implementationCommit": "5c78ca491d810a3fbefbcd8e4fc43b76031c82a4"
+}

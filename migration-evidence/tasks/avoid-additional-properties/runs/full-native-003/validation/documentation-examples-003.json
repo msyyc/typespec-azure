@@ -1,0 +1,57 @@
+{
+  "documentPath": "candidate-source\\packages\\typespec-azure-resource-manager\\src\\rules\\arm-no-record.md",
+  "sha256": "018327b168170f2d1f1b68a046e4a785347dff4dfacc408113a660096a6bcb6e",
+  "generatedPath": "candidate-source\\website\\src\\content\\docs\\docs\\libraries\\azure-resource-manager\\rules\\arm-no-record.md",
+  "generatedSha256": "dadfb120ca66e3e301ef3ff7d63e910a0b0135fea9da533e5aea9195a1f1137a",
+  "setup": "Owning-package Tester imports Http, Rest, Versioning, Azure.ResourceManager libraries and usings; target rule explicitly enabled through registered compiler linterRuleSet",
+  "results": [
+    {
+      "heading": "## ❌ Incorrect: Resource dictionary property",
+      "targetDiagnostics": 1,
+      "targets": [
+        "model Widget is TrackedResource<Record<unknown>> {\n  ...ResourceNameParameter<Widget>;\n}"
+      ]
+    },
+    {
+      "heading": "## ✅ Correct: Resource dictionary property",
+      "targetDiagnostics": 0,
+      "targets": []
+    },
+    {
+      "heading": "## ❌ Incorrect: Dictionary alias",
+      "targetDiagnostics": 1,
+      "targets": [
+        "model Address is Record<string>;"
+      ]
+    },
+    {
+      "heading": "## ✅ Correct: Dictionary alias",
+      "targetDiagnostics": 0,
+      "targets": []
+    },
+    {
+      "heading": "## ❌ Incorrect: Dictionary inheritance",
+      "targetDiagnostics": 1,
+      "targets": [
+        "model Address extends Record<string> {}"
+      ]
+    },
+    {
+      "heading": "## ✅ Correct: Dictionary inheritance",
+      "targetDiagnostics": 0,
+      "targets": []
+    },
+    {
+      "heading": "## ❌ Incorrect: Dictionary spread",
+      "targetDiagnostics": 1,
+      "targets": [
+        "model Address {\n  ...Record<string>;\n}"
+      ]
+    },
+    {
+      "heading": "## ✅ Correct: Dictionary spread",
+      "targetDiagnostics": 0,
+      "targets": []
+    }
+  ]
+}
