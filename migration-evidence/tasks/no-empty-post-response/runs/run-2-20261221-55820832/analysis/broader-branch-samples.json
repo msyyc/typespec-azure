@@ -1,0 +1,244 @@
+{
+  "samples": [
+    {
+      "family": "missing-200-schema",
+      "savedOrdinal": 1,
+      "project": "specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter",
+      "sourceDocument": "projects/specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter/swagger/preview/2024-06-01-preview/apicenter.json",
+      "sourceDocumentSha256": "a8d74aef048df7bc23aca661ed7d52c8ee516f6409c4a4243debaf932607b74c",
+      "apiVersion": "2024-06-01-preview",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiCenter/services/{serviceName}/workspaces/{workspaceName}/apis/{apiName}/versions/{versionName}/definitions/{definitionName}/importSpecification",
+        "post"
+      ],
+      "capturedMessage": "200 return code does not have a schema specified. LRO POST must have a 200 return code if only if the final response is intended to have a schema, if not the 200 return code must not be specified.",
+      "retainedOperationExcerpt": {
+        "operationId": "ApiDefinitions_ImportSpecification",
+        "responses": {
+          "200": {
+            "description": "The request has succeeded."
+          },
+          "202": {
+            "description": "Resource operation accepted.",
+            "headers": {
+              "Location": {
+                "type": "string",
+                "description": "The Location header contains the URL where the status of the long running operation can be checked."
+              },
+              "Retry-After": {
+                "type": "integer",
+                "format": "int32",
+                "description": "The Retry-After header can indicate how long the client should wait before polling the operation status."
+              }
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "../../../../../../../../../common-types/resource-management/v5/types.json#/definitions/ErrorResponse"
+            }
+          }
+        },
+        "x-ms-long-running-operation": true,
+        "x-ms-long-running-operation-options": {
+          "final-state-via": "location"
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    },
+    {
+      "family": "async-status-set",
+      "savedOrdinal": 10,
+      "project": "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration",
+      "sourceDocument": "projects/specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration/swagger/preview/2025-08-01-preview/appconfiguration.json",
+      "sourceDocumentSha256": "fe8278de89cc73f719b07419b634e3464cf53e7e64b7f0a0bf64f4909fac3186",
+      "apiVersion": "2025-08-01-preview",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.AppConfiguration/locations/{location}/deletedConfigurationStores/{configStoreName}/purge",
+        "post"
+      ],
+      "capturedMessage": "Long-running POST operations must initially return 202 with a default response and no schema. The final response must be 200 with a schema if one is required, or 204 with no schema if not. No other response codes are permitted.",
+      "retainedOperationExcerpt": {
+        "operationId": "ConfigurationStores_PurgeDeleted",
+        "responses": {
+          "200": {
+            "description": "The request has succeeded."
+          },
+          "202": {
+            "description": "Resource operation accepted.",
+            "headers": {
+              "Location": {
+                "type": "string",
+                "description": "The Location header contains the URL where the status of the long running operation can be checked."
+              },
+              "Retry-After": {
+                "type": "integer",
+                "format": "int32",
+                "description": "The Retry-After header can indicate how long the client should wait before polling the operation status."
+              }
+            }
+          },
+          "204": {
+            "description": "There is no content to send for this request, but the headers may be useful."
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "../../../../../../../../../common-types/resource-management/v5/types.json#/definitions/ErrorResponse"
+            }
+          }
+        },
+        "x-ms-long-running-operation": true,
+        "x-ms-long-running-operation-options": {
+          "final-state-via": "location"
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    },
+    {
+      "family": "sync-status-set",
+      "savedOrdinal": 12,
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "sourceDocument": "projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs/swagger/stable/2015-05-01/openapi.json",
+      "sourceDocumentSha256": "ef514c5c8687ae1ae035d8ef8391f44f2b7448b908ec4c7a76dd42048790700f",
+      "apiVersion": "2015-05-01",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/ApiKeys",
+        "post"
+      ],
+      "capturedMessage": "Synchronous POST operations must have one of the following combinations of responses - 200 and default ; 204 and default. No other response codes are permitted.",
+      "retainedOperationExcerpt": {
+        "operationId": "APIKeys_Create",
+        "responses": {
+          "200": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ApplicationInsightsComponentAPIKey"
+            }
+          }
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    },
+    {
+      "family": "async-marker",
+      "savedOrdinal": 15,
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components",
+      "sourceDocument": "projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components/swagger/preview/2025-01-23-preview/components_API.json",
+      "sourceDocumentSha256": "48d3eb1e596b0f5fcf8719c5a536d45030b6a65c63a582e564413660fefdba6e",
+      "apiVersion": "2025-01-23-preview",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/purge",
+        "post"
+      ],
+      "capturedMessage": "An async POST operation must set '\"x-ms-long-running-operation\" : true'.",
+      "retainedOperationExcerpt": {
+        "operationId": "Components_Purge",
+        "responses": {
+          "202": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ComponentPurgeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/ErrorResponseComponents"
+            }
+          }
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    },
+    {
+      "family": "202-schema",
+      "savedOrdinal": 20,
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts",
+      "sourceDocument": "projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts/swagger/preview/2022-08-01-preview/RoleManagementAlerts.json",
+      "sourceDocumentSha256": "7763ec929524f17d3ffb5df8444770a83601591e1c02cee6aef9df0fbc4dfa5e",
+      "apiVersion": "2022-08-01-preview",
+      "path": [
+        "paths",
+        "/{scope}/providers/Microsoft.Authorization/roleManagementAlerts/{alertId}/refresh",
+        "post"
+      ],
+      "capturedMessage": "202 response for a LRO POST operation must not have a response schema specified.",
+      "retainedOperationExcerpt": {
+        "operationId": "Alerts_Refresh",
+        "responses": {
+          "202": {
+            "description": "The request has been accepted for processing, but processing has not yet completed.",
+            "schema": {
+              "$ref": "#/definitions/AlertOperationResult"
+            },
+            "headers": {
+              "Location": {
+                "type": "string",
+                "description": "The Location header contains the URL where the status of the long running operation can be checked."
+              },
+              "Retry-After": {
+                "type": "integer",
+                "format": "int32",
+                "description": "The Retry-After header can indicate how long the client should wait before polling the operation status."
+              }
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/Microsoft.Common.CloudError"
+            }
+          }
+        },
+        "x-ms-long-running-operation": true,
+        "x-ms-long-running-operation-options": {
+          "final-state-via": "location",
+          "final-state-schema": "#/definitions/AlertOperationResult"
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    },
+    {
+      "family": "204-schema",
+      "savedOrdinal": 989,
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "sourceDocument": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+      "sourceDocumentSha256": "3ffcb1f1db991e68777b11450f0cde60bf7a69d0710f7d8763e9ef7a804d28b5",
+      "apiVersion": "2025-10-01-preview",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/incidents/{incidentIdentifier}/runPlaybook",
+        "post"
+      ],
+      "capturedMessage": "204 response for a Sync/LRO POST operation must not have a response schema specified.",
+      "retainedOperationExcerpt": {
+        "operationId": "Incidents_RunPlaybook",
+        "responses": {
+          "204": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/CloudError"
+            }
+          }
+        }
+      },
+      "selectedTargetSameCheckDiagnostics": 0,
+      "siblingCoverage": "unassessed"
+    }
+  ],
+  "ruleExecution": "No new Swagger execution. Read only six already-attributed retained operation nodes."
+}

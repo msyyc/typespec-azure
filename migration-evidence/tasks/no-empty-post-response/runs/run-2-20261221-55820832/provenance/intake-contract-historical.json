@@ -1,0 +1,92 @@
+{
+  "captureRole": "Frozen preimplementation intake; pending status fields describe intake time, not current validation",
+  "originalContract": {
+    "taskId": "issue-6443-1bc93dda63c39871",
+    "flowVersion": "native-first",
+    "lifecycle": "separately-authorized-follow-up-repair",
+    "members": ["PostResponseCodes"],
+    "nativeRule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+    "destination": "@azure-tools/typespec-azure-resource-manager",
+    "sourceIssue": "https://github.com/Azure/typespec-azure/issues/6443",
+    "nativePr": "https://github.com/Azure/typespec-azure/pull/6466",
+    "scope": "Extend the existing synchronous ARM POST 200 missing-body check to custom and provider operations. Do not migrate all other PostResponseCodes predicates or enable the rule by default.",
+    "upstreamAudience": {
+      "registration": "Production ARM ruleset az-arm, OAS2, resolved selector $[paths,'x-ms-paths'].*[post], error severity",
+      "selection": "ARM OpenAPI production validation; no RPaaS-only selector was found for this rule. Data-plane disablement metadata is a distinct registration hint, not a native scope predicate.",
+      "implementation": "Retained @microsoft.azure/openapi-validator-rulesets 2.2.6, dist/spectral/functions/post-response-codes.js",
+      "implementationSha256": "8513848870EA780506625DBA663F3E258B97311397671320CC0481066949D556",
+      "registrationSha256": "DC22DE176A085198C2851DEE4614DA2BF5409B751C156C9EA4CF8887609E52FB",
+      "sourceCheckoutCommit": "6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f",
+      "docs": "https://github.com/Azure/azure-openapi-validator/blob/main/docs/post-response-codes.md",
+      "code": "https://github.com/Azure/azure-openapi-validator/blob/main/packages/rulesets/src/spectral/functions/post-response-codes.ts"
+    },
+    "nativeAudience": {
+      "scope": "Operations under ARM provider namespaces, including nested namespaces, resource operations, unmarked namespace-level custom operations and custom interfaces.",
+      "selection": "Existing getArmProviderNamespace ancestry lookup and supported template guards before HTTP resolution. Do not require @providerOperation on ordinary custom HTTP operations.",
+      "nonArm": "Non-ARM service operations remain excluded.",
+      "enablement": "Existing ARM library all membership retained; existing resource-manager policy preset remains false. Actual injected activation controls required, not inferred from forced coverage."
+    },
+    "diagnosticContract": {
+      "severity": "warning",
+      "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+      "unit": "One warning per independently violating operation when any 200 response variant has absent or void body.",
+      "target": "The operation itself; do not deduplicate separate operations by shared body/source location.",
+      "exemptions": "Non-POST, non-200, native getLroMetadata-recognized LROs, nonexposed generic template sources, non-ARM namespaces.",
+      "preserved": "Existing response predicate, visibility/version/nullability boundaries, public ID and configuration."
+    },
+    "memberChecks": [
+      {
+        "check": "Synchronous POST 200 missing schema/body",
+        "nativeOwner": "no-empty-post-response",
+        "repair": "Custom/provider enumeration hole addressed; existing registered resource behavior preserved.",
+        "evidence": "24 canonical native cases including10new; RED6missing-warning regressions and GREEN54coupled cases; actual authored/generated documentation controls8/8; full ARM package1483/1483."
+      },
+      {
+        "check": "LRO POST 200 missing schema",
+        "nativeOwner": "Existing arm-post-operation-response-codes has related resource-scoped check",
+        "repair": "Out of this rule's synchronous contract. Do not credit unexecuted sibling diagnostics or imply all custom LROs are covered."
+      },
+      {
+        "check": "Synchronous and LRO allowed status-code sets",
+        "nativeOwner": "Existing arm-post-operation-response-codes",
+        "repair": "No sibling implementation change; full custom/provider completeness remains outside this repair."
+      },
+      {
+        "check": "202 and 204 response bodies",
+        "nativeOwner": "Existing no-response-body and overlapping resource-scoped ARM POST validation",
+        "repair": "No sibling implementation change; retain precise actual activation/captured-evidence limits."
+      },
+      {
+        "check": "Legacy async extension marker and initial/final response representations",
+        "nativeOwner": "Native LRO metadata and related existing guidance",
+        "repair": "Do not recreate legacy extensions or claim exact representation equivalence."
+      },
+      {
+        "check": "Empty response set",
+        "nativeOwner": "Requires separately evidenced authorability/compiler policy if assessed",
+        "repair": "No saved observations in selected baseline; not claimed covered by this repair."
+      }
+    ],
+    "comparison": {
+      "baseline": "swagger-arm-20261117-6eeeaa99",
+      "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+      "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "policy": "frozen-reference",
+      "scope": "source; full490projects; no filter or limit",
+      "freshNativeStatus": "not-run",
+      "activation": "Target-only fresh native execution may be selected only with separate injected default/all controls; capture authored suppressions on the same program.",
+      "units": "Preserve raw Swagger occurrences and native operation diagnostics. Exact source operation/check contexts are separate explanatory units; different checks at one location remain distinct.",
+      "limits": "Unprojected source versus saved latest-emitted API versions is not aligned semantic equivalence. Swagger async selectors are not assumed equal to getLroMetadata. Investigate every one-sided/outlier project in the assessed synchronous slice and explain other checks separately."
+    },
+    "validation": {
+      "sourceTests": "54/54 coupled tests and107files/1483full package tests passed on unchanged approved source.",
+      "fullTestProfile": "--maxWorkers1, unchanged10000ms test and hook limits; one explicit user-authorized serial diagnostic used1/1 after mixed initial timing failures. Original cause unproven.",
+      "docs": "Eight actual published-snippet controls and scoped generation/format/lint passed; independent retained local reviewer clean.",
+      "artifactControls": "pending",
+      "corpus": "pending",
+      "reviewCheckpoints": "Development and release-readiness GitHub review/fix invocations pending, separate fresh persistent pairs.",
+      "supplementalLimit": "Full package source/test typecheck has30 identical pre-existing diagnostics and zero task-file errors; not claimed green."
+    }
+  },
+  "currentSourceBinding": "canonical-source-binding.json"
+}

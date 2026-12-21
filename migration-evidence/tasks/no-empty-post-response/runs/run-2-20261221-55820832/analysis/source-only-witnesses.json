@@ -1,0 +1,1299 @@
+{
+  "records": [
+    {
+      "id": "N-0-0",
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "selectedApiVersion": "2026-10-01",
+      "probeFile": "probe-attempt-1\\project-0.json",
+      "probeOperationOrdinal": 0,
+      "fullNativeReceipt": "native-0.json",
+      "fullLocationBucketOrdinals": [0],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 0,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 96,
+          "column": 3
+        },
+        "operation": {
+          "name": "approveTriageRecommendation",
+          "interface": "TriageRecommendations",
+          "namespace": "Microsoft.Advisor",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 96,
+          "column": 3,
+          "pos": 5097,
+          "end": 5124
+        },
+        "sourceRange": {
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 90,
+          "column": 3,
+          "pos": 4315,
+          "end": 5218,
+          "excerpt": "#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"Compatibility: preserves the legacy approve action wire shape in API versions 2025-05-01-preview and 2026-02-01-preview; changing it would alter the triageRecommendations_ApproveTriageRecommendation operation.\"\n  #deprecated \"This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\"\n  @doc(\"Deprecated: This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\")\n  @summary(\"Approve triage recommendation by id.\")\n  @operationId(\"triageRecommendations_ApproveTriageRecommendation\")\n  @action(\"approve\")\n  approveTriageRecommendation is TriageRecommendationOps.ActionSync<\n    TriageRecommendation,\n    void,\n    OkResponse\n  >",
+          "fileSha256": "5cd2edc3eb3c8f7b0f5a464a9659ee12787827f5d71b1fc36d9b17d660808a75"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/approve",
+        "uriTemplate": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/approve{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": "triageRecommendations_ApproveTriageRecommendation",
+        "namespaceArmProvider": "Microsoft.Advisor",
+        "operationVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ],
+          "availability": [
+            {
+              "name": "v2025_05_01_preview",
+              "state": "Added",
+              "value": "2025-05-01-preview"
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "state": "Available",
+              "value": "2026-02-01-preview"
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "state": "Removed",
+              "value": "2026-03-01-preview"
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "state": "Unavailable",
+              "value": "2026-08-01-preview"
+            },
+            {
+              "name": "v2026_10_01",
+              "state": "Unavailable",
+              "value": "2026-10-01"
+            }
+          ],
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "source-version-only",
+      "sameSelectedWirePathSavedObservations": [],
+      "exclusionEvidence": [
+        {
+          "owner": "interface",
+          "availability": {
+            "name": "v2026_10_01",
+            "state": "Unavailable",
+            "value": "2026-10-01"
+          },
+          "explicitRemovedVersions": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ]
+        }
+      ],
+      "coverageStatus": "Native source contract satisfied; this original source entity is absent from the actual selected-version HTTP graph.",
+      "sameWirePathCurrentNativeMatches": [],
+      "retainedSwaggerAtSameWirePath": []
+    },
+    {
+      "id": "N-0-1",
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "selectedApiVersion": "2026-10-01",
+      "probeFile": "probe-attempt-1\\project-0.json",
+      "probeOperationOrdinal": 1,
+      "fullNativeReceipt": "native-0.json",
+      "fullLocationBucketOrdinals": [1],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 1,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 108,
+          "column": 3
+        },
+        "operation": {
+          "name": "rejectTriageRecommendation",
+          "interface": "TriageRecommendations",
+          "namespace": "Microsoft.Advisor",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 108,
+          "column": 3,
+          "pos": 6009,
+          "end": 6035
+        },
+        "sourceRange": {
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 102,
+          "column": 3,
+          "pos": 5223,
+          "end": 6149,
+          "excerpt": "#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"Compatibility: preserves the legacy reject action wire shape in API versions 2025-05-01-preview and 2026-02-01-preview; changing it would alter the triageRecommendations_RejectTriageRecommendation operation.\"\n  #deprecated \"This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\"\n  @doc(\"Deprecated: This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\")\n  @summary(\"Reject existing triage recommendation by id.\")\n  @operationId(\"triageRecommendations_RejectTriageRecommendation\")\n  @action(\"reject\")\n  rejectTriageRecommendation is TriageRecommendationOps.ActionSync<\n    TriageRecommendation,\n    RecommendationRejectBody,\n    OkResponse\n  >",
+          "fileSha256": "5cd2edc3eb3c8f7b0f5a464a9659ee12787827f5d71b1fc36d9b17d660808a75"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/reject",
+        "uriTemplate": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/reject{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": "triageRecommendations_RejectTriageRecommendation",
+        "namespaceArmProvider": "Microsoft.Advisor",
+        "operationVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ],
+          "availability": [
+            {
+              "name": "v2025_05_01_preview",
+              "state": "Added",
+              "value": "2025-05-01-preview"
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "state": "Available",
+              "value": "2026-02-01-preview"
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "state": "Removed",
+              "value": "2026-03-01-preview"
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "state": "Unavailable",
+              "value": "2026-08-01-preview"
+            },
+            {
+              "name": "v2026_10_01",
+              "state": "Unavailable",
+              "value": "2026-10-01"
+            }
+          ],
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "source-version-only",
+      "sameSelectedWirePathSavedObservations": [],
+      "exclusionEvidence": [
+        {
+          "owner": "interface",
+          "availability": {
+            "name": "v2026_10_01",
+            "state": "Unavailable",
+            "value": "2026-10-01"
+          },
+          "explicitRemovedVersions": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ]
+        }
+      ],
+      "coverageStatus": "Native source contract satisfied; this original source entity is absent from the actual selected-version HTTP graph.",
+      "sameWirePathCurrentNativeMatches": [],
+      "retainedSwaggerAtSameWirePath": []
+    },
+    {
+      "id": "N-0-2",
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "selectedApiVersion": "2026-10-01",
+      "probeFile": "probe-attempt-1\\project-0.json",
+      "probeOperationOrdinal": 2,
+      "fullNativeReceipt": "native-0.json",
+      "fullLocationBucketOrdinals": [2],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 2,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 120,
+          "column": 3
+        },
+        "operation": {
+          "name": "resetTriageRecommendation",
+          "interface": "TriageRecommendations",
+          "namespace": "Microsoft.Advisor",
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 120,
+          "column": 3,
+          "pos": 6935,
+          "end": 6960
+        },
+        "sourceRange": {
+          "sourceFile": "TriageRecommendation.tsp",
+          "line": 114,
+          "column": 3,
+          "pos": 6154,
+          "end": 7075,
+          "excerpt": "#suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"Compatibility: preserves the legacy reset action wire shape in API versions 2025-05-01-preview and 2026-02-01-preview; changing it would alter the triageRecommendations_ResetTriageRecommendation operation.\"\n  #deprecated \"This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\"\n  @doc(\"Deprecated: This operation is no longer supported. The Azure Advisor triage workflow has been retired and there is no replacement API. Clients should stop calling this operation.\")\n  @summary(\"Reset existing triage recommendation by id.\")\n  @operationId(\"triageRecommendations_ResetTriageRecommendation\")\n  @action(\"reset\")\n  resetTriageRecommendation is TriageRecommendationOps.ActionSync<\n    TriageRecommendation,\n    void,\n    OkResponse,\n    Parameters = {}\n  >",
+          "fileSha256": "5cd2edc3eb3c8f7b0f5a464a9659ee12787827f5d71b1fc36d9b17d660808a75"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/reset",
+        "uriTemplate": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/resiliencyReviews/{reviewId}/providers/Microsoft.Advisor/triageRecommendations/{recommendationId}/reset{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": "triageRecommendations_ResetTriageRecommendation",
+        "namespaceArmProvider": "Microsoft.Advisor",
+        "operationVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ],
+          "availability": [
+            {
+              "name": "v2025_05_01_preview",
+              "state": "Added",
+              "value": "2025-05-01-preview"
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "state": "Available",
+              "value": "2026-02-01-preview"
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "state": "Removed",
+              "value": "2026-03-01-preview"
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "state": "Unavailable",
+              "value": "2026-08-01-preview"
+            },
+            {
+              "name": "v2026_10_01",
+              "state": "Unavailable",
+              "value": "2026-10-01"
+            }
+          ],
+          "versionList": [
+            {
+              "name": "v2025_05_01_preview",
+              "value": "2025-05-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_02_01_preview",
+              "value": "2026-02-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_08_01_preview",
+              "value": "2026-08-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_10_01",
+              "value": "2026-10-01",
+              "index": 4
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "source-version-only",
+      "sameSelectedWirePathSavedObservations": [],
+      "exclusionEvidence": [
+        {
+          "owner": "interface",
+          "availability": {
+            "name": "v2026_10_01",
+            "state": "Unavailable",
+            "value": "2026-10-01"
+          },
+          "explicitRemovedVersions": [
+            {
+              "name": "v2026_03_01_preview",
+              "value": "2026-03-01-preview",
+              "index": 2
+            }
+          ]
+        }
+      ],
+      "coverageStatus": "Native source contract satisfied; this original source entity is absent from the actual selected-version HTTP graph.",
+      "sameWirePathCurrentNativeMatches": [],
+      "retainedSwaggerAtSameWirePath": []
+    },
+    {
+      "id": "N-13-3",
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "selectedApiVersion": "2026-07-01",
+      "probeFile": "probe-attempt-1\\project-13.json",
+      "probeOperationOrdinal": 3,
+      "fullNativeReceipt": "native-13.json",
+      "fullLocationBucketOrdinals": [3],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 3,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "LogicApp.tsp",
+          "line": 101,
+          "column": 3
+        },
+        "operation": {
+          "name": "deployWorkflowArtifacts",
+          "interface": "LogicApps",
+          "namespace": "Microsoft.App",
+          "sourceFile": "LogicApp.tsp",
+          "line": 101,
+          "column": 3,
+          "pos": 2364,
+          "end": 2387
+        },
+        "sourceRange": {
+          "sourceFile": "LogicApp.tsp",
+          "line": 95,
+          "column": 3,
+          "pos": 2191,
+          "end": 2564,
+          "excerpt": "/**\n   * Creates or updates the artifacts for the logic app\n   */\n  @removed(Versions.v2026_01_01)\n  @added(Versions.v2026_03_02_preview)\n  @removed(Versions.v2026_07_01)\n  deployWorkflowArtifacts is ArmResourceActionSync<\n    LogicApp,\n    WorkflowArtifacts,\n    OkResponse,\n    LogicAppParentParameter,\n    OptionalRequestBody = true,\n    Error = DefaultErrorResponse\n  >",
+          "fileSha256": "484cb534ad661bb9bd1341d60825ff6bff1f38c62eb443ed342f28627d4cfeb1"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/providers/Microsoft.App/logicApps/{logicAppName}/deployWorkflowArtifacts",
+        "uriTemplate": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/providers/Microsoft.App/logicApps/{logicAppName}/deployWorkflowArtifacts{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Microsoft.App.DefaultErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": null,
+        "namespaceArmProvider": "Microsoft.App",
+        "operationVersioning": {
+          "added": [
+            {
+              "name": "v2026_03_02_preview",
+              "value": "2026-03-02-preview",
+              "index": 2
+            }
+          ],
+          "removed": [
+            {
+              "name": "v2026_01_01",
+              "value": "2026-01-01",
+              "index": 1
+            },
+            {
+              "name": "v2026_07_01",
+              "value": "2026-07-01",
+              "index": 3
+            }
+          ],
+          "availability": [
+            {
+              "name": "v2025_10_02_preview",
+              "state": "Added",
+              "value": "2025-10-02-preview"
+            },
+            {
+              "name": "v2026_01_01",
+              "state": "Removed",
+              "value": "2026-01-01"
+            },
+            {
+              "name": "v2026_03_02_preview",
+              "state": "Added",
+              "value": "2026-03-02-preview"
+            },
+            {
+              "name": "v2026_07_01",
+              "state": "Removed",
+              "value": "2026-07-01"
+            }
+          ],
+          "versionList": [
+            {
+              "name": "v2025_10_02_preview",
+              "value": "2025-10-02-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_01_01",
+              "value": "2026-01-01",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_02_preview",
+              "value": "2026-03-02-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_07_01",
+              "value": "2026-07-01",
+              "index": 3
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2025_10_02_preview",
+              "value": "2025-10-02-preview",
+              "index": 0
+            },
+            {
+              "name": "v2026_01_01",
+              "value": "2026-01-01",
+              "index": 1
+            },
+            {
+              "name": "v2026_03_02_preview",
+              "value": "2026-03-02-preview",
+              "index": 2
+            },
+            {
+              "name": "v2026_07_01",
+              "value": "2026-07-01",
+              "index": 3
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "source-version-only",
+      "sameSelectedWirePathSavedObservations": [],
+      "exclusionEvidence": [
+        {
+          "owner": "operation",
+          "availability": {
+            "name": "v2026_07_01",
+            "state": "Removed",
+            "value": "2026-07-01"
+          },
+          "explicitRemovedVersions": [
+            {
+              "name": "v2026_01_01",
+              "value": "2026-01-01",
+              "index": 1
+            },
+            {
+              "name": "v2026_07_01",
+              "value": "2026-07-01",
+              "index": 3
+            }
+          ]
+        }
+      ],
+      "coverageStatus": "Native source contract satisfied; this original source entity is absent from the actual selected-version HTTP graph.",
+      "sameWirePathCurrentNativeMatches": [],
+      "retainedSwaggerAtSameWirePath": []
+    },
+    {
+      "id": "N-230-0",
+      "project": "specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration",
+      "selectedApiVersion": "2024-11-01",
+      "probeFile": "probe-attempt-1\\project-230.json",
+      "probeOperationOrdinal": 0,
+      "fullNativeReceipt": "native-230.json",
+      "fullLocationBucketOrdinals": [0],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 0,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "Domain.tsp",
+          "line": 117,
+          "column": 3
+        },
+        "operation": {
+          "name": "renew",
+          "interface": "Domains",
+          "namespace": "Microsoft.DomainRegistration",
+          "sourceFile": "Domain.tsp",
+          "line": 117,
+          "column": 3,
+          "pos": 3785,
+          "end": 3790
+        },
+        "sourceRange": {
+          "sourceFile": "Domain.tsp",
+          "line": 111,
+          "column": 3,
+          "pos": 3382,
+          "end": 3930,
+          "excerpt": "/**\n   * Description for Renew a domain.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-post-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/lro-location-header\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Renew a domain.\")\n  renew is ArmResourceActionSync<\n    Domain,\n    void,\n    OkResponse | AcceptedResponse | NoContentResponse,\n    Error = DefaultErrorResponse\n  >",
+          "fileSha256": "ab974e100cd78d7312bd5fe5741a791b36cd1a984d2e2084d57141878046c093"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/renew",
+        "uriTemplate": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/renew{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": 202,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": 204,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Microsoft.DomainRegistration.DefaultErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": null,
+        "namespaceArmProvider": "Microsoft.DomainRegistration",
+        "operationVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2024_11_01",
+              "value": "2024-11-01",
+              "index": 0
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2024_11_01",
+              "value": "2024-11-01",
+              "index": 0
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [
+          {
+            "operation": {
+              "name": "renew",
+              "interface": "Domains",
+              "namespace": "Microsoft.DomainRegistration",
+              "sourceFile": "Domain.tsp",
+              "line": 117,
+              "column": 3,
+              "pos": 3785,
+              "end": 3790
+            },
+            "verb": "post",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/renew",
+            "responses": [
+              {
+                "statusCodes": 200,
+                "variants": [
+                  {
+                    "hasBody": false,
+                    "bodyKind": null,
+                    "bodyType": null,
+                    "bodyIsVoid": false
+                  }
+                ]
+              },
+              {
+                "statusCodes": 202,
+                "variants": [
+                  {
+                    "hasBody": false,
+                    "bodyKind": null,
+                    "bodyType": null,
+                    "bodyIsVoid": false
+                  }
+                ]
+              },
+              {
+                "statusCodes": 204,
+                "variants": [
+                  {
+                    "hasBody": false,
+                    "bodyKind": null,
+                    "bodyType": null,
+                    "bodyIsVoid": false
+                  }
+                ]
+              },
+              {
+                "statusCodes": "*",
+                "variants": [
+                  {
+                    "hasBody": true,
+                    "bodyKind": "Model",
+                    "bodyType": "Microsoft.DomainRegistration.DefaultErrorResponse",
+                    "bodyIsVoid": false
+                  }
+                ]
+              }
+            ],
+            "explicitOperationId": null,
+            "proof": "Same actual compiler AST operation node and containing interface AST node across the supported selected-version clone; no name-only correspondence."
+          }
+        ],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "upstream-async-marker-short-circuit",
+      "sameSelectedWirePathSavedObservations": [
+        {
+          "ordinal": 247,
+          "family": "async-marker",
+          "message": "An async POST operation must set '\"x-ms-long-running-operation\" : true'."
+        }
+      ],
+      "witnesses": [
+        {
+          "savedObservationOrdinal": 247,
+          "sourceDocument": "projects/specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration/swagger/stable/2024-11-01/openapi.json",
+          "sourceDocumentSha256": "3e114739268d88a795ec84bdfff332ef10d4c4ae7d23fe4ec46cea1e31265a73",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/renew",
+            "post"
+          ],
+          "apiVersion": "2024-11-01",
+          "savedOperation": {
+            "operationId": "Domains_Renew",
+            "tags": ["Domains"],
+            "summary": "Renew a domain.",
+            "description": "Description for Renew a domain.",
+            "parameters": [
+              {
+                "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/ApiVersionParameter"
+              },
+              {
+                "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/SubscriptionIdParameter"
+              },
+              {
+                "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/ResourceGroupNameParameter"
+              },
+              {
+                "name": "domainName",
+                "in": "path",
+                "description": "Name of the domain.",
+                "required": true,
+                "type": "string",
+                "pattern": "[a-zA-Z0-9][a-zA-Z0-9\\.-]+"
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "The request has succeeded."
+              },
+              "202": {
+                "description": "The request has been accepted for processing, but processing has not yet completed."
+              },
+              "204": {
+                "description": "There is no content to send for this request, but the headers may be useful."
+              },
+              "default": {
+                "description": "An unexpected error response.",
+                "schema": {
+                  "$ref": "#/definitions/DefaultErrorResponse"
+                }
+              }
+            },
+            "x-ms-examples": {
+              "Renew an existing domain": {
+                "$ref": "./examples/RenewDomain.json"
+              }
+            }
+          },
+          "responseCodes": ["200", "202", "204", "default"],
+          "swaggerAsyncSelector": true,
+          "legacyLroMarkerIsTrue": false,
+          "legacyLroMarkerPresent": false,
+          "legacyLroOptionsPresent": false,
+          "saved200SchemaMissing": true,
+          "nativeLroRecognized": false,
+          "controlFlowProof": "Retained2.2.6 PostResponseCodes returns immediately after emitting async-marker when its async selector is truthy but marker is not true; the later200schema branch is not reached. No validator invocation was performed."
+        }
+      ],
+      "coverageStatus": "Additional200body warning under native synchronous metadata; saved Swagger reports a different independent marker check on the same operation."
+    },
+    {
+      "id": "N-461-0",
+      "project": "specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters",
+      "selectedApiVersion": "2026-05-01-preview",
+      "probeFile": "probe-attempt-1\\project-461.json",
+      "probeOperationOrdinal": 0,
+      "fullNativeReceipt": "native-461.json",
+      "fullLocationBucketOrdinals": [0],
+      "individualFullLocationMappingUnambiguous": true,
+      "actualCompilerEntityMetadata": {
+        "ordinal": 0,
+        "diagnostic": {
+          "rule": "@azure-tools/typespec-azure-resource-manager/no-empty-post-response",
+          "message": "A synchronous POST 200 response must have a body. Use 204 for an empty response.",
+          "sourceFile": "ManagedCluster.tsp",
+          "line": 179,
+          "column": 3
+        },
+        "operation": {
+          "name": "postNoBody",
+          "interface": "ManagedApplyMaintenanceWindow",
+          "namespace": "Microsoft.ServiceFabric",
+          "sourceFile": "ManagedCluster.tsp",
+          "line": 179,
+          "column": 3,
+          "pos": 5784,
+          "end": 5794
+        },
+        "sourceRange": {
+          "sourceFile": "ManagedCluster.tsp",
+          "line": 171,
+          "column": 3,
+          "pos": 5385,
+          "end": 5853,
+          "excerpt": "/**\n   * Action to Apply Maintenance window on the Service Fabric Managed Clusters, right now. Any pending update will be applied.\n   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"Backwards compatibility with non-standard operation id\"\n  @removed(Versions.v2026_05_01_preview)\n  @action(\"applyMaintenanceWindow\")\n  @sharedRoute\n  @operationId(\"managedApplyMaintenanceWindow_Post\")\n  postNoBody is ArmResourceActionSync<ManagedCluster, void, OkResponse>",
+          "fileSha256": "0c4d0d331fc56574269e3bf16d5eae9bd2f9d752621061a994ec72f362a51afb"
+        },
+        "verb": "post",
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceFabric/managedClusters/{clusterName}/applyMaintenanceWindow",
+        "uriTemplate": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ServiceFabric/managedClusters/{clusterName}/applyMaintenanceWindow{?api%2Dversion}",
+        "responses": [
+          {
+            "statusCodes": 200,
+            "variants": [
+              {
+                "hasBody": false,
+                "bodyKind": null,
+                "bodyType": null,
+                "bodyIsVoid": false
+              }
+            ]
+          },
+          {
+            "statusCodes": "*",
+            "variants": [
+              {
+                "hasBody": true,
+                "bodyKind": "Model",
+                "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+                "bodyIsVoid": false
+              }
+            ]
+          }
+        ],
+        "nativeLroRecognizedBeforeExposureWalk": false,
+        "sourcePredicateSatisfied": true,
+        "locationContext": "project",
+        "explicitOperationId": "managedApplyMaintenanceWindow_Post",
+        "namespaceArmProvider": "Microsoft.ServiceFabric",
+        "operationVersioning": {
+          "added": [],
+          "removed": [
+            {
+              "name": "v2026_05_01_preview",
+              "value": "2026-05-01-preview",
+              "index": 5
+            }
+          ],
+          "availability": [
+            {
+              "name": "v2024_11_01_preview",
+              "state": "Added",
+              "value": "2024-11-01-preview"
+            },
+            {
+              "name": "v2025_03_01_preview",
+              "state": "Available",
+              "value": "2025-03-01-preview"
+            },
+            {
+              "name": "v2025_06_01_preview",
+              "state": "Available",
+              "value": "2025-06-01-preview"
+            },
+            {
+              "name": "v2025_10_01_preview",
+              "state": "Available",
+              "value": "2025-10-01-preview"
+            },
+            {
+              "name": "v2026_02_01",
+              "state": "Available",
+              "value": "2026-02-01"
+            },
+            {
+              "name": "v2026_05_01_preview",
+              "state": "Removed",
+              "value": "2026-05-01-preview"
+            }
+          ],
+          "versionList": [
+            {
+              "name": "v2024_11_01_preview",
+              "value": "2024-11-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2025_03_01_preview",
+              "value": "2025-03-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2025_06_01_preview",
+              "value": "2025-06-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2025_10_01_preview",
+              "value": "2025-10-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_02_01",
+              "value": "2026-02-01",
+              "index": 4
+            },
+            {
+              "name": "v2026_05_01_preview",
+              "value": "2026-05-01-preview",
+              "index": 5
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "interfaceVersioning": {
+          "added": [],
+          "removed": [],
+          "availability": null,
+          "versionList": [
+            {
+              "name": "v2024_11_01_preview",
+              "value": "2024-11-01-preview",
+              "index": 0
+            },
+            {
+              "name": "v2025_03_01_preview",
+              "value": "2025-03-01-preview",
+              "index": 1
+            },
+            {
+              "name": "v2025_06_01_preview",
+              "value": "2025-06-01-preview",
+              "index": 2
+            },
+            {
+              "name": "v2025_10_01_preview",
+              "value": "2025-10-01-preview",
+              "index": 3
+            },
+            {
+              "name": "v2026_02_01",
+              "value": "2026-02-01",
+              "index": 4
+            },
+            {
+              "name": "v2026_05_01_preview",
+              "value": "2026-05-01-preview",
+              "index": 5
+            }
+          ],
+          "absentMapMeaning": "No applicable explicit map is not evidence of absence; containing interface/namespace facts are retained separately."
+        },
+        "selectedMatches": [],
+        "httpDiagnostics": [],
+        "registeredResourceAssociation": true,
+        "providerOperationMarker": false
+      },
+      "ownedSwaggerOrdinals": [],
+      "classification": "source-version-only",
+      "sameSelectedWirePathSavedObservations": [
+        {
+          "ordinal": 1007,
+          "family": "missing-200-schema",
+          "message": "200 return code does not have a schema specified. LRO POST must have a 200 return code if only if the final response is intended to have a schema, if not the 200 return code must not be specified."
+        }
+      ],
+      "exclusionEvidence": [
+        {
+          "owner": "operation",
+          "availability": {
+            "name": "v2026_05_01_preview",
+            "state": "Removed",
+            "value": "2026-05-01-preview"
+          },
+          "explicitRemovedVersions": [
+            {
+              "name": "v2026_05_01_preview",
+              "value": "2026-05-01-preview",
+              "index": 5
+            }
+          ]
+        }
+      ],
+      "coverageStatus": "Native source contract satisfied; this original source entity is absent from the actual selected-version HTTP graph.",
+      "sameWirePathCurrentNativeMatches": ["N-461-1"],
+      "retainedSwaggerAtSameWirePath": [
+        {
+          "sourceDocument": "projects/specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters/swagger/preview/2026-05-01-preview/servicefabricmanagedclusters.json",
+          "sourceDocumentSha256": "72ad08cfb0463dfc69ba6592fc6fb4fa35455ce91aad4edec129e47132b27f9d",
+          "apiVersion": "2026-05-01-preview",
+          "operationId": "managedApplyMaintenanceWindow_Post",
+          "responses": {
+            "200": {
+              "description": "The request has succeeded."
+            },
+            "default": {
+              "description": "An unexpected error response.",
+              "schema": {
+                "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/definitions/ErrorResponse"
+              }
+            }
+          },
+          "bodyParameters": [
+            {
+              "name": "body",
+              "in": "body",
+              "description": "The content of the action request",
+              "required": false,
+              "schema": {
+                "$ref": "#/definitions/ApplyMaintenanceWindowRequest"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

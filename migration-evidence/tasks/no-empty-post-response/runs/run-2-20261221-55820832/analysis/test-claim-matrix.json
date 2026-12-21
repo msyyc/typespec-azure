@@ -1,0 +1,125 @@
+{
+  "owningSuite": "packages/typespec-azure-resource-manager/test/rules/no-empty-post-response.test.ts",
+  "sourceSha256": "2b6d3d6aa9f8dea2e029fc92adc152b1b7128c6399102e2c394994bf8c8fc74d",
+  "testSha256": "7e357db6c2ce211c256e5f3f3872e7b5af3af5cff4f4a8e2d85f2e68889c73c0",
+  "canonicalExisting": 14,
+  "canonicalNewExpanded": 10,
+  "canonicalTotal": 24,
+  "sourceReferences": {
+    "selectedRule": {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-empty-post-response.ts",
+      "lines": [23, 50],
+      "sha256": "2b6d3d6aa9f8dea2e029fc92adc152b1b7128c6399102e2c394994bf8c8fc74d",
+      "publicAssessedUrl": "https://github.com/Azure/typespec-azure/blob/55820832e75f11c63c12a12469c6d4a15b561b47/packages/typespec-azure-resource-manager/src/rules/no-empty-post-response.ts#L23-L50"
+    },
+    "canonicalTests": {
+      "path": "packages/typespec-azure-resource-manager/test/rules/no-empty-post-response.test.ts",
+      "lines": [55, 272],
+      "sha256": "7e357db6c2ce211c256e5f3f3872e7b5af3af5cff4f4a8e2d85f2e68889c73c0",
+      "publicAssessedUrl": "https://github.com/Azure/typespec-azure/blob/55820832e75f11c63c12a12469c6d4a15b561b47/packages/typespec-azure-resource-manager/test/rules/no-empty-post-response.test.ts#L55-L272"
+    },
+    "armPostSibling": {
+      "path": "packages/typespec-azure-resource-manager/src/rules/arm-post-response-codes.ts",
+      "lines": [35, 106],
+      "publicAssessedUrl": "https://github.com/Azure/typespec-azure/blob/55820832e75f11c63c12a12469c6d4a15b561b47/packages/typespec-azure-resource-manager/src/rules/arm-post-response-codes.ts#L35-L106"
+    },
+    "armResponseBodySibling": {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-response-body.ts",
+      "lines": [23, 65],
+      "publicAssessedUrl": "https://github.com/Azure/typespec-azure/blob/55820832e75f11c63c12a12469c6d4a15b561b47/packages/typespec-azure-resource-manager/src/rules/no-response-body.ts#L23-L65"
+    }
+  },
+  "claims": [
+    {
+      "claim": "Absent/headers-only/one-empty200variant and explicitvoid are violations; scalar/empty-model payloads remain bodies",
+      "layer": "canonical rule behavior",
+      "evidence": "24 canonical cases retained at approved source; focused54/54 plus full1483/1483",
+      "tests": [
+        "rejects a synchronous 200 metadata-only response",
+        "rejects a synchronous 200 headers are not a body",
+        "rejects a synchronous 200 one empty response variant",
+        "rejects an explicit void body in the synchronous ARM action response",
+        "accepts empty model payload without duplicating other checks",
+        "accepts explicit scalar body without duplicating other checks"
+      ],
+      "targetContract": "Exact public warning ID/message/severity and getSourceLocation operation spans"
+    },
+    {
+      "claim": "Custom namespace/provider and arbitrary-interface POST coverage with ARM ancestry, not data-plane scope expansion",
+      "layer": "canonical rule behavior and injected package",
+      "evidence": "10new expanded canonical scenarios,8actual-package controls",
+      "tests": [
+        "reports an empty 200 on a custom namespace POST",
+        "checks custom POSTs in child ARM namespaces",
+        "checks a custom interface POST without a resource association",
+        "excludes a non-ARM service POST",
+        "custom-namespace-explicit-activation",
+        "public-provider-template"
+      ]
+    },
+    {
+      "claim": "Concrete operation aliases are checked once; exposed templated-interface operations are not blanket-skipped",
+      "layer": "canonical rule behavior",
+      "tests": [
+        "checks a concrete operation template alias once",
+        "checks an exposed operation inherited from a templated interface"
+      ],
+      "evidence": "54/54 coupled and1483full package pass; source/test bytes identical"
+    },
+    {
+      "claim": "Bodyless204/payload200 and otherwise-offending getLroMetadata-recognized LRO are compliant/exempt",
+      "layer": "canonical plus actual injected package",
+      "tests": [
+        "accepts custom POSTs with a payload",
+        "accepts custom POSTs with a bodyless 204",
+        "excludes a custom provider LRO with a bodyless 200",
+        "custom-payload-200",
+        "custom-bodyless-204",
+        "public-provider-lro-empty-200"
+      ],
+      "evidence": "8target controls passed"
+    },
+    {
+      "claim": "Independent operation findings are not merged by shared response",
+      "layer": "canonical and injected suppression interaction",
+      "tests": [
+        "reports both operations sharing a bodyless response",
+        "suppression-multiset-reconciliation"
+      ],
+      "evidence": "Two canonical operation targets; injected configured1+suppressed1=pre2, unmatched0"
+    },
+    {
+      "claim": "Published resource/provider examples have actual diagnostic contrast",
+      "layer": "actual authored/generated example compilation",
+      "evidence": "8/8 controls: each incorrect1/correct0, identical semantic snippets in both pages; exact target spans and document hashes retained"
+    },
+    {
+      "claim": "Actual package activation boundaries",
+      "layer": "injected registration/default integration",
+      "tests": ["library-all-default-activation", "resource-manager-preset-disabled"],
+      "evidence": "Default configured library-all1 versus preset0; comparison opt-in still1; object metadata true/false separately checked"
+    },
+    {
+      "claim": "All145 full observations are from tested inputs, with complete suppression capture",
+      "layer": "full490 plus targeted metadata",
+      "evidence": "490success/0failed,145configured/0suppressed; all490unmatchedConfigured0;1960attested entrypoint fingerprints;42probe configured/pre-suppression multisets match"
+    },
+    {
+      "claim": "Every139owned Swagger occurrence has the same selected-version operation/body check",
+      "layer": "real-service correspondence",
+      "evidence": "139unique exact project/API/POSTpath matches, selected clone AST entity linkage, absent200schema/body on both sides; independent JSON crosscheck"
+    },
+    {
+      "claim": "Shared wire path does not collapse independently versioned operations",
+      "layer": "ServiceFabricManagedClusters real-service evidence",
+      "evidence": "Source postNoBody and post warn separately; selected-version clone removes the former and links the one saved check to the latter"
+    },
+    {
+      "claim": "Equal project counts do not prove same-check coverage",
+      "layer": "DomainRegistration negative control from real data",
+      "evidence": "Swagger1async-marker versus TypeSpec1missing200body; exact same route, different independent checks and upstream early return"
+    }
+  ],
+  "noNewUnitSuiteOrTestRunInThisPhase": true,
+  "canonicalCommitC": "55820832e75f11c63c12a12469c6d4a15b561b47"
+}
