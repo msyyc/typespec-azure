@@ -6,47 +6,50 @@ The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/arm-no-record`
 
 ## 2. Coverage
 
-Fresh `full-native-003` assessed all 490 frozen ARM projects with zero worker failures or unmatched configured diagnostics. Its manifest completed on December 21, 2026. Individual diagnostics are counted within the original Swagger check's policy; the TypeSpec linter's full comparable subset remains unassessed.
+All 490 frozen ARM projects compiled successfully in C2/003. This is not a new full-population coverage comparison. Bounded no-emission metadata passes compiled programs and ran the frozen C2 linter, exactly reconciling its captured 003 findings; no linter revision or 003 observation is relabeled.
 
 | Count | Swagger linter | TypeSpec linter |
 | --- | ---: | --- |
-| Reported diagnostics | 1,535 | Unassessed |
+| Reported diagnostics | 1,535 | Unassessed total (1,113 confirmed; 26 pending) |
 
-**Assessed coverage:** All 275 Swagger-affected projects have a TypeSpec rule-ID finding, but BatchPricings' unrelated warning demonstrates why this is not same-check coverage. The 99 TypeSpec-only projects remain in the evidence; no comparable-defect percentage is asserted.
+**Assessed coverage:** Unassessed TypeSpec occurrences fell from 1,899 to **26 across 12 projects**. The original-policy total is bounded by **1,113–1,139**, not an equivalent-defect coverage percentage.
 
-**Analysis:** Exhaustive capture contains 131 configured plus 1,833 suppressed findings. The [scope ledger](evidence-data-003/scoped-accounting.json) retains 62 included, three excluded and 1,899 unassessed findings. [Exact 002→003 comparison](evidence-data-003/comparison-002-to-003.json) found no project-level diagnostic multiset, ordering, target-coordinate, message, capture or multiplicity changes. This independently executed run is not relabeled C1 data. Two additional semantic regressions require controls despite unchanged corpus observations.
+**Analysis:** All 1,964 captured occurrences remain: **1,113 included** (118 configured+995 suppressed), **825 excluded** (5+820), and **26 unassessed** (8+18). Exact wire/reference and operation-to-LRO-definition witnesses, guarded key exemptions, selected-version absence and qualified closure proofs support these decisions. No finding is excluded solely for being unmatched or sharing a name/location. [Scope and residual evidence](attribution/005/summary.json) distinguish policy classification from exact source-to-each-emitted-occurrence correspondence.
 
 See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-Both columns retain captured suppressed findings for the same check. Distinct warnings sharing source locations are not merged. [Grouped evidence](evidence-details.md#differing-project-groups) preserves the complete opposing differences and inclusion limits.
+Both columns use the original Swagger policy scope. The TypeSpec column includes captured suppressed findings. `U` denotes up to 26 pending occurrences. [Grouped details](evidence-details.md#scoped-difference-groups) and [all 490 projects](attribution/005/projects.md) retain opposing gaps and provenance. The 460 equal-count projects are not evidence of parity.
 
 | Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
 | --- | ---: | --- | --- |
-| [SQL repeated input occurrences](evidence-details.md#multi-file-attribution-limit) | 341 | Unassessed | 330 input-fallback occurrences do not establish exact source multiplicity; preserve the unresolved comparison. |
-| [Network repeated input occurrences](evidence-details.md#multi-file-attribution-limit) | 94 | Unassessed | 83 input-fallback occurrences; file-independent paths are not actionable identities. |
-| [DeviceRegistry update/copy multiplicity](evidence-details.md#deviceregistry) | 31 | 26 | 21 dictionary sites plus ten Swagger Update occurrences versus 21 source sites plus five distinct copied-source warnings. Two unrelated warnings remain excluded, not erased. |
-| [SecurityInsights selector collision](evidence-details.md#selector-collision) | 35 | 33 | Two literal additionalProperties fields also select their containing maps. Do not duplicate source warnings to reproduce selector artifacts. |
-| [HCP PATCH multiplicity](evidence-details.md#patch-multiplicity) | 4 | 2 | Two authored operator dictionaries appear in both normal and Update schemas. |
-| [BatchPricings external schema](evidence-details.md#external-reference) | 2 | 0 | An empty external-schema placeholder supplies no authored dictionary check; its unrelated warning is not credited. |
-| [Remaining source/policy targets](evidence-details.md#source-scope-and-unattributed-findings) | 1,028 | Unassessed | Includes the confirmed Chaos resource-body check. Exact source/version/policy attribution remains unassessed, not approved retirement. |
+| [SQL repeated inputs](evidence-details.md#sql-and-network) | 341 | 11 | `+330=3×(111−1)` repeated raw input observations; ownership of each fallback input remains unassessed. |
+| [Network properties/shared LRO definition](evidence-details.md#sql-and-network) | 94 | 11 | `+83=74+1+(10−2)`: property repeats, selector parent, and canonical-root occurrences minus two independently captured operations. Explicit final-state-schema relations bind both operations; neither is dropped or merged. |
+| [DeviceRegistry Update/copy emission](evidence-details.md#retained-special-groups) | 31 | 26 | `+5`: ten additional Swagger Update occurrences versus five captured copied-source warnings; no location-based deduplication. |
+| [SecurityInsights selector collision](evidence-details.md#selector-and-nested-dictionary-differences) | 35 | 33 | `+2` containing-map selector hits; do not manufacture source warnings. |
+| [HCP normal/Update schemas](evidence-details.md#retained-special-groups) | 4 | 2 | `+2` emitted occurrences of the same two authored operator dictionaries. |
+| [BatchPricings external dictionary](evidence-details.md#shared-and-external-schema-responsibility) | 2 | 0 | `+2` external occurrences without an authored dictionary counterpart; unrelated tags are not credited. |
+| [Other 12 unassessed projects](evidence-details.md#remaining-26-occurrences) | 190 | 178+U | `12−U`; selected-version reachability and generic/visibility/union representations remain genuine limits. |
+| [Other 11 Swagger-higher projects](evidence-details.md#selector-and-nested-dictionary-differences) | 68 | 57 | `+11=6 selector parents+2 nested-node/field differences+3 shared Compute identities`; qualifications are retained. |
+| [RecoveryServicesBackup copied owners](evidence-details.md#copied-semantic-owners) | 22 | 47 | `−25` captured copied-owner warnings have exact allOf/ref witnesses to represented base dictionaries. Ownership policy remains pending; warnings are not deduplicated. |
 
-**Raw-count reconciliation:** Investigated groups including matching Chaos give `73 - 62 = +11`. If `U` is the original-policy subset of the remaining 1,899 findings, the complete difference is `1,535 - (62 + U) = +11 + (1,462 - U)`. `U` remains unassessed; no balancing bucket is invented. [Unfiltered arithmetic](evidence-details.md#unfiltered-count-accounting) separately retains `+387 - 816 = -429`.
+**Raw-count reconciliation:** `1,535−(1,113+U)=330+83+5+2+2+2+(12−U)+6+2+3−25=422−U`, where `0≤U≤26`. Thus the scoped difference is **396–422**. The 460 equal-count projects contribute `748−748=0`; matching controls are not difference rows. [The unfiltered −429 audit](evidence-details.md#unfiltered-audit) is a separate scope.
 
 ## 4. Function-level coverage
 
 | Behavior | Result | analysis |
 | --- | --- | --- |
-| Direct, spread, nullable, nested and array-wrapped dictionaries | Covered in executed controls and captured examples | [Actual source/schema witnesses](evidence-details.md#repaired-dictionary-shapes) remain applicable by exact diagnostic/source identity comparison. |
-| Spread-only generic inheritance chain | Covered in the new discriminating regression/control | [Two semantic repairs](evidence-details.md#c2-semantic-regressions) verify base-model traversal and one authored owner warning, not a corpus-derived prevalence claim. |
-| Anonymous copy of a named dictionary | Covered in the new ownership regression/control | [Owner-preserving evidence](evidence-details.md#c2-semantic-regressions) avoids duplicate copy warnings while preserving direct anonymous dictionaries. |
-| Resource-template dictionary body; ordinary models named Record; library-managed tags/identity | Violating and compliant controls passed | [Validation mapping](evidence-details.md#validation-and-test-mapping) retains narrow fallback and compliant shapes. |
-| Swagger immediate-key exemptions, selector artifacts and external-only schemas | Different policy or unassessed authored counterpart | [Policy evidence](evidence-details.md#immediate-name-exemption) and [external references](evidence-details.md#external-reference) prevent blanket equivalence or retirement claims. |
+| Dictionary shapes, generic inheritance and anonymous-copy ownership | Executed violating/compliant C2 controls passed | [Unchanged source tests](evidence-details.md#method-and-existing-functional-controls); counts do not establish exhaustive equivalence. |
+| Literal definitions, local refs/allOf and explicit LRO final-state-schema | Original-check scope established for captured occurrences | [Code-backed witnesses](evidence-details.md#code-backed-scope-evidence) retain literal paths, strict finalResult identity and exact operation references—not fuzzy names. |
+| Immediate-key exemptions, exact version absence and unreachable types | 825 guarded original-policy exclusions | Complete rename ancestry, reference/history checks and both owner/target closure predicates are required. The graph includes emitter LRO-final-result roots. |
+| Copied semantic owners | Count surplus observed; ownership policy unresolved | [All 25 warnings remain](evidence-details.md#copied-semantic-owners); emission sharing alone is not policy approval. |
+| Other selected-version/generic/visibility/union representations | 26 occurrences remain unassessed | [Residual inventory](evidence-details.md#remaining-26-occurrences); no forced zero or automatic missing-check verdict. |
+| External/shared schemas | Separate responsibility decision pending | [Retained evidence](evidence-details.md#shared-and-external-schema-responsibility); no automatic retirement or unrelated-warning credit. |
 
 ## NOTES
 
-- **Inputs:** Actual C2 [`5c78ca491d81`](https://github.com/Azure/typespec-azure/commit/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4) is assessed by independently executed003, preserved at [E3](https://github.com/msyyc/typespec-azure/blob/654ddae6f8bd8fb915ef291ffb60763ac656385b/migration-evidence/tasks/avoid-additional-properties/migration.md). [Provenance and C1 history](evidence-details.md#assessed-inputs-and-history) retain the frozen baseline, source/tree/payload and prior immutable assessment.
-- **Counting evidence:** [Original-observation archive index](evidence-data-003/swagger-member-observations.json), [full source-target archive index](evidence-data-003/source-excerpts.json), [scope ledger](evidence-data-003/scoped-accounting.json) and [002→003 applicability proof](evidence-data-003/comparison-002-to-003.json). Shared locations never replace raw occurrences.
-- **Validation:** [003 checks](evidence-details.md#validation-and-test-mapping) passed; [fresh saved-evidence recovery](runs/full-native-003/recovery.json) now has direct records and first exact cleanup. The [failed administrative wrapper](runs/full-native-003/administrative-reconciliation.json) remains failed, not rerun. [A remains procedurally paused4/3](evidence-data-003/review-audit-003.json), not clean; B and consumer outcomes remain incomplete.
-- **Follow-up:** [Azure/azure-rest-api-specs#49184](https://github.com/Azure/azure-rest-api-specs/pull/49184) is a verified draft annotation-only proposal; [public C2 causality](consumer-evidence/public-c2/causality.md) is separate from frozen counts. No local consumer validation or green-CI claim. [Azure/typespec-azure#6460](https://github.com/Azure/typespec-azure/pull/6460) retains its release base. Private acquisition was limited before candidate build; no usable diagnostics or proposal.
+- **Inputs:** [C2 `5c78ca491d81`](https://github.com/Azure/typespec-azure/commit/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4)/003 remains the frozen full-population comparison. [Bounded frozen-linter metadata passes and replay inputs](attribution/005/artifacts.json) exactly reconcile it; no revisions or observations are relabeled, and Swagger bodies are not duplicated.
+- **Evidence:** [Summary/bounds](attribution/005/summary.json), [all-project accounting](attribution/005/projects.md) and [grouped decisions](evidence-details.md). Historical [E6 evidence](https://github.com/msyyc/typespec-azure/blob/a70dc555f84c76aa7921d741b64ea3fde5840a90/migration-evidence/tasks/avoid-additional-properties/migration.md) remains immutable; scope is not exact defect correspondence.
+- **Validation:** 41 offline controls and byte-exact saved-data replay passed; original C2 package/control gates remain source-bound. The source A4/3 procedural pause and B-unrun state are unchanged; no workflow acceptance is claimed.
+- **Follow-up:** [Azure/azure-rest-api-specs#49184](https://github.com/Azure/azure-rest-api-specs/pull/49184) is merged. [Distinct postmerge CI](consumer-evidence/postmerge/summary.json) has 0 Record findings but remains red at 610/612 projects, with 10 pre-existing HEAD warnings and four recurring generated diffs whose original root cause remains unresolved.
