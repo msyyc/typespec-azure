@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+  "apiVersion": "2026-09-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "832727dec1d2170097cca0d85c4df1f0d5228c1019b60dab244d20fd4b1a539c",
+  "observedSha256": "9fcce293336181115c047c9602567a76e43ba271fa83537cb7224cabae89bf0b",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Network",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 31,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'topLeft' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "HeatMapModel.tsp",
+      "line": 68,
+      "column": 7,
+      "operation": "Microsoft.Network.HeatMapModels.get",
+      "operationSource": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 59,
+        "column": 3,
+        "firstLine": 57,
+        "text": "   * Gets latest heatmap for Traffic Manager profile.\n   */\n  get is HeatMapModelsOps.Read<\n    HeatMapModel,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}/heatMaps/{heatMapType}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "profileName",
+          "authoredPropertyName": "profileName",
+          "sourceFile": "HeatMapModel.tsp",
+          "line": 48,
+          "column": 5
+        },
+        {
+          "httpName": "heatMapType",
+          "authoredPropertyName": "heatMapType",
+          "sourceFile": "HeatMapModel.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "topLeft",
+      "authoredPropertyName": "topLeft",
+      "sourceExcerpt": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 68,
+        "column": 7,
+        "firstLine": 66,
+        "text": "      @minItems(2)\n      @maxItems(2)\n      topLeft?: float64[];\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'botRight' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "HeatMapModel.tsp",
+      "line": 76,
+      "column": 7,
+      "operation": "Microsoft.Network.HeatMapModels.get",
+      "operationSource": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 59,
+        "column": 3,
+        "firstLine": 57,
+        "text": "   * Gets latest heatmap for Traffic Manager profile.\n   */\n  get is HeatMapModelsOps.Read<\n    HeatMapModel,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}/heatMaps/{heatMapType}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "profileName",
+          "authoredPropertyName": "profileName",
+          "sourceFile": "HeatMapModel.tsp",
+          "line": 48,
+          "column": 5
+        },
+        {
+          "httpName": "heatMapType",
+          "authoredPropertyName": "heatMapType",
+          "sourceFile": "HeatMapModel.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "botRight",
+      "authoredPropertyName": "botRight",
+      "sourceExcerpt": {
+        "sourceFile": "HeatMapModel.tsp",
+        "line": 76,
+        "column": 7,
+        "firstLine": 74,
+        "text": "      @minItems(2)\n      @maxItems(2)\n      botRight?: float64[];\n    }\n  >;"
+      }
+    }
+  ]
+}

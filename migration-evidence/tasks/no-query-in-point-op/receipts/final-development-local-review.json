@@ -1,0 +1,53 @@
+{
+  "taskId": "repair-no-query-in-point-op-6467",
+  "review": "final-development-local",
+  "reviewer": "70308541-8afd-488f-a2ea-76890e389fcf",
+  "decision": "CLEAN",
+  "findings": [],
+  "validatedSnapshot": "a77ec5a38b8a3369308117443f723d39748575f9",
+  "validatedTree": "4d6d611dd6cb1d48499e24acea8cf84f1f919863",
+  "nativeCommit": "c06bde4f3d7dbd6e3a4f913283c257b9f728cab3",
+  "nativeCommitTreeExactlyMatchesReviewedTree": true,
+  "reviewedNativeFiles": [
+    {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.ts",
+      "sha256": "03f7fcead67030fa8cf1032c61d5e3bea86e4b99e662699b712152381c25abe7"
+    },
+    {
+      "path": "packages/typespec-azure-resource-manager/test/rules/no-query-in-point-op.test.ts",
+      "sha256": "c4778b20bf08573a54ecf193fc598620909819e18ffcc3fcdb1f620de62fdb2f"
+    },
+    {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.md",
+      "sha256": "bc41c883ce27f73da57bc194079399f2189c4ab2b25b9460c1ea41e946ba3f61"
+    },
+    {
+      "path": "website/src/content/docs/docs/howtos/ARM/arm-rules.md",
+      "sha256": "b5bef57894f15a6f6f426825c21c3fdfe7ed8a8ea9447e43b57027f7811cc374"
+    },
+    {
+      "path": ".chronus/changes/fix-no-query-in-point-op-template-warnings.md",
+      "sha256": "3a08f189cc50e1797040100a2039fb3ea375e1c5d04afbfac4c4b14eabf2860f"
+    }
+  ],
+  "reviewedReportsBeforeMetadataRefresh": [
+    {
+      "file": "migration.md",
+      "sha256": "e98312d07c098bc61f2fd90a016ab02aa23926e583ef7c5e3dea6e3239f8b779"
+    },
+    {
+      "file": "members/ParametersInPointGet/migration.md",
+      "sha256": "5238a5d25f3963fe4a90c69b3f36b8349e9565ab7a9278cbfa2c7d0a770dcdc3"
+    },
+    {
+      "file": "members/ValidQueryParametersForPointOperations/migration.md",
+      "sha256": "70e47393e1970ddf51e0edbde1712d1a7a625a1bd067fa1fe6cc23551fdcbe7a"
+    },
+    {
+      "file": "evidence-details.md",
+      "sha256": "1d8775efeefc3581a772b52869834e19226196d4560a806545123d4bc347666b"
+    }
+  ],
+  "assessment": "Source, tests/docs, all15 before/fixed artifacts and804 payloads,490-project runs,218 actual GET contexts and14 path-slot alignments reviewed; no significant issues.",
+  "limits": "This local review does not certify publication, fresh recovery, A/B GitHub reviews, current external CI or private consumers."
+}

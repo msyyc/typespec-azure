@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "controls": [
+    {
+      "case": "project-template-alias",
+      "status": "passed",
+      "paths": ["/providers/Microsoft.Controls/widgets/{widgetName}"],
+      "findings": 1
+    },
+    {
+      "case": "exposed-generic-interface-endpoint",
+      "status": "passed",
+      "paths": ["/providers/Microsoft.Controls/widgets/{widgetName}"],
+      "findings": 1
+    },
+    {
+      "case": "two-aliases-shared-instantiation",
+      "status": "passed",
+      "paths": [
+        "/first/providers/Microsoft.Controls/widgets/{widgetName}",
+        "/second/providers/Microsoft.Controls/widgets/{widgetName}"
+      ],
+      "findings": 2
+    }
+  ],
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd"
+}

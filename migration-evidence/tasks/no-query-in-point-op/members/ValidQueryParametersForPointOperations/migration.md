@@ -1,35 +1,40 @@
-# ValidQueryParametersForPointOperations migration
+# ValidQueryParametersForPointOperations evidence
 
 ## 1. Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-query-in-point-op` (`PUT`/`PATCH`/`DELETE` subset) is assessed against staging-only Swagger linter [`ValidQueryParametersForPointOperations`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/valid-query-parameters-for-point-operations.md). Member of [ParametersInPointGet migration](../../migration.md).
+The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-query-in-point-op` is assessed against Swagger linter [ValidQueryParametersForPointOperations](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/docs/valid-query-parameters-for-point-operations.md). Original migration linter PR: [Azure/typespec-azure#5273](https://github.com/Azure/typespec-azure/pull/5273).
 
 ## 2. Coverage
 
-`ValidQueryParametersForPointOperations` is `stagingOnly` and was **not evaluated** on production baseline `swagger-arm-20261117-6eeeaa99` (no staging supplement exists for `6eeeaa99`). On the TypeSpec side, `no-query-in-point-op` emits `459` non-`GET` (`PUT`/`PATCH`/`DELETE`) configured diagnostics across all `490` projects (`~half` duplicated by [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438)).
+The TypeSpec execution successfully assessed 490 / 490 frozen projects, with zero unassessed compilations. The selected production Swagger baseline does not evaluate this staging-only member, and no matching sealed supplement is available. Its quantitative Swagger comparison and overlap are **unassessed**, not zero. The same shared TypeSpec run observed 395 configured + 0 captured suppressed findings: GET218, DELETE138, PUT30, PATCH9. These overlap the production member and must not be summed with it.
 
 | Count                | Swagger linter | TypeSpec linter |
 | -------------------- | -------------: | --------------: |
-| Reported diagnostics |              0 |             459 |
+| Reported diagnostics |     Unassessed |             395 |
 
-**Assessed coverage:** **Unassessed on Swagger side** (`0` indicates `stagingOnly` not evaluated on `6eeeaa99`, not zero violations). Rule behavior for `PUT`/`PATCH`/`DELETE` is established by unit tests (`no-query-in-point-op.test.ts`).
+**Assessed coverage:** Supported-verb semantic tests and the complete TypeSpec source findings are verified. Member-specific quantitative Swagger coverage remains unassessed.
 
-**Analysis:** Staging-only corpus recall requires a staging supplement; template-alias duplication is tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+**Analysis:** No equivalence is inferred from absent production observations. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
 
 ## 3. Why diagnostic counts differ
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Swagger `stagingOnly` rule not evaluated on production `6eeeaa99` baseline + `#6438` duplicates](../../migration.md#3-why-diagnostic-counts-differ) | 0 | 459 | Swagger `0` reflects absent staging supplement on `6eeeaa99`; TypeSpec `459` includes `PUT`/`PATCH`/`DELETE` findings (~half duplicated by `#6438`). **Coverage status:** unassessed against staging corpus. **Proposed action:** refresh after [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438) merges (and when a `6eeeaa99` staging supplement is available). |
+| Difference (with evidence)                                                        | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                                                            |
+| --------------------------------------------------------------------------------- | ------------------: | --------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Missing staging observations](../../evidence-details.md#member-matrix-and-scope) |          Unassessed |                            395 observed | The production registration intentionally excludes this member. **Coverage status:** quantitative comparison unassessed. **Proposed action:** retain the boundary; only a separately authorized producer may publish a matching staging supplement. |
 
-**Raw-count reconciliation:** **`0 - 459 = -459`** (Swagger staging-only not evaluated on `6eeeaa99`).
+**Raw-count reconciliation:** Unassessed - 395 is unassessed; no numerical zero or raw difference is manufactured.
 
 ## 4. Function-level coverage
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Flag non-`api-version` query parameters on ARM point `PUT`/`PATCH`/`DELETE` operations | Covered in unit tests (staging corpus unassessed; `#6438` open) | `pointOperationVerbs` includes `put`, `patch`, `delete` (`no-query-in-point-op.ts:4`); duplicate template firing tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+| Behavior                                            | Result                           | analysis                                                                                                                              |
+| --------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Point GET/PUT/PATCH/DELETE beyond `api-version`     | TypeSpec semantics verified      | Existing verb/path controls and installed-package four-verb control pass; original broader Swagger predicate is separately inspected. |
+| One finding per invalid query per concrete endpoint | Repaired                         | Template source instances excluded; exposed inherited endpoints and distinct endpoints sharing a property remain checked.             |
+| `api-version` name comparison                       | Intentional difference preserved | TypeSpec is case-insensitive; Swagger is case-sensitive.                                                                              |
+| Full member-specific Swagger counts                 | Unassessed                       | No supplement, no staging execution, no implied equivalence.                                                                          |
 
 ## NOTES
 
-- **Inputs:** Shared 490/490 assessment on `216ccf8e69` / `6eeeaa99` — see [umbrella NOTES](../../migration.md#notes).
+- **Inputs:** Same pinned specs/snapshot/current closure as [the main report](../../migration.md); no Swagger regenerated.
+- **Counting evidence:** [full fixed observations](../../runs/cycle-0-fixed/coverage.json), [shared analysis](../../evidence-details.md), and [production member](../ParametersInPointGet/migration.md). Shared findings are counted once, not once per member.
+- **Validation:** Required TypeSpec checks pass; final development local review is clean; A/B reviews and fresh recovery remain pending.

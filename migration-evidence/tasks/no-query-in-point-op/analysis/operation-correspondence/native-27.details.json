@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi",
+  "apiVersion": "2023-06-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "3631975f91a84fba06697a822c7d90b1b7fd25410bd20b8ef0827fab819e035f",
+  "observedSha256": "def59da2a89836d95f3f86a0def6e712f938e3b52cebc8721a29619fa8092bf4",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "WorkbooksApi",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 34,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 3,
+  "preSuppressionCount": 3,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'canFetchContent' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Workbook.tsp",
+      "line": 72,
+      "column": 7,
+      "operation": "WorkbooksApi.Workbooks.get",
+      "operationSource": {
+        "sourceFile": "Workbook.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 65,
+        "column": 3,
+        "firstLine": 63,
+        "text": "   * Get a single workbook by its resourceName.\n   */\n  get is WorkbookOps.Read<\n    Workbook,\n    Parameters = {"
+      },
+      "operationNamespace": "WorkbooksApi",
+      "interfaceNamespace": "WorkbooksApi",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "Workbook.tsp",
+          "line": 55,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "canFetchContent",
+      "authoredPropertyName": "canFetchContent",
+      "sourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 72,
+        "column": 7,
+        "firstLine": 70,
+        "text": "       */\n      @query(\"canFetchContent\")\n      canFetchContent?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'sourceId' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "Workbook.tsp",
+      "line": 86,
+      "column": 7,
+      "operation": "WorkbooksApi.Workbooks.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "Workbook.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 79,
+        "column": 3,
+        "firstLine": 77,
+        "text": "   * Create a new workbook.\n   */\n  createOrUpdate is WorkbookOps.CreateOrUpdateSync<\n    Workbook,\n    Parameters = {"
+      },
+      "operationNamespace": "WorkbooksApi",
+      "interfaceNamespace": "WorkbooksApi",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "Workbook.tsp",
+          "line": 55,
+          "column": 5
+        }
+      ],
+      "verb": "put",
+      "queryName": "sourceId",
+      "authoredPropertyName": "sourceId",
+      "sourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 86,
+        "column": 7,
+        "firstLine": 84,
+        "text": "       */\n      @query(\"sourceId\")\n      sourceId?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'sourceId' should be removed. Point operation 'patch' MUST not have query parameters other than api-version.",
+      "sourceFile": "Workbook.tsp",
+      "line": 102,
+      "column": 7,
+      "operation": "WorkbooksApi.Workbooks.update",
+      "operationSource": {
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 94,
+        "column": 3,
+        "firstLine": 92,
+        "text": "   */\n  @patch(#{ implicitOptionality: false })\n  update is WorkbookOps.CustomPatchSync<\n    Workbook,\n    PatchModel = WorkbookUpdateParameters,"
+      },
+      "operationNamespace": "WorkbooksApi",
+      "interfaceNamespace": "WorkbooksApi",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/workbooks/{resourceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "Workbook.tsp",
+          "line": 55,
+          "column": 5
+        }
+      ],
+      "verb": "patch",
+      "queryName": "sourceId",
+      "authoredPropertyName": "sourceId",
+      "sourceExcerpt": {
+        "sourceFile": "Workbook.tsp",
+        "line": 102,
+        "column": 7,
+        "firstLine": 100,
+        "text": "       */\n      @query(\"sourceId\")\n      sourceId?: string;\n    },\n    Response ="
+      }
+    }
+  ]
+}

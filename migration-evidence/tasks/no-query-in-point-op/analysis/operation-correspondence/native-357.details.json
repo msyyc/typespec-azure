@@ -1,0 +1,2661 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+  "apiVersion": "2026-03-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "847b3dafc6b7962715029eac28c8f6cfe27965d42e61507e097d2e03740223a7",
+  "observedSha256": "eb4ed22a21665a07d9b41afee42c4fa6a851adfcc0bcbcfef768a5c09053107d",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Network",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 163,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 43,
+  "preSuppressionCount": 43,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'createAfcControlPlane' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "AzureFirewall.tsp",
+      "line": 73,
+      "column": 7,
+      "operation": "Microsoft.Network.AzureFirewalls.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "AzureFirewall.tsp",
+        "line": 65,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AzureFirewall.tsp",
+        "line": 65,
+        "column": 3,
+        "firstLine": 63,
+        "text": "   */\n  @tag(\"AzureFirewalls\")\n  createOrUpdate is ArmResourceCreateOrReplaceAsync<\n    AzureFirewall,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/azureFirewalls/{azureFirewallName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "azureFirewallName",
+          "authoredPropertyName": "azureFirewallName",
+          "sourceFile": "AzureFirewall.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "createAfcControlPlane",
+      "authoredPropertyName": "createAfcControlPlane",
+      "sourceExcerpt": {
+        "sourceFile": "AzureFirewall.tsp",
+        "line": 73,
+        "column": 7,
+        "firstLine": 71,
+        "text": "      @added(Versions.v2025_07_01)\n      @query(\"createAfcControlPlane\")\n      createAfcControlPlane?: boolean;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "AzureWebCategory.tsp",
+      "line": 57,
+      "column": 7,
+      "operation": "Microsoft.Network.AzureWebCategories.get",
+      "operationSource": {
+        "sourceFile": "AzureWebCategory.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AzureWebCategory.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "   */\n  @tag(\"WebCategories\")\n  get is ArmResourceRead<\n    AzureWebCategory,\n    BaseParameters = Azure.ResourceManager.Foundations.SubscriptionBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Network/azureWebCategories/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "AzureWebCategory.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "AzureWebCategory.tsp",
+        "line": 57,
+        "column": 7,
+        "firstLine": 55,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkInterface.tsp",
+      "line": 62,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkInterfaces.getCloudServiceNetworkInterface",
+      "operationSource": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 55,
+        "column": 3,
+        "firstLine": 53,
+        "text": "   * Get the specified network interface in a cloud service.\n   */\n  getCloudServiceNetworkInterface is NetworkInterfaceOps.Read<\n    NetworkInterface,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/microsoft.Compute/cloudServices/{cloudServiceName}/roleInstances/{roleInstanceName}/networkInterfaces/{networkInterfaceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "cloudServiceName",
+          "authoredPropertyName": "cloudServiceName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 31,
+          "column": 5
+        },
+        {
+          "httpName": "roleInstanceName",
+          "authoredPropertyName": "roleInstanceName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 37,
+          "column": 5
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 44,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 62,
+        "column": 7,
+        "firstLine": 60,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkInterface.tsp",
+      "line": 106,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkInterfaceOperationGroup.get",
+      "operationSource": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 99,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 99,
+        "column": 3,
+        "firstLine": 97,
+        "text": "   */\n  @tag(\"NetworkInterfaces\")\n  get is NetworkInterfaceOperationGroupOps.Read<\n    NetworkInterface,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkInterfaces/{networkInterfaceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 87,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 106,
+        "column": 7,
+        "firstLine": 104,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PublicIPAddress.tsp",
+      "line": 93,
+      "column": 7,
+      "operation": "Microsoft.Network.PublicIPAddresses.getCloudServicePublicIPAddress",
+      "operationSource": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 86,
+        "column": 3,
+        "firstLine": 84,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/casing-style\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  getCloudServicePublicIPAddress is PublicIPAddressOps.Read<\n    PublicIPAddress,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/microsoft.Compute/cloudServices/{cloudServiceName}/roleInstances/{roleInstanceName}/networkInterfaces/{networkInterfaceName}/ipconfigurations/{ipConfigurationName}/publicipaddresses/{publicIpAddressName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "cloudServiceName",
+          "authoredPropertyName": "cloudServiceName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "httpName": "roleInstanceName",
+          "authoredPropertyName": "roleInstanceName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 38,
+          "column": 5
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 44,
+          "column": 5
+        },
+        {
+          "httpName": "ipConfigurationName",
+          "authoredPropertyName": "ipConfigurationName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 51,
+          "column": 5
+        },
+        {
+          "httpName": "publicIpAddressName",
+          "authoredPropertyName": "publicIpAddressName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 59,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 93,
+        "column": 7,
+        "firstLine": 91,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PublicIPAddress.tsp",
+      "line": 140,
+      "column": 7,
+      "operation": "Microsoft.Network.PublicIPAddressOperationGroup.get",
+      "operationSource": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 133,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 133,
+        "column": 3,
+        "firstLine": 131,
+        "text": "   */\n  @tag(\"PublicIPAddresses\")\n  get is PublicIPAddressOperationGroupOps.Read<\n    PublicIPAddress,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/publicIPAddresses/{publicIpAddressName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "publicIpAddressName",
+          "authoredPropertyName": "publicIpAddressName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 120,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 140,
+        "column": 7,
+        "firstLine": 138,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "CustomIpPrefix.tsp",
+      "line": 64,
+      "column": 7,
+      "operation": "Microsoft.Network.CustomIpPrefixes.get",
+      "operationSource": {
+        "sourceFile": "CustomIpPrefix.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CustomIpPrefix.tsp",
+        "line": 57,
+        "column": 3,
+        "firstLine": 55,
+        "text": "   * Gets the specified custom IP prefix in a specified resource group.\n   */\n  get is ArmResourceRead<\n    CustomIpPrefix,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/customIpPrefixes/{customIpPrefixName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "customIpPrefixName",
+          "authoredPropertyName": "customIpPrefixName",
+          "sourceFile": "CustomIpPrefix.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "CustomIpPrefix.tsp",
+        "line": 64,
+        "column": 7,
+        "firstLine": 62,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "FirewallPolicy.tsp",
+      "line": 62,
+      "column": 7,
+      "operation": "Microsoft.Network.FirewallPolicies.get",
+      "operationSource": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 55,
+        "column": 3,
+        "firstLine": 53,
+        "text": "   */\n  @tag(\"FirewallPolicies\")\n  get is ArmResourceRead<\n    FirewallPolicy,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/firewallPolicies/{firewallPolicyName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "firewallPolicyName",
+          "authoredPropertyName": "firewallPolicyName",
+          "sourceFile": "FirewallPolicy.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 62,
+        "column": 7,
+        "firstLine": 60,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'afcManagedSync' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "FirewallPolicy.tsp",
+      "line": 79,
+      "column": 7,
+      "operation": "Microsoft.Network.FirewallPolicies.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 71,
+        "column": 3,
+        "firstLine": 69,
+        "text": "   */\n  @tag(\"FirewallPolicies\")\n  createOrUpdate is ArmResourceCreateOrReplaceAsync<\n    FirewallPolicy,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/firewallPolicies/{firewallPolicyName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "firewallPolicyName",
+          "authoredPropertyName": "firewallPolicyName",
+          "sourceFile": "FirewallPolicy.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "afcManagedSync",
+      "authoredPropertyName": "afcManagedSync",
+      "sourceExcerpt": {
+        "sourceFile": "FirewallPolicy.tsp",
+        "line": 79,
+        "column": 7,
+        "firstLine": 77,
+        "text": "      @added(Versions.v2025_09_01)\n      @query(\"afcManagedSync\")\n      afcManagedSync?: boolean;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkManager.tsp",
+      "line": 88,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkManagers.delete",
+      "operationSource": {
+        "sourceFile": "NetworkManager.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkManager.tsp",
+        "line": 81,
+        "column": 3,
+        "firstLine": 79,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @tag(\"NetworkManagers\")\n  delete is ArmResourceDeleteWithoutOkAsync<\n    NetworkManager,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkManager.tsp",
+        "line": 88,
+        "column": 7,
+        "firstLine": 86,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "IpAllocation.tsp",
+      "line": 54,
+      "column": 7,
+      "operation": "Microsoft.Network.IpAllocations.get",
+      "operationSource": {
+        "sourceFile": "IpAllocation.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "IpAllocation.tsp",
+        "line": 47,
+        "column": 3,
+        "firstLine": 45,
+        "text": "   * Gets the specified IpAllocation by resource group.\n   */\n  get is ArmResourceRead<\n    IpAllocation,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/IpAllocations/{ipAllocationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "ipAllocationName",
+          "authoredPropertyName": "ipAllocationName",
+          "sourceFile": "IpAllocation.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "IpAllocation.tsp",
+        "line": 54,
+        "column": 7,
+        "firstLine": 52,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "IpGroup.tsp",
+      "line": 54,
+      "column": 7,
+      "operation": "Microsoft.Network.IpGroups.get",
+      "operationSource": {
+        "sourceFile": "IpGroup.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "IpGroup.tsp",
+        "line": 47,
+        "column": 3,
+        "firstLine": 45,
+        "text": "   * Gets the specified ipGroups.\n   */\n  get is ArmResourceRead<\n    IpGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/ipGroups/{ipGroupsName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "ipGroupsName",
+          "authoredPropertyName": "ipGroupsName",
+          "sourceFile": "IpGroup.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "IpGroup.tsp",
+        "line": 54,
+        "column": 7,
+        "firstLine": 52,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "LoadBalancer.tsp",
+      "line": 55,
+      "column": 7,
+      "operation": "Microsoft.Network.LoadBalancers.get",
+      "operationSource": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   * Gets the specified load balancer.\n   */\n  get is ArmResourceRead<\n    LoadBalancer,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/loadBalancers/{loadBalancerName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "loadBalancerName",
+          "authoredPropertyName": "loadBalancerName",
+          "sourceFile": "../Common/LoadBalancer.tsp",
+          "line": 29,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 55,
+        "column": 7,
+        "firstLine": 53,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'detailLevel' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "LoadBalancer.tsp",
+      "line": 62,
+      "column": 7,
+      "operation": "Microsoft.Network.LoadBalancers.get",
+      "operationSource": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   * Gets the specified load balancer.\n   */\n  get is ArmResourceRead<\n    LoadBalancer,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/loadBalancers/{loadBalancerName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "loadBalancerName",
+          "authoredPropertyName": "loadBalancerName",
+          "sourceFile": "../Common/LoadBalancer.tsp",
+          "line": 29,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "detailLevel",
+      "authoredPropertyName": "detailLevel",
+      "sourceExcerpt": {
+        "sourceFile": "LoadBalancer.tsp",
+        "line": 62,
+        "column": 7,
+        "firstLine": 60,
+        "text": "      @added(Versions.v2025_07_01)\n      @query(\"detailLevel\")\n      detailLevel?: LoadBalancerDetailLevel;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "InboundNatRule.tsp",
+      "line": 32,
+      "column": 7,
+      "operation": "Microsoft.Network.InboundNatRules.get",
+      "operationSource": {
+        "sourceFile": "InboundNatRule.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "InboundNatRule.tsp",
+        "line": 25,
+        "column": 3,
+        "firstLine": 23,
+        "text": "   */\n  @tag(\"LoadBalancers\")\n  get is ArmResourceRead<\n    InboundNatRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/loadBalancers/{loadBalancerName}/inboundNatRules/{inboundNatRuleName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "loadBalancerName",
+          "authoredPropertyName": "loadBalancerName",
+          "sourceFile": "../Common/LoadBalancer.tsp",
+          "line": 29,
+          "column": 3
+        },
+        {
+          "httpName": "inboundNatRuleName",
+          "authoredPropertyName": "inboundNatRuleName",
+          "sourceFile": "../Common/InboundNatRule.tsp",
+          "line": 31,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "InboundNatRule.tsp",
+        "line": 32,
+        "column": 7,
+        "firstLine": 30,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NatGateway.tsp",
+      "line": 31,
+      "column": 7,
+      "operation": "Microsoft.Network.NatGateways.get",
+      "operationSource": {
+        "sourceFile": "NatGateway.tsp",
+        "line": 24,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NatGateway.tsp",
+        "line": 24,
+        "column": 3,
+        "firstLine": 22,
+        "text": "   * Gets the specified nat gateway in a specified resource group.\n   */\n  get is ArmResourceRead<\n    NatGateway,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/natGateways/{natGatewayName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "natGatewayName",
+          "authoredPropertyName": "natGatewayName",
+          "sourceFile": "../Common/NatGateway.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NatGateway.tsp",
+        "line": 31,
+        "column": 7,
+        "firstLine": 29,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ConnectivityConfiguration.tsp",
+      "line": 70,
+      "column": 7,
+      "operation": "Microsoft.Network.ConnectivityConfigurations.delete",
+      "operationSource": {
+        "sourceFile": "ConnectivityConfiguration.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ConnectivityConfiguration.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    ConnectivityConfiguration,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/connectivityConfigurations/{configurationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "ConnectivityConfiguration.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "ConnectivityConfiguration.tsp",
+        "line": 70,
+        "column": 7,
+        "firstLine": 68,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkGroup.tsp",
+      "line": 89,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkGroups.delete",
+      "operationSource": {
+        "sourceFile": "NetworkGroup.tsp",
+        "line": 82,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkGroup.tsp",
+        "line": 82,
+        "column": 3,
+        "firstLine": 80,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    NetworkGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/networkGroups/{networkGroupName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "networkGroupName",
+          "authoredPropertyName": "networkGroupName",
+          "sourceFile": "NetworkGroup.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkGroup.tsp",
+        "line": 89,
+        "column": 7,
+        "firstLine": 87,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+      "line": 74,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkManagerRoutingConfigurations.delete",
+      "operationSource": {
+        "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+        "line": 67,
+        "column": 3,
+        "firstLine": 65,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    NetworkManagerRoutingConfiguration,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/routingConfigurations/{configurationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+        "line": 74,
+        "column": 7,
+        "firstLine": 72,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "RoutingRuleCollection.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Network.RoutingRuleCollections.delete",
+      "operationSource": {
+        "sourceFile": "RoutingRuleCollection.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RoutingRuleCollection.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    RoutingRuleCollection,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/routingConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "RoutingRuleCollection.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "RoutingRuleCollection.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "RoutingRule.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Network.RoutingRules.delete",
+      "operationSource": {
+        "sourceFile": "RoutingRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RoutingRule.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    RoutingRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/routingConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}/rules/{ruleName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "NetworkManagerRoutingConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "RoutingRuleCollection.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleName",
+          "authoredPropertyName": "ruleName",
+          "sourceFile": "RoutingRule.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "RoutingRule.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SecurityAdminConfiguration.tsp",
+      "line": 73,
+      "column": 7,
+      "operation": "Microsoft.Network.SecurityAdminConfigurations.delete",
+      "operationSource": {
+        "sourceFile": "SecurityAdminConfiguration.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SecurityAdminConfiguration.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    SecurityAdminConfiguration,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityAdminConfigurations/{configurationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityAdminConfiguration.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SecurityAdminConfiguration.tsp",
+        "line": 73,
+        "column": 7,
+        "firstLine": 71,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "AdminRuleCollection.tsp",
+      "line": 70,
+      "column": 7,
+      "operation": "Microsoft.Network.AdminRuleCollections.delete",
+      "operationSource": {
+        "sourceFile": "AdminRuleCollection.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AdminRuleCollection.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    AdminRuleCollection,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityAdminConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityAdminConfiguration.tsp",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "AdminRuleCollection.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "AdminRuleCollection.tsp",
+        "line": 70,
+        "column": 7,
+        "firstLine": 68,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "BaseAdminRule.tsp",
+      "line": 80,
+      "column": 7,
+      "operation": "Microsoft.Network.BaseAdminRules.delete",
+      "operationSource": {
+        "sourceFile": "BaseAdminRule.tsp",
+        "line": 73,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BaseAdminRule.tsp",
+        "line": 73,
+        "column": 3,
+        "firstLine": 71,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @tag(\"AdminRules\")\n  delete is ArmResourceDeleteWithoutOkAsync<\n    BaseAdminRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityAdminConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}/rules/{ruleName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityAdminConfiguration.tsp",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "AdminRuleCollection.tsp",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "httpName": "ruleName",
+          "authoredPropertyName": "ruleName",
+          "sourceFile": "BaseAdminRule.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "BaseAdminRule.tsp",
+        "line": 80,
+        "column": 7,
+        "firstLine": 78,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SecurityUserConfiguration.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Network.SecurityUserConfigurations.delete",
+      "operationSource": {
+        "sourceFile": "SecurityUserConfiguration.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SecurityUserConfiguration.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    SecurityUserConfiguration,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityUserConfigurations/{configurationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityUserConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SecurityUserConfiguration.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SecurityUserRuleCollection.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Network.SecurityUserRuleCollections.delete",
+      "operationSource": {
+        "sourceFile": "SecurityUserRuleCollection.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SecurityUserRuleCollection.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    SecurityUserRuleCollection,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityUserConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityUserConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "SecurityUserRuleCollection.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SecurityUserRuleCollection.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SecurityUserRule.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Network.SecurityUserRules.delete",
+      "operationSource": {
+        "sourceFile": "SecurityUserRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SecurityUserRule.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    SecurityUserRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkManagers/{networkManagerName}/securityUserConfigurations/{configurationName}/ruleCollections/{ruleCollectionName}/rules/{ruleName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkManagerName",
+          "authoredPropertyName": "networkManagerName",
+          "sourceFile": "NetworkManager.tsp",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "httpName": "configurationName",
+          "authoredPropertyName": "configurationName",
+          "sourceFile": "SecurityUserConfiguration.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleCollectionName",
+          "authoredPropertyName": "ruleCollectionName",
+          "sourceFile": "SecurityUserRuleCollection.tsp",
+          "line": 34,
+          "column": 3
+        },
+        {
+          "httpName": "ruleName",
+          "authoredPropertyName": "ruleName",
+          "sourceFile": "SecurityUserRule.tsp",
+          "line": 34,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SecurityUserRule.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkProfile.tsp",
+      "line": 53,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkProfiles.get",
+      "operationSource": {
+        "sourceFile": "NetworkProfile.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkProfile.tsp",
+        "line": 46,
+        "column": 3,
+        "firstLine": 44,
+        "text": "   * Gets the specified network profile in a specified resource group.\n   */\n  get is ArmResourceRead<\n    NetworkProfile,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkProfiles/{networkProfileName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkProfileName",
+          "authoredPropertyName": "networkProfileName",
+          "sourceFile": "NetworkProfile.tsp",
+          "line": 31,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkProfile.tsp",
+        "line": 53,
+        "column": 7,
+        "firstLine": 51,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkSecurityGroup.tsp",
+      "line": 30,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkSecurityGroups.get",
+      "operationSource": {
+        "sourceFile": "NetworkSecurityGroup.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkSecurityGroup.tsp",
+        "line": 23,
+        "column": 3,
+        "firstLine": 21,
+        "text": "   * Gets the specified network security group.\n   */\n  get is ArmResourceRead<\n    NetworkSecurityGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkSecurityGroups/{networkSecurityGroupName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkSecurityGroupName",
+          "authoredPropertyName": "networkSecurityGroupName",
+          "sourceFile": "../Common/NetworkSecurityGroup.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkSecurityGroup.tsp",
+        "line": 30,
+        "column": 7,
+        "firstLine": 28,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'forceDeletion' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkSecurityPerimeter.tsp",
+      "line": 82,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkSecurityPerimeters.delete",
+      "operationSource": {
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 75,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 75,
+        "column": 3,
+        "firstLine": 73,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/lro-location-header\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  delete is ArmResourceDeleteWithoutOkAsync<\n    NetworkSecurityPerimeter,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkSecurityPerimeters/{networkSecurityPerimeterName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkSecurityPerimeterName",
+          "authoredPropertyName": "networkSecurityPerimeterName",
+          "sourceFile": "NetworkSecurityPerimeter.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "forceDeletion",
+      "authoredPropertyName": "forceDeletion",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 82,
+        "column": 7,
+        "firstLine": 80,
+        "text": "       */\n      @query(\"forceDeletion\")\n      forceDeletion?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkVirtualAppliance.tsp",
+      "line": 152,
+      "column": 7,
+      "operation": "Microsoft.Network.NetworkVirtualAppliances.get",
+      "operationSource": {
+        "sourceFile": "NetworkVirtualAppliance.tsp",
+        "line": 145,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkVirtualAppliance.tsp",
+        "line": 145,
+        "column": 3,
+        "firstLine": 143,
+        "text": "   * Gets the specified Network Virtual Appliance.\n   */\n  get is ArmResourceRead<\n    NetworkVirtualAppliance,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkVirtualAppliances/{networkVirtualApplianceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkVirtualApplianceName",
+          "authoredPropertyName": "networkVirtualApplianceName",
+          "sourceFile": "NetworkVirtualAppliance.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkVirtualAppliance.tsp",
+        "line": 152,
+        "column": 7,
+        "firstLine": 150,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'migrate' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "ConnectionMonitorResult.tsp",
+      "line": 64,
+      "column": 7,
+      "operation": "Microsoft.Network.ConnectionMonitorResults.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "ConnectionMonitorResult.tsp",
+        "line": 56,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ConnectionMonitorResult.tsp",
+        "line": 56,
+        "column": 3,
+        "firstLine": 54,
+        "text": "   */\n  @tag(\"ConnectionMonitors\")\n  createOrUpdate is Azure.ResourceManager.Legacy.CreateOrUpdateAsync<\n    ConnectionMonitorResult,\n    Request = ConnectionMonitor,"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/networkWatchers/{networkWatcherName}/connectionMonitors/{connectionMonitorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "networkWatcherName",
+          "authoredPropertyName": "networkWatcherName",
+          "sourceFile": "../Common/NetworkWatcher.tsp",
+          "line": 29,
+          "column": 3
+        },
+        {
+          "httpName": "connectionMonitorName",
+          "authoredPropertyName": "connectionMonitorName",
+          "sourceFile": "ConnectionMonitorResult.tsp",
+          "line": 39,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "migrate",
+      "authoredPropertyName": "migrate",
+      "sourceExcerpt": {
+        "sourceFile": "ConnectionMonitorResult.tsp",
+        "line": 64,
+        "column": 7,
+        "firstLine": 62,
+        "text": "       */\n      @query(\"migrate\")\n      migrate?: string;\n    },\n    Error = ErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PrivateEndpoint.tsp",
+      "line": 56,
+      "column": 7,
+      "operation": "Microsoft.Network.PrivateEndpoints.get",
+      "operationSource": {
+        "sourceFile": "PrivateEndpoint.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PrivateEndpoint.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "  @tag(\"PrivateEndpoints\")\n  @autoRoute\n  get is ArmResourceRead<\n    Common.PrivateEndpoint,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/privateEndpoints/{privateEndpointName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "privateEndpointName",
+          "authoredPropertyName": "privateEndpointName",
+          "sourceFile": "../Common/PrivateEndpoint.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PrivateEndpoint.tsp",
+        "line": 56,
+        "column": 7,
+        "firstLine": 54,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PrivateLinkService.tsp",
+      "line": 31,
+      "column": 7,
+      "operation": "Microsoft.Network.PrivateLinkServices.get",
+      "operationSource": {
+        "sourceFile": "PrivateLinkService.tsp",
+        "line": 24,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PrivateLinkService.tsp",
+        "line": 24,
+        "column": 3,
+        "firstLine": 22,
+        "text": "   */\n  @tag(\"PrivateLinkServices\")\n  get is ArmResourceRead<\n    PrivateLinkService,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/privateLinkServices/{serviceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../Common/PrivateLinkService.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PrivateLinkService.tsp",
+        "line": 31,
+        "column": 7,
+        "firstLine": 29,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PrivateEndpointConnection.tsp",
+      "line": 32,
+      "column": 7,
+      "operation": "Microsoft.Network.PrivateEndpointConnections.getPrivateEndpointConnection",
+      "operationSource": {
+        "sourceFile": "PrivateEndpointConnection.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PrivateEndpointConnection.tsp",
+        "line": 25,
+        "column": 3,
+        "firstLine": 23,
+        "text": "   */\n  @tag(\"PrivateLinkServices\")\n  getPrivateEndpointConnection is ArmResourceRead<\n    Common.PrivateEndpointConnection,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/privateLinkServices/{serviceName}/privateEndpointConnections/{peConnectionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../Common/PrivateLinkService.tsp",
+          "line": 28,
+          "column": 3
+        },
+        {
+          "httpName": "peConnectionName",
+          "authoredPropertyName": "peConnectionName",
+          "sourceFile": "../Common/PrivateEndpointConnection.tsp",
+          "line": 33,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PrivateEndpointConnection.tsp",
+        "line": 32,
+        "column": 7,
+        "firstLine": 30,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PublicIPPrefix.tsp",
+      "line": 74,
+      "column": 7,
+      "operation": "Microsoft.Network.PublicIPPrefixes.get",
+      "operationSource": {
+        "sourceFile": "PublicIPPrefix.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PublicIPPrefix.tsp",
+        "line": 67,
+        "column": 3,
+        "firstLine": 65,
+        "text": "   * Gets the specified public IP prefix in a specified resource group.\n   */\n  get is ArmResourceRead<\n    PublicIPPrefix,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/publicIPPrefixes/{publicIpPrefixName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "publicIpPrefixName",
+          "authoredPropertyName": "publicIpPrefixName",
+          "sourceFile": "PublicIPPrefix.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PublicIPPrefix.tsp",
+        "line": 74,
+        "column": 7,
+        "firstLine": 72,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RouteFilter.tsp",
+      "line": 79,
+      "column": 7,
+      "operation": "Microsoft.Network.RouteFilters.get",
+      "operationSource": {
+        "sourceFile": "RouteFilter.tsp",
+        "line": 72,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RouteFilter.tsp",
+        "line": 72,
+        "column": 3,
+        "firstLine": 70,
+        "text": "  @tag(\"RouteFilters\")\n  @autoRoute\n  get is ArmResourceRead<\n    RouteFilter,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/routeFilters/{routeFilterName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "routeFilterName",
+          "authoredPropertyName": "routeFilterName",
+          "sourceFile": "RouteFilter.tsp",
+          "line": 31,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RouteFilter.tsp",
+        "line": 79,
+        "column": 7,
+        "firstLine": 77,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RouteTable.tsp",
+      "line": 30,
+      "column": 7,
+      "operation": "Microsoft.Network.RouteTables.get",
+      "operationSource": {
+        "sourceFile": "RouteTable.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RouteTable.tsp",
+        "line": 23,
+        "column": 3,
+        "firstLine": 21,
+        "text": "   * Gets the specified route table.\n   */\n  get is ArmResourceRead<\n    RouteTable,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/routeTables/{routeTableName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "routeTableName",
+          "authoredPropertyName": "routeTableName",
+          "sourceFile": "../Common/RouteTable.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RouteTable.tsp",
+        "line": 30,
+        "column": 7,
+        "firstLine": 28,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ServiceEndpointPolicy.tsp",
+      "line": 30,
+      "column": 7,
+      "operation": "Microsoft.Network.ServiceEndpointPolicies.get",
+      "operationSource": {
+        "sourceFile": "ServiceEndpointPolicy.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ServiceEndpointPolicy.tsp",
+        "line": 23,
+        "column": 3,
+        "firstLine": 21,
+        "text": "   * Gets the specified service Endpoint Policies in a specified resource group.\n   */\n  get is ArmResourceRead<\n    ServiceEndpointPolicy,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/serviceEndpointPolicies/{serviceEndpointPolicyName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceEndpointPolicyName",
+          "authoredPropertyName": "serviceEndpointPolicyName",
+          "sourceFile": "../Common/ServiceEndpointPolicy.tsp",
+          "line": 28,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ServiceEndpointPolicy.tsp",
+        "line": 30,
+        "column": 7,
+        "firstLine": 28,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualNetwork.tsp",
+      "line": 33,
+      "column": 7,
+      "operation": "Microsoft.Network.VirtualNetworks.get",
+      "operationSource": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 26,
+        "column": 3,
+        "firstLine": 24,
+        "text": "   */\n  @tag(\"VirtualNetworks\")\n  get is ArmResourceRead<\n    VirtualNetwork,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualNetworkName",
+          "authoredPropertyName": "virtualNetworkName",
+          "sourceFile": "../Common/VirtualNetwork.tsp",
+          "line": 29,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 33,
+        "column": 7,
+        "firstLine": 31,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Subnet.tsp",
+      "line": 32,
+      "column": 7,
+      "operation": "Microsoft.Network.Subnets.get",
+      "operationSource": {
+        "sourceFile": "Subnet.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Subnet.tsp",
+        "line": 25,
+        "column": 3,
+        "firstLine": 23,
+        "text": "   */\n  @tag(\"Subnets\")\n  get is ArmResourceRead<\n    Subnet,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}/subnets/{subnetName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualNetworkName",
+          "authoredPropertyName": "virtualNetworkName",
+          "sourceFile": "../Common/VirtualNetwork.tsp",
+          "line": 29,
+          "column": 3
+        },
+        {
+          "httpName": "subnetName",
+          "authoredPropertyName": "subnetName",
+          "sourceFile": "../Common/Subnet.tsp",
+          "line": 31,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Subnet.tsp",
+        "line": 32,
+        "column": 7,
+        "firstLine": 30,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'syncRemoteAddressSpace' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualNetworkPeering.tsp",
+      "line": 35,
+      "column": 7,
+      "operation": "Microsoft.Network.VirtualNetworkPeerings.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "VirtualNetworkPeering.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualNetworkPeering.tsp",
+        "line": 28,
+        "column": 3,
+        "firstLine": 26,
+        "text": "   * Creates or updates a peering in the specified virtual network.\n   */\n  createOrUpdate is ArmResourceCreateOrReplaceAsync<\n    VirtualNetworkPeering,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}/virtualNetworkPeerings/{virtualNetworkPeeringName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualNetworkName",
+          "authoredPropertyName": "virtualNetworkName",
+          "sourceFile": "../Common/VirtualNetwork.tsp",
+          "line": 29,
+          "column": 3
+        },
+        {
+          "httpName": "virtualNetworkPeeringName",
+          "authoredPropertyName": "virtualNetworkPeeringName",
+          "sourceFile": "../Common/VirtualNetworkPeering.tsp",
+          "line": 32,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "syncRemoteAddressSpace",
+      "authoredPropertyName": "syncRemoteAddressSpace",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualNetworkPeering.tsp",
+        "line": 35,
+        "column": 7,
+        "firstLine": 33,
+        "text": "       */\n      @query(\"syncRemoteAddressSpace\")\n      syncRemoteAddressSpace?: SyncRemoteAddressSpace;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualRouter.tsp",
+      "line": 55,
+      "column": 7,
+      "operation": "Microsoft.Network.VirtualRouters.get",
+      "operationSource": {
+        "sourceFile": "VirtualRouter.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualRouter.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   * Gets the specified Virtual Router.\n   */\n  get is ArmResourceRead<\n    VirtualRouter,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Network",
+      "interfaceNamespace": "Microsoft.Network",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualRouters/{virtualRouterName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualRouterName",
+          "authoredPropertyName": "virtualRouterName",
+          "sourceFile": "VirtualRouter.tsp",
+          "line": 31,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualRouter.tsp",
+        "line": 55,
+        "column": 7,
+        "firstLine": 53,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    }
+  ]
+}

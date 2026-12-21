@@ -1,0 +1,78 @@
+
+ RUN  v5.1.2 <native>/packages/typespec-azure-resource-manager
+
+ ❯ test/lro-metadata.test.ts (18 tests | 1 failed) 48387ms
+   × Returns correct metadata for Async CreateOrUpdate 12645ms
+ ❯ test/resource.test.ts (36 tests | 1 failed) 86192ms
+   ❯ ARM resource model: (20)
+     × gathers metadata about TrackedResources 12808ms
+ ❯ test/resource-list-matching.test.ts (41 tests | 1 failed) 97843ms
+   ❯ resource list matching (41)
+     × matches only the immediate parent collection for TrackedResource 12730ms
+ ❯ test/resource-resolution.test.ts (79 tests | 1 failed) 143589ms
+   ❯ end-to-end tests for resource manager helpers (57)
+     × resolves a nested resource's parent at the same scope: same path 13195ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/lro-metadata.test.ts > Returns correct metadata for Async CreateOrUpdate
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/lro-metadata.test.ts:25:1
+     23|   return getLroMetadata(program, outOperation.operation);
+     24| }
+     25| it("Returns correct metadata for Async CreateOrUpdate", async () => {
+       | ^
+     26|   const metadata = await getLroMetadataFor(
+     27|     `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  test/resource-list-matching.test.ts > resource list matching > matches only the immediate parent collection for TrackedResource
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/resource-list-matching.test.ts:16:69
+     14|
+     15| describe("resource list matching", () => {
+     16|   it.each(["TrackedResource", "ProxyResource", "ExtensionResource"])(
+       |                                                                     ^
+     17|     "matches only the immediate parent collection for %s",
+     18|     async (kind) => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  test/resource-resolution.test.ts > end-to-end tests for resource manager helpers > resolves a nested resource's parent at the same scope: same path
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/resource-resolution.test.ts:673:5
+    671|       expectedName: undefined,
+    672|     },
+    673|   ])(
+       |     ^
+    674|     "resolves a nested resource's parent at the same scope: $descripti…
+    675|     async ({ parentName, expectedName }) => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  test/resource.test.ts > ARM resource model: > gathers metadata about TrackedResources
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/resource.test.ts:34:3
+     32|
+     33| describe("ARM resource model:", () => {
+     34|   it("gathers metadata about TrackedResources", async () => {
+       |   ^
+     35|     const { program } = await Tester.compile(`
+     36|       @armProviderNamespace
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  4 failed | 102 passed (106)
+      Tests  4 failed | 1461 passed (1465)
+   Start at  17:50:18
+   Duration  262.82s (tests 90%, transform 7%, import 3%)
+
+undefined
+<native>\packages\typespec-azure-resource-manager:
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command failed with exit code 1: vitest run --exclude test/rules/no-query-in-point-op.test.ts

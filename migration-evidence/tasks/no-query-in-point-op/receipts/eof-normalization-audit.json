@@ -1,0 +1,61 @@
+{
+  "status": "passed-exact-eof-only-normalization-audit",
+  "coordinatorReserve": 5,
+  "priorAdjudication": "receipts/sanitization-adjudication.json",
+  "scope": "Exactly one final LF removed from each listed public derived receipt.",
+  "sanitizationBridge": "Each new payload is the exact previously audited payload minus one terminal LF. No content was added; prior adjudication is retained unchanged.",
+  "originalPrivateOutputsUnchanged": true,
+  "changes": [
+    {
+      "file": "receipts/chronus-status.txt",
+      "previousPublicSha256": "86b42584fb418e8dd0a73161de31bf0bb38688095277a81ef6e75049ead709d1",
+      "publishedSha256": "967071932e6d1b9cc005c7ec2756dd2eb91e16af99829f7c09cc05c90d3fc74e",
+      "previousBytes": 1577,
+      "publishedBytes": 1576,
+      "removedFinalLfBytes": 1,
+      "originalPrivateReceiptName": "chronus-status.log",
+      "originalPrivateSha256": "fd47de39befaa0bc6bf7044458c76e0ddc9f6230efae6dc19e86dbcec53f472e"
+    },
+    {
+      "file": "receipts/focused-green.txt",
+      "previousPublicSha256": "89998a980fc0adb0826563deda2f615a215f93dbe924c78f842664fc86374fee",
+      "publishedSha256": "2024790ef3d3059e8ec330fd67ec006c73d0a334b86b19d82d03d4014adc1e1c",
+      "previousBytes": 202,
+      "publishedBytes": 201,
+      "removedFinalLfBytes": 1,
+      "originalPrivateReceiptName": "focused-green.log",
+      "originalPrivateSha256": "e6d1e1552de666b32d0fa2896bc69e1c384c974a9d8292de06a79ae7a09ddacb"
+    },
+    {
+      "file": "receipts/package-build.txt",
+      "previousPublicSha256": "6d2433f942985482fd832803183b216b3f497e3cc1aed28dd452b70d6975af35",
+      "publishedSha256": "55dde75a1a6925f23f67c5e6281d89211fa4a7e3644cd9232987061324519e6f",
+      "previousBytes": 671,
+      "publishedBytes": 670,
+      "removedFinalLfBytes": 1,
+      "originalPrivateReceiptName": "package-build.log",
+      "originalPrivateSha256": "0ff00a418e2299834374f56128ddb252d3d8fad828927a58564e763e7986267d"
+    },
+    {
+      "file": "receipts/package-test-rest-diagnostic-1.txt",
+      "previousPublicSha256": "975ce2116d82dbac0d1c65fe38a35cddf6d3a03365b0e67fefcc76334c45222a",
+      "publishedSha256": "c77cdb530429b4d5cf5f49a02e01f6cd9c5ccd71374ee0d8ea1c458cb5a2e2b2",
+      "previousBytes": 185,
+      "publishedBytes": 184,
+      "removedFinalLfBytes": 1,
+      "originalPrivateReceiptName": "package-test-rest-diagnostic-1.log",
+      "originalPrivateSha256": "f59cfef54dde62f063182373135992a18ebd5efc6649e0a8a090775dfd485d4a"
+    },
+    {
+      "file": "receipts/rulesets-test.txt",
+      "previousPublicSha256": "8f82e14039adc47ef270b235fa93d825ffd44f54cc1f9a80c3219ac2431eef48",
+      "publishedSha256": "eb42b2ec6c242f502929b50a31b73b10db110154a37b2ef2e1e020d700742b71",
+      "previousBytes": 196,
+      "publishedBytes": 195,
+      "removedFinalLfBytes": 1,
+      "originalPrivateReceiptName": "rulesets-test.log",
+      "originalPrivateSha256": "88fc534585ab301ffe88e07abbc83bb80009de4ffc6257a79db4650590d6a063"
+    }
+  ],
+  "newMetadataAudit": "Only fixed explanatory text, relative receipt names, public hashes and counts. No machine paths, credentials, private source or detector tokens introduced."
+}

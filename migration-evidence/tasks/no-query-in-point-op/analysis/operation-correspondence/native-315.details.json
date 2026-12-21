@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus",
+  "apiVersion": "2025-05-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "fc07767edbc9594b9253f9164e1053c9e2fd5bd6e507235f2cbb40443bec2c3a",
+  "observedSha256": "c0c6d008edc3a66f0474112c8f7f49508271c862d0c03d474b7f0c505be0efd3",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Marketplace",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 18,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 6,
+  "preSuppressionCount": 6,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 134,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3,
+        "firstLine": 125,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 134,
+        "column": 5,
+        "firstLine": 132,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(IncludeStopSoldParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSold' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 138,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3,
+        "firstLine": 125,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSold",
+      "authoredPropertyName": "includeStopSold",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 138,
+        "column": 5,
+        "firstLine": 136,
+        "text": "    @doc(IncludeStopSoldParameterDescription)\n    @query\n    includeStopSold?: boolean = false,\n\n    @doc(IncludeFutureAvailabilitiesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeFutureAvailabilities' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 142,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 127,
+        "column": 3,
+        "firstLine": 125,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeFutureAvailabilities",
+      "authoredPropertyName": "includeFutureAvailabilities",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 142,
+        "column": 5,
+        "firstLine": 140,
+        "text": "    @doc(IncludeFutureAvailabilitiesParameterDescription)\n    @query\n    includeFutureAvailabilities?: boolean = false,\n  ): ArmResponse<SkuDetails> | ErrorResponse;\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 163,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3,
+        "firstLine": 153,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 163,
+        "column": 5,
+        "firstLine": 161,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(IncludeStopSoldParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSold' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 167,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3,
+        "firstLine": 153,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSold",
+      "authoredPropertyName": "includeStopSold",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 167,
+        "column": 5,
+        "firstLine": 165,
+        "text": "    @doc(IncludeStopSoldParameterDescription)\n    @query\n    includeStopSold?: boolean = false,\n\n    @doc(IncludeFutureAvailabilitiesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeFutureAvailabilities' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 171,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.Skus.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 155,
+        "column": 3,
+        "firstLine": 153,
+        "text": "  @get\n  @armResourceRead(Sku)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/skus/{skuId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 41,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 52,
+          "column": 3
+        },
+        {
+          "httpName": "skuId",
+          "authoredPropertyName": "skuId",
+          "sourceFile": "parameters.tsp",
+          "line": 30,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeFutureAvailabilities",
+      "authoredPropertyName": "includeFutureAvailabilities",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 171,
+        "column": 5,
+        "firstLine": 169,
+        "text": "    @doc(IncludeFutureAvailabilitiesParameterDescription)\n    @query\n    includeFutureAvailabilities?: boolean = false,\n  ): ArmResponse<SkuDetails> | ErrorResponse;\n}"
+      }
+    }
+  ]
+}

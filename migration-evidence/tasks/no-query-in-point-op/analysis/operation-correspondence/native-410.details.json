@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+  "apiVersion": "2026-07-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "4e69b5368a9eb5975ca0f129ddb6a63950a27bbca8b77fe3790ad52ae1aeb3dd",
+  "observedSha256": "48b8de07a1f8b2f58096cd6354befd01da0ac38bd6594227b03e9c6f4ad509f9",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Authorization",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 44,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 7,
+  "preSuppressionCount": 7,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyAssignment.tsp",
+      "line": 119,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicyAssignments.get",
+      "operationSource": {
+        "sourceFile": "PolicyAssignment.tsp",
+        "line": 111,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyAssignment.tsp",
+        "line": 111,
+        "column": 3,
+        "firstLine": 109,
+        "text": "   * This operation retrieves a single policy assignment, given its name and the scope it was created at.\n   */\n  get is Extension.Read<\n    Extension.ScopeParameter,\n    PolicyAssignment,"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}",
+      "pathParameters": [
+        {
+          "httpName": "scope",
+          "authoredPropertyName": "scope",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/extension/parameters.tsp",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "httpName": "policyAssignmentName",
+          "authoredPropertyName": "policyAssignmentName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyAssignment.tsp",
+        "line": 119,
+        "column": 7,
+        "firstLine": 117,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinition.tsp",
+      "line": 115,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitions.get",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 108,
+        "column": 3,
+        "firstLine": 106,
+        "text": "   * This operation retrieves the policy set definition in the given subscription with the given name.\n   */\n  get is PolicySetDefinitionOps.Read<\n    PolicySetDefinition,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinition.tsp",
+          "line": 47,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 115,
+        "column": 7,
+        "firstLine": 113,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinition.tsp",
+      "line": 167,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitions.getBuiltIn",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 160,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 160,
+        "column": 3,
+        "firstLine": 158,
+        "text": "   * This operation retrieves the built-in policy set definition with the given name.\n   */\n  getBuiltIn is PolicySetDefinitionTenantOps.Read<\n    PolicySetDefinition,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}",
+      "pathParameters": [
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinition.tsp",
+          "line": 68,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 167,
+        "column": 7,
+        "firstLine": 165,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinition.tsp",
+      "line": 209,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitions.getAtManagementGroup",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "   * This operation retrieves the policy set definition in the given management group with the given name.\n   */\n  getAtManagementGroup is PolicySetDefinitionManagementGroupOps.Read<\n    PolicySetDefinition,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}",
+      "pathParameters": [
+        {
+          "httpName": "managementGroupId",
+          "authoredPropertyName": "managementGroupId",
+          "sourceFile": "PolicySetDefinition.tsp",
+          "line": 86,
+          "column": 5
+        },
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinition.tsp",
+          "line": 99,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinition.tsp",
+        "line": 209,
+        "column": 7,
+        "firstLine": 207,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinitionVersion.tsp",
+      "line": 141,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitionVersions.get",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 134,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 134,
+        "column": 3,
+        "firstLine": 132,
+        "text": "   * This operation retrieves the policy set definition version in the given subscription with the given name and version.\n   */\n  get is PolicySetDefinitionVersionOps.Read<\n    PolicySetDefinitionVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}/versions/{policyDefinitionVersion}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 47,
+          "column": 5
+        },
+        {
+          "httpName": "policyDefinitionVersion",
+          "authoredPropertyName": "policyDefinitionVersion",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 56,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 141,
+        "column": 7,
+        "firstLine": 139,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinitionVersion.tsp",
+      "line": 187,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitionVersions.getBuiltIn",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 180,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 180,
+        "column": 3,
+        "firstLine": 178,
+        "text": "   * This operation retrieves the built-in policy set definition version with the given name and version.\n   */\n  getBuiltIn is PolicySetDefinitionVersionTenantOps.Read<\n    PolicySetDefinitionVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}/versions/{policyDefinitionVersion}",
+      "pathParameters": [
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 75,
+          "column": 5
+        },
+        {
+          "httpName": "policyDefinitionVersion",
+          "authoredPropertyName": "policyDefinitionVersion",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 84,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 187,
+        "column": 7,
+        "firstLine": 185,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicySetDefinitionVersion.tsp",
+      "line": 223,
+      "column": 7,
+      "operation": "Microsoft.Authorization.PolicySetDefinitionVersions.getAtManagementGroup",
+      "operationSource": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 216,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 216,
+        "column": 3,
+        "firstLine": 214,
+        "text": "   * This operation retrieves the policy set definition version in the given management group with the given name and version.\n   */\n  getAtManagementGroup is PolicySetDefinitionVersionManagementGroupOps.Read<\n    PolicySetDefinitionVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Authorization",
+      "interfaceNamespace": "Microsoft.Authorization",
+      "httpPath": "/providers/Microsoft.Management/managementGroups/{managementGroupName}/providers/Microsoft.Authorization/policySetDefinitions/{policySetDefinitionName}/versions/{policyDefinitionVersion}",
+      "pathParameters": [
+        {
+          "httpName": "managementGroupName",
+          "authoredPropertyName": "managementGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 565,
+          "column": 3
+        },
+        {
+          "httpName": "policySetDefinitionName",
+          "authoredPropertyName": "policySetDefinitionName",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 118,
+          "column": 5
+        },
+        {
+          "httpName": "policyDefinitionVersion",
+          "authoredPropertyName": "policyDefinitionVersion",
+          "sourceFile": "PolicySetDefinitionVersion.tsp",
+          "line": 125,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PolicySetDefinitionVersion.tsp",
+        "line": 223,
+        "column": 7,
+        "firstLine": 221,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

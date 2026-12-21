@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI",
+  "apiVersion": "2025-05-04",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "c65fb697fdf93992932ee9d8dcb03a961f04f9c6bac0fd7670833986eb1f558c",
+  "observedSha256": "c6a6b2b3269c401f84601ec02829cf28ba6dc9fc9c33ea58665696cb24b03522",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "AssessmentAPI",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 35,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 1,
+  "preSuppressionCount": 1,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SecurityAssessmentResponse.tsp",
+      "line": 47,
+      "column": 7,
+      "operation": "AssessmentAPI.SecurityAssessmentResponses.get",
+      "operationSource": {
+        "sourceFile": "SecurityAssessmentResponse.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SecurityAssessmentResponse.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   */\n  @tag(\"Assessments\")\n  get is Azure.ResourceManager.Extension.Read<\n    SecurityAssessmentResponsesScopeParameter,\n    SecurityAssessmentResponse,"
+      },
+      "operationNamespace": "AssessmentAPI",
+      "interfaceNamespace": "AssessmentAPI",
+      "httpPath": "/{resourceId}/providers/Microsoft.Security/assessments/{assessmentName}",
+      "pathParameters": [
+        {
+          "httpName": "resourceId",
+          "authoredPropertyName": "resourceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/extension/parameters.tsp",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "httpName": "assessmentName",
+          "authoredPropertyName": "assessmentName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "SecurityAssessmentResponse.tsp",
+        "line": 47,
+        "column": 7,
+        "firstLine": 45,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: ExpandEnum;\n    },\n    Error = CloudError"
+      }
+    }
+  ]
+}

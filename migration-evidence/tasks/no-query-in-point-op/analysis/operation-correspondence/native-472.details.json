@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+  "apiVersion": "2026-09-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "1cf8238bf2bed9c0187bae69f095d2f2ccb42df08170548f68cd30572f7b51a6",
+  "observedSha256": "d31708519018b762f3d71a3c2babe717c5df70480d943ac7d97180308cc1bdfc",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Storage",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 59,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 4,
+  "preSuppressionCount": 4,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "StorageAccount.tsp",
+      "line": 101,
+      "column": 7,
+      "operation": "Microsoft.Storage.StorageAccounts.getProperties",
+      "operationSource": {
+        "sourceFile": "StorageAccount.tsp",
+        "line": 94,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "StorageAccount.tsp",
+        "line": 94,
+        "column": 3,
+        "firstLine": 92,
+        "text": "   * Returns the properties for the specified storage account including but not limited to name, SKU name, location, and account status. The ListKeys operation should be used to retrieve storage keys.\n   */\n  getProperties is ArmResourceRead<\n    StorageAccount,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Storage",
+      "interfaceNamespace": "Microsoft.Storage",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "accountName",
+          "authoredPropertyName": "accountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "StorageAccount.tsp",
+        "line": 101,
+        "column": 7,
+        "firstLine": 99,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: StorageAccountExpand;\n    },\n    Error = ErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "FileShare.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Microsoft.Storage.FileShares.get",
+      "operationSource": {
+        "sourceFile": "FileShare.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Gets properties of a specified share.\n   */\n  get is ArmResourceRead<\n    FileShare,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Storage",
+      "interfaceNamespace": "Microsoft.Storage",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/fileServices/default/shares/{shareName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "accountName",
+          "authoredPropertyName": "accountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "shareName",
+          "authoredPropertyName": "shareName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "FileShare.tsp",
+      "line": 68,
+      "column": 7,
+      "operation": "Microsoft.Storage.FileShares.create",
+      "operationSource": {
+        "sourceFile": "FileShare.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 61,
+        "column": 3,
+        "firstLine": 59,
+        "text": "   * Creates a new share under the specified account as described by request body. The share resource includes metadata and properties for that share. It does not include a list of the files contained by the share.\n   */\n  create is ArmResourceCreateOrReplaceSync<\n    FileShare,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Storage",
+      "interfaceNamespace": "Microsoft.Storage",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/fileServices/default/shares/{shareName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "accountName",
+          "authoredPropertyName": "accountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "shareName",
+          "authoredPropertyName": "shareName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 68,
+        "column": 7,
+        "firstLine": 66,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$include' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "FileShare.tsp",
+      "line": 100,
+      "column": 7,
+      "operation": "Microsoft.Storage.FileShares.delete",
+      "operationSource": {
+        "sourceFile": "FileShare.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 86,
+        "column": 3,
+        "firstLine": 84,
+        "text": "   * Deletes specified share under its account.\n   */\n  delete is ArmResourceDeleteSync<\n    FileShare,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Storage",
+      "interfaceNamespace": "Microsoft.Storage",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/fileServices/default/shares/{shareName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "accountName",
+          "authoredPropertyName": "accountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "shareName",
+          "authoredPropertyName": "shareName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "$include",
+      "authoredPropertyName": "$include",
+      "sourceExcerpt": {
+        "sourceFile": "FileShare.tsp",
+        "line": 100,
+        "column": 7,
+        "firstLine": 98,
+        "text": "       */\n      @query(\"$include\")\n      $include?: string;\n    },\n    Error = CloudError"
+      }
+    }
+  ]
+}

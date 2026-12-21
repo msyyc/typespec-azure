@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute",
+  "apiVersion": "2026-09-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "8e0bdf6d29532b499b9b79b4d21605951e5a6220ec06179be83482f2ef647d92",
+  "observedSha256": "4be5f20d78d38041db3d8274c150cf38182396bc145167e1086379ac0abdcbd5",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.HybridCompute",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 45,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Machine.tsp",
+      "line": 108,
+      "column": 7,
+      "operation": "Microsoft.HybridCompute.Machines.get",
+      "operationSource": {
+        "sourceFile": "Machine.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Machine.tsp",
+        "line": 101,
+        "column": 3,
+        "firstLine": 99,
+        "text": "   */\n  @tag(\"machines\")\n  get is ArmResourceRead<\n    Machine,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.HybridCompute",
+      "interfaceNamespace": "Microsoft.HybridCompute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "machineName",
+          "authoredPropertyName": "machineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Machine.tsp",
+        "line": 108,
+        "column": 7,
+        "firstLine": 106,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "Machine.tsp",
+      "line": 124,
+      "column": 7,
+      "operation": "Microsoft.HybridCompute.Machines.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "Machine.tsp",
+        "line": 117,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Machine.tsp",
+        "line": 117,
+        "column": 3,
+        "firstLine": 115,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-put-operation-response-codes\" \"Preserved from the original Swagger contract during TypeSpec conversion to avoid breaking existing client SDKs.\"\n  @tag(\"machines\")\n  createOrUpdate is ArmResourceCreateOrReplaceSync<\n    Machine,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.HybridCompute",
+      "interfaceNamespace": "Microsoft.HybridCompute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "machineName",
+          "authoredPropertyName": "machineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Machine.tsp",
+        "line": 124,
+        "column": 7,
+        "firstLine": 122,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Response = ArmResourceUpdatedResponse<Machine>"
+      }
+    }
+  ]
+}

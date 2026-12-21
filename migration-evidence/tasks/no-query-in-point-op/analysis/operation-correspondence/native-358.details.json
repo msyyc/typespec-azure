@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/network/resource-manager/Microsoft.Network/Network/Vmss",
+  "apiVersion": "2018-10-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "2fb6fb6ae9d8d2365260472da228c35053c621a1e6e3c8211c43ab297a9ab3ad",
+  "observedSha256": "7f00343a87948143bee3ad41de66668684c4b28e8947151b936eb7ea2d021172",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Compute",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 36,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 3,
+  "preSuppressionCount": 3,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkInterface.tsp",
+      "line": 58,
+      "column": 7,
+      "operation": "Microsoft.Compute.NetworkInterfaces.getVirtualMachineScaleSetNetworkInterface",
+      "operationSource": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 35,
+        "column": 3,
+        "firstLine": 33,
+        "text": "  @get\n  @route(\"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}\")\n  getVirtualMachineScaleSetNetworkInterface is NetworkInterfaceOps.ActionSync<\n    NetworkInterface,\n    Request = void,"
+      },
+      "operationNamespace": "Microsoft.Compute",
+      "interfaceNamespace": "Microsoft.Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualMachineScaleSetName",
+          "authoredPropertyName": "virtualMachineScaleSetName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 42,
+          "column": 7
+        },
+        {
+          "httpName": "virtualmachineIndex",
+          "authoredPropertyName": "virtualmachineIndex",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 47,
+          "column": 7
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "NetworkInterface.tsp",
+          "line": 52,
+          "column": 7
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkInterface.tsp",
+        "line": 58,
+        "column": 7,
+        "firstLine": 56,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Response = ArmResponse<NetworkInterface>,"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+      "line": 66,
+      "column": 7,
+      "operation": "Microsoft.Compute.NetworkInterfaceIPConfigurations.getVirtualMachineScaleSetIpConfiguration",
+      "operationSource": {
+        "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+        "line": 37,
+        "column": 3,
+        "firstLine": 35,
+        "text": "  @route(\"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}/ipConfigurations/{ipConfigurationName}\")\n  @tag(\"NetworkInterfaces\")\n  getVirtualMachineScaleSetIpConfiguration is NetworkInterfaceIPConfigurationOps.ActionSync<\n    NetworkInterfaceIPConfiguration,\n    Request = void,"
+      },
+      "operationNamespace": "Microsoft.Compute",
+      "interfaceNamespace": "Microsoft.Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}/ipConfigurations/{ipConfigurationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualMachineScaleSetName",
+          "authoredPropertyName": "virtualMachineScaleSetName",
+          "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+          "line": 44,
+          "column": 7
+        },
+        {
+          "httpName": "virtualmachineIndex",
+          "authoredPropertyName": "virtualmachineIndex",
+          "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+          "line": 49,
+          "column": 7
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+          "line": 54,
+          "column": 7
+        },
+        {
+          "httpName": "ipConfigurationName",
+          "authoredPropertyName": "ipConfigurationName",
+          "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+          "line": 60,
+          "column": 7
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NetworkInterfaceIPConfiguration.tsp",
+        "line": 66,
+        "column": 7,
+        "firstLine": 64,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Response = ArmResponse<NetworkInterfaceIPConfiguration>,"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PublicIPAddress.tsp",
+      "line": 70,
+      "column": 7,
+      "operation": "Microsoft.Compute.PublicIPAddresses.getVirtualMachineScaleSetPublicIPAddress",
+      "operationSource": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 35,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 35,
+        "column": 3,
+        "firstLine": 33,
+        "text": "  @get\n  @route(\"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}/ipconfigurations/{ipConfigurationName}/publicipaddresses/{publicIpAddressName}\")\n  getVirtualMachineScaleSetPublicIPAddress is PublicIPAddressOps.ActionSync<\n    PublicIPAddress,\n    Request = void,"
+      },
+      "operationNamespace": "Microsoft.Compute",
+      "interfaceNamespace": "Microsoft.Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{virtualMachineScaleSetName}/virtualMachines/{virtualmachineIndex}/networkInterfaces/{networkInterfaceName}/ipconfigurations/{ipConfigurationName}/publicipaddresses/{publicIpAddressName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "virtualMachineScaleSetName",
+          "authoredPropertyName": "virtualMachineScaleSetName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 42,
+          "column": 7
+        },
+        {
+          "httpName": "virtualmachineIndex",
+          "authoredPropertyName": "virtualmachineIndex",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 47,
+          "column": 7
+        },
+        {
+          "httpName": "networkInterfaceName",
+          "authoredPropertyName": "networkInterfaceName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 52,
+          "column": 7
+        },
+        {
+          "httpName": "ipConfigurationName",
+          "authoredPropertyName": "ipConfigurationName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 58,
+          "column": 7
+        },
+        {
+          "httpName": "publicIpAddressName",
+          "authoredPropertyName": "publicIpAddressName",
+          "sourceFile": "PublicIPAddress.tsp",
+          "line": 64,
+          "column": 7
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PublicIPAddress.tsp",
+        "line": 70,
+        "column": 7,
+        "firstLine": 68,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Response = ArmResponse<PublicIPAddress>,"
+      }
+    }
+  ]
+}

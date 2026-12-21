@@ -1,0 +1,147 @@
+{
+  "taskId": "repair-no-query-in-point-op-6467",
+  "flowVersion": "native-first",
+  "issue": "https://github.com/Azure/typespec-azure/issues/6467",
+  "epic": "https://github.com/Azure/typespec-azure/issues/6438",
+  "nativeRule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+  "members": ["ParametersInPointGet", "ValidQueryParametersForPointOperations"],
+  "nativeRepository": "Azure/typespec-azure",
+  "nativeBase": "b226c2e682e94aff877628c2ac99251c9aa8a5c0",
+  "nativeHeadBranch": "fix/no-query-in-point-op-template-traversal-6467",
+  "nativeCommit": "c06bde4f3d7dbd6e3a4f913283c257b9f728cab3",
+  "validatedSnapshot": "a77ec5a38b8a3369308117443f723d39748575f9",
+  "validatedTree": "4d6d611dd6cb1d48499e24acea8cf84f1f919863",
+  "coreCommit": "0c32d530fe090044ad1361ab6bc032e042c2b27a",
+  "toolingRepository": "Azure/typespec-azure",
+  "toolingCommit": "f3c2c40d1a102cc4db530249784899c62400d604",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "baseline": {
+    "schemaVersion": 1,
+    "baselineId": "swagger-arm-20261117-6eeeaa99",
+    "assessmentMode": "swagger-baseline",
+    "source": {
+      "repository": "Azure/azure-rest-api-specs",
+      "commit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "preservationRepository": "msyyc/azure-rest-api-specs",
+      "preservationRef": "evidence/shared-swagger-baseline-20261117-source"
+    },
+    "producer": {
+      "candidateRepository": "Azure/typespec-azure",
+      "candidateCommit": "42a033215c7512522f4117a71b02dc60b8aff060",
+      "coreCommit": "683031f809a3394a374c21ed587979277f6dd5c7",
+      "toolingRepository": "Azure/typespec-azure",
+      "toolingCommit": "94c56c98244805405ea1b842943274ac37faee46",
+      "nodeVersion": "v26.5.0",
+      "scope": "source",
+      "selection": {
+        "serviceType": "resource-manager",
+        "filter": null,
+        "limit": null
+      },
+      "observedAt": "2026-11-18T04:31:51.949Z"
+    },
+    "dataset": {
+      "projects": 490,
+      "swaggerFiles": 652,
+      "compileFailures": 0,
+      "validationFailures": 0,
+      "observations": 223291,
+      "rulesWithFindings": 121
+    },
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archive": {
+      "repository": "msyyc/azure-rest-api-specs",
+      "release": "swagger-lint-baseline-20261117-6eeeaa99",
+      "name": "swagger-arm-20261117-6eeeaa99.tar.gz",
+      "sha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "bytes": 53558923
+    }
+  },
+  "currentClosure": [
+    {
+      "name": "@azure-tools/typespec-autorest",
+      "version": "0.75.0",
+      "sha256": "231f87433a2f456da1a596156337689c56b586da611122f0e727d9ae7b73b194"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-core",
+      "version": "0.75.1",
+      "sha256": "e018fe7338e0cd8f68157eedfdfd8bc644b379bc90ddf0fcb3e1e3669ba36890"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-examples",
+      "version": "0.3.1",
+      "sha256": "6213dc9fec01390f133dae39ac1deff1c9e9fb51352f9acabaa63265e82ca5f5"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "version": "0.75.1",
+      "sha256": "d8b2070a88cbc0e8c0136ca9f713dc6c3d243873ce278b96c42db1b2d3bdb6dc"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-rulesets",
+      "version": "0.75.1",
+      "sha256": "e674ea1a6c626b4489cbad401c02d46b08c472a125dade39f2638b7e81e0f6c3"
+    },
+    {
+      "name": "@azure-tools/typespec-client-generator-core",
+      "version": "0.75.2",
+      "sha256": "1de42899dd03d6dc971b3a4b4945091c1a66c717d390dda7ed83ab171bc687a5"
+    },
+    {
+      "name": "@typespec/compiler",
+      "version": "1.19.0",
+      "sha256": "9c208af0706e663967308a6bb0512632a20932753188320a0fad8e7654d4cec2"
+    },
+    {
+      "name": "@typespec/events",
+      "version": "0.89.0",
+      "sha256": "aab0794310a961abda14a348edbcc0c7c2cff6641516bd0b89a8a2a5c60d4c6c"
+    },
+    {
+      "name": "@typespec/http",
+      "version": "1.19.0",
+      "sha256": "0dc013da9546121dd246e2bd440641fa4409df0245f6874f7e580442d96efe3b"
+    },
+    {
+      "name": "@typespec/openapi",
+      "version": "1.19.0",
+      "sha256": "424ccf37d2487a0cf79da4bea39938ff82c1c71091a266339047fd5ac2a76a91"
+    },
+    {
+      "name": "@typespec/rest",
+      "version": "0.89.0",
+      "sha256": "a137b8b88bd1fc81199cc2583dc975a6091e647250a1b252edb568019977dca1"
+    },
+    {
+      "name": "@typespec/sse",
+      "version": "0.89.0",
+      "sha256": "a1f5f76c4105ad3d48eb30d68f969cb4b9c784970210c2092654f440365bd6c8"
+    },
+    {
+      "name": "@typespec/streams",
+      "version": "0.89.0",
+      "sha256": "8559cee22a13f3e96daabd3ff05f5d0781a4bd134338d9c9fd042afadef805d4"
+    },
+    {
+      "name": "@typespec/versioning",
+      "version": "0.89.0",
+      "sha256": "a3cef9a3011e957837fbd6bd9c6a8fc96f22a151ffb5c6ceb1fa77dc0ad85f3e"
+    },
+    {
+      "name": "@typespec/xml",
+      "version": "0.89.0",
+      "sha256": "8d09b9f55f8d6614c3fdc32b5322953749194073194a43cf15c7f33be23aba67"
+    }
+  ],
+  "reviewState": {
+    "earlyDevelopmentSource": "clean",
+    "retainedReviewer": "70308541-8afd-488f-a2ea-76890e389fcf",
+    "finalDevelopmentLocal": "CLEAN for exact validated tree",
+    "checkpointA": "pending",
+    "checkpointB": "pending"
+  },
+  "publication": "canonical source commit pushed; evidence/PR/recovery/A-B completion not yet claimed",
+  "privateConsumer": "No private diagnostic dispatch authorized or performed; no verified companion proposal.",
+  "publicConsumer": "Native PR does not yet exist; current-head external CI not yet available."
+}

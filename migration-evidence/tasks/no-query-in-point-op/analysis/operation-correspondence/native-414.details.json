@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+  "apiVersion": "2023-08-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "494c9b5de6211334d4c27ffb04e48138f6dd8802a3d5310c163a7ae43f33ad63",
+  "observedSha256": "6e226d2de427553f17befb58ad3b419234f9e64b7d81e8d9c2745b1953a50fdd",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "DeploymentScriptsClient",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 30,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 1,
+  "preSuppressionCount": 1,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'tail' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DeploymentScript.tsp",
+      "line": 149,
+      "column": 7,
+      "operation": "DeploymentScriptsClient.DeploymentScripts.getLogsDefault",
+      "operationSource": {
+        "sourceFile": "DeploymentScript.tsp",
+        "line": 141,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DeploymentScript.tsp",
+        "line": 141,
+        "column": 3,
+        "firstLine": 139,
+        "text": "   * Gets deployment script logs for a given deployment script name.\n   */\n  getLogsDefault is ArmResourceRead<\n    ScriptLog,\n    BaseParameters = DeploymentScriptBaseParameters,"
+      },
+      "operationNamespace": "DeploymentScriptsClient",
+      "interfaceNamespace": "DeploymentScriptsClient",
+      "httpPath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 30,
+          "column": 3
+        },
+        {
+          "httpName": "scriptName",
+          "authoredPropertyName": "scriptName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "tail",
+      "authoredPropertyName": "tail",
+      "sourceExcerpt": {
+        "sourceFile": "DeploymentScript.tsp",
+        "line": 149,
+        "column": 7,
+        "firstLine": 147,
+        "text": "       */\n      @query(\"tail\")\n      tail?: int32;\n    }\n  >;"
+      }
+    }
+  ]
+}

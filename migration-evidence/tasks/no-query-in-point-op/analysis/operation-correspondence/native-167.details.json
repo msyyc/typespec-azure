@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+  "apiVersion": "2026-06-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "52132f6e1ff8bddc1e588a22d48cb372d6d5201ce504599d521ba7bad4c27b1d",
+  "observedSha256": "63e9a5e072f2df1219b7c6615b5df5424d022193f7fbd3b628017cb53bfc53bd",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.BillingBenefits",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 48,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SavingsPlanOrderModel.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Microsoft.BillingBenefits.SavingsPlanOrderModels.get",
+      "operationSource": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   * Get a savings plan order.\n   */\n  get is ArmResourceRead<\n    SavingsPlanOrderModel,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.BillingBenefits",
+      "interfaceNamespace": "Microsoft.BillingBenefits",
+      "httpPath": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}",
+      "pathParameters": [
+        {
+          "httpName": "savingsPlanOrderId",
+          "authoredPropertyName": "savingsPlanOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SavingsPlanModel.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.BillingBenefits.SavingsPlanModels.get",
+      "operationSource": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get savings plan.\n   */\n  get is ArmResourceRead<\n    SavingsPlanModel,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.BillingBenefits",
+      "interfaceNamespace": "Microsoft.BillingBenefits",
+      "httpPath": "/providers/Microsoft.BillingBenefits/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "pathParameters": [
+        {
+          "httpName": "savingsPlanOrderId",
+          "authoredPropertyName": "savingsPlanOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "savingsPlanId",
+          "authoredPropertyName": "savingsPlanId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+--- before/package.json
++++ fixed/package.json
+@@ -49,9 +49,9 @@
+   },
+   "peerDependencies": {
+     "@azure-tools/typespec-azure-core": "^0.75.1",
++    "@typespec/compiler": "^1.19.0",
++    "@typespec/http": "^1.19.0",
+     "@typespec/rest": "^0.89.0",
+-    "@typespec/http": "^1.19.0",
+-    "@typespec/compiler": "^1.19.0",
+     "@typespec/openapi": "^1.19.0",
+     "@typespec/versioning": "^0.89.0"
+   },
+@@ -63,14 +63,14 @@
+     "rimraf": "^6.1.4",
+     "typescript": "npm:@typescript/typescript6@~6.0.2",
+     "vitest": "^5.1.2",
++    "@azure-tools/typespec-azure-core": "^0.75.1",
+     "@typespec/compiler": "^1.19.0",
+     "@typespec/http": "^1.19.0",
+-    "@azure-tools/typespec-azure-core": "^0.75.1",
+     "@typespec/library-linter": "^0.89.0",
+-    "@typespec/tspd": "^0.78.0",
+     "@typespec/rest": "^0.89.0",
+     "@typespec/versioning": "^0.89.0",
+-    "@typespec/openapi": "^1.19.0"
++    "@typespec/openapi": "^1.19.0",
++    "@typespec/tspd": "^0.78.0"
+   },
+   "scripts": {
+     "clean": "rimraf ./dist ./temp",

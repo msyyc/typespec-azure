@@ -1,0 +1,1443 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+  "apiVersion": "2026-09-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "f438f3328a4b40c4f3ff56fad76a493ea0995735661459331f05f89b25d806e5",
+  "observedSha256": "3912e5b406c762bd0b2058ea70d5a334e2510da3cab6702fe1a3e2df1b3cb76b",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Web",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 106,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 22,
+  "preSuppressionCount": 22,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'forceDelete' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "AppServiceEnvironmentResource.tsp",
+      "line": 114,
+      "column": 7,
+      "operation": "Microsoft.Web.AppServiceEnvironmentResources.delete",
+      "operationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 107,
+        "column": 3,
+        "firstLine": 105,
+        "text": "   */\n  @summary(\"Delete an App Service Environment.\")\n  delete is ArmResourceDeleteWithoutOkAsync<\n    AppServiceEnvironmentResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "forceDelete",
+      "authoredPropertyName": "forceDelete",
+      "sourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 114,
+        "column": 7,
+        "firstLine": 112,
+        "text": "       */\n      @query(\"forceDelete\")\n      forceDelete?: boolean;\n    },\n    Error = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'updateSeen' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecommendationRule.tsp",
+      "line": 142,
+      "column": 7,
+      "operation": "Microsoft.Web.Recommendations.getRuleDetailsByWebApp",
+      "operationSource": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 135,
+        "column": 3,
+        "firstLine": 133,
+        "text": "   */\n  @summary(\"Get a recommendation rule for an app.\")\n  getRuleDetailsByWebApp is RecommendationOps.Read<\n    RecommendationRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/recommendations/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 117,
+          "column": 9
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 124,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "updateSeen",
+      "authoredPropertyName": "updateSeen",
+      "sourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 142,
+        "column": 7,
+        "firstLine": 140,
+        "text": "       */\n      @query(\"updateSeen\")\n      updateSeen?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'recommendationId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecommendationRule.tsp",
+      "line": 148,
+      "column": 7,
+      "operation": "Microsoft.Web.Recommendations.getRuleDetailsByWebApp",
+      "operationSource": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 135,
+        "column": 3,
+        "firstLine": 133,
+        "text": "   */\n  @summary(\"Get a recommendation rule for an app.\")\n  getRuleDetailsByWebApp is RecommendationOps.Read<\n    RecommendationRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/recommendations/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 117,
+          "column": 9
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 124,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "recommendationId",
+      "authoredPropertyName": "recommendationId",
+      "sourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 148,
+        "column": 7,
+        "firstLine": 146,
+        "text": "       */\n      @query(\"recommendationId\")\n      recommendationId?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteMetrics' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1627,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.deleteSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1620,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1620,
+        "column": 3,
+        "firstLine": 1618,
+        "text": "   */\n  @summary(\"Deletes a web, mobile, or API app, or one of the deployment slots.\")\n  deleteSlot is WebAppOps.DeleteSync<\n    Site,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteMetrics",
+      "authoredPropertyName": "deleteMetrics",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1627,
+        "column": 7,
+        "firstLine": 1625,
+        "text": "       */\n      @query(\"deleteMetrics\")\n      deleteMetrics?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteEmptyServerFarm' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1633,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.deleteSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1620,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1620,
+        "column": 3,
+        "firstLine": 1618,
+        "text": "   */\n  @summary(\"Deletes a web, mobile, or API app, or one of the deployment slots.\")\n  deleteSlot is WebAppOps.DeleteSync<\n    Site,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteEmptyServerFarm",
+      "authoredPropertyName": "deleteEmptyServerFarm",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1633,
+        "column": 7,
+        "firstLine": 1631,
+        "text": "       */\n      @query(\"deleteEmptyServerFarm\")\n      deleteEmptyServerFarm?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'startTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 139,
+      "column": 7,
+      "operation": "Microsoft.Web.Diagnostics.getSiteDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3,
+        "firstLine": 130,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponse is DiagnosticOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 114,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 121,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 139,
+        "column": 7,
+        "firstLine": 137,
+        "text": "       */\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'endTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 145,
+      "column": 7,
+      "operation": "Microsoft.Web.Diagnostics.getSiteDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3,
+        "firstLine": 130,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponse is DiagnosticOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 114,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 121,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 145,
+        "column": 7,
+        "firstLine": 143,
+        "text": "       */\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'timeGrain' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 152,
+      "column": 7,
+      "operation": "Microsoft.Web.Diagnostics.getSiteDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 132,
+        "column": 3,
+        "firstLine": 130,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponse is DiagnosticOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 114,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 121,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 152,
+        "column": 7,
+        "firstLine": 150,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'startTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 73,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponses.getHostingEnvironmentDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "   */\n  @summary(\"Get Hosting Environment Detector Response\")\n  getHostingEnvironmentDetectorResponse is DetectorResponseOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 54,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 73,
+        "column": 7,
+        "firstLine": 71,
+        "text": "       */\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'endTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 79,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponses.getHostingEnvironmentDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "   */\n  @summary(\"Get Hosting Environment Detector Response\")\n  getHostingEnvironmentDetectorResponse is DetectorResponseOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 54,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 79,
+        "column": 7,
+        "firstLine": 77,
+        "text": "       */\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'timeGrain' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 86,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponses.getHostingEnvironmentDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "   */\n  @summary(\"Get Hosting Environment Detector Response\")\n  getHostingEnvironmentDetectorResponse is DetectorResponseOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 54,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 86,
+        "column": 7,
+        "firstLine": 84,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'startTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 212,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponseOperationGroup.getSiteDetectorResponseSlot",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3,
+        "firstLine": 203,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponseSlot is DetectorResponseOperationGroupOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 180,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 186,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 193,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 212,
+        "column": 7,
+        "firstLine": 210,
+        "text": "       */\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'endTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 218,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponseOperationGroup.getSiteDetectorResponseSlot",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3,
+        "firstLine": 203,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponseSlot is DetectorResponseOperationGroupOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 180,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 186,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 193,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 218,
+        "column": 7,
+        "firstLine": 216,
+        "text": "       */\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'timeGrain' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 225,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorResponseOperationGroup.getSiteDetectorResponseSlot",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 205,
+        "column": 3,
+        "firstLine": 203,
+        "text": "   */\n  @summary(\"Get site detector response\")\n  getSiteDetectorResponseSlot is DetectorResponseOperationGroupOps.Read<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 180,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 186,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorResponse.tsp",
+          "line": 193,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 225,
+        "column": 7,
+        "firstLine": 223,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'updateSeen' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecommendationRule.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.Web.RecommendationRules.getRuleDetailsByHostingEnvironment",
+      "operationSource": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  @summary(\"Get a recommendation rule for an app.\")\n  getRuleDetailsByHostingEnvironment is RecommendationRuleOps.Read<\n    RecommendationRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "hostingEnvironmentName",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 45,
+          "column": 9
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 52,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "updateSeen",
+      "authoredPropertyName": "updateSeen",
+      "sourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"updateSeen\")\n      updateSeen?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'recommendationId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecommendationRule.tsp",
+      "line": 77,
+      "column": 7,
+      "operation": "Microsoft.Web.RecommendationRules.getRuleDetailsByHostingEnvironment",
+      "operationSource": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   */\n  @summary(\"Get a recommendation rule for an app.\")\n  getRuleDetailsByHostingEnvironment is RecommendationRuleOps.Read<\n    RecommendationRule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "hostingEnvironmentName",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 45,
+          "column": 9
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 52,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "recommendationId",
+      "authoredPropertyName": "recommendationId",
+      "sourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 77,
+        "column": 7,
+        "firstLine": 75,
+        "text": "       */\n      @query(\"recommendationId\")\n      recommendationId?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteMetrics' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 164,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.delete",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 157,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 157,
+        "column": 3,
+        "firstLine": 155,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Deletes a web, mobile, or API app, or one of the deployment slots.\")\n  delete is SiteOps.DeleteSync<\n    Site,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteMetrics",
+      "authoredPropertyName": "deleteMetrics",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 164,
+        "column": 7,
+        "firstLine": 162,
+        "text": "       */\n      @query(\"deleteMetrics\")\n      deleteMetrics?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteEmptyServerFarm' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 170,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.delete",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 157,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 157,
+        "column": 3,
+        "firstLine": 155,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Deletes a web, mobile, or API app, or one of the deployment slots.\")\n  delete is SiteOps.DeleteSync<\n    Site,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteEmptyServerFarm",
+      "authoredPropertyName": "deleteEmptyServerFarm",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 170,
+        "column": 7,
+        "firstLine": 168,
+        "text": "       */\n      @query(\"deleteEmptyServerFarm\")\n      deleteEmptyServerFarm?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'isForced' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+      "line": 93,
+      "column": 7,
+      "operation": "Microsoft.Web.StaticSiteUserProvidedFunctionAppARMResources.registerUserProvidedFunctionAppWithStaticSiteBuild",
+      "operationSource": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 86,
+        "column": 3,
+        "firstLine": 84,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Register a user provided function app with a static site build\")\n  registerUserProvidedFunctionAppWithStaticSiteBuild is StaticSiteUserProvidedFunctionAppARMResourceOps.CreateOrUpdateAsync<\n    StaticSiteUserProvidedFunctionAppARMResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/builds/{environmentName}/userProvidedFunctionApps/{functionAppName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+          "line": 49,
+          "column": 9
+        },
+        {
+          "httpName": "environmentName",
+          "authoredPropertyName": "environmentName",
+          "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+          "line": 55,
+          "column": 9
+        },
+        {
+          "httpName": "functionAppName",
+          "authoredPropertyName": "functionAppName",
+          "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+          "line": 62,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "isForced",
+      "authoredPropertyName": "isForced",
+      "sourceExcerpt": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 93,
+        "column": 7,
+        "firstLine": 91,
+        "text": "       */\n      @query(\"isForced\")\n      isForced?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'isForced' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+      "line": 175,
+      "column": 7,
+      "operation": "Microsoft.Web.StaticSiteUserProvidedFunctionAppARMResourceOperationGroup.registerUserProvidedFunctionAppWithStaticSite",
+      "operationSource": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Register a user provided function app with a static site\")\n  registerUserProvidedFunctionAppWithStaticSite is StaticSiteUserProvidedFunctionAppARMResourceOperationGroupOps.CreateOrUpdateAsync<\n    StaticSiteUserProvidedFunctionAppARMResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/userProvidedFunctionApps/{functionAppName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+          "line": 137,
+          "column": 9
+        },
+        {
+          "httpName": "functionAppName",
+          "authoredPropertyName": "functionAppName",
+          "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+          "line": 144,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "isForced",
+      "authoredPropertyName": "isForced",
+      "sourceExcerpt": {
+        "sourceFile": "StaticSiteUserProvidedFunctionAppARMResource.tsp",
+        "line": 175,
+        "column": 7,
+        "firstLine": 173,
+        "text": "       */\n      @query(\"isForced\")\n      isForced?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'isCleaningAuthConfig' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+      "line": 99,
+      "column": 7,
+      "operation": "Microsoft.Web.StaticSiteLinkedBackendARMResources.unlinkBackend",
+      "operationSource": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "   */\n  @summary(\"Unlink a backend from a static site\")\n  unlinkBackend is StaticSiteLinkedBackendARMResourceOps.DeleteSync<\n    StaticSiteLinkedBackendARMResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/linkedBackends/{linkedBackendName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+          "line": 49,
+          "column": 9
+        },
+        {
+          "httpName": "linkedBackendName",
+          "authoredPropertyName": "linkedBackendName",
+          "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "isCleaningAuthConfig",
+      "authoredPropertyName": "isCleaningAuthConfig",
+      "sourceExcerpt": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 99,
+        "column": 7,
+        "firstLine": 97,
+        "text": "       */\n      @query(\"isCleaningAuthConfig\")\n      isCleaningAuthConfig?: boolean;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'isCleaningAuthConfig' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+      "line": 199,
+      "column": 7,
+      "operation": "Microsoft.Web.StaticSiteLinkedBackendARMResourceOperationGroup.unlinkBackendFromBuild",
+      "operationSource": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 192,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 192,
+        "column": 3,
+        "firstLine": 190,
+        "text": "   */\n  @summary(\"Unlink a backend from a static site build\")\n  unlinkBackendFromBuild is StaticSiteLinkedBackendARMResourceOperationGroupOps.DeleteSync<\n    StaticSiteLinkedBackendARMResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/builds/{environmentName}/linkedBackends/{linkedBackendName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+          "line": 143,
+          "column": 9
+        },
+        {
+          "httpName": "environmentName",
+          "authoredPropertyName": "environmentName",
+          "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+          "line": 149,
+          "column": 9
+        },
+        {
+          "httpName": "linkedBackendName",
+          "authoredPropertyName": "linkedBackendName",
+          "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+          "line": 156,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "isCleaningAuthConfig",
+      "authoredPropertyName": "isCleaningAuthConfig",
+      "sourceExcerpt": {
+        "sourceFile": "StaticSiteLinkedBackendARMResource.tsp",
+        "line": 199,
+        "column": 7,
+        "firstLine": 197,
+        "text": "       */\n      @query(\"isCleaningAuthConfig\")\n      isCleaningAuthConfig?: boolean;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+  "apiVersion": "2022-04-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "d61252a77f0e9ea92a6105c062f3ab09328412cc4aa4cc6e08711b9416ae00e9",
+  "observedSha256": "ba389d6cb37f1e988a390e33f965017d6a6aa6aad74818fa6da3422c11c124a0",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.RoleAssignment",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 33,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'tenantId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RoleAssignment.tsp",
+      "line": 83,
+      "column": 5,
+      "operation": "Microsoft.RoleAssignment.RoleAssignments.get",
+      "operationSource": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 156,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 156,
+        "column": 3,
+        "firstLine": 154,
+        "text": "   * Get a role assignment by scope and name.\n   */\n  get is RoleAssignmentQuerysOps.Read<RoleAssignment>;\n\n  /**"
+      },
+      "operationNamespace": "Microsoft.RoleAssignment",
+      "interfaceNamespace": "Microsoft.RoleAssignment",
+      "httpPath": "/{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentName}",
+      "pathParameters": [
+        {
+          "httpName": "scope",
+          "authoredPropertyName": "scope",
+          "sourceFile": "RoleAssignment.tsp",
+          "line": 67,
+          "column": 5
+        },
+        {
+          "httpName": "roleAssignmentName",
+          "authoredPropertyName": "roleAssignmentName",
+          "sourceFile": "RoleAssignment.tsp",
+          "line": 91,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "tenantId",
+      "authoredPropertyName": "tenantId",
+      "sourceExcerpt": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 83,
+        "column": 5,
+        "firstLine": 81,
+        "text": "     */\n    @query(\"tenantId\")\n    tenantId?: string;\n\n    /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'tenantId' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "RoleAssignment.tsp",
+      "line": 83,
+      "column": 5,
+      "operation": "Microsoft.RoleAssignment.RoleAssignments.delete",
+      "operationSource": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 170,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 170,
+        "column": 3,
+        "firstLine": 168,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"Existing DELETE 200 response body is retained for backward compatibility.\"\n  delete is RoleAssignmentQuerysOps.DeleteSync<\n    RoleAssignment,\n    Response = ArmResponse<RoleAssignment> | ArmDeletedNoContentResponse"
+      },
+      "operationNamespace": "Microsoft.RoleAssignment",
+      "interfaceNamespace": "Microsoft.RoleAssignment",
+      "httpPath": "/{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentName}",
+      "pathParameters": [
+        {
+          "httpName": "scope",
+          "authoredPropertyName": "scope",
+          "sourceFile": "RoleAssignment.tsp",
+          "line": 67,
+          "column": 5
+        },
+        {
+          "httpName": "roleAssignmentName",
+          "authoredPropertyName": "roleAssignmentName",
+          "sourceFile": "RoleAssignment.tsp",
+          "line": 91,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "tenantId",
+      "authoredPropertyName": "tenantId",
+      "sourceExcerpt": {
+        "sourceFile": "RoleAssignment.tsp",
+        "line": 83,
+        "column": 5,
+        "firstLine": 81,
+        "text": "     */\n    @query(\"tenantId\")\n    tenantId?: string;\n\n    /**"
+      }
+    }
+  ]
+}

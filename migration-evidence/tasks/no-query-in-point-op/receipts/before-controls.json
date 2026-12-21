@@ -1,0 +1,247 @@
+{
+  "label": "before",
+  "invocation": "before-correction-1",
+  "helperSha256": "7fdbabafa271aa8cb6d154441dd6dd2aff4974b58fe27fceee6014449fe1ca5c",
+  "workerSha256": "737898f09d99a07fdaf28d4bc6470532175d2974ec4878b778168038cda29ca3",
+  "cases": [
+    {
+      "name": "project-template-alias",
+      "count": 2
+    },
+    {
+      "name": "standard-arm-template-alias",
+      "count": 2
+    },
+    {
+      "name": "exposed-generic-interface-endpoint",
+      "count": 1
+    },
+    {
+      "name": "two-direct-endpoints-shared-property",
+      "count": 2
+    },
+    {
+      "name": "two-aliases-shared-instantiation",
+      "count": 3
+    },
+    {
+      "name": "case-insensitive-api-version-compliance",
+      "count": 0
+    },
+    {
+      "name": "all-supported-verbs",
+      "count": 4
+    },
+    {
+      "name": "suppression-capture-and-multiset-reconciliation",
+      "count": 2,
+      "suppressed": 2
+    },
+    {
+      "name": "compliant-standard-arm-template",
+      "count": 0
+    },
+    {
+      "name": "import-only-rulesets-loading",
+      "count": 2,
+      "config": "linter:\n  extends:\n    - '@azure-tools/typespec-azure-rulesets/resource-manager'\n"
+    },
+    {
+      "name": "missing-native-rule-fails-explicitly",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-resource-manager/not-a-real-rule"]
+      },
+      "error": "does not register"
+    },
+    {
+      "name": "unknown-swagger-rule-fails-explicitly",
+      "overrides": {
+        "validatorRule": "NotARealValidatorRule"
+      },
+      "error": "Unknown production ARM validator rule"
+    },
+    {
+      "name": "directly-configured-target-options",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  enable:\n    \"@azure-tools/typespec-azure-core/casing-style\":\n      modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "inherited-target-options-and-disable-override",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  extends:\n    - file:./rules.yaml\n  disable:\n    \"@azure-tools/typespec-azure-core/casing-style\": \"Control: explicit opt-in.\"\n",
+      "ruleset": "enable:\n  \"@azure-tools/typespec-azure-core/casing-style\":\n    modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "empty-target-fails-explicitly",
+      "overrides": {
+        "tspRules": []
+      },
+      "error": "No native lint"
+    },
+    {
+      "name": "target-only-default-activation-honestly-unassessed",
+      "overrides": {
+        "nativeMode": "target-only"
+      },
+      "count": 2,
+      "default_unassessed": true
+    }
+  ],
+  "portableControlBasis": "Pinned native-coverage-worker.test.ts source/configuration controls, executed through the unchanged worker entry point. Query-specific controls use this task's canonical regression matrix.",
+  "nonApplicableControls": "Boolean HTTP/version/reference alignment (scope here is source/query operations), unrelated resource-group migration, and library-diagnostic/TCGC diagnostic lanes (selected target is a registered linter rule).",
+  "placement": "Fixtures live in the owned specs node_modules, with ordinary ancestor package resolution; no OS temporary directory or node_modules junction.",
+  "status": "passed",
+  "passed": 16,
+  "results": [
+    {
+      "name": "project-template-alias",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "e896f391dac7d3b832c18e42e7cfcd11081243dad1ebc7171eabc16852713016"
+    },
+    {
+      "name": "standard-arm-template-alias",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "a71268800d139ac8ebd8b2d6d1a6eab49a2a3d6c492ddb93940382c5f581edf0"
+    },
+    {
+      "name": "exposed-generic-interface-endpoint",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "b1af4022bb760eefa6dbafd4687e734b214e864314127e97a3a630c5b7386e7c"
+    },
+    {
+      "name": "two-direct-endpoints-shared-property",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "ef923f637e25d2418af52300f21e40aa94df1cc30f49fe54530942a7dcf6ca2a"
+    },
+    {
+      "name": "two-aliases-shared-instantiation",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 3,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "3d2bb278590b35fc8c244c4e4e1a769b435fcf9792a872c691af80d83df385ba"
+    },
+    {
+      "name": "case-insensitive-api-version-compliance",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "fe937f9b6d894d666c94ff6a02dfe0f26056a1456714d3e9e7a65e0168c504cc"
+    },
+    {
+      "name": "all-supported-verbs",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 4,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "eb94c817d9bbe4a474fe8d4ae8d4409b572ae269c2f8d6636f4a3ce6bf3272a2"
+    },
+    {
+      "name": "suppression-capture-and-multiset-reconciliation",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 2,
+      "receiptSha256": "11585a43e7320610d75998bad12b8ed8372f262418aca438335b759d21b1077f"
+    },
+    {
+      "name": "compliant-standard-arm-template",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "9fc9fe7a5aeffff2f36b6b1e506fc05ea842ac260b4c449e27cf8941dc59c2cc"
+    },
+    {
+      "name": "import-only-rulesets-loading",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "2a81791e47c665f8c90aeaf9b04028154766f3cb51633a3dbc7babc4f6481f35"
+    },
+    {
+      "name": "missing-native-rule-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "c97568cb992442a088d041d690a787ef118d3c9e20da96968a8f9db0f254e331"
+    },
+    {
+      "name": "unknown-swagger-rule-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "87305786d447778a136ee76998738b539b7ec150ff417e9efc19dd3049aa2ec7"
+    },
+    {
+      "name": "directly-configured-target-options",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "882349ea6ef42606dae6f7e7af573697b0af5e2291c0a391900f4240845e03e0"
+    },
+    {
+      "name": "inherited-target-options-and-disable-override",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "0df0056a8b5e5e5fd3ee8f069b1d0eb4b6a496cc920a7920cff898f38bf5c939"
+    },
+    {
+      "name": "empty-target-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "56472e79d47822caa9908163b852a5e37a5b2bde3f2a7bcb513062ecd6db2ead"
+    },
+    {
+      "name": "target-only-default-activation-honestly-unassessed",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "b290e0c3d75bdca23e10ec4b6f7340b3e7fdf69a128867c831dad7bb8207347f"
+    }
+  ]
+}

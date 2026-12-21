@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+  "apiVersion": "2024-04-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "92b87b7ed482faeb1ad8726e5b58c6adb9d9f2a6d60ff496f009ac5d28a97664",
+  "observedSha256": "8d82613b6b32985444302494477c08c9131fc08e39670b6c05bb9872790d6fce",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Billing",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 64,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 8,
+  "preSuppressionCount": 8,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Reservation.tsp",
+      "line": 63,
+      "column": 7,
+      "operation": "Microsoft.Billing.Reservations.getByReservationOrder",
+      "operationSource": {
+        "sourceFile": "Reservation.tsp",
+        "line": 55,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Reservation.tsp",
+        "line": 55,
+        "column": 3,
+        "firstLine": 53,
+        "text": "  @summary(\"Get Reservation details in the billing account.\")\n  @tag(\"Reservation\")\n  getByReservationOrder is ArmResourceRead<\n    Reservation,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "reservationOrderId",
+          "authoredPropertyName": "reservationOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "reservationId",
+          "authoredPropertyName": "reservationId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "Reservation.tsp",
+        "line": 63,
+        "column": 7,
+        "firstLine": 61,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeBillingCountry' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "BillingProperty.tsp",
+      "line": 68,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingProperties.get",
+      "operationSource": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/billing/\")\n  @tag(\"BillingProperty\")\n  get is ArmResourceRead<\n    BillingProperty,\n    BaseParameters = Azure.ResourceManager.Foundations.SubscriptionBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Billing/billingProperty/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeBillingCountry",
+      "authoredPropertyName": "includeBillingCountry",
+      "sourceExcerpt": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 68,
+        "column": 3,
+        "firstLine": 66,
+        "text": "   */\n  @query(\"includeBillingCountry\")\n  includeBillingCountry?: boolean = false;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeTransitionStatus' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "BillingProperty.tsp",
+      "line": 74,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingProperties.get",
+      "operationSource": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/billing/\")\n  @tag(\"BillingProperty\")\n  get is ArmResourceRead<\n    BillingProperty,\n    BaseParameters = Azure.ResourceManager.Foundations.SubscriptionBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Billing/billingProperty/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeTransitionStatus",
+      "authoredPropertyName": "includeTransitionStatus",
+      "sourceExcerpt": {
+        "sourceFile": "BillingProperty.tsp",
+        "line": 74,
+        "column": 3,
+        "firstLine": 72,
+        "text": "   */\n  @query(\"includeTransitionStatus\")\n  includeTransitionStatus?: boolean = false;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SavingsPlanOrderModel.tsp",
+      "line": 56,
+      "column": 7,
+      "operation": "Microsoft.Billing.SavingsPlanOrderModels.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   */\n  @tag(\"Savings plan order\")\n  getByBillingAccount is ArmResourceRead<\n    SavingsPlanOrderModel,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/savingsPlanOrders/{savingsPlanOrderId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "savingsPlanOrderId",
+          "authoredPropertyName": "savingsPlanOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "SavingsPlanOrderModel.tsp",
+        "line": 56,
+        "column": 7,
+        "firstLine": 54,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SavingsPlanModel.tsp",
+      "line": 56,
+      "column": 7,
+      "operation": "Microsoft.Billing.SavingsPlanModels.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   */\n  @tag(\"Savings plan\")\n  getByBillingAccount is ArmResourceRead<\n    SavingsPlanModel,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/savingsPlanOrders/{savingsPlanOrderId}/savingsPlans/{savingsPlanId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "savingsPlanOrderId",
+          "authoredPropertyName": "savingsPlanOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "savingsPlanId",
+          "authoredPropertyName": "savingsPlanId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "SavingsPlanModel.tsp",
+        "line": 56,
+        "column": 7,
+        "firstLine": 54,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "BillingSubscription.tsp",
+      "line": 84,
+      "column": 7,
+      "operation": "Microsoft.Billing.BillingSubscriptions.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 77,
+        "column": 3,
+        "firstLine": 75,
+        "text": "  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/billing/\")\n  @tag(\"BillingSubscription\")\n  getByBillingProfile is BillingSubscriptionOps.Read<\n    BillingSubscription,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/billingSubscriptions/{billingSubscriptionName}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "BillingSubscription.tsp",
+          "line": 50,
+          "column": 5
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "BillingSubscription.tsp",
+          "line": 56,
+          "column": 5
+        },
+        {
+          "httpName": "billingSubscriptionName",
+          "authoredPropertyName": "billingSubscriptionName",
+          "sourceFile": "BillingSubscription.tsp",
+          "line": 64,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 84,
+        "column": 7,
+        "firstLine": 82,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "BillingSubscription.tsp",
+      "line": 142,
+      "column": 7,
+      "operation": "Microsoft.Billing.BillingSubscriptionOperationGroup.get",
+      "operationSource": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 135,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 135,
+        "column": 3,
+        "firstLine": 133,
+        "text": "  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/billing/\")\n  @tag(\"BillingSubscription\")\n  get is BillingSubscriptionOperationGroupOps.Read<\n    BillingSubscription,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingSubscriptions/{billingSubscriptionName}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "BillingSubscription.tsp",
+          "line": 114,
+          "column": 5
+        },
+        {
+          "httpName": "billingSubscriptionName",
+          "authoredPropertyName": "billingSubscriptionName",
+          "sourceFile": "BillingSubscription.tsp",
+          "line": 122,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "BillingSubscription.tsp",
+        "line": 142,
+        "column": 7,
+        "firstLine": 140,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ReservationOrder.tsp",
+      "line": 54,
+      "column": 7,
+      "operation": "Microsoft.Billing.ReservationOrders.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "ReservationOrder.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ReservationOrder.tsp",
+        "line": 46,
+        "column": 3,
+        "firstLine": 44,
+        "text": "  @summary(\"Get a specific ReservationOrder in the billing account.\")\n  @tag(\"ReservationOrder\")\n  getByBillingAccount is ArmResourceRead<\n    ReservationOrder,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/reservationOrders/{reservationOrderId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "reservationOrderId",
+          "authoredPropertyName": "reservationOrderId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "expand",
+      "authoredPropertyName": "expand",
+      "sourceExcerpt": {
+        "sourceFile": "ReservationOrder.tsp",
+        "line": 54,
+        "column": 7,
+        "firstLine": 52,
+        "text": "       */\n      @query(\"expand\")\n      expand?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "sourceBase": "b226c2e682e94aff877628c2ac99251c9aa8a5c0",
+  "validatedSnapshot": "a77ec5a38b8a3369308117443f723d39748575f9",
+  "validatedTree": "4d6d611dd6cb1d48499e24acea8cf84f1f919863",
+  "nativeCommit": "c06bde4f3d7dbd6e3a4f913283c257b9f728cab3",
+  "sourceFiles": [
+    {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.ts",
+      "sha256": "03f7fcead67030fa8cf1032c61d5e3bea86e4b99e662699b712152381c25abe7"
+    },
+    {
+      "path": "packages/typespec-azure-resource-manager/test/rules/no-query-in-point-op.test.ts",
+      "sha256": "c4778b20bf08573a54ecf193fc598620909819e18ffcc3fcdb1f620de62fdb2f"
+    },
+    {
+      "path": "packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.md",
+      "sha256": "bc41c883ce27f73da57bc194079399f2189c4ab2b25b9460c1ea41e946ba3f61"
+    },
+    {
+      "path": "website/src/content/docs/docs/howtos/ARM/arm-rules.md",
+      "sha256": "b5bef57894f15a6f6f426825c21c3fdfe7ed8a8ea9447e43b57027f7811cc374"
+    },
+    {
+      "path": ".chronus/changes/fix-no-query-in-point-op-template-warnings.md",
+      "sha256": "3a08f189cc50e1797040100a2039fb3ea375e1c5d04afbfac4c4b14eabf2860f"
+    }
+  ],
+  "recoveryCounters": {
+    "cycle": 0,
+    "sourceRepairs": 0,
+    "orchestrationRetries": 0,
+    "developmentDraftCorrections": 10,
+    "readinessDraftCorrections": 0,
+    "coordinatorReserve": 4,
+    "nativeTimeoutDiagnostics": 1,
+    "setupHookDiagnostics": 1,
+    "setupHookCorrections": 1,
+    "utf8Corrections": 0,
+    "baselineComparisons": 0,
+    "publicationCorrections": 0,
+    "publicationRetries": 0
+  },
+  "interpretation": "The original timeout-only required package failure is retained. Coordinator diagnostic1 passed the unchanged106-file/1465-test population with only maxWorkers1; cause remains unproven. Canonical14 tests retain their separate approved hook25000 profile, ordinary10000 unchanged.",
+  "historicalPreparedValidation": {
+    "profile": {
+      "focusedSuite": "no-query-in-point-op.test.ts",
+      "hookTimeoutMs": 25000,
+      "ordinaryTestTimeoutMs": 10000,
+      "authority": "Inherited approved suite-only setup-hook correction1; not extended to other package suites"
+    },
+    "focusedRed": {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager exec vitest run test/rules/no-query-in-point-op.test.ts --hookTimeout 25000",
+      "initial": {
+        "exit": 1,
+        "passed": 9,
+        "failed": 5,
+        "fixtureErrors": 2,
+        "receipt": "<evidence>\\.lintdiff-local\\worker6467\\focused-red.log"
+      },
+      "corrected": {
+        "exit": 1,
+        "passed": 11,
+        "failed": 3,
+        "expectedFailures": [
+          "project template alias: actual2 expected1",
+          "official ArmResourceRead alias: actual2 expected1",
+          "two aliases sharing instantiation: actual3 expected2"
+        ],
+        "receipt": "<evidence>\\.lintdiff-local\\worker6467\\focused-red-corrected.log"
+      }
+    },
+    "focusedGreen": {
+      "exit": 0,
+      "passed": 14,
+      "failed": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\focused-green.log"
+    },
+    "packageBuild": {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager build",
+      "exit": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\package-build.log"
+    },
+    "packageLint": {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager lint",
+      "exit": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\package-lint.log"
+    },
+    "regenDocs": {
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager regen-docs",
+      "exit": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\package-regen-docs.log",
+      "warnings": "Existing missing-documentation warnings for unrelated APIs retained; generator exited0; no ignored generated files staged"
+    },
+    "documentationExamples": {
+      "status": "passed",
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\documentation-examples.json",
+      "documentSha256": "275779bf9ca89be40756aa62800888be843461b68e2ed401f8bf1b86ba63a7b7",
+      "setup": "Configured package Tester imports/usings plus @armProviderNamespace namespace Microsoft.Documentation; registered target explicitly enabled",
+      "incorrect": 1,
+      "correct": 0,
+      "unrelatedDiagnostics": 0,
+      "target": "authored @query expand?: string property span; compiler span excludes semicolon",
+      "method": "One-time execution of actual generated snippets selected by unique semantic headings; not a new suite or committed parser"
+    },
+    "format": {
+      "exit": 0,
+      "explicitFiles": [
+        "source .ts",
+        "canonical test .ts",
+        "authored rule .md",
+        "package README.md",
+        "generated reference/linter.md",
+        "generated rule page",
+        "manual ARM arm-rules.md"
+      ],
+      "receipts": [
+        "<evidence>\\.lintdiff-local\\worker6467\\format-write.log",
+        "<evidence>\\.lintdiff-local\\worker6467\\format-check.log",
+        "<evidence>\\.lintdiff-local\\worker6467\\manual-guide-format.log",
+        "<evidence>\\.lintdiff-local\\worker6467\\manual-guide-format-check.log"
+      ]
+    },
+    "chronus": {
+      "addExit": 0,
+      "addDisposition": "Documented No package changed. Exiting.; created one owning FIX using native front matter, LF",
+      "statusExit": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\chronus-status.log"
+    },
+    "rulesetsBuild": {
+      "exit": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\rulesets-build.log"
+    },
+    "rulesetsTest": {
+      "exit": 0,
+      "files": 1,
+      "passed": 34,
+      "failed": 0,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\rulesets-test.log"
+    },
+    "requiredPackageTests": {
+      "status": "passed after coordinator diagnostic1; original timeout cause unproven",
+      "partition": "Focused canonical suite14/14 with approved hook25000 plus all other files at unchanged defaults; no test exclusions beyond already-run canonical file",
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager exec vitest run --exclude test/rules/no-query-in-point-op.test.ts",
+      "exit": 1,
+      "naturalCompletion": true,
+      "files": 106,
+      "passedFiles": 102,
+      "failedFiles": 4,
+      "tests": 1465,
+      "passed": 1461,
+      "failed": 4,
+      "skipped": 0,
+      "ordinaryTestTimeoutMs": 10000,
+      "durationSeconds": 262.82,
+      "receipt": "<evidence>\\.lintdiff-local\\worker6467\\package-test-rest.log",
+      "failures": [
+        {
+          "file": "test/lro-metadata.test.ts",
+          "title": "Returns correct metadata for Async CreateOrUpdate",
+          "kind": "TestTimeoutError",
+          "timeoutMs": 10000
+        },
+        {
+          "file": "test/resource.test.ts",
+          "title": "ARM resource model: > gathers metadata about TrackedResources",
+          "kind": "TestTimeoutError",
+          "timeoutMs": 10000
+        },
+        {
+          "file": "test/resource-list-matching.test.ts",
+          "title": "resource list matching > matches only the immediate parent collection for TrackedResource",
+          "kind": "TestTimeoutError",
+          "timeoutMs": 10000
+        },
+        {
+          "file": "test/resource-resolution.test.ts",
+          "title": "end-to-end tests for resource manager helpers > resolves a nested resource's parent at the same scope: same path",
+          "kind": "TestTimeoutError",
+          "timeoutMs": 10000
+        }
+      ],
+      "cause": "Unproven; no baseline-reproduction or environmental-contention claim; no assertion/compiler/hook/crash failure reported",
+      "diagnostic1": {
+        "exit": 0,
+        "naturalCompletion": true,
+        "files": 106,
+        "tests": 1465,
+        "passed": 1465,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 1156.84,
+        "onlyChange": "--maxWorkers=1",
+        "ordinaryTestTimeoutMs": 10000,
+        "hookTimeoutMs": 10000,
+        "cause": "Recovered timeout; original cause unproven",
+        "receipt": "<evidence>\\.lintdiff-local\\worker6467\\package-test-rest-diagnostic-1.log"
+      },
+      "combinedPackagePopulation": {
+        "files": 107,
+        "tests": 1479,
+        "passed": 1479,
+        "failed": 0,
+        "skipped": 0,
+        "partition": "106 files1465 tests maxWorkers1/defaulttimeouts plus canonical14 tests approvedhook25000"
+      }
+    },
+    "diffCheck": {
+      "exit": 0
+    },
+    "supplementalChecks": [],
+    "injectedBeforeControls": {
+      "status": "passed",
+      "controls": 16,
+      "summary": "<evidence>\\.lintdiff-local\\worker6467\\injected-controls-before-correction-1\\summary.json",
+      "raw": "<evidence>\\.lintdiff-local\\worker6467\\injected-controls-before-correction-1.log",
+      "worker": "unchanged pinned native-coverage-worker.mjs",
+      "applicability": "Source/query/activation/options/suppression/negative portable controls and selected-rule template/shared-property regressions; boolean alignment, unrelated migration, library-diagnostic lanes explicitly nonapplicable, not passes.",
+      "placement": "Owned ignored specs node_modules fixtures, now cleaned; no OS temp or node_modules junction. Failed original helper/source receipt preserved separately."
+    },
+    "injectedFixedControls": {
+      "status": "passed",
+      "controls": 16,
+      "summary": "<evidence>\\.lintdiff-local\\worker6467\\injected-controls-fixed\\summary.json"
+    }
+  },
+  "validation": {
+    "sourceEquivalentPackageTests": "1479/1479 aggregate; original timeout-only failure retained, reduced-concurrency recovery cause unproven",
+    "rulesetsTests": "34/34",
+    "buildLintDocsExamplesFormatChronus": "passed on unchanged source",
+    "beforeFixedNativePopulation": "490/490 each; final integrity passed; no unassessed projects",
+    "operationQueryCorrespondence": "218/218 contexts matched,14 unique path-slot identifier pairs evidenced",
+    "publicationFormatting": "passed1062 supported files; executed helper unchanged",
+    "sanitization": "cleared by byte-bound read-only coordinator adjudication; no scanner retry",
+    "remaining": "Git blob/link checks, published fresh recovery, native draft PR and separate A/B review invocations"
+  }
+}

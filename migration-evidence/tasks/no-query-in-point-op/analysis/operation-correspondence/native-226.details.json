@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+  "apiVersion": "2018-09-15",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "17676ce5ca93b30ecc40a68ff0d6e57f7e4a9ff63945bfb5ef41a77c362d6944",
+  "observedSha256": "9b8010851bb24c00ab01e324dc10cbd36bfba7ea783224413497363863cd1658",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.DevTestLab",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 49,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 20,
+  "preSuppressionCount": 20,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Lab.tsp",
+      "line": 45,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Labs.get",
+      "operationSource": {
+        "sourceFile": "Lab.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Lab.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   * Get lab.\n   */\n  get is ArmResourceRead<\n    Lab,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Lab.tsp",
+        "line": 45,
+        "column": 7,
+        "firstLine": 43,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Schedule.tsp",
+      "line": 67,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.GlobalSchedules.get",
+      "operationSource": {
+        "sourceFile": "Schedule.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is GlobalScheduleOps.Read<\n    Schedule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/schedules/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 67,
+        "column": 7,
+        "firstLine": 65,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Schedule.tsp",
+      "line": 223,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Schedules.get",
+      "operationSource": {
+        "sourceFile": "Schedule.tsp",
+        "line": 216,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 216,
+        "column": 3,
+        "firstLine": 214,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is ScheduleOps.Read<\n    Schedule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/schedules/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "Schedule.tsp",
+          "line": 200,
+          "column": 32
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 223,
+        "column": 7,
+        "firstLine": 221,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Schedule.tsp",
+      "line": 345,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.ServiceFabricSchedules.get",
+      "operationSource": {
+        "sourceFile": "Schedule.tsp",
+        "line": 338,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 338,
+        "column": 3,
+        "firstLine": 336,
+        "text": "   * Get schedule.\n   */\n  get is ServiceFabricScheduleOps.Read<\n    Schedule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/servicefabrics/{serviceFabricName}/schedules/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "Schedule.tsp",
+          "line": 317,
+          "column": 32
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "userName",
+          "sourceFile": "Schedule.tsp",
+          "line": 320,
+          "column": 33
+        },
+        {
+          "httpName": "serviceFabricName",
+          "authoredPropertyName": "serviceFabricName",
+          "sourceFile": "Schedule.tsp",
+          "line": 323,
+          "column": 42
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 345,
+        "column": 7,
+        "firstLine": 343,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Schedule.tsp",
+      "line": 450,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.VirtualMachineSchedules.get",
+      "operationSource": {
+        "sourceFile": "Schedule.tsp",
+        "line": 443,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 443,
+        "column": 3,
+        "firstLine": 441,
+        "text": "   * Get schedule.\n   */\n  get is VirtualMachineScheduleOps.Read<\n    Schedule,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualmachines/{virtualMachineName}/schedules/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "Schedule.tsp",
+          "line": 425,
+          "column": 32
+        },
+        {
+          "httpName": "virtualMachineName",
+          "authoredPropertyName": "virtualMachineName",
+          "sourceFile": "Schedule.tsp",
+          "line": 428,
+          "column": 43
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Schedule.tsp",
+        "line": 450,
+        "column": 7,
+        "firstLine": 448,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ArtifactSource.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.ArtifactSources.get",
+      "operationSource": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get artifact source.\n   */\n  get is ArmResourceRead<\n    ArtifactSource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "artifactSourceName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ArmTemplate.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.ArmTemplates.get",
+      "operationSource": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get azure resource manager template.\n   */\n  get is ArmResourceRead<\n    ArmTemplate,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/armtemplates/{armTemplateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "artifactSourceName",
+          "authoredPropertyName": "artifactSourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "armTemplateName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Artifact.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Artifacts.get",
+      "operationSource": {
+        "sourceFile": "Artifact.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Artifact.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get artifact.\n   */\n  get is ArmResourceRead<\n    Artifact,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/artifacts/{artifactName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "artifactSourceName",
+          "authoredPropertyName": "artifactSourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "artifactName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Artifact.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "LabCost.tsp",
+      "line": 49,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Costs.get",
+      "operationSource": {
+        "sourceFile": "LabCost.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LabCost.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"Costs_Get\")\n  get is ArmResourceRead<\n    LabCost,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/costs/{costName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "costName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "LabCost.tsp",
+        "line": 49,
+        "column": 7,
+        "firstLine": 47,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "CustomImage.tsp",
+      "line": 68,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.CustomImages.get",
+      "operationSource": {
+        "sourceFile": "CustomImage.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CustomImage.tsp",
+        "line": 61,
+        "column": 3,
+        "firstLine": 59,
+        "text": "   * Get custom image.\n   */\n  get is CustomImageOps.Read<\n    CustomImage,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/customimages/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "CustomImage.tsp",
+          "line": 46,
+          "column": 32
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "CustomImage.tsp",
+        "line": 68,
+        "column": 7,
+        "firstLine": 66,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Formula.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Formulas.get",
+      "operationSource": {
+        "sourceFile": "Formula.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Formula.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get formula.\n   */\n  get is ArmResourceRead<\n    Formula,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/formulas/{formulaName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "formulaName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Formula.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "NotificationChannel.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.NotificationChannels.get",
+      "operationSource": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get notification channel.\n   */\n  get is ArmResourceRead<\n    NotificationChannel,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/notificationchannels/{notificationChannelName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "notificationChannelName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Policy.tsp",
+      "line": 68,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Policies.get",
+      "operationSource": {
+        "sourceFile": "Policy.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Policy.tsp",
+        "line": 61,
+        "column": 3,
+        "firstLine": 59,
+        "text": "   * Get policy.\n   */\n  get is PolicyOps.Read<\n    Policy,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/policysets/{policySetName}/policies/{name}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "Policy.tsp",
+          "line": 43,
+          "column": 32
+        },
+        {
+          "httpName": "policySetName",
+          "authoredPropertyName": "policySetName",
+          "sourceFile": "Policy.tsp",
+          "line": 46,
+          "column": 38
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Policy.tsp",
+        "line": 68,
+        "column": 7,
+        "firstLine": 66,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "User.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Users.get",
+      "operationSource": {
+        "sourceFile": "User.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "User.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get user profile.\n   */\n  get is ArmResourceRead<\n    User,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "User.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Disk.tsp",
+      "line": 45,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Disks.get",
+      "operationSource": {
+        "sourceFile": "Disk.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Disk.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   * Get disk.\n   */\n  get is ArmResourceRead<\n    Disk,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/disks/{diskName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "userName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "diskName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Disk.tsp",
+        "line": 45,
+        "column": 7,
+        "firstLine": 43,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DtlEnvironment.tsp",
+      "line": 50,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Environments.get",
+      "operationSource": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is ArmResourceRead<\n    DtlEnvironment,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/environments/{environmentName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "userName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "environmentName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Secret.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.Secrets.get",
+      "operationSource": {
+        "sourceFile": "Secret.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Secret.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get secret.\n   */\n  get is ArmResourceRead<\n    Secret,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/secrets/{secretName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "userName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "secretName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Secret.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ServiceFabric.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.ServiceFabrics.get",
+      "operationSource": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get service fabric.\n   */\n  get is ArmResourceRead<\n    ServiceFabric,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/servicefabrics/{serviceFabricName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userName",
+          "authoredPropertyName": "userName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "serviceFabricName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "LabVirtualMachine.tsp",
+      "line": 50,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.VirtualMachines.get",
+      "operationSource": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is ArmResourceRead<\n    LabVirtualMachine,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualmachines/{virtualMachineName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "virtualMachineName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualNetwork.tsp",
+      "line": 49,
+      "column": 7,
+      "operation": "Microsoft.DevTestLab.VirtualNetworks.get",
+      "operationSource": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "   * Get virtual network.\n   */\n  get is ArmResourceRead<\n    VirtualNetwork,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DevTestLab",
+      "interfaceNamespace": "Microsoft.DevTestLab",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualnetworks/{virtualnetworkName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "labName",
+          "authoredPropertyName": "labName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "virtualnetworkName",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 49,
+        "column": 7,
+        "firstLine": 47,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

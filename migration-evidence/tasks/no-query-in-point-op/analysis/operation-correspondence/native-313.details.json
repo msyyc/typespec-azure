@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products",
+  "apiVersion": "2025-05-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "a85f38619c11b2c0bd5e1b480d152c0282093fdae5f3a940df6795d2e316e62e",
+  "observedSha256": "cfe0b5ac5843676064886d45a4bf51b530566bf25c04887bdb814feabb073ef6",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Marketplace",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 18,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 27,
+  "preSuppressionCount": 27,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'market' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 208,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "market",
+      "authoredPropertyName": "market",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 208,
+        "column": 5,
+        "firstLine": 206,
+        "text": "    @doc(MarketSingleParameterDescription)\n    @query\n    market: string,\n\n    @doc(IncludeStopSoldPlansParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSoldPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 212,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSoldPlans",
+      "authoredPropertyName": "includeStopSoldPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 212,
+        "column": 5,
+        "firstLine": 210,
+        "text": "    @doc(IncludeStopSoldPlansParameterDescription)\n    @query\n    includeStopSoldPlans?: boolean = false,\n\n    @doc(LanguageParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 216,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 216,
+        "column": 5,
+        "firstLine": 214,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(PricingAudienceParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'pricingAudience' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 220,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "pricingAudience",
+      "authoredPropertyName": "pricingAudience",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 220,
+        "column": 5,
+        "firstLine": 218,
+        "text": "    @doc(PricingAudienceParameterDescription)\n    @query\n    pricingAudience?: string,\n\n    @doc(IncludeHiddenPlansParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeHiddenPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 224,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeHiddenPlans",
+      "authoredPropertyName": "includeHiddenPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 224,
+        "column": 5,
+        "firstLine": 222,
+        "text": "    @doc(IncludeHiddenPlansParameterDescription)\n    @query\n    includeHiddenPlans?: boolean = false,\n\n    @doc(IncludeServiceInstructionTemplatesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeServiceInstructionTemplates' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 228,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeServiceInstructionTemplates",
+      "authoredPropertyName": "includeServiceInstructionTemplates",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 228,
+        "column": 5,
+        "firstLine": 226,
+        "text": "    @doc(IncludeServiceInstructionTemplatesParameterDescription)\n    @query\n    includeServiceInstructionTemplates?: boolean = false,\n\n    @doc(PlanIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'planId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 232,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "planId",
+      "authoredPropertyName": "planId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 232,
+        "column": 5,
+        "firstLine": 230,
+        "text": "    @doc(PlanIdParameterDescription)\n    @query\n    planId?: string,\n\n    @doc(SkuIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'skuId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 236,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByTenant",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 202,
+        "column": 3,
+        "firstLine": 200,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByTenant(\n    ...ApiVersionParameter,\n    ...ProductIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "skuId",
+      "authoredPropertyName": "skuId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 236,
+        "column": 5,
+        "firstLine": 234,
+        "text": "    @doc(SkuIdParameterDescription)\n    @query\n    skuId?: string,\n  ): ArmResponse<ProductDetails> | DiscoveryErrorPayload;\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSoldPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 250,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSoldPlans",
+      "authoredPropertyName": "includeStopSoldPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 250,
+        "column": 5,
+        "firstLine": 248,
+        "text": "    @doc(IncludeStopSoldPlansParameterDescription)\n    @query\n    includeStopSoldPlans?: boolean,\n\n    @doc(LanguageParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 254,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 254,
+        "column": 5,
+        "firstLine": 252,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(IncludeHiddenPlansParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeHiddenPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 258,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeHiddenPlans",
+      "authoredPropertyName": "includeHiddenPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 258,
+        "column": 5,
+        "firstLine": 256,
+        "text": "    @doc(IncludeHiddenPlansParameterDescription)\n    @query\n    includeHiddenPlans?: boolean = false,\n\n    @doc(IncludeServiceInstructionTemplatesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeServiceInstructionTemplates' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 262,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeServiceInstructionTemplates",
+      "authoredPropertyName": "includeServiceInstructionTemplates",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 262,
+        "column": 5,
+        "firstLine": 260,
+        "text": "    @doc(IncludeServiceInstructionTemplatesParameterDescription)\n    @query\n    includeServiceInstructionTemplates?: boolean = false,\n\n    @doc(PlanIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'planId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 266,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "planId",
+      "authoredPropertyName": "planId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 266,
+        "column": 5,
+        "firstLine": 264,
+        "text": "    @doc(PlanIdParameterDescription)\n    @query\n    planId?: string,\n\n    @doc(SkuIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'skuId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 270,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "skuId",
+      "authoredPropertyName": "skuId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 270,
+        "column": 5,
+        "firstLine": 268,
+        "text": "    @doc(SkuIdParameterDescription)\n    @query\n    skuId?: string,\n\n    @doc(LookUpOfferInTenantLevelParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'lookUpOfferInTenantLevel' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 274,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getBySubscription",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getBySubscription(\n    ...ApiVersionParameter,\n    ...SubscriptionIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "lookUpOfferInTenantLevel",
+      "authoredPropertyName": "lookUpOfferInTenantLevel",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 274,
+        "column": 5,
+        "firstLine": 272,
+        "text": "    @doc(LookUpOfferInTenantLevelParameterDescription)\n    @query\n    lookUpOfferInTenantLevel?: boolean = false,\n  ): ArmResponse<ProductDetails> | DiscoveryErrorPayload;\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSoldPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 288,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSoldPlans",
+      "authoredPropertyName": "includeStopSoldPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 288,
+        "column": 5,
+        "firstLine": 286,
+        "text": "    @doc(IncludeStopSoldPlansParameterDescription)\n    @query\n    includeStopSoldPlans?: boolean,\n\n    @doc(LanguageParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 292,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 292,
+        "column": 5,
+        "firstLine": 290,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(IncludeHiddenPlansParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeHiddenPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 296,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeHiddenPlans",
+      "authoredPropertyName": "includeHiddenPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 296,
+        "column": 5,
+        "firstLine": 294,
+        "text": "    @doc(IncludeHiddenPlansParameterDescription)\n    @query\n    includeHiddenPlans?: boolean = false,\n\n    @doc(IncludeServiceInstructionTemplatesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeServiceInstructionTemplates' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 300,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeServiceInstructionTemplates",
+      "authoredPropertyName": "includeServiceInstructionTemplates",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 300,
+        "column": 5,
+        "firstLine": 298,
+        "text": "    @doc(IncludeServiceInstructionTemplatesParameterDescription)\n    @query\n    includeServiceInstructionTemplates?: boolean = false,\n\n    @doc(PlanIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'planId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 304,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "planId",
+      "authoredPropertyName": "planId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 304,
+        "column": 5,
+        "firstLine": 302,
+        "text": "    @doc(PlanIdParameterDescription)\n    @query\n    planId?: string,\n\n    @doc(SkuIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'skuId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 308,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingAccount",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 281,
+        "column": 3,
+        "firstLine": 279,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingAccount(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "skuId",
+      "authoredPropertyName": "skuId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 308,
+        "column": 5,
+        "firstLine": 306,
+        "text": "    @doc(SkuIdParameterDescription)\n    @query\n    skuId?: string,\n  ): ArmResponse<ProductDetails> | DiscoveryErrorPayload;\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeStopSoldPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 323,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeStopSoldPlans",
+      "authoredPropertyName": "includeStopSoldPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 323,
+        "column": 5,
+        "firstLine": 321,
+        "text": "    @doc(IncludeStopSoldPlansParameterDescription)\n    @query\n    includeStopSoldPlans?: boolean,\n\n    @doc(LanguageParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'language' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 327,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "language",
+      "authoredPropertyName": "language",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 327,
+        "column": 5,
+        "firstLine": 325,
+        "text": "    @doc(LanguageParameterDescription)\n    @query\n    language?: string,\n\n    @doc(IncludeHiddenPlansParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeHiddenPlans' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 331,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeHiddenPlans",
+      "authoredPropertyName": "includeHiddenPlans",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 331,
+        "column": 5,
+        "firstLine": 329,
+        "text": "    @doc(IncludeHiddenPlansParameterDescription)\n    @query\n    includeHiddenPlans?: boolean = false,\n\n    @doc(IncludeServiceInstructionTemplatesParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeServiceInstructionTemplates' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 335,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeServiceInstructionTemplates",
+      "authoredPropertyName": "includeServiceInstructionTemplates",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 335,
+        "column": 5,
+        "firstLine": 333,
+        "text": "    @doc(IncludeServiceInstructionTemplatesParameterDescription)\n    @query\n    includeServiceInstructionTemplates?: boolean = false,\n\n    @doc(PlanIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'planId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 339,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "planId",
+      "authoredPropertyName": "planId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 339,
+        "column": 5,
+        "firstLine": 337,
+        "text": "    @doc(PlanIdParameterDescription)\n    @query\n    planId?: string,\n\n    @doc(SkuIdParameterDescription)"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'skuId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "main.tsp",
+      "line": 343,
+      "column": 5,
+      "operation": "Microsoft.Marketplace.ProductGet.getByBillingProfile",
+      "operationSource": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 315,
+        "column": 3,
+        "firstLine": 313,
+        "text": "  @get\n  @armResourceRead(ProductSingle)\n  getByBillingProfile(\n    ...ApiVersionParameter,\n    ...BillingAccountIdParameter,"
+      },
+      "operationNamespace": "Microsoft.Marketplace",
+      "interfaceNamespace": "Microsoft.Marketplace",
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.Marketplace/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "parameters.tsp",
+          "line": 49,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "parameters.tsp",
+          "line": 60,
+          "column": 3
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "parameters.tsp",
+          "line": 38,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "skuId",
+      "authoredPropertyName": "skuId",
+      "sourceExcerpt": {
+        "sourceFile": "main.tsp",
+        "line": 343,
+        "column": 5,
+        "firstLine": 341,
+        "text": "    @doc(SkuIdParameterDescription)\n    @query\n    skuId?: string,\n  ): ArmResponse<ProductDetails> | DiscoveryErrorPayload;\n}"
+      }
+    }
+  ]
+}

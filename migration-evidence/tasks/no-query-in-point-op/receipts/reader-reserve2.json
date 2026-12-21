@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "grant": 2,
+  "originalFailure": {
+    "kind": "read-only-swagger-context-locator-failure-triage",
+    "failedHelper": "verify-swagger-query-contexts.py",
+    "failedShellId": "151",
+    "exit": 1,
+    "error": "KeyError for exact diagnosed IpAllocations URI in recorded swaggerFile",
+    "diagnostic": {
+      "rule": "ParametersInPointGet",
+      "level": "error",
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "swaggerFile": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/applicationGateway.json",
+      "validatorInputFile": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/applicationGateway.json",
+      "sourceDocuments": [],
+      "sourceAttribution": "input-fallback",
+      "message": "Query parameter $expand should be removed. Point Get's MUST not have query parameters other than api version.",
+      "path": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/IpAllocations/{ipAllocationName}",
+        "get",
+        "parameters"
+      ],
+      "details": {
+        "jsonpath": [
+          "paths",
+          "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/IpAllocations/{ipAllocationName}",
+          "get",
+          "parameters"
+        ],
+        "validationCategory": "",
+        "providerNamespace": false,
+        "resourceType": false,
+        "rpcGuidelineCode": "RPC-Get-V1-08",
+        "range": {
+          "start": {
+            "line": 1571,
+            "column": 21
+          },
+          "end": {
+            "line": 1593,
+            "column": 28
+          }
+        }
+      }
+    },
+    "reportedFileContainsExactUri": false,
+    "reportedFileApiVersion": "2026-03-01",
+    "projectApiVersion": "2026-03-01",
+    "projectSwaggerFiles": 19,
+    "exactUriCandidates": [
+      {
+        "swaggerFile": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/virtualNetwork.json",
+        "section": "paths",
+        "apiVersion": "2026-03-01",
+        "operationId": "IpAllocations_Get",
+        "parameters": [
+          {
+            "$ref": "../../../../../../../../../../common-types/resource-management/v5/types.json#/parameters/ApiVersionParameter"
+          },
+          {
+            "$ref": "../../../../../../../../../../common-types/resource-management/v5/types.json#/parameters/SubscriptionIdParameter"
+          },
+          {
+            "$ref": "../../../../../../../../../../common-types/resource-management/v5/types.json#/parameters/ResourceGroupNameParameter"
+          },
+          {
+            "name": "ipAllocationName",
+            "in": "path",
+            "description": "The name of the IpAllocation.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "$expand",
+            "in": "query",
+            "description": "Expands referenced resources.",
+            "required": false,
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "originalHelperSha256": "a15011ed4e9a2762c38067a4ed008fab8c28163a84ec85fd2d99cb8eea8361f4",
+    "sideEffects": "Read-only dataset processing; source/artifacts/specs/candidate unchanged; output proof not produced. No retry or correction applied. Existing valid fixed full run continues naturally.",
+    "recordedAtUtc": "2026-12-21T14:33:04.049836+00:00",
+    "proposedCorrection": "Coordinator reserve grant to same worker: respect sourceAttribution/sourceDocuments; locate exact URI+GET+query declaration within the retained project Swagger inventory when source is input-fallback. Require unique exact binding for a source-file claim; retain ambiguous candidates as unassessed. Preserve original raw source/input fields and551 counts. Rerun only original218-context declaration proof, no native tests/build/corpus/source changes.",
+    "coordinatorReserveUsed": 1,
+    "reserveGranted": false,
+    "ordinaryDevelopmentDraftUsed": 10,
+    "disposition": "No correction or retry. Let valid active fixed coverage finish naturally, then quiescent nonterminal local-recovery-handoff."
+  },
+  "correctedHelperSha256": "6ca66372b6c1d9a0e82868765a76c5054185ce6e89206cd86dc757f5c5d04d67",
+  "rawObservationsPreserved": 551,
+  "verifiedContexts": 218
+}

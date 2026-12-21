@@ -1,0 +1,2108 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+  "apiVersion": "2025-09-01-preview",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "6af81afca7cf84446952373834c1a822008b76179ff83e7488d5a7b75a26c3de",
+  "observedSha256": "79286b5e08bf0f7ed23739a20257bdb29c72511427024f52ecdedf76ddcbdf01",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.ApiManagement",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 96,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 30,
+  "preSuppressionCount": 30,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRevisions' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ApiContract.tsp",
+      "line": 159,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.ApiContracts.delete",
+      "operationSource": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 152,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 152,
+        "column": 3,
+        "firstLine": 150,
+        "text": "   * Deletes the specified API of the API Management service instance.\n   */\n  delete is ApiContractOps.DeleteWithoutOkAsync<\n    ApiContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ApiContract.tsp",
+          "line": 46,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "ApiContract.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRevisions",
+      "authoredPropertyName": "deleteRevisions",
+      "sourceExcerpt": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 159,
+        "column": 7,
+        "firstLine": 157,
+        "text": "       */\n      @query(\"deleteRevisions\")\n      deleteRevisions?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRevisions' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ApiContract.tsp",
+      "line": 461,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceApi.delete",
+      "operationSource": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 454,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 454,
+        "column": 3,
+        "firstLine": 452,
+        "text": "   * Deletes the specified API of the workspace in an API Management service instance.\n   */\n  delete is WorkspaceApiOps.DeleteSync<\n    ApiContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/apis/{apiId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ApiContract.tsp",
+          "line": 338,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "ApiContract.tsp",
+          "line": 347,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "ApiContract.tsp",
+          "line": 357,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRevisions",
+      "authoredPropertyName": "deleteRevisions",
+      "sourceExcerpt": {
+        "sourceFile": "ApiContract.tsp",
+        "line": 461,
+        "column": 7,
+        "firstLine": 459,
+        "text": "       */\n      @query(\"deleteRevisions\")\n      deleteRevisions?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.PolicyContracts.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 86,
+        "column": 3,
+        "firstLine": 84,
+        "text": "   * Get the policy configuration at the API Operation level.\n   */\n  get is PolicyContractOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/operations/{operationId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 62,
+          "column": 9
+        },
+        {
+          "httpName": "operationId",
+          "authoredPropertyName": "operationId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 70,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 77,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.GraphQLApiResolverPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 217,
+        "column": 3,
+        "firstLine": 215,
+        "text": "   * Get the policy configuration at the GraphQL API Resolver level.\n   */\n  get is GraphQLApiResolverPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/resolvers/{resolverId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 182,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 191,
+          "column": 9
+        },
+        {
+          "httpName": "resolverId",
+          "authoredPropertyName": "resolverId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 199,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 206,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.ApiPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 337,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 337,
+        "column": 3,
+        "firstLine": 335,
+        "text": "   * Get the policy configuration at the API level.\n   */\n  get is ApiPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 312,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 321,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 328,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.Policy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 449,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 449,
+        "column": 3,
+        "firstLine": 447,
+        "text": "   * Get the Global policy definition of the Api Management service.\n   */\n  get is PolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 432,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 439,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.ProductPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 569,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 569,
+        "column": 3,
+        "firstLine": 567,
+        "text": "   * Get the policy configuration at the Product level.\n   */\n  get is ProductPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/products/{productId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 544,
+          "column": 9
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 552,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 559,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.WorkspacePolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 690,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 690,
+        "column": 3,
+        "firstLine": 688,
+        "text": "   * Get the policy configuration at the API level.\n   */\n  get is WorkspacePolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 664,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 673,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 680,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.WorkspaceApiOperationPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 828,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 828,
+        "column": 3,
+        "firstLine": 826,
+        "text": "   * Get the policy configuration at the API Operation level.\n   */\n  get is WorkspaceApiOperationPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/apis/{apiId}/operations/{operationId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 785,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 794,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 803,
+          "column": 9
+        },
+        {
+          "httpName": "operationId",
+          "authoredPropertyName": "operationId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 811,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 818,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.WorkspaceApiPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 958,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 958,
+        "column": 3,
+        "firstLine": 956,
+        "text": "   * Get the policy configuration at the API level.\n   */\n  get is WorkspaceApiPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/apis/{apiId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 923,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 932,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 941,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 948,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyContract.tsp",
+      "line": 20,
+      "column": 3,
+      "operation": "Microsoft.ApiManagement.WorkspaceProductPolicy.get",
+      "operationSource": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 1087,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 1087,
+        "column": 3,
+        "firstLine": 1085,
+        "text": "   * Get the policy configuration at the Product level.\n   */\n  get is WorkspaceProductPolicyOps.Read<\n    PolicyContract,\n    Parameters = PolicyGetParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/products/{productId}/policies/{policyId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 1053,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 1062,
+          "column": 9
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 1070,
+          "column": 9
+        },
+        {
+          "httpName": "policyId",
+          "authoredPropertyName": "policyId",
+          "sourceFile": "PolicyContract.tsp",
+          "line": 1077,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyContract.tsp",
+        "line": 20,
+        "column": 3,
+        "firstLine": 18,
+        "text": "   */\n  @query(\"format\")\n  format?: PolicyExportFormat = PolicyExportFormat.xml;\n};\n/**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SchemaContract.tsp",
+      "line": 138,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.SchemaContracts.delete",
+      "operationSource": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 131,
+        "column": 3,
+        "firstLine": 129,
+        "text": "   * Deletes the schema configuration at the Api.\n   */\n  delete is SchemaContractOps.DeleteSync<\n    SchemaContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/schemas/{schemaId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "schemaId",
+          "authoredPropertyName": "schemaId",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 62,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 138,
+        "column": 7,
+        "firstLine": 136,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "SchemaContract.tsp",
+      "line": 298,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceApiSchema.delete",
+      "operationSource": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 291,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 291,
+        "column": 3,
+        "firstLine": 289,
+        "text": "   * Deletes the schema configuration at the Api.\n   */\n  delete is WorkspaceApiSchemaOps.DeleteSync<\n    SchemaContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/apis/{apiId}/schemas/{schemaId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 194,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 203,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 212,
+          "column": 9
+        },
+        {
+          "httpName": "schemaId",
+          "authoredPropertyName": "schemaId",
+          "sourceFile": "SchemaContract.tsp",
+          "line": 221,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "SchemaContract.tsp",
+        "line": 298,
+        "column": 7,
+        "firstLine": 296,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'expandCommentsAttachments' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "IssueContract.tsp",
+      "line": 78,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.IssueContracts.get",
+      "operationSource": {
+        "sourceFile": "IssueContract.tsp",
+        "line": 71,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "IssueContract.tsp",
+        "line": 71,
+        "column": 3,
+        "firstLine": 69,
+        "text": "   * Gets the details of the Issue for an API specified by its identifier.\n   */\n  get is IssueContractOps.Read<\n    IssueContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/apis/{apiId}/issues/{issueId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "IssueContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "apiId",
+          "authoredPropertyName": "apiId",
+          "sourceFile": "IssueContract.tsp",
+          "line": 52,
+          "column": 9
+        },
+        {
+          "httpName": "issueId",
+          "authoredPropertyName": "issueId",
+          "sourceFile": "IssueContract.tsp",
+          "line": 62,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "expandCommentsAttachments",
+      "authoredPropertyName": "expandCommentsAttachments",
+      "sourceExcerpt": {
+        "sourceFile": "IssueContract.tsp",
+        "line": 78,
+        "column": 7,
+        "firstLine": 76,
+        "text": "       */\n      @query(\"expandCommentsAttachments\")\n      expandCommentsAttachments?: boolean;\n    },\n    Response = ArmResponse<IssueContract> & {"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyFragmentContract.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.PolicyFragmentContracts.get",
+      "operationSource": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 64,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 64,
+        "column": 3,
+        "firstLine": 62,
+        "text": "   * Gets a policy fragment.\n   */\n  get is PolicyFragmentContractOps.Read<\n    PolicyFragmentContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/policyFragments/{id}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyFragmentContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "id",
+          "authoredPropertyName": "id",
+          "sourceFile": "PolicyFragmentContract.tsp",
+          "line": 54,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "       */\n      @query(\"format\")\n      format?: PolicyFragmentContentFormat;\n    },\n    Response = ArmResponse<PolicyFragmentContract> & {"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'format' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PolicyFragmentContract.tsp",
+      "line": 258,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspacePolicyFragment.get",
+      "operationSource": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 251,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 251,
+        "column": 3,
+        "firstLine": 249,
+        "text": "   * Gets a policy fragment.\n   */\n  get is WorkspacePolicyFragmentOps.Read<\n    PolicyFragmentContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/policyFragments/{id}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "PolicyFragmentContract.tsp",
+          "line": 222,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "PolicyFragmentContract.tsp",
+          "line": 231,
+          "column": 9
+        },
+        {
+          "httpName": "id",
+          "authoredPropertyName": "id",
+          "sourceFile": "PolicyFragmentContract.tsp",
+          "line": 241,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "PolicyFragmentContract.tsp",
+        "line": 258,
+        "column": 7,
+        "firstLine": 256,
+        "text": "       */\n      @query(\"format\")\n      format?: PolicyFragmentContentFormat;\n    },\n    Response = ArmResponse<PolicyFragmentContract> & {"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteSubscriptions' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProductContract.tsp",
+      "line": 250,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.ProductContracts.delete",
+      "operationSource": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 236,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 236,
+        "column": 3,
+        "firstLine": 234,
+        "text": "   * Delete product.\n   */\n  delete is ProductContractOps.DeleteSync<\n    ProductContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProductContract.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "ProductContract.tsp",
+          "line": 144,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteSubscriptions",
+      "authoredPropertyName": "deleteSubscriptions",
+      "sourceExcerpt": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 250,
+        "column": 7,
+        "firstLine": 248,
+        "text": "       */\n      @query(\"deleteSubscriptions\")\n      deleteSubscriptions?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteSubscriptions' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProductContract.tsp",
+      "line": 631,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceProduct.delete",
+      "operationSource": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 617,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 617,
+        "column": 3,
+        "firstLine": 615,
+        "text": "   * Delete product.\n   */\n  delete is WorkspaceProductOps.DeleteSync<\n    ProductContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/products/{productId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProductContract.tsp",
+          "line": 507,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "ProductContract.tsp",
+          "line": 516,
+          "column": 9
+        },
+        {
+          "httpName": "productId",
+          "authoredPropertyName": "productId",
+          "sourceFile": "ProductContract.tsp",
+          "line": 525,
+          "column": 9
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteSubscriptions",
+      "authoredPropertyName": "deleteSubscriptions",
+      "sourceExcerpt": {
+        "sourceFile": "ProductContract.tsp",
+        "line": 631,
+        "column": 7,
+        "firstLine": 629,
+        "text": "       */\n      @query(\"deleteSubscriptions\")\n      deleteSubscriptions?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 101,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.SubscriptionContracts.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "   * Creates or updates the subscription of specified user to the specified product.\n   */\n  createOrUpdate is SubscriptionContractOps.CreateOrUpdateSync<\n    SubscriptionContract,\n    Request = SubscriptionCreateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 53,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 101,
+        "column": 7,
+        "firstLine": 99,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'appType' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 114,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.SubscriptionContracts.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "   * Creates or updates the subscription of specified user to the specified product.\n   */\n  createOrUpdate is SubscriptionContractOps.CreateOrUpdateSync<\n    SubscriptionContract,\n    Request = SubscriptionCreateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 53,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "appType",
+      "authoredPropertyName": "appType",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 114,
+        "column": 7,
+        "firstLine": 112,
+        "text": "       */\n      @query(\"appType\")\n      appType?: AppType;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'patch' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 147,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.SubscriptionContracts.update",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 137,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 137,
+        "column": 3,
+        "firstLine": 135,
+        "text": "   */\n  @patch(#{ implicitOptionality: false })\n  update is SubscriptionContractOps.CustomPatchSync<\n    SubscriptionContract,\n    PatchModel = SubscriptionUpdateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 53,
+          "column": 9
+        }
+      ],
+      "verb": "patch",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 147,
+        "column": 7,
+        "firstLine": 145,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'appType' should be removed. Point operation 'patch' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 160,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.SubscriptionContracts.update",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 137,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 137,
+        "column": 3,
+        "firstLine": 135,
+        "text": "   */\n  @patch(#{ implicitOptionality: false })\n  update is SubscriptionContractOps.CustomPatchSync<\n    SubscriptionContract,\n    PatchModel = SubscriptionUpdateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 44,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 53,
+          "column": 9
+        }
+      ],
+      "verb": "patch",
+      "queryName": "appType",
+      "authoredPropertyName": "appType",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 160,
+        "column": 7,
+        "firstLine": 158,
+        "text": "       */\n      @query(\"appType\")\n      appType?: AppType;\n    },\n    Response = ArmResponse<SubscriptionContract> & {"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 413,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceSubscription.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 403,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 403,
+        "column": 3,
+        "firstLine": 401,
+        "text": "   * Creates or updates the subscription of specified user to the specified product.\n   */\n  createOrUpdate is WorkspaceSubscriptionOps.CreateOrUpdateSync<\n    SubscriptionContract,\n    Request = SubscriptionCreateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 347,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 356,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 365,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 413,
+        "column": 7,
+        "firstLine": 411,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'appType' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 426,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceSubscription.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 403,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 403,
+        "column": 3,
+        "firstLine": 401,
+        "text": "   * Creates or updates the subscription of specified user to the specified product.\n   */\n  createOrUpdate is WorkspaceSubscriptionOps.CreateOrUpdateSync<\n    SubscriptionContract,\n    Request = SubscriptionCreateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 347,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 356,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 365,
+          "column": 9
+        }
+      ],
+      "verb": "put",
+      "queryName": "appType",
+      "authoredPropertyName": "appType",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 426,
+        "column": 7,
+        "firstLine": 424,
+        "text": "       */\n      @query(\"appType\")\n      appType?: AppType;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'patch' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 459,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceSubscription.update",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 449,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 449,
+        "column": 3,
+        "firstLine": 447,
+        "text": "   */\n  @patch(#{ implicitOptionality: false })\n  update is WorkspaceSubscriptionOps.CustomPatchSync<\n    SubscriptionContract,\n    PatchModel = SubscriptionUpdateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 347,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 356,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 365,
+          "column": 9
+        }
+      ],
+      "verb": "patch",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 459,
+        "column": 7,
+        "firstLine": 457,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'appType' should be removed. Point operation 'patch' MUST not have query parameters other than api-version.",
+      "sourceFile": "SubscriptionContract.tsp",
+      "line": 472,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.WorkspaceSubscription.update",
+      "operationSource": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 449,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 449,
+        "column": 3,
+        "firstLine": 447,
+        "text": "   */\n  @patch(#{ implicitOptionality: false })\n  update is WorkspaceSubscriptionOps.CustomPatchSync<\n    SubscriptionContract,\n    PatchModel = SubscriptionUpdateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/workspaces/{workspaceId}/subscriptions/{sid}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 347,
+          "column": 9
+        },
+        {
+          "httpName": "workspaceId",
+          "authoredPropertyName": "workspaceId",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 356,
+          "column": 9
+        },
+        {
+          "httpName": "sid",
+          "authoredPropertyName": "sid",
+          "sourceFile": "SubscriptionContract.tsp",
+          "line": 365,
+          "column": 9
+        }
+      ],
+      "verb": "patch",
+      "queryName": "appType",
+      "authoredPropertyName": "appType",
+      "sourceExcerpt": {
+        "sourceFile": "SubscriptionContract.tsp",
+        "line": 472,
+        "column": 7,
+        "firstLine": 470,
+        "text": "       */\n      @query(\"appType\")\n      appType?: AppType;\n    },\n    Response = ArmResponse<SubscriptionContract> & {"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "UserContract.tsp",
+      "line": 69,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.UserContracts.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "UserContract.tsp",
+        "line": 61,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 61,
+        "column": 3,
+        "firstLine": 59,
+        "text": "   * Creates or Updates a user.\n   */\n  createOrUpdate is Azure.ResourceManager.Legacy.CreateOrUpdateSync<\n    UserContract,\n    Request = UserCreateParameters,"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/users/{userId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userId",
+          "authoredPropertyName": "userId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "put",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 69,
+        "column": 7,
+        "firstLine": 67,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteSubscriptions' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "UserContract.tsp",
+      "line": 129,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.UserContracts.delete",
+      "operationSource": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3,
+        "firstLine": 120,
+        "text": "   * Deletes specific user.\n   */\n  delete is ArmResourceDeleteWithoutOkAsync<\n    UserContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/users/{userId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userId",
+          "authoredPropertyName": "userId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteSubscriptions",
+      "authoredPropertyName": "deleteSubscriptions",
+      "sourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 129,
+        "column": 7,
+        "firstLine": 127,
+        "text": "       */\n      @query(\"deleteSubscriptions\")\n      deleteSubscriptions?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'notify' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "UserContract.tsp",
+      "line": 135,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.UserContracts.delete",
+      "operationSource": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3,
+        "firstLine": 120,
+        "text": "   * Deletes specific user.\n   */\n  delete is ArmResourceDeleteWithoutOkAsync<\n    UserContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/users/{userId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userId",
+          "authoredPropertyName": "userId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "notify",
+      "authoredPropertyName": "notify",
+      "sourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 135,
+        "column": 7,
+        "firstLine": 133,
+        "text": "       */\n      @query(\"notify\")\n      notify?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'appType' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "UserContract.tsp",
+      "line": 148,
+      "column": 7,
+      "operation": "Microsoft.ApiManagement.UserContracts.delete",
+      "operationSource": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 122,
+        "column": 3,
+        "firstLine": 120,
+        "text": "   * Deletes specific user.\n   */\n  delete is ArmResourceDeleteWithoutOkAsync<\n    UserContract,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ApiManagement",
+      "interfaceNamespace": "Microsoft.ApiManagement",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/users/{userId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "userId",
+          "authoredPropertyName": "userId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "appType",
+      "authoredPropertyName": "appType",
+      "sourceExcerpt": {
+        "sourceFile": "UserContract.tsp",
+        "line": 148,
+        "column": 7,
+        "firstLine": 146,
+        "text": "       */\n      @query(\"appType\")\n      appType?: AppType;\n    },\n    Response ="
+      }
+    }
+  ]
+}

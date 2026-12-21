@@ -1,0 +1,35 @@
+{
+  "document": "website/src/content/docs/docs/libraries/azure-resource-manager/rules/no-query-in-point-op.md",
+  "documentSha256": "275779bf9ca89be40756aa62800888be843461b68e2ed401f8bf1b86ba63a7b7",
+  "explicitlyEnabledRule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+  "result": "passed",
+  "examples": [
+    {
+      "heading": "#### \u274c Incorrect",
+      "audience": "ARM resource authors",
+      "template": "ArmResourceRead",
+      "snippetSha256": "43ef7ee70225ed059b88273f785760ec869e7a8e146bd0a5241e6cf3ab7bb620",
+      "setup": "@armProviderNamespace\nnamespace Microsoft.Documentation;\n",
+      "diagnostics": [
+        {
+          "code": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+          "severity": "warning",
+          "message": "Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+          "location": {
+            "file": "Z:/test/main.tsp",
+            "pos": 455,
+            "end": 477
+          }
+        }
+      ]
+    },
+    {
+      "heading": "#### \u2705 Correct",
+      "audience": "ARM resource authors",
+      "template": "ArmResourceRead",
+      "snippetSha256": "2fbe96f71cd1389792913ce2ff524c1d9c8f759231899887f3a6beae6c03ee36",
+      "setup": "@armProviderNamespace\nnamespace Microsoft.Documentation;\n",
+      "diagnostics": []
+    }
+  ]
+}

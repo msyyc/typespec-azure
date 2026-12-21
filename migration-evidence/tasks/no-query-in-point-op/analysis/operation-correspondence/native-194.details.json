@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/consumption/resource-manager/Microsoft.Consumption/Consumption",
+  "apiVersion": "2026-06-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "d3e0cf87d2dfff6b4273f8eb3b4a7777a669fdc02bb76357cd9e5635fb205346",
+  "observedSha256": "e2b469bdb8fb23284d3e89ba9ef0ded7f233416da5f89699bb46d5c4bbaded60",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Consumption",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 36,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 6,
+  "preSuppressionCount": 6,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 99,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheet.getByBillingPeriod",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  getByBillingPeriod is Extension.Read<\n    PriceSheetGroup,\n    PriceSheetResult,"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "billingPeriodName",
+          "authoredPropertyName": "billingPeriodName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/extension/parameters.tsp",
+          "line": 183,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 99,
+        "column": 7,
+        "firstLine": 97,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$skiptoken' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 105,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheet.getByBillingPeriod",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  getByBillingPeriod is Extension.Read<\n    PriceSheetGroup,\n    PriceSheetResult,"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "billingPeriodName",
+          "authoredPropertyName": "billingPeriodName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/extension/parameters.tsp",
+          "line": 183,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$skiptoken",
+      "authoredPropertyName": "$skiptoken",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 105,
+        "column": 7,
+        "firstLine": 103,
+        "text": "       */\n      @query(\"$skiptoken\")\n      $skiptoken?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$top' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 113,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheet.getByBillingPeriod",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  getByBillingPeriod is Extension.Read<\n    PriceSheetGroup,\n    PriceSheetResult,"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "billingPeriodName",
+          "authoredPropertyName": "billingPeriodName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/extension/parameters.tsp",
+          "line": 183,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$top",
+      "authoredPropertyName": "$top",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 113,
+        "column": 7,
+        "firstLine": 111,
+        "text": "      @minValue(1)\n      @query(\"$top\")\n      $top?: int32;\n    },\n    Error = ErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 56,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheetResults.get",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  get is ArmResourceRead<\n    PriceSheetResult,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 56,
+        "column": 7,
+        "firstLine": 54,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$skiptoken' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 62,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheetResults.get",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  get is ArmResourceRead<\n    PriceSheetResult,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$skiptoken",
+      "authoredPropertyName": "$skiptoken",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 62,
+        "column": 7,
+        "firstLine": 60,
+        "text": "       */\n      @query(\"$skiptoken\")\n      $skiptoken?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$top' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "PriceSheetResult.tsp",
+      "line": 70,
+      "column": 7,
+      "operation": "Microsoft.Consumption.PriceSheetResults.get",
+      "operationSource": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @externalDocs(\"https://docs.microsoft.com/en-us/rest/api/consumption/\")\n  get is ArmResourceRead<\n    PriceSheetResult,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Consumption",
+      "interfaceNamespace": "Microsoft.Consumption",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Consumption/pricesheets/default",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$top",
+      "authoredPropertyName": "$top",
+      "sourceExcerpt": {
+        "sourceFile": "PriceSheetResult.tsp",
+        "line": 70,
+        "column": 7,
+        "firstLine": 68,
+        "text": "      @minValue(1)\n      @query(\"$top\")\n      $top?: int32;\n    },\n    Error = ErrorResponse"
+      }
+    }
+  ]
+}

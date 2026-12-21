@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery",
+  "apiVersion": "2026-03-03",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "965cd4864d209581e885b3c2a21262fcd7ff8c99e3deca4e24216ab82129783c",
+  "observedSha256": "258a4cc1c75fccaa5810e0acb02092eeffbabff269d74c4cc19bea6a35f50633",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "ComputeGallery",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 52,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 5,
+  "preSuppressionCount": 5,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$select' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Gallery.tsp",
+      "line": 45,
+      "column": 7,
+      "operation": "ComputeGallery.Galleries.get",
+      "operationSource": {
+        "sourceFile": "Gallery.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Gallery.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   */\n  @tag(\"Galleries\")\n  get is ComputeResourceRead<\n    Gallery,\n    Parameters = {"
+      },
+      "operationNamespace": "ComputeGallery",
+      "interfaceNamespace": "ComputeGallery",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/galleries/{galleryName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "galleryName",
+          "authoredPropertyName": "galleryName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$select",
+      "authoredPropertyName": "$select",
+      "sourceExcerpt": {
+        "sourceFile": "Gallery.tsp",
+        "line": 45,
+        "column": 7,
+        "firstLine": 43,
+        "text": "       */\n      @query(\"$select\")\n      $select?: SelectPermissions;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Gallery.tsp",
+      "line": 51,
+      "column": 7,
+      "operation": "ComputeGallery.Galleries.get",
+      "operationSource": {
+        "sourceFile": "Gallery.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Gallery.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   */\n  @tag(\"Galleries\")\n  get is ComputeResourceRead<\n    Gallery,\n    Parameters = {"
+      },
+      "operationNamespace": "ComputeGallery",
+      "interfaceNamespace": "ComputeGallery",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/galleries/{galleryName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "galleryName",
+          "authoredPropertyName": "galleryName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Gallery.tsp",
+        "line": 51,
+        "column": 7,
+        "firstLine": 49,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: GalleryExpandParams;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "GalleryImageVersion.tsp",
+      "line": 43,
+      "column": 7,
+      "operation": "ComputeGallery.GalleryImageVersions.get",
+      "operationSource": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 36,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 36,
+        "column": 3,
+        "firstLine": 34,
+        "text": "   * Retrieves information about a gallery image version.\n   */\n  get is ComputeResourceRead<\n    GalleryImageVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "ComputeGallery",
+      "interfaceNamespace": "ComputeGallery",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/galleries/{galleryName}/images/{galleryImageName}/versions/{galleryImageVersionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "galleryName",
+          "authoredPropertyName": "galleryName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryImageName",
+          "authoredPropertyName": "galleryImageName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryImageVersionName",
+          "authoredPropertyName": "galleryImageVersionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 43,
+        "column": 7,
+        "firstLine": 41,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: ReplicationStatusTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'bypassSoftDelete' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "GalleryImageVersion.tsp",
+      "line": 92,
+      "column": 7,
+      "operation": "ComputeGallery.GalleryImageVersions.delete",
+      "operationSource": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 84,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 84,
+        "column": 3,
+        "firstLine": 82,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"For backward compatibility\"\n  delete is ComputeResourceDeleteAsync<\n    GalleryImageVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "ComputeGallery",
+      "interfaceNamespace": "ComputeGallery",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/galleries/{galleryName}/images/{galleryImageName}/versions/{galleryImageVersionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "galleryName",
+          "authoredPropertyName": "galleryName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryImageName",
+          "authoredPropertyName": "galleryImageName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryImageVersionName",
+          "authoredPropertyName": "galleryImageVersionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "bypassSoftDelete",
+      "authoredPropertyName": "bypassSoftDelete",
+      "sourceExcerpt": {
+        "sourceFile": "GalleryImageVersion.tsp",
+        "line": 92,
+        "column": 7,
+        "firstLine": 90,
+        "text": "      @added(Versions.v2026_03_03)\n      @query(\"bypassSoftDelete\")\n      bypassSoftDelete?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "GalleryApplicationVersion.tsp",
+      "line": 41,
+      "column": 7,
+      "operation": "ComputeGallery.GalleryApplicationVersions.get",
+      "operationSource": {
+        "sourceFile": "GalleryApplicationVersion.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GalleryApplicationVersion.tsp",
+        "line": 34,
+        "column": 3,
+        "firstLine": 32,
+        "text": "   * Retrieves information about a gallery Application Version.\n   */\n  get is ComputeResourceRead<\n    GalleryApplicationVersion,\n    Parameters = {"
+      },
+      "operationNamespace": "ComputeGallery",
+      "interfaceNamespace": "ComputeGallery",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/galleries/{galleryName}/applications/{galleryApplicationName}/versions/{galleryApplicationVersionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "galleryName",
+          "authoredPropertyName": "galleryName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryApplicationName",
+          "authoredPropertyName": "galleryApplicationName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "galleryApplicationVersionName",
+          "authoredPropertyName": "galleryApplicationVersionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "GalleryApplicationVersion.tsp",
+        "line": 41,
+        "column": 7,
+        "firstLine": 39,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: ReplicationStatusTypes;\n    }\n  >;"
+      }
+    }
+  ]
+}

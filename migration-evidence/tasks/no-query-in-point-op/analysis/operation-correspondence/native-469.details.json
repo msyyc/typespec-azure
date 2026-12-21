@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+  "apiVersion": "2026-08-01-preview",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "c611b924faaa765dab16416b64f5f7e350e3bd8b5b0e6469332fb6f04550e7d8",
+  "observedSha256": "05b4257a440ca3ba95ac341d8910783528f52b3d99944f97491ab944227e5f89",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Sql",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 144,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 15,
+  "preSuppressionCount": 15,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Database.tsp",
+      "line": 83,
+      "column": 7,
+      "operation": "Microsoft.Sql.Databases.get",
+      "operationSource": {
+        "sourceFile": "Database.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Database.tsp",
+        "line": 76,
+        "column": 3,
+        "firstLine": 74,
+        "text": "  @tag(\"Databases\")\n  @Azure.ResourceManager.Legacy.feature(Features.Databases)\n  get is ArmResourceRead<\n    Database,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "databaseName",
+          "authoredPropertyName": "databaseName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Database.tsp",
+        "line": 83,
+        "column": 7,
+        "firstLine": 81,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Database.tsp",
+      "line": 89,
+      "column": 7,
+      "operation": "Microsoft.Sql.Databases.get",
+      "operationSource": {
+        "sourceFile": "Database.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Database.tsp",
+        "line": 76,
+        "column": 3,
+        "firstLine": 74,
+        "text": "  @tag(\"Databases\")\n  @Azure.ResourceManager.Legacy.feature(Features.Databases)\n  get is ArmResourceRead<\n    Database,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "databaseName",
+          "authoredPropertyName": "databaseName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Database.tsp",
+        "line": 89,
+        "column": 7,
+        "firstLine": 87,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Server.tsp",
+      "line": 55,
+      "column": 7,
+      "operation": "Microsoft.Sql.Servers.get",
+      "operationSource": {
+        "sourceFile": "Server.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Server.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "  @tag(\"Servers\")\n  @Azure.ResourceManager.Legacy.feature(Features.Servers)\n  get is ArmResourceRead<\n    Server,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Server.tsp",
+        "line": 55,
+        "column": 7,
+        "firstLine": 53,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+      "line": 138,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentBaseline.get",
+      "operationSource": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 131,
+        "column": 3,
+        "firstLine": 129,
+        "text": "   * Gets a list of database's sql vulnerability assessment rule baselines.\n   */\n  get is SqlVulnerabilityAssessmentBaselineOps.Read<\n    DatabaseSqlVulnerabilityAssessmentBaselineSet,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 104,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 110,
+          "column": 5
+        },
+        {
+          "httpName": "baselineName",
+          "authoredPropertyName": "baselineName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 117,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 138,
+        "column": 7,
+        "firstLine": 136,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+      "line": 154,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentBaseline.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 146,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 146,
+        "column": 3,
+        "firstLine": 144,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-put-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  createOrUpdate is SqlVulnerabilityAssessmentBaselineOps.CreateOrUpdateSync<\n    DatabaseSqlVulnerabilityAssessmentBaselineSet,\n    Request = DatabaseSqlVulnerabilityAssessmentRuleBaselineListInput,"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 104,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 110,
+          "column": 5
+        },
+        {
+          "httpName": "baselineName",
+          "authoredPropertyName": "baselineName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+          "line": 117,
+          "column": 5
+        }
+      ],
+      "verb": "put",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentBaselineSet.tsp",
+        "line": 154,
+        "column": 7,
+        "firstLine": 152,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    },\n    Response = ArmResourceUpdatedResponse<DatabaseSqlVulnerabilityAssessmentBaselineSet>"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+      "line": 151,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentRuleBaseline.get",
+      "operationSource": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 144,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 144,
+        "column": 3,
+        "firstLine": 142,
+        "text": "   * Gets a system database's sql vulnerability assessment rule baseline.\n   */\n  get is SqlVulnerabilityAssessmentRuleBaselineOps.Read<\n    DatabaseSqlVulnerabilityAssessmentRuleBaseline,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}/rules/{ruleId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 111,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 117,
+          "column": 5
+        },
+        {
+          "httpName": "baselineName",
+          "authoredPropertyName": "baselineName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 123,
+          "column": 5
+        },
+        {
+          "httpName": "ruleId",
+          "authoredPropertyName": "ruleId",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 130,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 151,
+        "column": 7,
+        "firstLine": 149,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'put' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+      "line": 167,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentRuleBaseline.createOrUpdate",
+      "operationSource": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 159,
+        "column": 3,
+        "firstLine": 157,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-put-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  createOrUpdate is SqlVulnerabilityAssessmentRuleBaselineOps.CreateOrUpdateSync<\n    DatabaseSqlVulnerabilityAssessmentRuleBaseline,\n    Request = DatabaseSqlVulnerabilityAssessmentRuleBaselineInput,"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}/rules/{ruleId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 111,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 117,
+          "column": 5
+        },
+        {
+          "httpName": "baselineName",
+          "authoredPropertyName": "baselineName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 123,
+          "column": 5
+        },
+        {
+          "httpName": "ruleId",
+          "authoredPropertyName": "ruleId",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 130,
+          "column": 5
+        }
+      ],
+      "verb": "put",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 167,
+        "column": 7,
+        "firstLine": 165,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    },\n    Response = ArmResourceUpdatedResponse<DatabaseSqlVulnerabilityAssessmentRuleBaseline>"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+      "line": 182,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentRuleBaseline.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 175,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 175,
+        "column": 3,
+        "firstLine": 173,
+        "text": "   * Removes the database's vulnerability assessment rule baseline.\n   */\n  delete is SqlVulnerabilityAssessmentRuleBaselineOps.DeleteSync<\n    DatabaseSqlVulnerabilityAssessmentRuleBaseline,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/baselines/{baselineName}/rules/{ruleId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 111,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 117,
+          "column": 5
+        },
+        {
+          "httpName": "baselineName",
+          "authoredPropertyName": "baselineName",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 123,
+          "column": 5
+        },
+        {
+          "httpName": "ruleId",
+          "authoredPropertyName": "ruleId",
+          "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+          "line": 130,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseSqlVulnerabilityAssessmentRuleBaseline.tsp",
+        "line": 182,
+        "column": 7,
+        "firstLine": 180,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+      "line": 137,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentScanResult.get",
+      "operationSource": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+        "line": 130,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+        "line": 130,
+        "column": 3,
+        "firstLine": 128,
+        "text": "   * Gets a vulnerability assessment scan record of a database.\n   */\n  get is SqlVulnerabilityAssessmentScanResultOps.Read<\n    SqlVulnerabilityAssessmentScanResults,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/scans/{scanId}/scanResults/{scanResultId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+          "line": 97,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+          "line": 103,
+          "column": 5
+        },
+        {
+          "httpName": "scanId",
+          "authoredPropertyName": "scanId",
+          "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+          "line": 109,
+          "column": 5
+        },
+        {
+          "httpName": "scanResultId",
+          "authoredPropertyName": "scanResultId",
+          "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+          "line": 116,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanResults.tsp",
+        "line": 137,
+        "column": 7,
+        "firstLine": 135,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'systemDatabaseName' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+      "line": 130,
+      "column": 7,
+      "operation": "Microsoft.Sql.SqlVulnerabilityAssessmentScans.get",
+      "operationSource": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+        "line": 123,
+        "column": 3,
+        "firstLine": 121,
+        "text": "   * Get a system database vulnerability assessment scan record.\n   */\n  get is SqlVulnerabilityAssessmentScanOps.Read<\n    SqlVulnerabilityAssessmentScanRecord,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/sqlVulnerabilityAssessments/{vulnerabilityAssessmentName}/scans/{scanId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+          "line": 95,
+          "column": 5
+        },
+        {
+          "httpName": "vulnerabilityAssessmentName",
+          "authoredPropertyName": "vulnerabilityAssessmentName",
+          "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+          "line": 101,
+          "column": 5
+        },
+        {
+          "httpName": "scanId",
+          "authoredPropertyName": "scanId",
+          "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+          "line": 109,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "systemDatabaseName",
+      "authoredPropertyName": "systemDatabaseName",
+      "sourceExcerpt": {
+        "sourceFile": "SqlVulnerabilityAssessmentScanRecord.tsp",
+        "line": 130,
+        "column": 7,
+        "firstLine": 128,
+        "text": "       */\n      @query(\"systemDatabaseName\")\n      systemDatabaseName: VulnerabilityAssessmentSystemDatabaseName;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ManagedInstance.tsp",
+      "line": 56,
+      "column": 7,
+      "operation": "Microsoft.Sql.ManagedInstances.get",
+      "operationSource": {
+        "sourceFile": "ManagedInstance.tsp",
+        "line": 49,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ManagedInstance.tsp",
+        "line": 49,
+        "column": 3,
+        "firstLine": 47,
+        "text": "  @tag(\"ManagedInstances\")\n  @Azure.ResourceManager.Legacy.feature(Features.ManagedInstances)\n  get is ArmResourceRead<\n    ManagedInstance,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "managedInstanceName",
+          "authoredPropertyName": "managedInstanceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ManagedInstance.tsp",
+        "line": 56,
+        "column": 7,
+        "firstLine": 54,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecoverableDatabase.tsp",
+      "line": 44,
+      "column": 7,
+      "operation": "Microsoft.Sql.RecoverableDatabases.get",
+      "operationSource": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 37,
+        "column": 3,
+        "firstLine": 35,
+        "text": "   * Gets a recoverable database.\n   */\n  get is ArmResourceRead<\n    RecoverableDatabase,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/recoverableDatabases/{databaseName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "databaseName",
+          "authoredPropertyName": "databaseName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 44,
+        "column": 7,
+        "firstLine": 42,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RecoverableDatabase.tsp",
+      "line": 50,
+      "column": 7,
+      "operation": "Microsoft.Sql.RecoverableDatabases.get",
+      "operationSource": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 37,
+        "column": 3,
+        "firstLine": 35,
+        "text": "   * Gets a recoverable database.\n   */\n  get is ArmResourceRead<\n    RecoverableDatabase,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/recoverableDatabases/{databaseName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "databaseName",
+          "authoredPropertyName": "databaseName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "RecoverableDatabase.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RestorableDroppedDatabase.tsp",
+      "line": 61,
+      "column": 7,
+      "operation": "Microsoft.Sql.RestorableDroppedDatabases.get",
+      "operationSource": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 54,
+        "column": 3,
+        "firstLine": 52,
+        "text": "   * Gets a restorable dropped database.\n   */\n  get is ArmResourceRead<\n    RestorableDroppedDatabase,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/restorableDroppedDatabases/{restorableDroppedDatabaseId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "restorableDroppedDatabaseId",
+          "authoredPropertyName": "restorableDroppedDatabaseId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 61,
+        "column": 7,
+        "firstLine": 59,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RestorableDroppedDatabase.tsp",
+      "line": 67,
+      "column": 7,
+      "operation": "Microsoft.Sql.RestorableDroppedDatabases.get",
+      "operationSource": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 54,
+        "column": 3,
+        "firstLine": 52,
+        "text": "   * Gets a restorable dropped database.\n   */\n  get is ArmResourceRead<\n    RestorableDroppedDatabase,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Sql",
+      "interfaceNamespace": "Microsoft.Sql",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/restorableDroppedDatabases/{restorableDroppedDatabaseId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "serverName",
+          "authoredPropertyName": "serverName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "restorableDroppedDatabaseId",
+          "authoredPropertyName": "restorableDroppedDatabaseId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "RestorableDroppedDatabase.tsp",
+        "line": 67,
+        "column": 7,
+        "firstLine": 65,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

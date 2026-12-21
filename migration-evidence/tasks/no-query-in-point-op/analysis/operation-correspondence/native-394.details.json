@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery",
+  "apiVersion": "2026-11-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "782a6e00afa3ddc9a08cd37769f3326c060500f3c00c7bf8d477c169793f445d",
+  "observedSha256": "47db45689e0fa7919501c326935f2715f00c3e36c8d89fd4589524073d49c8a4",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.RecoveryServices",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 58,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Fabric.tsp",
+      "line": 77,
+      "column": 7,
+      "operation": "Microsoft.RecoveryServices.Fabrics.get",
+      "operationSource": {
+        "sourceFile": "Fabric.tsp",
+        "line": 70,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Fabric.tsp",
+        "line": 70,
+        "column": 3,
+        "firstLine": 68,
+        "text": "   */\n  @summary(\"Gets the details of an ASR fabric.\")\n  get is ArmResourceRead<\n    Fabric,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.RecoveryServices",
+      "interfaceNamespace": "Microsoft.RecoveryServices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{resourceName}/replicationFabrics/{fabricName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "fabricName",
+          "authoredPropertyName": "fabricName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Fabric.tsp",
+        "line": 77,
+        "column": 7,
+        "firstLine": 75,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n    },\n    Error = never"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteOption' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "MigrationItem.tsp",
+      "line": 84,
+      "column": 7,
+      "operation": "Microsoft.RecoveryServices.MigrationItems.delete",
+      "operationSource": {
+        "sourceFile": "MigrationItem.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "MigrationItem.tsp",
+        "line": 77,
+        "column": 3,
+        "firstLine": 75,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Delete the migration item.\")\n  delete is ArmResourceDeleteWithoutOkAsync<\n    MigrationItem,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.RecoveryServices",
+      "interfaceNamespace": "Microsoft.RecoveryServices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/vaults/{resourceName}/replicationFabrics/{fabricName}/replicationProtectionContainers/{protectionContainerName}/replicationMigrationItems/{migrationItemName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "fabricName",
+          "authoredPropertyName": "fabricName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "protectionContainerName",
+          "authoredPropertyName": "protectionContainerName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "migrationItemName",
+          "authoredPropertyName": "migrationItemName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteOption",
+      "authoredPropertyName": "deleteOption",
+      "sourceExcerpt": {
+        "sourceFile": "MigrationItem.tsp",
+        "line": 84,
+        "column": 7,
+        "firstLine": 82,
+        "text": "       */\n      @query(\"deleteOption\")\n      deleteOption?: string;\n    },\n    Error = never"
+      }
+    }
+  ]
+}

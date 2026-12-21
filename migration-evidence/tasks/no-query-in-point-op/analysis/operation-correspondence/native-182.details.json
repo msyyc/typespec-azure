@@ -1,0 +1,1380 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+  "apiVersion": "2026-04-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "7f1fb6d385a1e01cf57de326412bf146b7db51abb94f402f49bc1109a35ab032",
+  "observedSha256": "405487dbc95b1491d9bf6ab4d2160ad3e9e7877d47a46c554eb748ec15d4d48a",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Compute",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 52,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 22,
+  "preSuppressionCount": 22,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 93,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 86,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 86,
+        "column": 3,
+        "firstLine": 84,
+        "text": "   */\n  @tag(\"VirtualMachineScaleSets\")\n  get is ComputeResourceRead<\n    VirtualMachineScaleSet,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 93,
+        "column": 7,
+        "firstLine": 91,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: ExpandTypesForGetVMScaleSets;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'forceDeletion' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 160,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.delete",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 153,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 153,
+        "column": 3,
+        "firstLine": 151,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-response-body\" \"For backward compatibility\"\n  @tag(\"VirtualMachineScaleSets\")\n  delete is ComputeResourceDeleteAsync<\n    VirtualMachineScaleSet,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "forceDeletion",
+      "authoredPropertyName": "forceDeletion",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 160,
+        "column": 7,
+        "firstLine": 158,
+        "text": "       */\n      @query(\"forceDeletion\")\n      forceDeletion?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetExtension.tsp",
+      "line": 64,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetExtensions.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetExtension.tsp",
+        "line": 57,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetExtension.tsp",
+        "line": 57,
+        "column": 3,
+        "firstLine": 55,
+        "text": "   * The operation to get the extension.\n   */\n  get is ComputeResourceRead<\n    VirtualMachineScaleSetExtension,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/extensions/{vmssExtensionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "vmssExtensionName",
+          "authoredPropertyName": "vmssExtensionName",
+          "sourceFile": "VirtualMachineScaleSetExtension.tsp",
+          "line": 49,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetExtension.tsp",
+        "line": 64,
+        "column": 7,
+        "firstLine": 62,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetVM.tsp",
+      "line": 117,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMS.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 110,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 110,
+        "column": 3,
+        "firstLine": 108,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"VirtualMachineScaleSetVMs_Get\")\n  get is ComputeResourceRead<\n    VirtualMachineScaleSetVM,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 117,
+        "column": 7,
+        "firstLine": 115,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'forceDeletion' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetVM.tsp",
+      "line": 166,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMS.delete",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 159,
+        "column": 3,
+        "firstLine": 157,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-response-body\" \"For backward compatibility\"\n  @operationId(\"VirtualMachineScaleSetVMs_Delete\")\n  delete is ComputeResourceDeleteAsync<\n    VirtualMachineScaleSetVM,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "forceDeletion",
+      "authoredPropertyName": "forceDeletion",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 166,
+        "column": 7,
+        "firstLine": 164,
+        "text": "       */\n      @query(\"forceDeletion\")\n      forceDeletion?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetVMExtension.tsp",
+      "line": 104,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMExtensions.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetVMExtension.tsp",
+        "line": 97,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVMExtension.tsp",
+        "line": 97,
+        "column": 3,
+        "firstLine": 95,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"VirtualMachineScaleSetVMExtensions_Get\")\n  get is ComputeResourceRead<\n    VirtualMachineScaleSetVMExtension,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}/extensions/{vmExtensionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "vmExtensionName",
+          "authoredPropertyName": "vmExtensionName",
+          "sourceFile": "VirtualMachineScaleSetVMExtension.tsp",
+          "line": 57,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVMExtension.tsp",
+        "line": 104,
+        "column": 7,
+        "firstLine": 102,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 88,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 81,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 81,
+        "column": 3,
+        "firstLine": 79,
+        "text": "   * Retrieves information about the model view or the instance view of a virtual machine.\n   */\n  get is ComputeResourceRead<\n    VirtualMachine,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 88,
+        "column": 7,
+        "firstLine": 86,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'forceDeletion' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 153,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.delete",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 146,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 146,
+        "column": 3,
+        "firstLine": 144,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"For backward compatibility\"\n  #suppress \"@azure-tools/typespec-azure-core/no-response-body\" \"For backward compatibility\"\n  delete is ComputeResourceDeleteAsync<\n    VirtualMachine,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "forceDeletion",
+      "authoredPropertyName": "forceDeletion",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 153,
+        "column": 7,
+        "firstLine": 151,
+        "text": "       */\n      @query(\"forceDeletion\")\n      forceDeletion?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineExtension.tsp",
+      "line": 66,
+      "column": 7,
+      "operation": "Compute.VirtualMachineExtensions.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineExtension.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineExtension.tsp",
+        "line": 59,
+        "column": 3,
+        "firstLine": 57,
+        "text": "   * The operation to get the extension.\n   */\n  get is ComputeResourceRead<\n    VirtualMachineExtension,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/extensions/{vmExtensionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "vmExtensionName",
+          "authoredPropertyName": "vmExtensionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineExtension.tsp",
+        "line": 66,
+        "column": 7,
+        "firstLine": 64,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'includeColocationStatus' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProximityPlacementGroup.tsp",
+      "line": 40,
+      "column": 7,
+      "operation": "Compute.ProximityPlacementGroups.get",
+      "operationSource": {
+        "sourceFile": "ProximityPlacementGroup.tsp",
+        "line": 33,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProximityPlacementGroup.tsp",
+        "line": 33,
+        "column": 3,
+        "firstLine": 31,
+        "text": "   * Retrieves information about a proximity placement group .\n   */\n  get is ComputeResourceRead<\n    ProximityPlacementGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/proximityPlacementGroups/{proximityPlacementGroupName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "proximityPlacementGroupName",
+          "authoredPropertyName": "proximityPlacementGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "includeColocationStatus",
+      "authoredPropertyName": "includeColocationStatus",
+      "sourceExcerpt": {
+        "sourceFile": "ProximityPlacementGroup.tsp",
+        "line": 40,
+        "column": 7,
+        "firstLine": 38,
+        "text": "       */\n      @query(\"includeColocationStatus\")\n      includeColocationStatus?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DedicatedHostGroup.tsp",
+      "line": 40,
+      "column": 7,
+      "operation": "Compute.DedicatedHostGroups.get",
+      "operationSource": {
+        "sourceFile": "DedicatedHostGroup.tsp",
+        "line": 33,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DedicatedHostGroup.tsp",
+        "line": 33,
+        "column": 3,
+        "firstLine": 31,
+        "text": "   * Retrieves information about a dedicated host group.\n   */\n  get is ComputeResourceRead<\n    DedicatedHostGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/hostGroups/{hostGroupName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "hostGroupName",
+          "authoredPropertyName": "hostGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DedicatedHostGroup.tsp",
+        "line": 40,
+        "column": 7,
+        "firstLine": 38,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DedicatedHost.tsp",
+      "line": 48,
+      "column": 7,
+      "operation": "Compute.DedicatedHosts.get",
+      "operationSource": {
+        "sourceFile": "DedicatedHost.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DedicatedHost.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   */\n  @tag(\"DedicatedHosts\")\n  get is ComputeResourceRead<\n    DedicatedHost,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/hostGroups/{hostGroupName}/hosts/{hostName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "hostGroupName",
+          "authoredPropertyName": "hostGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "hostName",
+          "authoredPropertyName": "hostName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DedicatedHost.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Image.tsp",
+      "line": 44,
+      "column": 7,
+      "operation": "Compute.Images.get",
+      "operationSource": {
+        "sourceFile": "Image.tsp",
+        "line": 37,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Image.tsp",
+        "line": 37,
+        "column": 3,
+        "firstLine": 35,
+        "text": "   * Gets an image.\n   */\n  get is ComputeResourceRead<\n    Image,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/images/{imageName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "imageName",
+          "authoredPropertyName": "imageName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "Image.tsp",
+        "line": 44,
+        "column": 7,
+        "firstLine": 42,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RestorePointCollection.tsp",
+      "line": 39,
+      "column": 7,
+      "operation": "Compute.RestorePointCollections.get",
+      "operationSource": {
+        "sourceFile": "RestorePointCollection.tsp",
+        "line": 32,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RestorePointCollection.tsp",
+        "line": 32,
+        "column": 3,
+        "firstLine": 30,
+        "text": "   * The operation to get the restore point collection.\n   */\n  get is ComputeResourceRead<\n    RestorePointCollection,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/restorePointCollections/{restorePointCollectionName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "restorePointCollectionName",
+          "authoredPropertyName": "restorePointCollectionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RestorePointCollection.tsp",
+        "line": 39,
+        "column": 7,
+        "firstLine": 37,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: RestorePointCollectionExpandOptions;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "RestorePoint.tsp",
+      "line": 41,
+      "column": 7,
+      "operation": "Compute.RestorePoints.get",
+      "operationSource": {
+        "sourceFile": "RestorePoint.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RestorePoint.tsp",
+        "line": 34,
+        "column": 3,
+        "firstLine": 32,
+        "text": "   * The operation to get the restore point.\n   */\n  get is ComputeResourceRead<\n    RestorePoint,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/restorePointCollections/{restorePointCollectionName}/restorePoints/{restorePointName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "restorePointCollectionName",
+          "authoredPropertyName": "restorePointCollectionName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "restorePointName",
+          "authoredPropertyName": "restorePointName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "RestorePoint.tsp",
+        "line": 41,
+        "column": 7,
+        "firstLine": 39,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: RestorePointExpandOptions;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "CapacityReservationGroup.tsp",
+      "line": 40,
+      "column": 7,
+      "operation": "Compute.CapacityReservationGroups.get",
+      "operationSource": {
+        "sourceFile": "CapacityReservationGroup.tsp",
+        "line": 33,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CapacityReservationGroup.tsp",
+        "line": 33,
+        "column": 3,
+        "firstLine": 31,
+        "text": "   * The operation that retrieves information about a capacity reservation group.\n   */\n  get is ComputeResourceRead<\n    CapacityReservationGroup,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/capacityReservationGroups/{capacityReservationGroupName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "capacityReservationGroupName",
+          "authoredPropertyName": "capacityReservationGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "CapacityReservationGroup.tsp",
+        "line": 40,
+        "column": 7,
+        "firstLine": 38,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: CapacityReservationGroupInstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "CapacityReservation.tsp",
+      "line": 50,
+      "column": 7,
+      "operation": "Compute.CapacityReservations.get",
+      "operationSource": {
+        "sourceFile": "CapacityReservation.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CapacityReservation.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "   */\n  @tag(\"CapacityReservations\")\n  get is ComputeResourceRead<\n    CapacityReservation,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/capacityReservationGroups/{capacityReservationGroupName}/capacityReservations/{capacityReservationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "capacityReservationGroupName",
+          "authoredPropertyName": "capacityReservationGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "capacityReservationName",
+          "authoredPropertyName": "capacityReservationName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "CapacityReservation.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: CapacityReservationInstanceViewTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "InterconnectBlock.tsp",
+      "line": 55,
+      "column": 7,
+      "operation": "Compute.InterconnectBlocks.get",
+      "operationSource": {
+        "sourceFile": "InterconnectBlock.tsp",
+        "line": 48,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "InterconnectBlock.tsp",
+        "line": 48,
+        "column": 3,
+        "firstLine": 46,
+        "text": "   * Retrieves information about an Interconnect Block.\n   */\n  get is ComputeResourceRead<\n    InterconnectBlock,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/interconnectBlocks/{interconnectBlockName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "interconnectBlockName",
+          "authoredPropertyName": "interconnectBlockName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "InterconnectBlock.tsp",
+        "line": 55,
+        "column": 7,
+        "firstLine": 53,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: InterconnectBlockExpandTypes;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineRunCommand.tsp",
+      "line": 69,
+      "column": 7,
+      "operation": "Compute.VirtualMachineRunCommands.getByVirtualMachine",
+      "operationSource": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 62,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 62,
+        "column": 3,
+        "firstLine": 60,
+        "text": "   * The operation to get the run command.\n   */\n  getByVirtualMachine is VirtualMachineRunCommandOps.Read<\n    VirtualMachineRunCommand,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/runCommands/{runCommandName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "runCommandName",
+          "authoredPropertyName": "runCommandName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 69,
+        "column": 7,
+        "firstLine": 67,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineRunCommand.tsp",
+      "line": 170,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMRunCommands.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 163,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 163,
+        "column": 3,
+        "firstLine": 161,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"VirtualMachineScaleSetVMRunCommands_Get\")\n  get is VirtualMachineScaleSetVMRunCommandOps.Read<\n    VirtualMachineRunCommand,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}/runCommands/{runCommandName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "runCommandName",
+          "authoredPropertyName": "runCommandName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineRunCommand.tsp",
+        "line": 170,
+        "column": 7,
+        "firstLine": 168,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+      "line": 61,
+      "column": 7,
+      "operation": "Compute.VirtualMachineDiagnosticRunCommands.getByVirtualMachine",
+      "operationSource": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 54,
+        "column": 3,
+        "firstLine": 52,
+        "text": "   */\n  @added(Versions.v2026_04_01)\n  getByVirtualMachine is VirtualMachineDiagnosticRunCommandOps.Read<\n    VirtualMachineDiagnosticRunCommand,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/diagnosticRunCommands/{runCommandName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "runCommandName",
+          "authoredPropertyName": "runCommandName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 61,
+        "column": 7,
+        "firstLine": 59,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+      "line": 149,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMDiagnosticRunCommands.get",
+      "operationSource": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 142,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 142,
+        "column": 3,
+        "firstLine": 140,
+        "text": "  @added(Versions.v2026_04_01)\n  @operationId(\"VirtualMachineScaleSetVMDiagnosticRunCommands_Get\")\n  get is VirtualMachineScaleSetVMDiagnosticRunCommandOps.Read<\n    VirtualMachineDiagnosticRunCommand,\n    Parameters = {"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}/diagnosticRunCommands/{runCommandName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "runCommandName",
+          "authoredPropertyName": "runCommandName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineDiagnosticRunCommand.tsp",
+        "line": 149,
+        "column": 7,
+        "firstLine": 147,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+  "apiVersion": "2022-11-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "db3dbecfb493dded7634a4467a67f09e06251142b62824927ad91ebb10bb96a2",
+  "observedSha256": "bd5f526444cf38cb1b81b2d025bb30a8219e7dfefa204368779c00e2277c9a24",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Reservations",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 35,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 2,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ReservationResponse.tsp",
+      "line": 67,
+      "column": 7,
+      "operation": "Reservations.ReservationResponses.get",
+      "operationSource": {
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 59,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 59,
+        "column": 3,
+        "firstLine": 57,
+        "text": "  @summary(\"Get `Reservation` details.\")\n  @tag(\"Reservation\")\n  get is ArmResourceRead<\n    ReservationResponse,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Reservations",
+      "interfaceNamespace": "Reservations",
+      "httpPath": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}",
+      "pathParameters": [
+        {
+          "httpName": "reservationOrderId",
+          "authoredPropertyName": "reservationOrderId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "reservationId",
+          "authoredPropertyName": "reservationId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ReservationResponse.tsp",
+        "line": 67,
+        "column": 7,
+        "firstLine": 65,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ReservationOrderResponse.tsp",
+      "line": 46,
+      "column": 7,
+      "operation": "Reservations.ReservationOrderResponses.get",
+      "operationSource": {
+        "sourceFile": "ReservationOrderResponse.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ReservationOrderResponse.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "  @summary(\"Get a specific `ReservationOrder`.\")\n  @tag(\"Reservation\")\n  get is ArmResourceRead<\n    ReservationOrderResponse,\n    BaseParameters = Azure.ResourceManager.Foundations.TenantBaseParameters,"
+      },
+      "operationNamespace": "Reservations",
+      "interfaceNamespace": "Reservations",
+      "httpPath": "/providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}",
+      "pathParameters": [
+        {
+          "httpName": "reservationOrderId",
+          "authoredPropertyName": "reservationOrderId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ReservationOrderResponse.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = Error"
+      }
+    }
+  ]
+}

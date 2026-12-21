@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+  "apiVersion": "2026-11-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "d098c12c30fabe0cba466e5bcfcdeafdccac5bfba07bf84eacc0eec1982cfb33",
+  "observedSha256": "0a8d632041b56df0fed40138008e68f55dc4179740a93b98fe6948251cc6518f",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Devices",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 38,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 9,
+  "preSuppressionCount": 9,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.name' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 51,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.name",
+      "authoredPropertyName": "certificate.name",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 51,
+        "column": 3,
+        "firstLine": 49,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/casing-style\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @query(\"certificate.name\")\n  `certificate.name`?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.rawBytes' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 124,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.rawBytes",
+      "authoredPropertyName": "certificateRawBytes",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 124,
+        "column": 7,
+        "firstLine": 122,
+        "text": "       */\n      @query(\"certificate.rawBytes\")\n      certificateRawBytes?: bytes;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.isVerified' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 130,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.isVerified",
+      "authoredPropertyName": "certificateIsVerified",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 130,
+        "column": 7,
+        "firstLine": 128,
+        "text": "       */\n      @query(\"certificate.isVerified\")\n      certificateIsVerified?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.purpose' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 136,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.purpose",
+      "authoredPropertyName": "certificatePurpose",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 136,
+        "column": 7,
+        "firstLine": 134,
+        "text": "       */\n      @query(\"certificate.purpose\")\n      certificatePurpose?: CertificatePurpose;\n\n      ...CertificateNameQuery3;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.created' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 60,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.created",
+      "authoredPropertyName": "certificateCreated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery3.certificateCreated retain the certificate.created query parameter for wire compatibility.\"\n  @query(\"certificate.created\")\n  certificateCreated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.lastUpdated' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 69,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.lastUpdated",
+      "authoredPropertyName": "certificateLastUpdated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 69,
+        "column": 3,
+        "firstLine": 67,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery4.certificateLastUpdated retain the certificate.lastUpdated query parameter for wire compatibility.\"\n  @query(\"certificate.lastUpdated\")\n  certificateLastUpdated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.hasPrivateKey' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 145,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.hasPrivateKey",
+      "authoredPropertyName": "certificateHasPrivateKey",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 145,
+        "column": 7,
+        "firstLine": 143,
+        "text": "       */\n      @query(\"certificate.hasPrivateKey\")\n      certificateHasPrivateKey?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'certificate.nonce' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 151,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.delete",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "   * Deletes the specified certificate associated with the Provisioning Service\n   */\n  delete is ArmResourceDeleteSync<\n    CertificateResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "delete",
+      "queryName": "certificate.nonce",
+      "authoredPropertyName": "certificateNonce",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 151,
+        "column": 7,
+        "firstLine": 149,
+        "text": "       */\n      @query(\"certificate.nonce\")\n      certificateNonce?: string;\n    },\n    Error = ErrorDetails"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'asyncinfo' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProvisioningServiceDescription.tsp",
+      "line": 93,
+      "column": 3,
+      "operation": "Microsoft.Devices.ProvisioningServiceDescriptionOperations.getOperationResult",
+      "operationSource": {
+        "sourceFile": "ProvisioningServiceDescription.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProvisioningServiceDescription.tsp",
+        "line": 101,
+        "column": 3,
+        "firstLine": 99,
+        "text": "   * Gets the status of a long running operation, such as create, update or delete a provisioning service.\n   */\n  getOperationResult is ProvisioningServiceDescriptionOperationOps.Read<\n    ProvisioningServiceDescription,\n    Parameters = GetOperationResultParameters,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/operationresults/{operationId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "ProvisioningServiceDescription.tsp",
+          "line": 75,
+          "column": 9
+        },
+        {
+          "httpName": "operationId",
+          "authoredPropertyName": "operationId",
+          "sourceFile": "ProvisioningServiceDescription.tsp",
+          "line": 83,
+          "column": 9
+        }
+      ],
+      "verb": "get",
+      "queryName": "asyncinfo",
+      "authoredPropertyName": "asyncinfo",
+      "sourceExcerpt": {
+        "sourceFile": "ProvisioningServiceDescription.tsp",
+        "line": 93,
+        "column": 3,
+        "firstLine": 91,
+        "text": "   */\n  @query(\"asyncinfo\")\n  asyncinfo: string = \"true\";\n};\n"
+      }
+    }
+  ]
+}

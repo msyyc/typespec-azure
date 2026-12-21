@@ -1,0 +1,77 @@
+
+ RUN  v5.1.2 <native>/packages/typespec-azure-resource-manager
+
+ ❯ test/rules/no-query-in-point-op.test.ts (14 tests | 3 failed) 12651ms
+   × reports an extra query parameter once for a project operation template alias 716ms
+   × reports an extra query parameter once for an ArmResourceRead alias 776ms
+   × retains a diagnostic per alias sharing one operation template instantiation 677ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/rules/no-query-in-point-op.test.ts > reports an extra query parameter once for a project operation template alias
+AssertionError: Expected 1 diagnostics but found 2:
+ Z:/test/main.tsp:24:39 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+Z:/test/main.tsp:24:39 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-point-op.test.ts:235:3
+    233|
+    234| it("reports an extra query parameter once for a project operation temp…
+    235|   await tester
+       |   ^
+    236|     .expect(
+    237|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  test/rules/no-query-in-point-op.test.ts > reports an extra query parameter once for an ArmResourceRead alias
+AssertionError: Expected 1 diagnostics but found 2:
+ Z:/test/main.tsp:21:28 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+Z:/test/main.tsp:21:28 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-point-op.test.ts:288:3
+    286|
+    287| it("reports an extra query parameter once for an ArmResourceRead alias…
+    288|   await tester
+       |   ^
+    289|     .expect(
+    290|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  test/rules/no-query-in-point-op.test.ts > retains a diagnostic per alias sharing one operation template instantiation
+AssertionError: Expected 2 diagnostics but found 3:
+ Z:/test/main.tsp:24:28 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+Z:/test/main.tsp:24:28 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+Z:/test/main.tsp:24:28 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-point-op: Query parameter 'expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-point-op.test.ts:359:3
+    357|
+    358| it("retains a diagnostic per alias sharing one operation template inst…
+    359|   await tester
+       |   ^
+    360|     .expect(
+    361|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 11 passed (14)
+   Start at  17:42:41
+   Duration  17.02s (tests 77%, import 15%, transform 8%)
+
+undefined
+<native>\packages\typespec-azure-resource-manager:
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command failed with exit code 1: vitest run test/rules/no-query-in-point-op.test.ts --hookTimeout 25000

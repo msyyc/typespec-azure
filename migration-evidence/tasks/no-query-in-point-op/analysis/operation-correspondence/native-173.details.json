@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration",
+  "apiVersion": "2024-11-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "a320cedbcd027dbedb5366e3d1e4da7a5f95906c2ca9064526b933a302a4f0e8",
+  "observedSha256": "8c566b49a749da034bf354f05678810af6b0acf164930f94c3f0fc0334f480de",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.CertificateRegistration",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 34,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 3,
+  "preSuppressionCount": 3,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'startTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 39,
+      "column": 3,
+      "operation": "Microsoft.CertificateRegistration.CertificateOrdersDiagnostics.getAppServiceCertificateOrderDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "   * Description for Microsoft.CertificateRegistration call to get a detector response from App Lens.\n   */\n  getAppServiceCertificateOrderDetectorResponse is ArmResourceRead<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.CertificateRegistration",
+      "interfaceNamespace": "Microsoft.CertificateRegistration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "certificateOrderName",
+          "authoredPropertyName": "certificateOrderName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   */\n  @query(\"startTime\")\n  startTime?: utcDateTime;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'endTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 45,
+      "column": 3,
+      "operation": "Microsoft.CertificateRegistration.CertificateOrdersDiagnostics.getAppServiceCertificateOrderDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "   * Description for Microsoft.CertificateRegistration call to get a detector response from App Lens.\n   */\n  getAppServiceCertificateOrderDetectorResponse is ArmResourceRead<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.CertificateRegistration",
+      "interfaceNamespace": "Microsoft.CertificateRegistration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "certificateOrderName",
+          "authoredPropertyName": "certificateOrderName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 45,
+        "column": 3,
+        "firstLine": 43,
+        "text": "   */\n  @query(\"endTime\")\n  endTime?: utcDateTime;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'timeGrain' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DetectorResponse.tsp",
+      "line": 52,
+      "column": 3,
+      "operation": "Microsoft.CertificateRegistration.CertificateOrdersDiagnostics.getAppServiceCertificateOrderDetectorResponse",
+      "operationSource": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "   * Description for Microsoft.CertificateRegistration call to get a detector response from App Lens.\n   */\n  getAppServiceCertificateOrderDetectorResponse is ArmResourceRead<\n    DetectorResponse,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.CertificateRegistration",
+      "interfaceNamespace": "Microsoft.CertificateRegistration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.CertificateRegistration/certificateOrders/{certificateOrderName}/detectors/{detectorName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "certificateOrderName",
+          "authoredPropertyName": "certificateOrderName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorResponse.tsp",
+        "line": 52,
+        "column": 3,
+        "firstLine": 50,
+        "text": "  @pattern(\"PT[1-9][0-9]+[SMH]\")\n  @query(\"timeGrain\")\n  timeGrain?: string;\n};\n"
+      }
+    }
+  ]
+}

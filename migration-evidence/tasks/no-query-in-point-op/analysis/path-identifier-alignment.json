@@ -1,0 +1,704 @@
+{
+  "status": "passed",
+  "pairs": 14,
+  "unmatchedContextsAfterAlignment": 0,
+  "all218ContextsMatched": true,
+  "alignmentPolicy": "Only path-slot identifiers ignored for this query-policy correspondence. All literal segments/case, project, GET and serialized query name preserved. Raw routes and actual parameter declarations retained. No source/runtime/SDK change.",
+  "predicateEvidence": "Both pinned Swagger utility and native point-path regexp accept {[^/]+} without interpreting identifier spelling.",
+  "pairsEvidence": [
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Labs_Get",
+      "swaggerPathDeclarations": ["name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.Labs.get",
+      "nativePathDeclarations": ["labName", "resourceGroupName", "subscriptionId"],
+      "nativeOperationSource": {
+        "sourceFile": "Lab.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "Lab.tsp",
+        "line": 45,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "Lab.tsp",
+        "line": 45,
+        "column": 7,
+        "firstLine": 43,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Lab.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   * Get lab.\n   */\n  get is ArmResourceRead<\n    Lab,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/artifactsources/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "ArtifactSources_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.ArtifactSources.get",
+      "nativePathDeclarations": [
+        "artifactSourceName",
+        "labName",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 48,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ArtifactSource.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get artifact source.\n   */\n  get is ArmResourceRead<\n    ArtifactSource,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/artifactsources/{}/armtemplates/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/armtemplates/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/armtemplates/{armTemplateName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "ArmTemplates_Get",
+      "swaggerPathDeclarations": [
+        "artifactSourceName",
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.ArmTemplates.get",
+      "nativePathDeclarations": [
+        "armTemplateName",
+        "artifactSourceName",
+        "labName",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 48,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ArmTemplate.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get azure resource manager template.\n   */\n  get is ArmResourceRead<\n    ArmTemplate,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/artifactsources/{}/artifacts/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/artifacts/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/artifactsources/{artifactSourceName}/artifacts/{artifactName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Artifacts_Get",
+      "swaggerPathDeclarations": [
+        "artifactSourceName",
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.Artifacts.get",
+      "nativePathDeclarations": [
+        "artifactName",
+        "artifactSourceName",
+        "labName",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "Artifact.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "Artifact.tsp",
+        "line": 48,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "Artifact.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Artifact.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get artifact.\n   */\n  get is ArmResourceRead<\n    Artifact,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/costs/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/costs/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/costs/{costName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Costs_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.Costs.get",
+      "nativePathDeclarations": ["costName", "labName", "resourceGroupName", "subscriptionId"],
+      "nativeOperationSource": {
+        "sourceFile": "LabCost.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "LabCost.tsp",
+        "line": 49,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "LabCost.tsp",
+        "line": 49,
+        "column": 7,
+        "firstLine": 47,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LabCost.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"Costs_Get\")\n  get is ArmResourceRead<\n    LabCost,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/formulas/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/formulas/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/formulas/{formulaName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Formulas_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.Formulas.get",
+      "nativePathDeclarations": ["formulaName", "labName", "resourceGroupName", "subscriptionId"],
+      "nativeOperationSource": {
+        "sourceFile": "Formula.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "Formula.tsp",
+        "line": 46,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "Formula.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Formula.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get formula.\n   */\n  get is ArmResourceRead<\n    Formula,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/notificationchannels/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/notificationchannels/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/notificationchannels/{notificationChannelName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "NotificationChannels_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.NotificationChannels.get",
+      "nativePathDeclarations": [
+        "labName",
+        "notificationChannelName",
+        "resourceGroupName",
+        "subscriptionId"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 48,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "NotificationChannel.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get notification channel.\n   */\n  get is ArmResourceRead<\n    NotificationChannel,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/users/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Users_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.Users.get",
+      "nativePathDeclarations": ["labName", "resourceGroupName", "subscriptionId", "userName"],
+      "nativeOperationSource": {
+        "sourceFile": "User.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "User.tsp",
+        "line": 46,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "User.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "User.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get user profile.\n   */\n  get is ArmResourceRead<\n    User,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/users/{}/disks/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/disks/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/disks/{diskName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Disks_Get",
+      "swaggerPathDeclarations": [
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.Disks.get",
+      "nativePathDeclarations": [
+        "diskName",
+        "labName",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "Disk.tsp",
+        "line": 38,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "Disk.tsp",
+        "line": 45,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "Disk.tsp",
+        "line": 45,
+        "column": 7,
+        "firstLine": 43,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Disk.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "   * Get disk.\n   */\n  get is ArmResourceRead<\n    Disk,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/users/{}/environments/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/environments/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/environments/{environmentName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Environments_Get",
+      "swaggerPathDeclarations": [
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.Environments.get",
+      "nativePathDeclarations": [
+        "environmentName",
+        "labName",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 50,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DtlEnvironment.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is ArmResourceRead<\n    DtlEnvironment,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/users/{}/secrets/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/secrets/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/secrets/{secretName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "Secrets_Get",
+      "swaggerPathDeclarations": [
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.Secrets.get",
+      "nativePathDeclarations": [
+        "labName",
+        "resourceGroupName",
+        "secretName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "Secret.tsp",
+        "line": 39,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "Secret.tsp",
+        "line": 46,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "Secret.tsp",
+        "line": 46,
+        "column": 7,
+        "firstLine": 44,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Secret.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "   * Get secret.\n   */\n  get is ArmResourceRead<\n    Secret,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/users/{}/servicefabrics/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/servicefabrics/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/users/{userName}/servicefabrics/{serviceFabricName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "ServiceFabrics_Get",
+      "swaggerPathDeclarations": [
+        "labName",
+        "name",
+        "resourceGroupName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperation": "Microsoft.DevTestLab.ServiceFabrics.get",
+      "nativePathDeclarations": [
+        "labName",
+        "resourceGroupName",
+        "serviceFabricName",
+        "subscriptionId",
+        "userName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 48,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 48,
+        "column": 7,
+        "firstLine": 46,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ServiceFabric.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "   * Get service fabric.\n   */\n  get is ArmResourceRead<\n    ServiceFabric,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/virtualmachines/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualmachines/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualmachines/{virtualMachineName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "VirtualMachines_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.VirtualMachines.get",
+      "nativePathDeclarations": [
+        "labName",
+        "resourceGroupName",
+        "subscriptionId",
+        "virtualMachineName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 50,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 50,
+        "column": 7,
+        "firstLine": 48,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LabVirtualMachine.tsp",
+        "line": 43,
+        "column": 3,
+        "firstLine": 41,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  get is ArmResourceRead<\n    LabVirtualMachine,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    },
+    {
+      "key": [
+        "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+        "/subscriptions/{}/resourceGroups/{}/providers/Microsoft.DevTestLab/labs/{}/virtualnetworks/{}",
+        "get",
+        "$expand"
+      ],
+      "swaggerPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualnetworks/{name}",
+      "nativePath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevTestLab/labs/{labName}/virtualnetworks/{virtualnetworkName}",
+      "swaggerRaw": 1,
+      "nativeReported": 1,
+      "swaggerDocument": "projects/specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs/swagger/stable/2018-09-15/DTL.json",
+      "swaggerOperationId": "VirtualNetworks_Get",
+      "swaggerPathDeclarations": ["labName", "name", "resourceGroupName", "subscriptionId"],
+      "nativeOperation": "Microsoft.DevTestLab.VirtualNetworks.get",
+      "nativePathDeclarations": [
+        "labName",
+        "resourceGroupName",
+        "subscriptionId",
+        "virtualnetworkName"
+      ],
+      "nativeOperationSource": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "nativeQuerySource": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 49,
+        "column": 7,
+        "authoredPropertyName": "$expand"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 49,
+        "column": 7,
+        "firstLine": 47,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualNetwork.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "   * Get virtual network.\n   */\n  get is ArmResourceRead<\n    VirtualNetwork,\n    Parameters = {"
+      },
+      "literalSegmentsIdentical": true
+    }
+  ]
+}

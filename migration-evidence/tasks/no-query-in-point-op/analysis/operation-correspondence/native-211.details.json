@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/databox/resource-manager/Microsoft.DataBox/DataBox",
+  "apiVersion": "2025-07-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "6165ff053f5470476d62876751caf2da03dc3ae402bc1e3abd4c48a07d8eb74e",
+  "observedSha256": "6ffe82f644b838f07341ac5eccc5c4de55c6ffec7cbb39650ba18a2630d10f4d",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.DataBox",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 1,
+  "preSuppressionCount": 1,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "JobResource.tsp",
+      "line": 52,
+      "column": 7,
+      "operation": "Microsoft.DataBox.JobResources.get",
+      "operationSource": {
+        "sourceFile": "JobResource.tsp",
+        "line": 45,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "JobResource.tsp",
+        "line": 45,
+        "column": 3,
+        "firstLine": 43,
+        "text": "   * Gets information about the specified job.\n   */\n  get is ArmResourceRead<\n    JobResource,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataBox",
+      "interfaceNamespace": "Microsoft.DataBox",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataBox/jobs/{jobName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "jobName",
+          "authoredPropertyName": "jobName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "JobResource.tsp",
+        "line": 52,
+        "column": 7,
+        "firstLine": 50,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    },\n    Error = ApiError"
+      }
+    }
+  ]
+}

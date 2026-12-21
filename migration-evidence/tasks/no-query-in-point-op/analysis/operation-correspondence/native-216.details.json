@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+  "apiVersion": "2025-09-01-preview",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "4be5cabb9e09fc27129a3e6ba905c51a333b38968cc38b9e7bbae02049d6ea3d",
+  "observedSha256": "6eabec8a02fc6d8cdcea34d7cabffd61c3a786adf70227bf499d8253025734a6",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.DataMigration",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 44,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 17,
+  "preSuppressionCount": 17,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+      "line": 90,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationCosmosDbMongos.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 83,
+        "column": 3,
+        "firstLine": 81,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  delete is DatabaseMigrationCosmosDbMongoOps.DeleteWithoutOkAsync<\n    DatabaseMigrationCosmosDbMongo,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/databaseAccounts/{targetResourceName}/providers/Microsoft.DataMigration/databaseMigrations/{migrationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "targetResourceName",
+          "authoredPropertyName": "targetResourceName",
+          "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+          "line": 44,
+          "column": 5
+        },
+        {
+          "httpName": "migrationName",
+          "authoredPropertyName": "migrationName",
+          "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+          "line": 57,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 90,
+        "column": 7,
+        "firstLine": 88,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+      "line": 166,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationsMongoToCosmosDbvCoreMongo.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 159,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 159,
+        "column": 3,
+        "firstLine": 157,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  delete is DatabaseMigrationsMongoToCosmosDbvCoreMongoOps.DeleteWithoutOkAsync<\n    DatabaseMigrationCosmosDbMongo,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/mongoClusters/{targetResourceName}/providers/Microsoft.DataMigration/databaseMigrations/{migrationName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "targetResourceName",
+          "authoredPropertyName": "targetResourceName",
+          "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+          "line": 120,
+          "column": 5
+        },
+        {
+          "httpName": "migrationName",
+          "authoredPropertyName": "migrationName",
+          "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+          "line": 133,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationCosmosDbMongo.tsp",
+        "line": 166,
+        "column": 7,
+        "firstLine": 164,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'migrationOperationId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlDb.tsp",
+      "line": 106,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlDbs.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 98,
+        "column": 3,
+        "firstLine": 96,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlDbOps.Read<\n    DatabaseMigrationSqlDb,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{sqlDbInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlDbInstanceName",
+          "authoredPropertyName": "sqlDbInstanceName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 54,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "migrationOperationId",
+      "authoredPropertyName": "migrationOperationId",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 106,
+        "column": 7,
+        "firstLine": 104,
+        "text": "      #suppress \"@azure-tools/typespec-azure-core/no-format\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n      @query(\"migrationOperationId\")\n      migrationOperationId?: Azure.Core.uuid;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlDb.tsp",
+      "line": 112,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlDbs.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 98,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 98,
+        "column": 3,
+        "firstLine": 96,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlDbOps.Read<\n    DatabaseMigrationSqlDb,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{sqlDbInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlDbInstanceName",
+          "authoredPropertyName": "sqlDbInstanceName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 54,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 112,
+        "column": 7,
+        "firstLine": 110,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlDb.tsp",
+      "line": 138,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlDbs.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 131,
+        "column": 3,
+        "firstLine": 129,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-delete-operation-response-codes\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @tag(\"DatabaseMigrations\")\n  delete is DatabaseMigrationSqlDbOps.DeleteWithoutOkAsync<\n    DatabaseMigrationSqlDb,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{sqlDbInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlDbInstanceName",
+          "authoredPropertyName": "sqlDbInstanceName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlDb.tsp",
+          "line": 54,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlDb.tsp",
+        "line": 138,
+        "column": 7,
+        "firstLine": 136,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'migrationOperationId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlMi.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlMis.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlMiOps.Read<\n    DatabaseMigrationSqlMi,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "managedInstanceName",
+          "authoredPropertyName": "managedInstanceName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "migrationOperationId",
+      "authoredPropertyName": "migrationOperationId",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "      #suppress \"@azure-tools/typespec-azure-core/no-format\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n      @query(\"migrationOperationId\")\n      migrationOperationId?: Azure.Core.uuid;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlMi.tsp",
+      "line": 77,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlMis.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlMiOps.Read<\n    DatabaseMigrationSqlMi,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "managedInstanceName",
+          "authoredPropertyName": "managedInstanceName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 77,
+        "column": 7,
+        "firstLine": 75,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlMi.tsp",
+      "line": 103,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlMis.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 96,
+        "column": 3,
+        "firstLine": 94,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"Existing DELETE 200 response body is retained for backward compatibility.\"\n  @tag(\"DatabaseMigrations\")\n  delete is DatabaseMigrationSqlMiOps.DeleteWithoutOkAsync<\n    DatabaseMigrationSqlMi,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "managedInstanceName",
+          "authoredPropertyName": "managedInstanceName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlMi.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlMi.tsp",
+        "line": 103,
+        "column": 7,
+        "firstLine": 101,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'migrationOperationId' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlVm.tsp",
+      "line": 71,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlVms.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlVmOps.Read<\n    DatabaseMigrationSqlVm,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlVirtualMachineName",
+          "authoredPropertyName": "sqlVirtualMachineName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "migrationOperationId",
+      "authoredPropertyName": "migrationOperationId",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 71,
+        "column": 7,
+        "firstLine": 69,
+        "text": "      #suppress \"@azure-tools/typespec-azure-core/no-format\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n      @query(\"migrationOperationId\")\n      migrationOperationId?: Azure.Core.uuid;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlVm.tsp",
+      "line": 77,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlVms.get",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 63,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 63,
+        "column": 3,
+        "firstLine": 61,
+        "text": "   */\n  @tag(\"DatabaseMigrations\")\n  get is DatabaseMigrationSqlVmOps.Read<\n    DatabaseMigrationSqlVm,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlVirtualMachineName",
+          "authoredPropertyName": "sqlVirtualMachineName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 77,
+        "column": 7,
+        "firstLine": 75,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'force' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DatabaseMigrationSqlVm.tsp",
+      "line": 103,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlVms.delete",
+      "operationSource": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 96,
+        "column": 3,
+        "firstLine": 94,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"Existing DELETE 200 response body is retained for backward compatibility.\"\n  @tag(\"DatabaseMigrationsSqlVm\")\n  delete is DatabaseMigrationSqlVmOps.DeleteWithoutOkAsync<\n    DatabaseMigrationSqlVm,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "sqlVirtualMachineName",
+          "authoredPropertyName": "sqlVirtualMachineName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "httpName": "targetDbName",
+          "authoredPropertyName": "targetDbName",
+          "sourceFile": "DatabaseMigrationSqlVm.tsp",
+          "line": 53,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "force",
+      "authoredPropertyName": "force",
+      "sourceExcerpt": {
+        "sourceFile": "DatabaseMigrationSqlVm.tsp",
+        "line": 103,
+        "column": 7,
+        "firstLine": 101,
+        "text": "       */\n      @query(\"force\")\n      force?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRunningTasks' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 136,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.DataMigrationServices.delete",
+      "operationSource": {
+        "sourceFile": "DataMigrationService.tsp",
+        "line": 129,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DataMigrationService.tsp",
+        "line": 129,
+        "column": 3,
+        "firstLine": 127,
+        "text": "  @tag(\"Standard operation\")\n  @tag(\"DELETE\")\n  delete is DataMigrationServiceOps.DeleteWithoutOkAsync<\n    DataMigrationService,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "DataMigrationService.tsp",
+          "line": 63,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "DataMigrationService.tsp",
+          "line": 72,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRunningTasks",
+      "authoredPropertyName": "deleteRunningTasks",
+      "sourceExcerpt": {
+        "sourceFile": "DataMigrationService.tsp",
+        "line": 136,
+        "column": 7,
+        "firstLine": 134,
+        "text": "       */\n      @query(\"deleteRunningTasks\")\n      deleteRunningTasks?: boolean;\n    },\n    Response ="
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 86,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.ProjectTasks.get",
+      "operationSource": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 79,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 79,
+        "column": 3,
+        "firstLine": 77,
+        "text": "  @tag(\"Standard operation\")\n  @tag(\"GET\")\n  get is ProjectTaskOps.Read<\n    ProjectTask,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 51,
+          "column": 5
+        },
+        {
+          "httpName": "projectName",
+          "authoredPropertyName": "projectName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 57,
+          "column": 5
+        },
+        {
+          "httpName": "taskName",
+          "authoredPropertyName": "taskName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 64,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 86,
+        "column": 7,
+        "firstLine": 84,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRunningTasks' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 126,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.ProjectTasks.delete",
+      "operationSource": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 119,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 119,
+        "column": 3,
+        "firstLine": 117,
+        "text": "  @tag(\"Standard operation\")\n  @tag(\"DELETE\")\n  delete is ProjectTaskOps.DeleteSync<\n    ProjectTask,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 51,
+          "column": 5
+        },
+        {
+          "httpName": "projectName",
+          "authoredPropertyName": "projectName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 57,
+          "column": 5
+        },
+        {
+          "httpName": "taskName",
+          "authoredPropertyName": "taskName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 64,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRunningTasks",
+      "authoredPropertyName": "deleteRunningTasks",
+      "sourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 126,
+        "column": 7,
+        "firstLine": 124,
+        "text": "       */\n      @query(\"deleteRunningTasks\")\n      deleteRunningTasks?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$expand' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 221,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.ServiceTasks.get",
+      "operationSource": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 214,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 214,
+        "column": 3,
+        "firstLine": 212,
+        "text": "  @tag(\"GET\")\n  @summary(\"Get service task information\")\n  get is ServiceTaskOps.Read<\n    ProjectTask,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 184,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 192,
+          "column": 5
+        },
+        {
+          "httpName": "taskName",
+          "authoredPropertyName": "taskName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 199,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 221,
+        "column": 7,
+        "firstLine": 219,
+        "text": "       */\n      @query(\"$expand\")\n      $expand?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRunningTasks' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 261,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.ServiceTasks.delete",
+      "operationSource": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 254,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 254,
+        "column": 3,
+        "firstLine": 252,
+        "text": "  @tag(\"DELETE\")\n  @summary(\"Delete service task\")\n  delete is ServiceTaskOps.DeleteSync<\n    ProjectTask,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 184,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 192,
+          "column": 5
+        },
+        {
+          "httpName": "taskName",
+          "authoredPropertyName": "taskName",
+          "sourceFile": "ProjectTask.tsp",
+          "line": 199,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRunningTasks",
+      "authoredPropertyName": "deleteRunningTasks",
+      "sourceExcerpt": {
+        "sourceFile": "ProjectTask.tsp",
+        "line": 261,
+        "column": 7,
+        "firstLine": 259,
+        "text": "       */\n      @query(\"deleteRunningTasks\")\n      deleteRunningTasks?: boolean;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'deleteRunningTasks' should be removed. Point operation 'delete' MUST not have query parameters other than api-version.",
+      "sourceFile": "Project.tsp",
+      "line": 116,
+      "column": 7,
+      "operation": "Microsoft.DataMigration.Projects.delete",
+      "operationSource": {
+        "sourceFile": "Project.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Project.tsp",
+        "line": 109,
+        "column": 3,
+        "firstLine": 107,
+        "text": "  @tag(\"Standard operation\")\n  @tag(\"DELETE\")\n  delete is ProjectOps.DeleteSync<\n    Project,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.DataMigration",
+      "interfaceNamespace": "Microsoft.DataMigration",
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "groupName",
+          "authoredPropertyName": "groupName",
+          "sourceFile": "Project.tsp",
+          "line": 52,
+          "column": 5
+        },
+        {
+          "httpName": "serviceName",
+          "authoredPropertyName": "serviceName",
+          "sourceFile": "Project.tsp",
+          "line": 60,
+          "column": 5
+        },
+        {
+          "httpName": "projectName",
+          "authoredPropertyName": "projectName",
+          "sourceFile": "Project.tsp",
+          "line": 67,
+          "column": 5
+        }
+      ],
+      "verb": "delete",
+      "queryName": "deleteRunningTasks",
+      "authoredPropertyName": "deleteRunningTasks",
+      "sourceExcerpt": {
+        "sourceFile": "Project.tsp",
+        "line": 116,
+        "column": 7,
+        "firstLine": 114,
+        "text": "       */\n      @query(\"deleteRunningTasks\")\n      deleteRunningTasks?: boolean;\n    }\n  >;"
+      }
+    }
+  ]
+}

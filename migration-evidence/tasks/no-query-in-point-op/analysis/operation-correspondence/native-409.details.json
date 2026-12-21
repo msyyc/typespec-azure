@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth",
+  "apiVersion": "2026-07-01",
+  "purpose": "Correspondence metadata, not new lint coverage or Swagger generation",
+  "method": "Same configured compilation flags and actual installed rule listener, same compiler project-target filter, no suppression while capturing; exact post/pre-suppression multisets reconciled to the completed native receipt.",
+  "requestSha256": "fb0950bbf564e4f243c16a537f17ca7487b3e846b7c81eef52e35e4dfe5b409b",
+  "observedSha256": "96ca2bd666f30de7dbcf443fc9385b51adcf6aa21842b7fe0f52f46707edf1c8",
+  "helperSha256": "c0d7d312e8da9a55f4553aa988c54b06e61d735fc1015993f4d2a1b87b9a83bd",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_64e992658a88cc3e5dca2c9806be1681\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_8318e109cdea3aea76e5b484e961d14f\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.ResourceHealth",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 38,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 4,
+  "preSuppressionCount": 4,
+  "capturedSuppressedCount": 0,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 61,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.EventOperationGroup.getBySubscriptionIdAndTrackingId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 54,
+        "column": 3,
+        "firstLine": 52,
+        "text": "   */\n  @tag(\"Event\")\n  getBySubscriptionIdAndTrackingId is EventOperationGroupOps.Read<\n    Event,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.ResourceHealth/events/{eventTrackingId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 43,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 61,
+        "column": 7,
+        "firstLine": 59,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'queryStartTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 67,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.EventOperationGroup.getBySubscriptionIdAndTrackingId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 54,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 54,
+        "column": 3,
+        "firstLine": 52,
+        "text": "   */\n  @tag(\"Event\")\n  getBySubscriptionIdAndTrackingId is EventOperationGroupOps.Read<\n    Event,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.ResourceHealth/events/{eventTrackingId}",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_1c16407661deeb16738b4a81547ce0eb/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 43,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "queryStartTime",
+      "authoredPropertyName": "queryStartTime",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 67,
+        "column": 7,
+        "firstLine": 65,
+        "text": "       */\n      @query(\"queryStartTime\")\n      queryStartTime?: string;\n    },\n    ErrorType = ErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter '$filter' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 178,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.TenantEventOperationGroup.getByTenantIdAndTrackingId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 171,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 171,
+        "column": 3,
+        "firstLine": 169,
+        "text": "   */\n  @tag(\"Event\")\n  getByTenantIdAndTrackingId is TenantEventOperationGroupOps.Read<\n    Event,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "httpPath": "/providers/Microsoft.ResourceHealth/events/{eventTrackingId}",
+      "pathParameters": [
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 160,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 178,
+        "column": 7,
+        "firstLine": 176,
+        "text": "       */\n      @query(\"$filter\")\n      $filter?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-point-op",
+      "message": "Query parameter 'queryStartTime' should be removed. Point operation 'get' MUST not have query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 184,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.TenantEventOperationGroup.getByTenantIdAndTrackingId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 171,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 171,
+        "column": 3,
+        "firstLine": 169,
+        "text": "   */\n  @tag(\"Event\")\n  getByTenantIdAndTrackingId is TenantEventOperationGroupOps.Read<\n    Event,\n    Parameters = {"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "httpPath": "/providers/Microsoft.ResourceHealth/events/{eventTrackingId}",
+      "pathParameters": [
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 160,
+          "column": 5
+        }
+      ],
+      "verb": "get",
+      "queryName": "queryStartTime",
+      "authoredPropertyName": "queryStartTime",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 184,
+        "column": 7,
+        "firstLine": 182,
+        "text": "       */\n      @query(\"queryStartTime\")\n      queryStartTime?: string;\n    },\n    ErrorType = ErrorResponse"
+      }
+    }
+  ]
+}
