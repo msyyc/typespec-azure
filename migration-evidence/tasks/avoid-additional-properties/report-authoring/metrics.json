@@ -1,0 +1,165 @@
+{
+  "purpose": "Deterministic reader-facing grouping and impact recount over saved C2/003 and attribution005/class006 evidence; no new execution or validity/matching audit.",
+  "sourceReportCommit": "20125b54cba2ac3dda4b8ceac6b486564c4e3128",
+  "authoringContractCommit": "aaab747a95d928a1c3660bf87a7c5dc048bf7268",
+  "assessedCandidateCommit": "5c78ca491d810a3fbefbcd8e4fc43b76031c82a4",
+  "frozenSpecsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "referenceRun": "full-native-003",
+  "inputs": [
+    {
+      "index": "evidence-data-003/swagger-member-observations.json",
+      "archiveMember": "observations/swagger-member-observations.json",
+      "sha256": "db32829c7f822d1da4d5a21c47781c78364f574fea09c2307e3f18a437438a18",
+      "records": 1535
+    },
+    {
+      "index": "attribution/005/artifacts.json",
+      "archiveMember": "area/attribution-004/classification-006/scoped-ledger.json",
+      "sha256": "26ca62344f10daffa7e666d61892aac338f0ed0e2920b176ea2af1614cb3911c",
+      "records": 1964
+    },
+    {
+      "path": "attribution/005/projects.md",
+      "sha256": "0707a5f8da99645e18a7cf79135fb01c82fd5846fdd3da4b285ef51b98752e72",
+      "projectRows": 490
+    }
+  ],
+  "grouping": {
+    "swaggerKey": [
+      "project",
+      "rule",
+      "literal path array (JSON typed components; input-file-independent)"
+    ],
+    "typeSpecKey": [
+      "project",
+      "diagnostic.sourceFile (retained spelling)",
+      "diagnostic.line",
+      "diagnostic.column",
+      "diagnostic.rule",
+      "diagnostic.message"
+    ],
+    "swaggerObservedGroups": 1121,
+    "typeSpecObservedGroups": 1865,
+    "typeSpecGroupedRepeatOccurrences": 99,
+    "typeSpecGroupsByScopeSignature": {
+      "excluded": 787,
+      "excluded+included+unassessed": 1,
+      "excluded+unassessed": 1,
+      "included": 1054,
+      "included+unassessed": 2,
+      "unassessed": 20
+    },
+    "groupingEstablishesSemanticIdentity": false,
+    "rawOccurrencesDiscarded": 0,
+    "commonCrossLinterCaseKeyEstablished": false,
+    "completeSharedCaseCount": null,
+    "completeSwaggerOnlyCaseCount": null,
+    "completeTypeSpecOnlyCaseCount": null
+  },
+  "coverage": {
+    "swaggerValidGroupedFindings": null,
+    "typeSpecValidGroupedFindings": null,
+    "percentage": null,
+    "assessedCompiledProjects": 490,
+    "failedProjects": 0,
+    "typeSpecImpactedCompiledProjects": 374,
+    "impactBasis": "Distinct project entrypoint identities with at least one of the 1964 configured or captured suppressed diagnostics, including out-of-original-policy and unresolved observations; not source-owning projects.",
+    "uniqueAssessedTypeSpecInputFiles": null,
+    "inputFileLimit": "The retained published per-project/diagnostic inventory is not an exhaustive compiler-input-file inventory. Do not substitute projects, diagnostic locations, parsed-source witnesses or Swagger files.",
+    "validityAndMatchingLimit": "Original-policy scope inclusion is not a per-group validity decision or proof of equivalent valid findings. Four retained TypeSpec keys mix scope decisions; all underlying occurrences remain separate."
+  },
+  "projectSetGuardrails": {
+    "swaggerObserved": 275,
+    "typeSpecObserved": 374,
+    "shared": 275,
+    "swaggerOnly": 0,
+    "typeSpecOnly": 99,
+    "projectOverlapIsDefectRecall": false
+  },
+  "knownSwaggerSelectorFalsePositiveSubtotal": {
+    "groups": 9,
+    "completeCorpusFalsePositiveAudit": false,
+    "basis": "The existing source/schema analysis identifies properties maps selected by a literal additionalProperties field, not dictionary schema nodes. This subtotal is not policy-retirement approval.",
+    "keys": [
+      {
+        "project": "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "UpdateProperties", "properties"]
+      },
+      {
+        "project": "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "SavingsPlanModelListResult", "properties"]
+      },
+      {
+        "project": "specification/consumption/resource-manager/Microsoft.Consumption/Consumption",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "MarketplaceProperties", "properties"]
+      },
+      {
+        "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "NodeMonitoringData", "properties"]
+      },
+      {
+        "project": "specification/impact/resource-manager/Microsoft.Impact/Impact",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "WorkloadImpactProperties", "properties"]
+      },
+      {
+        "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "AzureFirewallPropertiesFormat", "properties"]
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "RecommendationProperties", "properties"]
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "RecommendedSuggestion", "properties"]
+      },
+      {
+        "project": "specification/subscription/resource-manager/Microsoft.Subscription/Subscription",
+        "rule": "AvoidAdditionalProperties",
+        "path": ["definitions", "PutAliasRequestProperties", "properties"]
+      }
+    ]
+  },
+  "rawAccounting": {
+    "swagger": 1535,
+    "typeSpecConfigured": 131,
+    "typeSpecSuppressed": 1833,
+    "typeSpecCapturedTotal": 1964,
+    "scopeCounts": {
+      "included": 1113,
+      "excluded": 825,
+      "unassessed": 26
+    },
+    "unfilteredSwaggerMinusTypeSpec": -429,
+    "originalPolicyTypeSpecBounds": [1113, 1139],
+    "originalPolicyDifferenceBounds": [396, 422],
+    "boundsAreNotValidGroupedTotals": true
+  },
+  "copiedOwnerLimit": {
+    "retainedLocalReferenceOccurrences": 25,
+    "retainedLocationKeys": 4,
+    "distinctSemanticOwnersMustNotBeDeduplicatedByLocation": true
+  },
+  "pendingScope": {
+    "occurrences": 26,
+    "retainedLocationKeys": 24,
+    "projects": 12
+  },
+  "execution": {
+    "compilerInvoked": false,
+    "corpusRerun": false,
+    "swaggerRegenerated": false,
+    "controlsRerun": false,
+    "ciDispatched": false,
+    "suppressionRefresh": false,
+    "priorSourceWorkflowPauseUnchanged": true
+  }
+}
