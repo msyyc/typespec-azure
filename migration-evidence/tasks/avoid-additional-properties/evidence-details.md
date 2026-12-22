@@ -1,23 +1,30 @@
 # AvoidAdditionalProperties — final LRO-aware scoped evidence
 
+> Historical attribution005/class006 supporting evidence. The source examples,
+> raw scope decisions and recovery records below remain frozen. Current
+> independent validity, matching, file counts and remaining questions are in the
+> [offline reassessment](report-authoring/assessment-20261222/README.md).
+> In particular, the nine containing-map selections must not be called false
+> positives solely because they are not schema nodes: the original documented
+> rule also forbids the literal `additionalProperties` field name.
+
 Attribution005 uses final class006 over unchanged frozen C2/003 full-population observations. Recorded bounded no-emission passes covered 369 base/103 extended/23 target-node/86 rename/24 emitter-root program subsets and ran the frozen C2 linter, exactly reconciling captured 003 findings. These overlapping subsets are not 605 distinct projects or a new full-population comparison. No source revision, 003 observation or Swagger generation is relabeled.
 
 ## Scoped difference groups
 
 All 30 differing scoped projects are represented; the 460 equal-count projects retain 748 findings per engine without parity credit. The complete sum is `330+83+5+2+2+2+(12−U)+6+2+3−25=422−U`, with `0≤U≤26`. Every contribution has source/wire evidence, not an unexplained balancing bucket.
 
-| Group | Projects | Swagger raw | Included TypeSpec | Excluded | Pending | Difference bounds |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| SQL repeated inputs | 1 | 341 | 11 | 15 | 0 | 330 |
-| Network repeated inputs and explicit shared LRO definition | 1 | 94 | 11 | 19 | 0 | 83 |
-| Other unassessed-scope projects | 12 | 190 | 178 | 63 | 26 | -14…12 |
-| SecurityInsights selector collision | 1 | 35 | 33 | 0 | 0 | 2 |
-| Other Swagger-higher scoped counts | 11 | 68 | 57 | 59 | 0 | 11 |
-| DeviceRegistry Update/copy multiplicity | 1 | 31 | 26 | 2 | 0 | 5 |
-| Other TypeSpec-higher scoped counts | 1 | 22 | 47 | 1 | 0 | -25 |
-| HCP Update multiplicity | 1 | 4 | 2 | 0 | 0 | 2 |
-| BatchPricings external dictionary | 1 | 2 | 0 | 1 | 0 | 2 |
-
+| Group                                                      | Projects | Swagger raw | Included TypeSpec | Excluded | Pending | Difference bounds |
+| ---------------------------------------------------------- | -------: | ----------: | ----------------: | -------: | ------: | ----------------- |
+| SQL repeated inputs                                        |        1 |         341 |                11 |       15 |       0 | 330               |
+| Network repeated inputs and explicit shared LRO definition |        1 |          94 |                11 |       19 |       0 | 83                |
+| Other unassessed-scope projects                            |       12 |         190 |               178 |       63 |      26 | -14…12            |
+| SecurityInsights selector collision                        |        1 |          35 |                33 |        0 |       0 | 2                 |
+| Other Swagger-higher scoped counts                         |       11 |          68 |                57 |       59 |       0 | 11                |
+| DeviceRegistry Update/copy multiplicity                    |        1 |          31 |                26 |        2 |       0 | 5                 |
+| Other TypeSpec-higher scoped counts                        |        1 |          22 |                47 |        1 |       0 | -25               |
+| HCP Update multiplicity                                    |        1 |           4 |                 2 |        0 |       0 | 2                 |
+| BatchPricings external dictionary                          |        1 |           2 |                 0 |        1 |       0 | 2                 |
 
 [Browsable complete project bounds](attribution/005/projects.md) retain all 490 rows. Policy classification does not establish exact source-to-each-fallback-input ownership or equivalent-defect counts.
 
@@ -25,12 +32,12 @@ All 30 differing scoped projects are represented; the 460 equal-count projects r
 
 The final method has 41 controls and independently qualified review covering the LRO edge and final conservative guard. The 1,899 previously unassessed occurrences have actual semantic metadata from 369 programs; 65 prior reviewed decisions remain explicit. All five bounded subsets succeeded, preserving 605 raw JSON outputs and five executed MJS scripts byte-exact.
 
-| Scope | Occurrences | Configured | Suppressed |
-| --- | ---: | ---: | ---: |
-| Included | 1113 | 118 | 995 |
-| Excluded | 825 | 5 | 820 |
-| Unassessed | 26 | 8 | 18 |
-| Unfiltered | 1964 | 131 | 1833 |
+| Scope      | Occurrences | Configured | Suppressed |
+| ---------- | ----------: | ---------: | ---------: |
+| Included   |        1113 |        118 |        995 |
+| Excluded   |         825 |          5 |        820 |
+| Unassessed |          26 |          8 |         18 |
+| Unfiltered |        1964 |        131 |       1833 |
 
 The 49 unreachable-type exclusions require explicit omitUnreachableTypes=true, error-free recorded HTTP metadata, both ownerReachable=false and diagnosticTargetReachable=false, and emitterLroFinalResultRootsIncluded=true. Every HTTP operation's getLroMetadata.finalResult is seeded because AutoRest can enqueue final-state schemas outside ordinary parameter/return roots. The 24-program pass added that proof without rerunning the full 369/103 subsets or generating Swagger.
 
@@ -132,9 +139,7 @@ No emitted counterpart is asserted for this exclusion/unknown. Actual semantic m
 ```json
 {
   "semanticJsonProperty": "tags",
-  "firstDictionaryPaths": [
-    []
-  ],
+  "firstDictionaryPaths": [[]],
   "sourceVersionRename": false,
   "serializationGuard": {
     "resolvedRenameProof": {
@@ -388,10 +393,7 @@ Actual reference chain:
       "x-ms-long-running-operation-options",
       "final-state-schema"
     ],
-    "to": [
-      "definitions",
-      "Record<PeerRoute[]>"
-    ],
+    "to": ["definitions", "Record<PeerRoute[]>"],
     "kind": "explicit-lro-final-state-schema"
   }
 ]
@@ -411,9 +413,7 @@ Strict frozen-C2 metadata identifies the actual diagnosed return dictionary as g
       "externalTypeReference": null
     },
     "schemaName": "Record<PeerRoute[]>",
-    "firstDictionaryPaths": [
-      []
-    ],
+    "firstDictionaryPaths": [[]],
     "matchesDiagnosedReturnDictionary": true
   },
   "actualFinalStateSchemaReference": "#/definitions/Record%3CPeerRoute%5B%5D%3E"
@@ -458,17 +458,8 @@ Actual reference chain:
 ```json
 [
   {
-    "from": [
-      "definitions",
-      "AzureIaaSClassicComputeVMProtectedItem",
-      "allOf",
-      0,
-      "$ref"
-    ],
-    "to": [
-      "definitions",
-      "AzureIaaSVMProtectedItem"
-    ]
+    "from": ["definitions", "AzureIaaSClassicComputeVMProtectedItem", "allOf", 0, "$ref"],
+    "to": ["definitions", "AzureIaaSVMProtectedItem"]
   }
 ]
 ```
@@ -543,19 +534,19 @@ Actual `post` operation `/subscriptions/{subscriptionId}/resourceGroups/{resourc
 
 The 11 other Swagger-higher scoped projects total68 Swagger versus57 included TypeSpec. Their+11is disjoint: six selector-parent artifacts, two nested dictionary-node/field differences, and three shared Compute identity-schema observations. The latter have a separate external-source qualification below.
 
-| Project | Swagger | Included TypeSpec | Difference | Evidenced cause / proposed action |
-| --- | ---: | ---: | ---: | --- |
-| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration` | 34 | 33 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
-| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery` | 9 | 8 | +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
-| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight` | 8 | 7 | +1 | Retain both emitted dictionary-node observations and the one property-target diagnostic. The outer Record is diagnosed; do not manufacture a second source warning to equalize nested emitted-node counts. |
-| `specification/resources/resource-manager/Microsoft.Resources/deployments` | 7 | 6 | +1 | Retain both emitted dictionary-node observations and the one property-target diagnostic. The outer Record is diagnosed; do not manufacture a second source warning to equalize nested emitted-node counts. |
-| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute` | 2 | 1 | +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
-| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption` | 2 | 1 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
-| `specification/impact/resource-manager/Microsoft.Impact/Impact` | 2 | 1 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
-| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI` | 1 | 0 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
-| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits` | 1 | 0 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
-| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk` | 1 | 0 | +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
-| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription` | 1 | 0 | +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers. |
+| Project                                                                                    | Swagger | Included TypeSpec | Difference | Evidenced cause / proposed action                                                                                                                                                                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------ | ------: | ----------------: | ---------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`       |      34 |                33 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery`          |       9 |                 8 |         +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                   |       8 |                 7 |         +1 | Retain both emitted dictionary-node observations and the one property-target diagnostic. The outer Record is diagnosed; do not manufacture a second source warning to equalize nested emitted-node counts.                                                                                                                               |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                 |       7 |                 6 |         +1 | Retain both emitted dictionary-node observations and the one property-target diagnostic. The outer Record is diagnosed; do not manufacture a second source warning to equalize nested emitted-node counts.                                                                                                                               |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                 |       2 |                 1 |         +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
+| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption`             |       2 |                 1 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
+| `specification/impact/resource-manager/Microsoft.Impact/Impact`                            |       2 |                 1 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI`            |       1 |                 0 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
+| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits` |       1 |                 0 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk`             |       1 |                 0 |         +1 | The identical retained common-types/v1/common.json contains this literal dictionary at the recorded path/range. Preserve original input-fallback provenance; do not rewrite it as a reported source or credit an unrelated name-exempt native identity-field warning. External/shared-schema responsibility remains a reviewer decision. |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`          |       1 |                 0 |         +1 | The selected properties container is not itself a dictionary schema: a literal field named additionalProperties makes the containing map satisfy the recursive selector. Propose no fabricated TypeSpec parent warning; policy acceptance remains with reviewers.                                                                        |
 
 For the six parent-map artifacts (DataMigration,Consumption,Impact,StackHCI,BillingBenefits,Subscription), the exact retained properties map contains a field literally named additionalProperties. The map is selected even though it is not itself a dictionary schema. The original SecurityInsights source/JSON example proves the same predicate behavior; each additional literal map is retained in count-gap-details-006.json.
 
@@ -617,36 +608,42 @@ For example, the actual copied owner AzureIaaSClassicComputeVMProtectedItem.kpis
 
 ## Remaining 26 occurrences
 
+This is the frozen raw scope inventory, not a claim that all 26 are unknown
+valid grouped findings. The current reassessment confirms eight active-source
+union keys independently of wire matching; three other keys already have
+ordinary valid witnesses. Thirteen additional group-validity outcomes remain
+pending. Original occurrences and scope decisions below are not rewritten.
+
 The 26 residuals span 12 projects, with 190 Swagger and 178 confirmed TypeSpec observations plus an unknown scoped contribution `0≤U≤26`. This group contributes `12−U`. These selected-version operation reachability, generic schema identity, visibility and union representations remain genuine saved-evidence limits. The two Network operations are no longer in this residual set because actual LRO-definition relations now prove their scope.
 
-| Project | Exact source target | Capture | Saved reason |
-| --- | --- | --- | --- |
-| `specification/app/resource-manager/Microsoft.App/ContainerApps` | `specification/app/resource-manager/Microsoft.App/ContainerApps/models.tsp:21:7` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/app/resource-manager/Microsoft.App/ContainerApps` | `specification/app/resource-manager/Microsoft.App/ContainerApps/models.tsp:3599:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions` | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:367:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions` | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:373:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions` | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:367:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions` | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:373:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks` | `specification/containerservice/resource-manager/Microsoft.ContainerService/aks/AgentPoolModels.tsp:269:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory` | `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp:29:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/discovery/Discovery.Management` | `specification/discovery/Discovery.Management/client.tsp:123:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/discovery/Discovery.Management` | `specification/discovery/Discovery.Management.Shared/control-plane.tsp:77:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp:25:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp:40:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp:47:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp:33:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp:24:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp:28:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager` | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp:28:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/edge/resource-manager/Microsoft.Edge/configurations` | `specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp:26:3` | rawDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub` | `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub/EHNamespace.tsp:46:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| Project                                                                                            | Exact source target                                                                                                 | Capture               | Saved reason                  |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | --------------------- | ----------------------------- |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                   | `specification/app/resource-manager/Microsoft.App/ContainerApps/models.tsp:21:7`                                    | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                   | `specification/app/resource-manager/Microsoft.App/ContainerApps/models.tsp:3599:3`                                  | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                             | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:367:3`                             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                             | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:373:3`                             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                             | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:367:3`                             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                             | `specification/compute/resource-manager/Microsoft.Compute/Bulkactions/models.tsp:373:3`                             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks`                   | `specification/containerservice/resource-manager/Microsoft.ContainerService/aks/AgentPoolModels.tsp:269:3`          | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                     | `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp:29:3`                      | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/discovery/Discovery.Management`                                                     | `specification/discovery/Discovery.Management/client.tsp:123:3`                                                     | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/discovery/Discovery.Management`                                                     | `specification/discovery/Discovery.Management.Shared/control-plane.tsp:77:3`                                        | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp:25:3`                    | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp:40:3`                  | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp:47:3`                  | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp:33:3`          | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp:24:3`            | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp:28:3`                   | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                          | `specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp:28:3`             | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/edge/resource-manager/Microsoft.Edge/configurations`                                | `specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp:26:3`            | rawDiagnostics        | no-exact-wire-or-policy-proof |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                              | `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub/EHNamespace.tsp:46:3`                          | suppressedDiagnostics | no-exact-wire-or-policy-proof |
 | `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService` | `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService/models.tsp:503:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/migrate/resource-manager/Microsoft.Migrate/Waves` | `specification/migrate/resource-manager/Microsoft.Migrate/Waves/Common/ArmModels/MigrateProject.tsp:34:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/migrate/resource-manager/Microsoft.Migrate/Waves` | `specification/migrate/resource-manager/Microsoft.Migrate/Waves/Common/ArmModels/MigrateProject.tsp:69:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector` | `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/models.tsp:545:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector` | `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/models.tsp:559:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks` | `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/models-whatIf.tsp:182:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
-| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks` | `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/models-whatIf.tsp:189:3` | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                   | `specification/migrate/resource-manager/Microsoft.Migrate/Waves/Common/ArmModels/MigrateProject.tsp:34:3`           | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                   | `specification/migrate/resource-manager/Microsoft.Migrate/Waves/Common/ArmModels/MigrateProject.tsp:69:3`           | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`   | `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/models.tsp:545:3`   | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`   | `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/models.tsp:559:3`   | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                    | `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/models-whatIf.tsp:182:3`             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                    | `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/models-whatIf.tsp:189:3`             | suppressedDiagnostics | no-exact-wire-or-policy-proof |
 
 ## Unfiltered audit
 

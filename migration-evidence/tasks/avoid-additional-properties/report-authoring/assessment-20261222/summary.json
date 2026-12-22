@@ -1,0 +1,1242 @@
+{
+  "method": "Saved C2/003 plus attribution005/class006 reassessment; no compiler, emitter, corpus, CI or production edits.",
+  "assessmentSource": "5c78ca491d810a3fbefbcd8e4fc43b76031c82a4",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "archive003Sha256": "664befed33f067f97ef681fcf39c19bf1f2f8be92da693d634319d39dabea105",
+  "archive005Sha256": "402fae41cb4a588a22b1d0d24e47aa5376c6aea8e3f4aa9c1e740dfa6628e966",
+  "datasetMetadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+  "baselineContentIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "baselineFileSha256": "b020ed9a5107a729553875838d0d7e0f8dcf116178199eb2c10eda548802d78a",
+  "reassessmentHelperSha256": "308cd83d922e60c6ac59740c41ba5ff89ffd3f54fb5ce67f6e67b4900d801f66",
+  "sealedBaselineFileIndexEntries": 99960,
+  "verifiedUsedSwaggerFiles": 440,
+  "verifiedSourceSnapshotFiles": 4338,
+  "inputMembers": {
+    "003": {
+      "observations/swagger-member-observations.json": {
+        "bytes": 2174202,
+        "sha256": "db32829c7f822d1da4d5a21c47781c78364f574fea09c2307e3f18a437438a18"
+      },
+      "observations/source-excerpts.json": {
+        "bytes": 2503966,
+        "sha256": "88044fdb2ae9b6149cc9ae4f339def533c4434175840e1acc89260ea6c5b6592"
+      }
+    },
+    "005": {
+      "area/attribution-004/classification-006/scoped-ledger.json": {
+        "bytes": 9209393,
+        "sha256": "26ca62344f10daffa7e666d61892aac338f0ed0e2920b176ea2af1614cb3911c"
+      },
+      "area/attribution-004/classification-006/summary.json": {
+        "bytes": 1684,
+        "sha256": "8f174b362fde2bcd93cecc6ab44609357ae3c45c7baebd52c69abdcc2714155c"
+      },
+      "results/count-gap-details-006.json": {
+        "bytes": 289514,
+        "sha256": "9c437282c745c3d7b2bd232fdeffdbe2d94e187c7c14c6b766860267b822e60e"
+      },
+      "inputs/used-swagger-hashes.json": {
+        "bytes": 172895,
+        "sha256": "6eb3496844f9cae9ee722750562c0fd2886bf0da3c957b38eac276ad663d0415"
+      }
+    }
+  },
+  "requirement": {
+    "swaggerDocumentation": "https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/docs/avoid-additional-properties.md",
+    "literalNameBehavior": "The original documentation explicitly marks a property named additionalProperties invalid; the selector reports its containing properties map even for a non-dictionary field value.",
+    "literalNameGroups": 9,
+    "literalNameCasesAreAutomaticallyFalsePositives": false,
+    "selectedTypeSpecRuleIndependentlyForbidsLiteralName": false,
+    "typeSpecEvidence": "Source inspection of frozen arm-no-record: modelProperty calls containsRecord on the value type; a scalar value is rejected by its type-kind guard without inspecting the property name. No new compiler/control run is claimed.",
+    "distinguishingCase": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      },
+      "swaggerParentPredicateBySource": true,
+      "typeSpecScalarContainsRecordBySource": false,
+      "execution": "source reasoning only; not a new Swagger or TypeSpec execution"
+    },
+    "referenceException": "Original documentation permits predefined references such as common-types. The three Compute shared identities and one BatchPricings external key require an explicit applicability/ownership decision; do not assume valid findings or false positives from external-source cause alone."
+  },
+  "grouping": {
+    "swagger": ["project", "rule", "literal JSON path without input-file component"],
+    "typeSpec": ["project", "retained sourceFile", "line", "column", "rule", "message"],
+    "unit": "declared key with at least one valid finding, not individual defects or a raw-occurrence deduplication"
+  },
+  "coverage": {
+    "swaggerValidGroups": 1117,
+    "swaggerValidityPendingGroups": 4,
+    "swaggerValidGroupBounds": [1117, 1121],
+    "typeSpecConfirmedValidGroups": 1065,
+    "typeSpecGroupsWithRetainedWireValidityWitness": 1057,
+    "typeSpecGroupsWithAdditionalActiveSourceValidity": 8,
+    "typeSpecPendingOnlyGroups": 13,
+    "typeSpecValidGroupBounds": [1065, 1078],
+    "countedKeyDifferenceBounds": [39, 56],
+    "impactedCompiledProjects": 374,
+    "projectSnapshotTypeSpecFiles": 4338,
+    "fileBasis": "Unique .tsp files in the frozen 490-project source snapshot manifest. Excludes installed libraries and generator-excluded output directories; shared imports outside these snapshots are not an exhaustive compiler-input closure."
+  },
+  "correspondence": {
+    "pairedSwaggerValidKeys": 1025,
+    "pairedTypeSpecValidKeys": 1001,
+    "unpairedSwaggerObservedKeys": 96,
+    "unpairedTypeSpecObservedKeys": 864,
+    "uncoveredLiteralNameSwaggerKeys": [
+      "swagger-40fc7f197b66ecf7dc23",
+      "swagger-5e874e9c4abc6a749879",
+      "swagger-7b93b1c5d57ae48d0abb",
+      "swagger-7d12bfbe5bc5e4792334",
+      "swagger-a0d297fb59257f9ca49f",
+      "swagger-bd6e172718c9da35cd50",
+      "swagger-c52694c61c52a1f8fee6",
+      "swagger-d6b2eb408dabc43d187e",
+      "swagger-d877cf37c21cc1ad86b1"
+    ],
+    "referenceExceptionPendingSwaggerKeys": [
+      "swagger-52598590368ed46bafff",
+      "swagger-6d849f22b742e2b51a68",
+      "swagger-b9617582c1c9d930b860",
+      "swagger-bbc6bd7ef5923bc8caea"
+    ],
+    "validSwaggerKeysAwaitingPairing": 83,
+    "confirmedTypeSpecKeysAwaitingPairing": 64,
+    "candidateAdditionalUnionGroups": 8,
+    "additionalUnionGroupsConfirmed": 0,
+    "validKeyCoverageFractions": [
+      [1025, 1121],
+      [1108, 1117]
+    ],
+    "outwardRoundedPercentageBounds": [91.43, 99.2],
+    "metricIsOperationLevelRecall": false
+  },
+  "raw": {
+    "swagger": 1535,
+    "typeSpec": 1964,
+    "originalScopeCounts": {
+      "included": 1113,
+      "excluded": 825,
+      "unassessed": 26
+    },
+    "reassessedScopeCounts": {
+      "included": 1113,
+      "excluded": 825,
+      "unassessed": 26
+    },
+    "reassessedOriginalPolicyRawBounds": [1113, 1139],
+    "reassessedRawDifferenceBounds": [396, 422],
+    "occurrencesDiscarded": 0
+  },
+  "directUnionWireChecks": [
+    {
+      "observationId": "ddf145bd3459b65ea000c1a9b9ad79ce4f726e9f522e04191d78ca8acd9a85f3",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": ["definitions", "SchemaVersionProperties", "properties", "value"],
+          "schema": {
+            "description": "Value of schema version"
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "5c549c223333c6472afd9317e78088e1ceee5a26bb2d8c8e449f6ce351190ea8",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": ["definitions", "SolutionVersionProperties", "properties", "configuration"],
+          "schema": {
+            "description": "Resolved configuration values",
+            "readOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "ab5640159c86856ffab3f0aaeea4466a12b58ea9754abae4abacff008641fd80",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": [
+            "definitions",
+            "SolutionVersionProperties",
+            "properties",
+            "targetLevelConfiguration"
+          ],
+          "schema": {
+            "description": "Configuration on the line level across all solution template versions",
+            "readOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "7bca8faeeb7dd4fff1aaceb9d1c90db7c167130fb31ddbf74bf16e2c1dd39455",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": [
+            "definitions",
+            "SolutionTemplateVersionProperties",
+            "properties",
+            "configurations"
+          ],
+          "schema": {
+            "description": "Config expressions for this solution version"
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "39780faf394591ea823d6d1cd64e55e9f8febfeb0e87def4ed948bf79200ce80",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": [
+            "definitions",
+            "ConfigTemplateVersionProperties",
+            "properties",
+            "configurations"
+          ],
+          "schema": {
+            "description": "Configuration values"
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "5a2235f150190ae27e4bc716b55f6f2e25a8ffb94301dbd69bf4f93fb3d8d1f4",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": ["definitions", "SolutionSchemaProperties", "properties", "value"],
+          "schema": {
+            "description": "Value of schema",
+            "readOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "b60c85465249a510a6ecd2e65df08edd56b8cdeb44572c80fd7845de2e4c7c8b",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/typespec/main.tsp",
+        "sha256": "e697cee43c0e880cdc062bb3154872ef94b80563eae1004b0f30b440d3d35614",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2025_08_15_preview", "2025-08-15-preview"],
+          ["v2026_03_01", "2026-03-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "path": ["definitions", "ConfigTemplateSchemaProperties", "properties", "value"],
+          "schema": {
+            "description": "Value of schema",
+            "readOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "observationId": "82a8af778a4cfc80574a360d6b4970582b31542e375f8047b5e40f3075d58976",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurations",
+      "originalScope": "unassessed",
+      "scopeChanged": false,
+      "nativePredicate": "structural-dictionary-branch-confirmed",
+      "independentValidity": "confirmed-active-source-policy-violation",
+      "versionEvidence": {
+        "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurations/typespec/main.tsp",
+        "sha256": "c6feb4e687db5ee1c5498c5fe0e5614aa5021448d21982bf10401f887c7b74a9",
+        "serviceNamespace": "Microsoft.Edge",
+        "orderedMembers": [
+          ["v2025_06_01", "2025-06-01"],
+          ["v2025_08_01", "2025-08-01"],
+          ["v2026_05_01_preview", "2026-05-01-preview"],
+          ["v2026_06_01", "2026-06-01"]
+        ],
+        "selectedMember": "v2026_06_01",
+        "selectedValue": "2026-06-01",
+        "historicalTypeVersions": ["2026-05-01-preview"],
+        "currentSourceTypeActiveAtSelectedLatestVersion": true
+      },
+      "reason": "The direct selected owner/property is an untyped schema, not a truthy additionalProperties node. This does not establish the absence of every generated/canonical representation; whole-owner correspondence remains pending.",
+      "sourceType": "string | Record<unknown>",
+      "witnesses": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurations/swagger/stable/2026-06-01/configurations.json",
+          "sha256": "275d75c48c704f733ca500ed44955bfe4c0db65bd097b0f15f039aa81a86a506",
+          "path": ["definitions", "DynamicConfigurationVersionProperties", "properties", "values"],
+          "schema": {
+            "description": "Values of configuration version"
+          }
+        }
+      ]
+    }
+  ],
+  "pendingOccurrences": [
+    {
+      "observationId": "65982b7b76c20b233db2dc5e83bb41c4ddb2d180a5444b77a0bb78eeaa85e722",
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Models should not equate to type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 21,
+        "column": 7
+      },
+      "targetKind": "Model",
+      "owner": "Microsoft.App.Object",
+      "caseId": "typespec-9736c182ff6a28c51c67",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-07-01",
+      "expectedPrefix": ["definitions", "Object"],
+      "dictionaryPaths": [[]],
+      "sourceType": null,
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json",
+          "sha256": "90bad6af60944137fbbca614b16a1cf6a00c02647b8b84397e7d8efd569f4236",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.App.Object; the literal Object definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "dfa42cf00e6b07170fc1cd98f3287425c2952a1850183258af07acbd33256458",
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 3599,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.App.DaprSubscriptionProperties",
+      "caseId": "typespec-81067d126a012bbcbccc",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-07-01",
+      "expectedPrefix": ["definitions", "DaprSubscriptionProperties", "properties", "metadata"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json",
+          "sha256": "90bad6af60944137fbbca614b16a1cf6a00c02647b8b84397e7d8efd569f4236",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.App.DaprSubscriptionProperties.metadata; the literal DaprSubscriptionProperties definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "8b49231f8a708eaa8efbea6c7ba1950910a468270a99ab88356feb8b2926a384",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 367,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Compute.ResourceProvisionPayload",
+      "caseId": "typespec-8a9ceeb2a616ffc9bceb",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-10-06-preview",
+      "expectedPrefix": ["definitions", "ResourceProvisionPayload", "properties", "baseProfile"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/compute/resource-manager/Microsoft.Compute/Bulkactions/swagger/preview/2026-10-06-preview/Bulkactions.json",
+          "sha256": "a0372443bc11e98d7db2c67e0bd53cae5a449e9e20f50f4eebe9e05cc7282170",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Compute.ResourceProvisionPayload.baseProfile; the literal ResourceProvisionPayload definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "7ad65f76cc3a8cb554b3aa0c85590db4e02d2546be6b3e10ef01e1f6769721f3",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 373,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Compute.ResourceProvisionPayload",
+      "caseId": "typespec-583dbb316873dd0fdde8",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-10-06-preview",
+      "expectedPrefix": [
+        "definitions",
+        "ResourceProvisionPayload",
+        "properties",
+        "resourceOverrides"
+      ],
+      "dictionaryPaths": [["items"]],
+      "sourceType": "Record<unknown>[]",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/compute/resource-manager/Microsoft.Compute/Bulkactions/swagger/preview/2026-10-06-preview/Bulkactions.json",
+          "sha256": "a0372443bc11e98d7db2c67e0bd53cae5a449e9e20f50f4eebe9e05cc7282170",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Compute.ResourceProvisionPayload.resourceOverrides; the literal ResourceProvisionPayload definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "0bea4ac8e7f1ad8f0e9c56b380500c98e4eeeacc50c059d8139decdbdbe9541e",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 367,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Compute.ResourceProvisionVdiPayload",
+      "caseId": "typespec-8a9ceeb2a616ffc9bceb",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-10-06-preview",
+      "expectedPrefix": ["definitions", "ResourceProvisionVdiPayload", "properties", "baseProfile"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/compute/resource-manager/Microsoft.Compute/Bulkactions/swagger/preview/2026-10-06-preview/Bulkactions.json",
+          "sha256": "a0372443bc11e98d7db2c67e0bd53cae5a449e9e20f50f4eebe9e05cc7282170",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Compute.ResourceProvisionVdiPayload.baseProfile; the literal ResourceProvisionVdiPayload definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "a74cf84cf1577e0b97542a55682ee72b753eb3a759b6ca231055db2eb35a9041",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 373,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Compute.ResourceProvisionVdiPayload",
+      "caseId": "typespec-583dbb316873dd0fdde8",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-10-06-preview",
+      "expectedPrefix": [
+        "definitions",
+        "ResourceProvisionVdiPayload",
+        "properties",
+        "resourceOverrides"
+      ],
+      "dictionaryPaths": [["items"]],
+      "sourceType": "Record<unknown>[]",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/compute/resource-manager/Microsoft.Compute/Bulkactions/swagger/preview/2026-10-06-preview/Bulkactions.json",
+          "sha256": "a0372443bc11e98d7db2c67e0bd53cae5a449e9e20f50f4eebe9e05cc7282170",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Compute.ResourceProvisionVdiPayload.resourceOverrides; the literal ResourceProvisionVdiPayload definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "2c3af2cc99057652a667a99a6ae48ecfcbd46595a1f73a78c0a867429337fa43",
+      "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "AgentPoolModels.tsp",
+        "line": 269,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.ContainerService.AgentPoolManagedClusterAgentPoolProfileProperties",
+      "caseId": "typespec-6d7a42f7932125d08eaa",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-09-02-preview",
+      "expectedPrefix": [
+        "definitions",
+        "AgentPoolManagedClusterAgentPoolProfileProperties",
+        "properties",
+        "nodeLabels"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/aks/swagger/preview/2026-09-02-preview/managedClusters.json",
+          "sha256": "863a77d1f0039ca092c6432730c0fec7e62aa0da8c0158721e9e1da424841fef",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.ContainerService.AgentPoolManagedClusterAgentPoolProfileProperties.nodeLabels; the literal AgentPoolManagedClusterAgentPoolProfileProperties definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "fa4034f1216757218d2c2c6307b93eca49f61e72a4709a1e78b6043a3d17b7a7",
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 29,
+        "column": 3
+      },
+      "targetKind": "UnionVariant",
+      "owner": null,
+      "caseId": "typespec-7a59ce0d30cb82e9622a",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2018-06-01",
+      "expectedPrefix": ["definitions", "Dfe"],
+      "dictionaryPaths": [[]],
+      "sourceType": null,
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/swagger/stable/2018-06-01/openapi.json",
+          "sha256": "3b0ed13b9a00228810aecdd5a071be0a857987910228783548708b60e74b8ab3",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need the selected serialized branch/use-site for union Dfe; its computed definition root is absent. A generic dictionary variant is not paired by name alone."
+    },
+    {
+      "observationId": "2e5b2c0e446a4d8420b7e4c0cb8a8a93df29807854e8743aac1496b90436f997",
+      "project": "specification/discovery/Discovery.Management",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "client.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "ToolUpdateProperties",
+      "caseId": "typespec-b30060a42613611a5c8e",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": [
+        "definitions",
+        "ToolUpdateProperties",
+        "properties",
+        "environmentVariables"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/discovery/Discovery.Management/swagger/resource-manager/Microsoft.Discovery/stable/2026-06-01/discovery.json",
+          "sha256": "3bcd576ebfcbc2b4ae26cfc4cda5c9ebe173b3cfba1757acf5f94c57fda49de8",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for ToolUpdateProperties.environmentVariables; the literal ToolUpdateProperties definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "9f9c391bbb5e7808be2c01444f0ed905f2718563c11c048b4d319c6e60144b97",
+      "project": "specification/discovery/Discovery.Management",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "../Discovery.Management.Shared/control-plane.tsp",
+        "line": 77,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "ToolUpdateProperties",
+      "caseId": "typespec-2e1bce5b26065c3707db",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": ["definitions", "ToolUpdateProperties", "properties", "definitionContent"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/discovery/Discovery.Management/swagger/resource-manager/Microsoft.Discovery/stable/2026-06-01/discovery.json",
+          "sha256": "3bcd576ebfcbc2b4ae26cfc4cda5c9ebe173b3cfba1757acf5f94c57fda49de8",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for ToolUpdateProperties.definitionContent; the literal ToolUpdateProperties definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "ddf145bd3459b65ea000c1a9b9ad79ce4f726e9f522e04191d78ca8acd9a85f3",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "SchemaVersion.tsp",
+        "line": 25,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.SchemaVersionProperties",
+      "caseId": "typespec-6a04a09f60f3d18a0fd8",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": ["definitions", "SchemaVersionProperties", "properties", "value"],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "5c549c223333c6472afd9317e78088e1ceee5a26bb2d8c8e449f6ce351190ea8",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "SolutionVersion.tsp",
+        "line": 40,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.SolutionVersionProperties",
+      "caseId": "typespec-2d6bbfbb180e4edaea71",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": ["definitions", "SolutionVersionProperties", "properties", "configuration"],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "ab5640159c86856ffab3f0aaeea4466a12b58ea9754abae4abacff008641fd80",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "SolutionVersion.tsp",
+        "line": 47,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.SolutionVersionProperties",
+      "caseId": "typespec-b04423776443446aed11",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": [
+        "definitions",
+        "SolutionVersionProperties",
+        "properties",
+        "targetLevelConfiguration"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "7bca8faeeb7dd4fff1aaceb9d1c90db7c167130fb31ddbf74bf16e2c1dd39455",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "SolutionTemplateVersion.tsp",
+        "line": 33,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.SolutionTemplateVersionProperties",
+      "caseId": "typespec-ab9ad997f43b4936b1de",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": [
+        "definitions",
+        "SolutionTemplateVersionProperties",
+        "properties",
+        "configurations"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "39780faf394591ea823d6d1cd64e55e9f8febfeb0e87def4ed948bf79200ce80",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "ConfigTemplateVersion.tsp",
+        "line": 24,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.ConfigTemplateVersionProperties",
+      "caseId": "typespec-013eb3cf295528de1fb7",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": [
+        "definitions",
+        "ConfigTemplateVersionProperties",
+        "properties",
+        "configurations"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "5a2235f150190ae27e4bc716b55f6f2e25a8ffb94301dbd69bf4f93fb3d8d1f4",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "SolutionSchema.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.SolutionSchemaProperties",
+      "caseId": "typespec-d1b85443e279e5b97610",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": ["definitions", "SolutionSchemaProperties", "properties", "value"],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "b60c85465249a510a6ecd2e65df08edd56b8cdeb44572c80fd7845de2e4c7c8b",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "ConfigTemplateSchema.tsp",
+        "line": 28,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.ConfigTemplateSchemaProperties",
+      "caseId": "typespec-1a81545aea05cc178ba3",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": ["definitions", "ConfigTemplateSchemaProperties", "properties", "value"],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurationmanager/swagger/stable/2026-06-01/configurationmanager.json",
+          "sha256": "df66cc004af5f72a3a08de0f84b10a80f64334341b16998a6a7697816899f7fe",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "82a8af778a4cfc80574a360d6b4970582b31542e375f8047b5e40f3075d58976",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurations",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "DynamicConfigurationVersion.tsp",
+        "line": 26,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Edge.DynamicConfigurationVersionProperties",
+      "caseId": "typespec-706daef79435cf77fecb",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-06-01",
+      "expectedPrefix": [
+        "definitions",
+        "DynamicConfigurationVersionProperties",
+        "properties",
+        "values"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "string | Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/edge/resource-manager/Microsoft.Edge/configurations/swagger/stable/2026-06-01/configurations.json",
+          "sha256": "275d75c48c704f733ca500ed44955bfe4c0db65bd097b0f15f039aa81a86a506",
+          "computedOwnerPresent": true,
+          "computedTargetPresent": true
+        }
+      ],
+      "missingEvidence": "Independent source validity is confirmed: the selected service version is the last declared enum member, after every recorded type change, and the source field has a Record branch. The direct wire property is untyped. Need the actual selected serialization/operation ownership of the Record branch, including possible generated or canonical representations, before claiming an exact cross-linter pairing or additional unmatched coverage. Raw scope is unchanged."
+    },
+    {
+      "observationId": "a19a6697cdd0885c52f84fb3d84fab5ac98727dfde7f9360a84eb5c028789e39",
+      "project": "specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "EHNamespace.tsp",
+        "line": 46,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "{ statusCode: 201, properties: Microsoft.EventHub.EHNamespaceProperties, name: string, sku: Microsoft.EventHub.Sku, identity: Microsoft.EventHub.Identity, location: string, tags: Record<string>, id: Azure.Core.armResourceIdentifier, type: Azure.Core.armResourceType, systemData: Azure.ResourceManager.CommonTypes.SystemData }",
+      "caseId": "typespec-7dcec5cd8674a12a23ea",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-07-01-preview",
+      "expectedPrefix": null,
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub/swagger/preview/2026-07-01-preview/openapi.json",
+          "sha256": "c41fa4c7254872df845d91872631fbe198cb9c080c2daec1d233e5be1912e217",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need the actual selected operation/parent schema for the anonymous or inline owner of tags; preserve exact source-property ancestry and version/name guards. A source location is not emitted-owner identity."
+    },
+    {
+      "observationId": "a6fbb1e241318ee9e3f9b1d3bc6cc2ffd4631312e8618ab891d732b68f9d02d4",
+      "project": "specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 503,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.HybridContainerService.AgentPoolProfile",
+      "caseId": "typespec-0a56f041b73756844bb7",
+      "groupAlreadyConfirmed": true,
+      "selectedApiVersion": "2026-04-01-preview",
+      "expectedPrefix": ["definitions", "AgentPoolProfile", "properties", "nodeLabels"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService/swagger/preview/2026-04-01-preview/openapi.json",
+          "sha256": "f2c9b747f5683a536dd608e61e72308186b04bbe31855118ea028bf321073997",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.HybridContainerService.AgentPoolProfile.nodeLabels; the literal AgentPoolProfile definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "f4ac896e9100bae5bb053390d1eeb36362683ca484692f52e1eaa7ecc6d72840",
+      "project": "specification/migrate/resource-manager/Microsoft.Migrate/Waves",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "Common/ArmModels/MigrateProject.tsp",
+        "line": 34,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Migrate.MigrateProjectProperties",
+      "caseId": "typespec-ee0c063acbed1acc4bed",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-06-01-preview",
+      "expectedPrefix": ["definitions", "MigrateProjectProperties", "properties", "summary"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<Microsoft.Migrate.ProjectSummary>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/migrate/resource-manager/Microsoft.Migrate/Waves/swagger/preview/2026-06-01-preview/waves.json",
+          "sha256": "17ae5d3e5349b0ad693b096a4dc0603b0167b28e382200b838576728bb38c438",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Migrate.MigrateProjectProperties.summary; the literal MigrateProjectProperties definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "f691b079f195a564f4f89d1af8d915f3961c5957f3d8b75629482111044f6c23",
+      "project": "specification/migrate/resource-manager/Microsoft.Migrate/Waves",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "Common/ArmModels/MigrateProject.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Migrate.ProjectSummary",
+      "caseId": "typespec-951cd398796df617d75b",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2026-06-01-preview",
+      "expectedPrefix": ["definitions", "ProjectSummary", "properties", "extendedSummary"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<string>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/migrate/resource-manager/Microsoft.Migrate/Waves/swagger/preview/2026-06-01-preview/waves.json",
+          "sha256": "17ae5d3e5349b0ad693b096a4dc0603b0167b28e382200b838576728bb38c438",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.Migrate.ProjectSummary.extendedSummary; the literal ProjectSummary definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "28649357e8bf44f727e872f8537aefc439dbd179a2c303ba84cc85395d4bf1b4",
+      "project": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 545,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.ResourceConnector.ApplianceListKeysResults",
+      "caseId": "typespec-6ebfd236a0bd50c5df53",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2025-03-01-preview",
+      "expectedPrefix": [
+        "definitions",
+        "ApplianceListKeysResults",
+        "properties",
+        "artifactProfiles"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<Microsoft.ResourceConnector.ArtifactProfile>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/swagger/preview/2025-03-01-preview/appliances.json",
+          "sha256": "455cdb0f8ac6b55063e83bfe3482cb49e9dac1258445185f71f059eba347ba31",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.ResourceConnector.ApplianceListKeysResults.artifactProfiles; the literal ApplianceListKeysResults definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "f22dfa7b12471c37347b23fcc9b226bff54cd84d89cfbab064069020da2dafad",
+      "project": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models.tsp",
+        "line": 559,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.ResourceConnector.ApplianceListKeysResults",
+      "caseId": "typespec-517b282cc69ccd67e383",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2025-03-01-preview",
+      "expectedPrefix": ["definitions", "ApplianceListKeysResults", "properties", "sshKeys"],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<Microsoft.ResourceConnector.SSHKey>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/swagger/preview/2025-03-01-preview/appliances.json",
+          "sha256": "455cdb0f8ac6b55063e83bfe3482cb49e9dac1258445185f71f059eba347ba31",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need an actual selected operation-to-schema or emitter projection relation for Microsoft.ResourceConnector.ApplianceListKeysResults.sshKeys; the literal ApplianceListKeysResults definition is absent. Do not substitute a similarly named definition."
+    },
+    {
+      "observationId": "682e086eb14bea58c10a050d061e13880dc025b344c23f11d5ae1db63d1b182b",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models-whatIf.tsp",
+        "line": 182,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Resources.DeploymentStacks.DeploymentStacksChangeDelta<Record<unknown>>",
+      "caseId": "typespec-9c1f3d15e63ee3d4100d",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2025-07-01",
+      "expectedPrefix": [
+        "definitions",
+        "DeploymentStacksChangeDelta<Record<unknown>>",
+        "properties",
+        "before"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/swagger/stable/2025-07-01/deploymentStacks.json",
+          "sha256": "253117d9492e4fe3b3e098624d538f08fe13c9a8fcc01bff1f705c5787da3cfd",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need the actual selected operation/parent schema for the anonymous or inline owner of before; preserve exact source-property ancestry and version/name guards. A source location is not emitted-owner identity."
+    },
+    {
+      "observationId": "592f10d581afbabc947f87170a9f32587420908bbce33bfd266cb744e5387ddf",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+      "target": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+        "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+        "sourceFile": "models-whatIf.tsp",
+        "line": 189,
+        "column": 3
+      },
+      "targetKind": "ModelProperty",
+      "owner": "Microsoft.Resources.DeploymentStacks.DeploymentStacksChangeDelta<Record<unknown>>",
+      "caseId": "typespec-8860e374f836d6ceb051",
+      "groupAlreadyConfirmed": false,
+      "selectedApiVersion": "2025-07-01",
+      "expectedPrefix": [
+        "definitions",
+        "DeploymentStacksChangeDelta<Record<unknown>>",
+        "properties",
+        "after"
+      ],
+      "dictionaryPaths": [[]],
+      "sourceType": "Record<unknown>",
+      "selectedSchemaChecks": [
+        {
+          "file": "projects/specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/swagger/stable/2025-07-01/deploymentStacks.json",
+          "sha256": "253117d9492e4fe3b3e098624d538f08fe13c9a8fcc01bff1f705c5787da3cfd",
+          "computedOwnerPresent": false,
+          "computedTargetPresent": false
+        }
+      ],
+      "missingEvidence": "Need the actual selected operation/parent schema for the anonymous or inline owner of after; preserve exact source-property ancestry and version/name guards. A source location is not emitted-owner identity."
+    }
+  ],
+  "retainedLimits": {
+    "copiedOwnerOccurrences": 25,
+    "copiedOwnerLocationGroups": 4,
+    "ordinaryValidWitnessPresentInEachCopiedOwnerGroup": true,
+    "duplicateOwnerWarningPolicyApproved": false,
+    "sourceWorkflowPauseAndUnrunCheckpointBUnchanged": true
+  }
+}
