@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+  "apiVersion": "2023-04-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "124104643ee848a95123b46d3e361e9cb8c97d9f3d693eafc53fc745e46ed561",
+  "observedSha256": "f12b330b8644617a01647a60c3fa4cc633878dc23ddd620a8328aed2f0d1c051",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_28390aa403f93d1b5f7d2d68e639315e\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_d0600c17c3f3f6cb5d12b3c7fd9489ba\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "21a16337d74d5583aae6d681eaa9a7d81a474be10852d8cbed49b217dc25acaa"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Management",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 39,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 8,
+  "capturedSuppressedCount": 8,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skiptoken' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 38,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$skiptoken",
+      "authoredPropertyName": "$skiptoken",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 38,
+        "column": 3,
+        "firstLine": 36,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$skiptoken retain the $skiptoken query parameter for wire compatibility.\"\n  @query(\"$skiptoken\")\n  $skiptoken?: string;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 45,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$skip",
+      "authoredPropertyName": "$skip",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 45,
+        "column": 3,
+        "firstLine": 43,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$skip retain the $skip query parameter for wire compatibility.\"\n  @query(\"$skip\")\n  $skip?: int32;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 52,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$top",
+      "authoredPropertyName": "$top",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 52,
+        "column": 3,
+        "firstLine": 50,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$top retain the $top query parameter for wire compatibility.\"\n  @query(\"$top\")\n  $top?: int32;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$select' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 59,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$select",
+      "authoredPropertyName": "$select",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 59,
+        "column": 3,
+        "firstLine": 57,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$select retain the $select query parameter for wire compatibility.\"\n  @query(\"$select\")\n  $select?: string;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$search' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 71,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$search",
+      "authoredPropertyName": "$search",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 71,
+        "column": 3,
+        "firstLine": 69,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$search retain the $search query parameter for wire compatibility.\"\n  @query(\"$search\")\n  $search?: EntitySearchType;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 78,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 78,
+        "column": 3,
+        "firstLine": 76,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$filter retain the $filter query parameter for wire compatibility.\"\n  @query(\"$filter\")\n  $filter?: string;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$view' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 85,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "$view",
+      "authoredPropertyName": "$view",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 85,
+        "column": 3,
+        "firstLine": 83,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.$view retain the $view query parameter for wire compatibility.\"\n  @query(\"$view\")\n  $view?: EntityViewParameterType;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'groupName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 92,
+      "column": 3,
+      "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  @list\n  @action(\"getEntities\")\n  list is ArmProviderActionSync<\n    Response = EntityListResult,\n    Parameters = EntitiesListParameters"
+      },
+      "operationNamespace": "Microsoft.Management",
+      "interfaceNamespace": "Microsoft.Management",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Management.EntitiesOperationGroup.list",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Management/getEntities",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "groupName",
+      "authoredPropertyName": "groupName",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using EntitiesListParameters.groupName retain the groupName query parameter for wire compatibility.\"\n  @query(\"groupName\")\n  groupName?: string;\n\n  /**"
+      }
+    }
+  ],
+  "originalReceiptSha256": "f2ae8b1edc160805932728982db82ba61597f74cb4893172c2bcc450137df40b"
+}

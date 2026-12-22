@@ -1,0 +1,155 @@
+{
+  "status": "complete-before-classification",
+  "purpose": "Actual installed compiler/helper predicates classify captured BEFORE occurrences. Not a FIXED execution result; final removed/retained correspondence must be checked against the fresh fixed run.",
+  "beforeTotal": 476,
+  "excludedTemplateSourceOccurrences": 2,
+  "excludedByProject": {
+    "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity": 2
+  },
+  "eligibleTemplateInstances": 0,
+  "sourceSummarySha256": "5ae9267e5be5527bd3397c878d400691c09264cae99a2164c9ad8fb1d675d24a",
+  "excludedFindings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'expiresin' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "EndpointResource.tsp",
+      "line": 138,
+      "column": 7,
+      "operation": "Microsoft.HybridConnectivity.ArmResourceActionSync",
+      "operationSource": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 43,
+        "column": 4
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 43,
+        "column": 4,
+        "firstLine": 41,
+        "text": "@armResourceAction(Resource)\n@post\nop ArmResourceActionSync<\n  Resource extends Azure.ResourceManager.Foundations.Resource,\n  Request extends TypeSpec.Reflection.Model | void,"
+      },
+      "operationNamespace": "Microsoft.HybridConnectivity",
+      "templateDeclarationOrInstance": true,
+      "templateInstance": true,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": true,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.HybridConnectivity.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "EndpointResource.tsp",
+            "line": 43,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "pathParameters": [
+        {
+          "httpName": "resourceUri",
+          "authoredPropertyName": "resourceUri",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/parameters.tsp",
+          "line": 123,
+          "column": 3
+        },
+        {
+          "httpName": "endpointName",
+          "authoredPropertyName": "endpointName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "expiresin",
+      "authoredPropertyName": "expiresin",
+      "sourceExcerpt": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 138,
+        "column": 7,
+        "firstLine": 136,
+        "text": "      @minValue(600)\n      @query(\"expiresin\")\n      expiresin?: int64 = 10800;\n    },\n    RequestBody = {"
+      },
+      "project": "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity",
+      "evidenceFile": "native-275.details.json"
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'expiresin' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "EndpointResource.tsp",
+      "line": 167,
+      "column": 7,
+      "operation": "Microsoft.HybridConnectivity.ArmResourceActionSync",
+      "operationSource": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 43,
+        "column": 4
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 43,
+        "column": 4,
+        "firstLine": 41,
+        "text": "@armResourceAction(Resource)\n@post\nop ArmResourceActionSync<\n  Resource extends Azure.ResourceManager.Foundations.Resource,\n  Request extends TypeSpec.Reflection.Model | void,"
+      },
+      "operationNamespace": "Microsoft.HybridConnectivity",
+      "templateDeclarationOrInstance": true,
+      "templateInstance": true,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": true,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.HybridConnectivity.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "EndpointResource.tsp",
+            "line": 43,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/{resourceUri}/providers/Microsoft.HybridConnectivity/endpoints/{endpointName}",
+      "pathParameters": [
+        {
+          "httpName": "resourceUri",
+          "authoredPropertyName": "resourceUri",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/parameters.tsp",
+          "line": 123,
+          "column": 3
+        },
+        {
+          "httpName": "endpointName",
+          "authoredPropertyName": "endpointName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "expiresin",
+      "authoredPropertyName": "expiresin",
+      "sourceExcerpt": {
+        "sourceFile": "EndpointResource.tsp",
+        "line": 167,
+        "column": 7,
+        "firstLine": 165,
+        "text": "      @minValue(600)\n      @query(\"expiresin\")\n      expiresin?: int64 = 10800;\n    },\n    RequestBody = {"
+      },
+      "project": "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity",
+      "evidenceFile": "native-275.details.json"
+    }
+  ],
+  "eligibleTemplateInstanceFindings": [],
+  "originalReceiptSha256": "b18ed97aebd70e2a2b1cd1bbb56119e46a0eae5f13b86bb6d78fad13b8c4baff"
+}

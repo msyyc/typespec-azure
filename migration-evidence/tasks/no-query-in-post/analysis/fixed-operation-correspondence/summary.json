@@ -1,0 +1,597 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "label": "fixed",
+  "question": "Attribute every observed configured and suppressed POST warning to the actual operation, HTTP route, serialized query name, authored source and template-source classification before changing injected packages.",
+  "cost": "Only already-diagnosed source projects; same two configured compilations per project as the inspected successful correspondence helper. This is correspondence metadata, not replacement or filtered corpus coverage.",
+  "runManifestSha256": "fb125df635efbb10055a892f240d53823d0032aa634c44042cedd3e24102bb36",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "fullSuccessfulPopulation": 490,
+  "selectedProjects": 34,
+  "configuredCount": 0,
+  "suppressedCount": 474,
+  "projects": [
+    {
+      "receipt": "native-12.json",
+      "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement"
+    },
+    {
+      "receipt": "native-13.json",
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps"
+    },
+    {
+      "receipt": "native-16.json",
+      "project": "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration"
+    },
+    {
+      "receipt": "native-166.json",
+      "project": "specification/billing/resource-manager/Microsoft.Billing/Billing"
+    },
+    {
+      "receipt": "native-182.json",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute"
+    },
+    {
+      "receipt": "native-199.json",
+      "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks"
+    },
+    {
+      "receipt": "native-207.json",
+      "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement"
+    },
+    {
+      "receipt": "native-212.json",
+      "project": "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge"
+    },
+    {
+      "receipt": "native-215.json",
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+    },
+    {
+      "receipt": "native-217.json",
+      "project": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection"
+    },
+    {
+      "receipt": "native-222.json",
+      "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices"
+    },
+    {
+      "receipt": "native-229.json",
+      "project": "specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver"
+    },
+    {
+      "receipt": "native-243.json",
+      "project": "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder"
+    },
+    {
+      "receipt": "native-245.json",
+      "project": "specification/education/resource-manager/Microsoft.Education/Education"
+    },
+    {
+      "receipt": "native-246.json",
+      "project": "specification/elastic/resource-manager/Microsoft.Elastic/Elastic"
+    },
+    {
+      "receipt": "native-275.json",
+      "project": "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity"
+    },
+    {
+      "receipt": "native-308.json",
+      "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups"
+    },
+    {
+      "receipt": "native-342.json",
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi"
+    },
+    {
+      "receipt": "native-357.json",
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network"
+    },
+    {
+      "receipt": "native-366.json",
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights"
+    },
+    {
+      "receipt": "native-369.json",
+      "project": "specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw"
+    },
+    {
+      "receipt": "native-370.json",
+      "project": "specification/peering/resource-manager/Microsoft.Peering/Peering"
+    },
+    {
+      "receipt": "native-373.json",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi"
+    },
+    {
+      "receipt": "native-374.json",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi"
+    },
+    {
+      "receipt": "native-387.json",
+      "project": "specification/purview/resource-manager/Microsoft.Purview/Purview"
+    },
+    {
+      "receipt": "native-392.json",
+      "project": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup"
+    },
+    {
+      "receipt": "native-403.json",
+      "project": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector"
+    },
+    {
+      "receipt": "native-409.json",
+      "project": "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth"
+    },
+    {
+      "receipt": "native-453.json",
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI"
+    },
+    {
+      "receipt": "native-467.json",
+      "project": "specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere"
+    },
+    {
+      "receipt": "native-469.json",
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL"
+    },
+    {
+      "receipt": "native-472.json",
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage"
+    },
+    {
+      "receipt": "native-484.json",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService"
+    },
+    {
+      "receipt": "native-5.json",
+      "project": "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement"
+    }
+  ],
+  "status": "passed",
+  "totalFindings": 474,
+  "results": [
+    {
+      "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-12.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-12.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-12.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 5,
+      "outputSha256": "ed959e9fb7df27f656474cb57fa2773858d32f814480ca2bf9b78836986249a3"
+    },
+    {
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-13.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-13.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-13.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 1,
+      "outputSha256": "1467579df14cb45a10442158fb3bb2b83902ae26d041d9296dee77be71f4cbbb"
+    },
+    {
+      "project": "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-16.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-16.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-16.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 1,
+      "outputSha256": "47a0e606f2923fb696cc73930a2d6b3745ad21547c21d2a7d4313f98746bda2f"
+    },
+    {
+      "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-166.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-166.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-166.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 11,
+      "outputSha256": "45331a2038b684a711c02966ac224555fc55813b684ed40f7a21e5eb63f866d9"
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-182.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-182.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-182.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 12,
+      "outputSha256": "ec6306ef0e0f8eee1e83d450fe74663e3992cd6cf2587faf896d7423d234c4e1"
+    },
+    {
+      "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-199.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-199.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-199.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 4,
+      "outputSha256": "088aab53141434f8c4fb3021af7856fd62e325ebaa741fd0e64fe7f971a0e728"
+    },
+    {
+      "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-207.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-207.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-207.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 6,
+      "outputSha256": "dce3f017feef48deaeab3b3213124abbf498c40b83d163c7794e6210ac5e2ac6"
+    },
+    {
+      "project": "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-212.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-212.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-212.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 1,
+      "outputSha256": "6bff4b4fc6735d527aed9d49730c566cea19d549cb2ca7fc4fbca20b4743bee6"
+    },
+    {
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-215.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-215.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-215.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 5,
+      "outputSha256": "586b79a6059145ea52a909e1cc716572ac4d7aac40f0b40d68942542daa57ce8"
+    },
+    {
+      "project": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-217.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-217.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-217.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "0e3b4d3164b2453de0b09c8f963f3813af0e0c948e5b3deea52ae4bbd8902aa3"
+    },
+    {
+      "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-222.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-222.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-222.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 16,
+      "outputSha256": "d40c19366aee7ce339e85428847711dd9263192a3d1cce3bb682897798b2bc16"
+    },
+    {
+      "project": "specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-229.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-229.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-229.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 2,
+      "outputSha256": "39bbcd3bcb7927b2b9bd4d46d5dd4da7db2b57ce8253dce1339ba7becf4a0e7d"
+    },
+    {
+      "project": "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-243.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-243.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-243.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 4,
+      "outputSha256": "5363aec0a9c18a1f4cbe529aad8b9bd0d7fc608384dc585897f8b52ff357e6d3"
+    },
+    {
+      "project": "specification/education/resource-manager/Microsoft.Education/Education",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-245.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-245.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-245.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 1,
+      "outputSha256": "fbbb0cf8bfe1b2960e45b6ac8ed178de5a3bdd0f458b7de48721d1e5892b150d"
+    },
+    {
+      "project": "specification/elastic/resource-manager/Microsoft.Elastic/Elastic",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-246.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-246.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-246.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 9,
+      "outputSha256": "946abaf0981ae8d52ee9785826b7c23582e1e43d39f3304e521218f6073a6fe3"
+    },
+    {
+      "project": "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-275.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-275.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-275.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 2,
+      "outputSha256": "93fc1d99bb7d2864400f78545074ebf3de19edc15c1fc9c6fef9f2f087f49c8c"
+    },
+    {
+      "project": "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-308.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-308.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-308.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 8,
+      "outputSha256": "f2ae8b1edc160805932728982db82ba61597f74cb4893172c2bcc450137df40b"
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-342.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-342.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-342.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 13,
+      "outputSha256": "4145d2cfdc7ab3732fddad4f7bb91855a086bd24abbf0ec41457be906ac277cb"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-357.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-357.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-357.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 34,
+      "outputSha256": "6855d4423554fb581b6abf1bc0329ab8b97ad4758a2d5acf895b58435760f935"
+    },
+    {
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-366.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-366.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-366.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "e62ef5d7502c4581e3e058811a786a47aec12ec0e3b1d853440ba70b185d2d32"
+    },
+    {
+      "project": "specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-369.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-369.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-369.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 39,
+      "outputSha256": "bd85a5654c933603c3ce00f134a782030448ccca2e9479cc8fecf43f50538b18"
+    },
+    {
+      "project": "specification/peering/resource-manager/Microsoft.Peering/Peering",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-370.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-370.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-370.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 4,
+      "outputSha256": "cf625318cc2cb5fc7b624874e5d33ca6423712e3600afa7bf5a6694ee29d9e58"
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-373.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-373.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-373.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 209,
+      "outputSha256": "0a1a14ccc95bfbb901aec41a1e7f75af13b4be28690c83fa4c5458b0bd0002b2"
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-374.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-374.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-374.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 8,
+      "outputSha256": "93a064d86325d32463c498d92da71c851e674a5298667c8b09efa33642649ab0"
+    },
+    {
+      "project": "specification/purview/resource-manager/Microsoft.Purview/Purview",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-387.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-387.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-387.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "383406c7f31dd2c10712cc82b07e003a38b4a2e6b21191566182e66fa119f14e"
+    },
+    {
+      "project": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-392.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-392.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-392.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "6c7753a11eb0f70f3f0c7f6314f73fa9a47e2ae7b959b83e409a4156a807c941"
+    },
+    {
+      "project": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-403.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-403.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-403.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 1,
+      "outputSha256": "c7c1f8096fe7905e40008b8011fe4b53ccfd88ce4eb3ef2b2c788007881c0e1b"
+    },
+    {
+      "project": "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-409.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-409.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-409.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 2,
+      "outputSha256": "1ed4917fae23f81ad188dae28b3fa8e8eead60ff2abdb1a2760c232efad4a77c"
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-453.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-453.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-453.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 2,
+      "outputSha256": "1cbb8878d90e93dfbfd7bf67571fab6b95eb261991506dc0cf4452edb8ba2415"
+    },
+    {
+      "project": "specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-467.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-467.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-467.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 16,
+      "outputSha256": "9014f326e6648de120bac6437d858f2db65f4ab5bf8c6da700c9378c64b6cbd9"
+    },
+    {
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-469.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-469.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-469.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "6d9a266c691ac2c15634a9f41c3a40c0d6e9aaf433a90cf037de9b1bf758dede"
+    },
+    {
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-472.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-472.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-472.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 3,
+      "outputSha256": "b3cd4f0ca0a5c29208136c9343dc6eceacf3d614b87abebf11b835d44cc5c8a1"
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-484.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-484.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-484.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 38,
+      "outputSha256": "798f27021251f29490db168c5ac26cce34ae5ce6a55ec864080fa8d5d2d07120"
+    },
+    {
+      "project": "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement",
+      "command": [
+        "node",
+        "<evidence>\\.lintdiff-local\\worker6468\\collect-operation-correspondence.mjs",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-5.input.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-run-1\\native-5.json",
+        "<evidence>\\.lintdiff-local\\worker6468\\fixed-operation-correspondence\\native-5.details.json"
+      ],
+      "exitCode": 0,
+      "findings": 2,
+      "outputSha256": "c1bed9fba31e3dbec59627329ca4f01d76ccbe23e5870f9eb2bf54cb8756c1a6"
+    }
+  ],
+  "originalReceiptSha256": "9a83bc4b40f9e10b7dfaffe751883452fbdef38734283b441c4d03f7b87c1b76"
+}

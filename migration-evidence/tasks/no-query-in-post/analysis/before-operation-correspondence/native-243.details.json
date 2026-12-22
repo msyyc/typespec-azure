@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder",
+  "apiVersion": "2024-02-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "b072285a1eb09d56794a928eb07bf8faddf66fbdece2d74cb1f514bd106c5ac3",
+  "observedSha256": "5b8663a7d2db6e4b6dc6a3b5755879a1b686ec2e98498d041d72d7e630b705bd",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.EdgeOrder",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 35,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 4,
+  "capturedSuppressedCount": 4,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skipToken' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 33,
+      "column": 7,
+      "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listConfigurations",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 23,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 23,
+        "column": 3,
+        "firstLine": 21,
+        "text": "  @autoRoute\n  @list\n  listConfigurations is ArmProviderActionSync<\n    Request = ConfigurationsRequest,\n    Response = Configurations,"
+      },
+      "operationNamespace": "Microsoft.EdgeOrder",
+      "interfaceNamespace": "Microsoft.EdgeOrder",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listConfigurations",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 23,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.EdgeOrder/listConfigurations",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$skipToken",
+      "authoredPropertyName": "$skipToken",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 33,
+        "column": 7,
+        "firstLine": 31,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listConfigurations POST contract uses $skipToken in the query; preserve wire compatibility.\"\n      @query(\"$skipToken\")\n      $skipToken?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$expand' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 51,
+      "column": 7,
+      "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamilies",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "  @autoRoute\n  @list\n  listProductFamilies is ArmProviderActionSync<\n    Request = ProductFamiliesRequest,\n    Response = ProductFamilies,"
+      },
+      "operationNamespace": "Microsoft.EdgeOrder",
+      "interfaceNamespace": "Microsoft.EdgeOrder",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamilies",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 41,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.EdgeOrder/listProductFamilies",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$expand",
+      "authoredPropertyName": "$expand",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 51,
+        "column": 7,
+        "firstLine": 49,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listProductFamilies POST contract uses $expand in the query; preserve wire compatibility.\"\n      @query(\"$expand\")\n      $expand?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skipToken' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 58,
+      "column": 7,
+      "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamilies",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 41,
+        "column": 3,
+        "firstLine": 39,
+        "text": "  @autoRoute\n  @list\n  listProductFamilies is ArmProviderActionSync<\n    Request = ProductFamiliesRequest,\n    Response = ProductFamilies,"
+      },
+      "operationNamespace": "Microsoft.EdgeOrder",
+      "interfaceNamespace": "Microsoft.EdgeOrder",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamilies",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 41,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.EdgeOrder/listProductFamilies",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$skipToken",
+      "authoredPropertyName": "$skipToken",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 58,
+        "column": 7,
+        "firstLine": 56,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listProductFamilies POST contract uses $skipToken in the query; preserve wire compatibility.\"\n      @query(\"$skipToken\")\n      $skipToken?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skipToken' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 76,
+      "column": 7,
+      "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamiliesMetadata",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 67,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 67,
+        "column": 3,
+        "firstLine": 65,
+        "text": "  @action(\"productFamiliesMetadata\")\n  @list\n  listProductFamiliesMetadata is ArmProviderActionSync<\n    Response = ProductFamiliesMetadata,\n    Scope = SubscriptionActionScope,"
+      },
+      "operationNamespace": "Microsoft.EdgeOrder",
+      "interfaceNamespace": "Microsoft.EdgeOrder",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.EdgeOrder.ProductsAndConfigurationsOperationGroup.listProductFamiliesMetadata",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 67,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.EdgeOrder/productFamiliesMetadata",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$skipToken",
+      "authoredPropertyName": "$skipToken",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 7,
+        "firstLine": 74,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listProductFamiliesMetadata POST contract uses $skipToken in the query; preserve wire compatibility.\"\n      @query(\"$skipToken\")\n      $skipToken?: string;\n    }\n  >;"
+      }
+    }
+  ],
+  "originalReceiptSha256": "bd1c912e43e1dd14e531c84bc1cb5055c5248d30f965a540a0aa1f1b53f3e5dc"
+}

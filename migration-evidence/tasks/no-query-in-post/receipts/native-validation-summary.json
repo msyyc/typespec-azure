@@ -1,0 +1,100 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "cycle": 0,
+  "status": "passed",
+  "sourceBase": "466cb5d1b54a85f6103ed8a7f4dd9264eb656c5a",
+  "validatedCandidateSnapshot": "5095842868a8ba0083cb4fdd16ad7c9bbe5f395f",
+  "validatedCandidateTree": "d0dbd3f85c767ed0297db5c723b1fa16f948e6f6",
+  "sourceIdentity": "All5 authored source/test/docs/manual/Chronus paths frozen in validation-snapshot.json and independently reviewed hashes in early-local-review.json; final native commit must equal this tree.",
+  "focused": {
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "receipt": "focused-green.log"
+  },
+  "owningFullPopulation": {
+    "testFiles": 107,
+    "passed": 1479,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 959.18,
+    "receipt": "owning-full-tests.receipt.json",
+    "stdout": "owning-full-tests.stdout.log",
+    "stderr": "owning-full-tests.stderr.log",
+    "testTimeoutMs": 10000,
+    "hookTimeoutMs": 10000,
+    "maxWorkers": 1,
+    "profileSource": "Initial declared contract and current checked-in Vitest defaults; no timeout exceptions or retries"
+  },
+  "rulesetsFullPopulation": {
+    "testFiles": 1,
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "receipt": "rulesets-tests.receipt.json"
+  },
+  "owningBuild": {
+    "status": "passed",
+    "receipt": "owning-build.log"
+  },
+  "owningLint": {
+    "status": "passed",
+    "receipt": "owning-lint.receipt.json"
+  },
+  "rulesetsBuild": {
+    "status": "passed",
+    "receipt": "rulesets-build.receipt.json"
+  },
+  "generatedDocs": {
+    "status": "passed",
+    "receipt": "owning-regen-docs.receipt.json",
+    "warnings": "Non-target existing documentation associations and library declarations; no no-query-in-post missing-doc warning. Unrelated docs not changed.",
+    "generatedReadmeAndReferenceDiff": "none",
+    "targetPage": "Generated page includes native applicability, rationale, exact case-sensitive exemption, standard ARM examples and required heading symbols."
+  },
+  "actualDocumentationExamples": {
+    "status": "passed",
+    "incorrect": 1,
+    "correct": 0,
+    "unrelatedDiagnostics": 0,
+    "authoredTargetVerified": true,
+    "receipt": "documentation-examples.json"
+  },
+  "format": {
+    "status": "passed",
+    "explicitFiles": 8,
+    "generatedFileInfoIgnored": false,
+    "receipt": "format-check.log"
+  },
+  "chronus": {
+    "verify": "chronus-verify.receipt.json",
+    "status": "chronus-status.receipt.json",
+    "result": "passed"
+  },
+  "registration": "Source linter/all and resource-manager preset unchanged; complete owning/rulesets populations pass.",
+  "earlyReview": {
+    "status": "passed-source-only",
+    "receipt": "early-local-review.json",
+    "reviewer": "0e79b772-3eb8-4f15-b5ff-426265ddd9c2",
+    "finalAcceptance": "pending artifacts/coverage"
+  },
+  "retainedFailures": [
+    {
+      "receipt": "focused-red.log",
+      "disposition": "Expected duplicate-count red results plus own position-marker draft error; correction2 moves markers before decorated property, preserving original authored-target contract."
+    },
+    {
+      "receipt": "focused-red-corrected-targets.log",
+      "disposition": "Expected3 TDD failures2vs1,4vs2,3vs2;8 controls pass. Narrow source guard makes all11 pass."
+    },
+    {
+      "receipt": "snapshot-base-integration-build.receipt.json",
+      "exitCode": 2,
+      "disposition": "Own direct selector omitted declared internal-build-utils dist; correction3 recursive dependency-closure selector passes snapshot-base-integration-closure-build.receipt.json. No reinstall or source/test change."
+    }
+  ],
+  "noSupplementalBroadSuite": true,
+  "developmentDraftCorrections": 3,
+  "allOtherRecoveryCounters": 0,
+  "originalReceiptSha256": "e4592c23256db77f3b8f403004e0282dd8e030287d3fc116aab27a4afb22e84d"
+}

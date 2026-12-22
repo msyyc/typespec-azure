@@ -1,0 +1,33 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "name": "injection-fixed",
+  "workingDirectory": "<validation>",
+  "command": [
+    "mise",
+    "exec",
+    "node@26.5.0",
+    "pnpm@12.6.0",
+    "--",
+    "node",
+    "core\\packages\\tsp-integration\\cmd\\tsp-integration.js",
+    "azure-specs",
+    "--repo",
+    "<specs>",
+    "--stage",
+    "patch",
+    "--stage",
+    "install",
+    "--tgz-dir",
+    "<evidence>\\.lintdiff-local\\worker6468\\fixed-candidate\\tarballs"
+  ],
+  "processId": 23900,
+  "startedAtUtc": "2026-12-21T22:52:02.136649+00:00",
+  "completedAtUtc": "2026-12-21T22:52:18.816242+00:00",
+  "exitCode": 0,
+  "stdout": "<evidence>\\.lintdiff-local\\worker6468\\injection-fixed.stdout.log",
+  "stderr": "<evidence>\\.lintdiff-local\\worker6468\\injection-fixed.stderr.log",
+  "stdoutSha256": "1a1ac8d0d6166ae4cffaa96eab9e4c41ccaabe21980a1cf88dd627f614194c39",
+  "stderrSha256": "3a9f1983b6a218808fa8634a2c1eef51f131fe5a22534b4d5eb0ac2785a6382f",
+  "status": "passed",
+  "originalReceiptSha256": "a3ad85802f4610f3e6605fcb48e969e402e512b985642262d00b8aaf87c93017"
+}

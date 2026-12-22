@@ -1,0 +1,33 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "name": "injection-before",
+  "workingDirectory": "<native>",
+  "command": [
+    "mise",
+    "exec",
+    "node@26.5.0",
+    "pnpm@12.6.0",
+    "--",
+    "node",
+    "core\\packages\\tsp-integration\\cmd\\tsp-integration.js",
+    "azure-specs",
+    "--repo",
+    "<specs>",
+    "--stage",
+    "patch",
+    "--stage",
+    "install",
+    "--tgz-dir",
+    "<evidence>\\.lintdiff-local\\base-candidate\\tarballs"
+  ],
+  "processId": 29944,
+  "startedAtUtc": "2026-12-21T20:31:28.036586+00:00",
+  "completedAtUtc": "2026-12-21T20:31:42.081972+00:00",
+  "exitCode": 0,
+  "stdout": "<evidence>\\.lintdiff-local\\worker6468\\injection-before.stdout.log",
+  "stderr": "<evidence>\\.lintdiff-local\\worker6468\\injection-before.stderr.log",
+  "stdoutSha256": "8c80de2fab2e21c2e40f921f5b9a55a069ab963f4ce33e49a8871a17a0bc207a",
+  "stderrSha256": "3a9f1983b6a218808fa8634a2c1eef51f131fe5a22534b4d5eb0ac2785a6382f",
+  "status": "passed",
+  "originalReceiptSha256": "6483346e22644cabfdfa47252a1040b7c273b718b06105b4af2bca7afb5ae9ff"
+}

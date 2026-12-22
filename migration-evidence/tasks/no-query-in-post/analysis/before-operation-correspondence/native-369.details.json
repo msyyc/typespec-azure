@@ -1,0 +1,3308 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw",
+  "apiVersion": "2026-09-25-preview",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "f90cd7a7fb748384f6a25214e9340bf92dded51456f22e189ee852447067194c",
+  "observedSha256": "e28e3fa3b97287459790d9a29056ecaac7d2e7d8dca18cb91c2b8e3b75c8a69b",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "PaloAltoNetworks.Cloudngfw",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 46,
+        "column": 28
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 39,
+  "capturedSuppressedCount": 39,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 130,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3,
+        "firstLine": 119,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 121,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 130,
+        "column": 7,
+        "firstLine": 128,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 135,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3,
+        "firstLine": 119,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 121,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 135,
+        "column": 7,
+        "firstLine": 133,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'type' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 140,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 121,
+        "column": 3,
+        "firstLine": 119,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 121,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "type",
+      "authoredPropertyName": "type",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 140,
+        "column": 7,
+        "firstLine": 138,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses type in the query; preserve wire compatibility.\"\n      @query(\"type\")\n      type: AdvSecurityObjectTypeEnum;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'appIdVersion' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 158,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAppIds\")\n  listAppIds is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "appIdVersion",
+      "authoredPropertyName": "appIdVersion",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 158,
+        "column": 7,
+        "firstLine": 156,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses appIdVersion in the query; preserve wire compatibility.\"\n      @query(\"appIdVersion\")\n      appIdVersion?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'appPrefix' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 163,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAppIds\")\n  listAppIds is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "appPrefix",
+      "authoredPropertyName": "appPrefix",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 163,
+        "column": 7,
+        "firstLine": 161,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses appPrefix in the query; preserve wire compatibility.\"\n      @query(\"appPrefix\")\n      appPrefix?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 168,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAppIds\")\n  listAppIds is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 168,
+        "column": 7,
+        "firstLine": 166,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 173,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 149,
+        "column": 3,
+        "firstLine": 147,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listAppIds\")\n  listAppIds is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 149,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 173,
+        "column": 7,
+        "firstLine": 171,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 191,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listCountries",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 182,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 182,
+        "column": 3,
+        "firstLine": 180,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listCountries\")\n  listCountries is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listCountries",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 182,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listCountries",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 191,
+        "column": 7,
+        "firstLine": 189,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listCountries POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 196,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listCountries",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 182,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 182,
+        "column": 3,
+        "firstLine": 180,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listCountries\")\n  listCountries is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listCountries",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 182,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listCountries",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 196,
+        "column": 7,
+        "firstLine": 194,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listCountries POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 226,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listPredefinedUrlCategories",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 217,
+        "column": 3,
+        "firstLine": 215,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listPredefinedUrlCategories\")\n  listPredefinedUrlCategories is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listPredefinedUrlCategories",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 217,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listPredefinedUrlCategories",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 226,
+        "column": 7,
+        "firstLine": 224,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listPredefinedUrlCategories POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 231,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listPredefinedUrlCategories",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 217,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 217,
+        "column": 3,
+        "firstLine": 215,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listPredefinedUrlCategories\")\n  listPredefinedUrlCategories is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listPredefinedUrlCategories",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 217,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listPredefinedUrlCategories",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 231,
+        "column": 7,
+        "firstLine": 229,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listPredefinedUrlCategories POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 249,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3,
+        "firstLine": 238,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 240,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 249,
+        "column": 7,
+        "firstLine": 247,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 254,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3,
+        "firstLine": 238,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 240,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 254,
+        "column": 7,
+        "firstLine": 252,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'type' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "GlobalRulestackResource.tsp",
+      "line": 259,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 240,
+        "column": 3,
+        "firstLine": 238,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"GlobalRulestack_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    GlobalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.GlobalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "GlobalRulestackResource.tsp",
+            "line": 240,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "type",
+      "authoredPropertyName": "type",
+      "sourceExcerpt": {
+        "sourceFile": "GlobalRulestackResource.tsp",
+        "line": 259,
+        "column": 7,
+        "firstLine": 257,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses type in the query; preserve wire compatibility.\"\n      @query(\"type\")\n      type: SecurityServicesTypeEnum;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PostRulesResource.tsp",
+      "line": 74,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.getCounters",
+      "operationSource": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PostRules_getCounters\")\n  getCounters is ArmResourceActionSync<\n    PostRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.getCounters",
+          "source": {
+            "sourceFile": "PostRulesResource.tsp",
+            "line": 66,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/postRules/{priority}/getCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 74,
+        "column": 7,
+        "firstLine": 72,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing getCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PostRulesResource.tsp",
+      "line": 91,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.refreshCounters",
+      "operationSource": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 83,
+        "column": 3,
+        "firstLine": 81,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PostRules_refreshCounters\")\n  refreshCounters is ArmResourceActionSync<\n    PostRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.refreshCounters",
+          "source": {
+            "sourceFile": "PostRulesResource.tsp",
+            "line": 83,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/postRules/{priority}/refreshCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 91,
+        "column": 7,
+        "firstLine": 89,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing refreshCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PostRulesResource.tsp",
+      "line": 108,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.resetCounters",
+      "operationSource": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 100,
+        "column": 3,
+        "firstLine": 98,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PostRules_resetCounters\")\n  resetCounters is ArmResourceActionSync<\n    PostRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PostRulesResources.resetCounters",
+          "source": {
+            "sourceFile": "PostRulesResource.tsp",
+            "line": 100,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/postRules/{priority}/resetCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PostRulesResource.tsp",
+        "line": 108,
+        "column": 7,
+        "firstLine": 106,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing resetCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PreRulesResource.tsp",
+      "line": 74,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.getCounters",
+      "operationSource": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PreRules_getCounters\")\n  getCounters is ArmResourceActionSync<\n    PreRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.getCounters",
+          "source": {
+            "sourceFile": "PreRulesResource.tsp",
+            "line": 66,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/preRules/{priority}/getCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 74,
+        "column": 7,
+        "firstLine": 72,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing getCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PreRulesResource.tsp",
+      "line": 91,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.refreshCounters",
+      "operationSource": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 83,
+        "column": 3,
+        "firstLine": 81,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PreRules_refreshCounters\")\n  refreshCounters is ArmResourceActionSync<\n    PreRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.refreshCounters",
+          "source": {
+            "sourceFile": "PreRulesResource.tsp",
+            "line": 83,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/preRules/{priority}/refreshCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 91,
+        "column": 7,
+        "firstLine": 89,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing refreshCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PreRulesResource.tsp",
+      "line": 108,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.resetCounters",
+      "operationSource": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 100,
+        "column": 3,
+        "firstLine": 98,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"PreRules_resetCounters\")\n  resetCounters is ArmResourceActionSync<\n    PreRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.PreRulesResources.resetCounters",
+          "source": {
+            "sourceFile": "PreRulesResource.tsp",
+            "line": 100,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/PaloAltoNetworks.Cloudngfw/globalRulestacks/{globalRulestackName}/preRules/{priority}/resetCounters",
+      "pathParameters": [
+        {
+          "httpName": "globalRulestackName",
+          "authoredPropertyName": "globalRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "PreRulesResource.tsp",
+        "line": 108,
+        "column": 7,
+        "firstLine": 106,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing resetCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'email' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "FirewallResource.tsp",
+      "line": 116,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.FirewallResources.getSupportInfo",
+      "operationSource": {
+        "sourceFile": "FirewallResource.tsp",
+        "line": 106,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "FirewallResource.tsp",
+        "line": 106,
+        "column": 3,
+        "firstLine": 104,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"Firewalls_getSupportInfo\")\n  getSupportInfo is ArmResourceActionSync<\n    FirewallResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.FirewallResources.getSupportInfo",
+          "source": {
+            "sourceFile": "FirewallResource.tsp",
+            "line": 106,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/firewalls/{firewallName}/getSupportInfo",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "firewallName",
+          "authoredPropertyName": "firewallName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "email",
+      "authoredPropertyName": "email",
+      "sourceExcerpt": {
+        "sourceFile": "FirewallResource.tsp",
+        "line": 116,
+        "column": 7,
+        "firstLine": 114,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing getSupportInfo POST contract uses email in the query; preserve wire compatibility.\"\n      @query(\"email\")\n      email?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'email' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 117,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.getSupportInfo",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 107,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 107,
+        "column": 3,
+        "firstLine": 105,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_getSupportInfo\")\n  getSupportInfo is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.getSupportInfo",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 107,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/getSupportInfo",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "email",
+      "authoredPropertyName": "email",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 117,
+        "column": 7,
+        "firstLine": 115,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing getSupportInfo POST contract uses email in the query; preserve wire compatibility.\"\n      @query(\"email\")\n      email?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 134,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3,
+        "firstLine": 124,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 126,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 134,
+        "column": 7,
+        "firstLine": 132,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 139,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3,
+        "firstLine": 124,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 126,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 139,
+        "column": 7,
+        "firstLine": 137,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'type' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 144,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 126,
+        "column": 3,
+        "firstLine": 124,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listAdvancedSecurityObjects\")\n  listAdvancedSecurityObjects is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAdvancedSecurityObjects",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 126,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAdvancedSecurityObjects",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "type",
+      "authoredPropertyName": "type",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 144,
+        "column": 7,
+        "firstLine": 142,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAdvancedSecurityObjects POST contract uses type in the query; preserve wire compatibility.\"\n      @query(\"type\")\n      type: AdvSecurityObjectTypeEnum;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'appIdVersion' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 162,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3,
+        "firstLine": 152,
+        "text": "  @operationId(\"LocalRulestacks_listAppIds\")\n  @TypeSpec.list\n  listAppIds is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 154,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "appIdVersion",
+      "authoredPropertyName": "appIdVersion",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 162,
+        "column": 7,
+        "firstLine": 160,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses appIdVersion in the query; preserve wire compatibility.\"\n      @query(\"appIdVersion\")\n      appIdVersion?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'appPrefix' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 167,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3,
+        "firstLine": 152,
+        "text": "  @operationId(\"LocalRulestacks_listAppIds\")\n  @TypeSpec.list\n  listAppIds is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 154,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "appPrefix",
+      "authoredPropertyName": "appPrefix",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 167,
+        "column": 7,
+        "firstLine": 165,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses appPrefix in the query; preserve wire compatibility.\"\n      @query(\"appPrefix\")\n      appPrefix?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 172,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3,
+        "firstLine": 152,
+        "text": "  @operationId(\"LocalRulestacks_listAppIds\")\n  @TypeSpec.list\n  listAppIds is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 154,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 172,
+        "column": 7,
+        "firstLine": 170,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 177,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 154,
+        "column": 3,
+        "firstLine": 152,
+        "text": "  @operationId(\"LocalRulestacks_listAppIds\")\n  @TypeSpec.list\n  listAppIds is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listAppIds",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 154,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listAppIds",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 177,
+        "column": 7,
+        "firstLine": 175,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAppIds POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 195,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listCountries",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 187,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 187,
+        "column": 3,
+        "firstLine": 185,
+        "text": "  @operationId(\"LocalRulestacks_listCountries\")\n  @list\n  listCountries is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listCountries",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 187,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listCountries",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 195,
+        "column": 7,
+        "firstLine": 193,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listCountries POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 200,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listCountries",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 187,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 187,
+        "column": 3,
+        "firstLine": 185,
+        "text": "  @operationId(\"LocalRulestacks_listCountries\")\n  @list\n  listCountries is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listCountries",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 187,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listCountries",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 200,
+        "column": 7,
+        "firstLine": 198,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listCountries POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 229,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listPredefinedUrlCategories",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 221,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 221,
+        "column": 3,
+        "firstLine": 219,
+        "text": "  @operationId(\"LocalRulestacks_listPredefinedUrlCategories\")\n  @list\n  listPredefinedUrlCategories is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listPredefinedUrlCategories",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 221,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listPredefinedUrlCategories",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 229,
+        "column": 7,
+        "firstLine": 227,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listPredefinedUrlCategories POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 234,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listPredefinedUrlCategories",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 221,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 221,
+        "column": 3,
+        "firstLine": 219,
+        "text": "  @operationId(\"LocalRulestacks_listPredefinedUrlCategories\")\n  @list\n  listPredefinedUrlCategories is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listPredefinedUrlCategories",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 221,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listPredefinedUrlCategories",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 234,
+        "column": 7,
+        "firstLine": 232,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listPredefinedUrlCategories POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skip' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 251,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 243,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skip",
+      "authoredPropertyName": "skip",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 251,
+        "column": 7,
+        "firstLine": 249,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses skip in the query; preserve wire compatibility.\"\n      @query(\"skip\")\n      skip?: string;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 256,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 243,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 256,
+        "column": 7,
+        "firstLine": 254,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n\n      #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\""
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'type' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulestackResource.tsp",
+      "line": 261,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+      "operationSource": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 243,
+        "column": 3,
+        "firstLine": 241,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRulestacks_listSecurityServices\")\n  listSecurityServices is ArmResourceActionSync<\n    LocalRulestackResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulestackResources.listSecurityServices",
+          "source": {
+            "sourceFile": "LocalRulestackResource.tsp",
+            "line": 243,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/listSecurityServices",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "type",
+      "authoredPropertyName": "type",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulestackResource.tsp",
+        "line": 261,
+        "column": 7,
+        "firstLine": 259,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listSecurityServices POST contract uses type in the query; preserve wire compatibility.\"\n      @query(\"type\")\n      type: SecurityServicesTypeEnum;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulesResource.tsp",
+      "line": 74,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.getCounters",
+      "operationSource": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 66,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 66,
+        "column": 3,
+        "firstLine": 64,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRules_getCounters\")\n  getCounters is ArmResourceActionSync<\n    LocalRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.getCounters",
+          "source": {
+            "sourceFile": "LocalRulesResource.tsp",
+            "line": 66,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/localRules/{priority}/getCounters",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 74,
+        "column": 7,
+        "firstLine": 72,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing getCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulesResource.tsp",
+      "line": 91,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.refreshCounters",
+      "operationSource": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 83,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 83,
+        "column": 3,
+        "firstLine": 81,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRules_refreshCounters\")\n  refreshCounters is ArmResourceActionSync<\n    LocalRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.refreshCounters",
+          "source": {
+            "sourceFile": "LocalRulesResource.tsp",
+            "line": 83,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/localRules/{priority}/refreshCounters",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 91,
+        "column": 7,
+        "firstLine": 89,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing refreshCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'firewallName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "LocalRulesResource.tsp",
+      "line": 108,
+      "column": 7,
+      "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.resetCounters",
+      "operationSource": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 100,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 100,
+        "column": 3,
+        "firstLine": 98,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @operationId(\"LocalRules_resetCounters\")\n  resetCounters is ArmResourceActionSync<\n    LocalRulesResource,\n    void,"
+      },
+      "operationNamespace": "PaloAltoNetworks.Cloudngfw",
+      "interfaceNamespace": "PaloAltoNetworks.Cloudngfw",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "PaloAltoNetworks.Cloudngfw.LocalRulesResources.resetCounters",
+          "source": {
+            "sourceFile": "LocalRulesResource.tsp",
+            "line": 100,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/{localRulestackName}/localRules/{priority}/resetCounters",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "localRulestackName",
+          "authoredPropertyName": "localRulestackName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "priority",
+          "authoredPropertyName": "priority",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "firewallName",
+      "authoredPropertyName": "firewallName",
+      "sourceExcerpt": {
+        "sourceFile": "LocalRulesResource.tsp",
+        "line": 108,
+        "column": 7,
+        "firstLine": 106,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing resetCounters POST contract uses firewallName in the query; preserve wire compatibility.\"\n      @query(\"firewallName\")\n      firewallName?: string;\n    }\n  >;"
+      }
+    }
+  ],
+  "originalReceiptSha256": "a8b430bd0df9d3e4a42601990dd048a5f674a515995219eb8548cdb86235ab5d"
+}

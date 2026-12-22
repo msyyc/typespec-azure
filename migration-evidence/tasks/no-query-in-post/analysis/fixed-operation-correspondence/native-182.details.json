@@ -1,0 +1,1383 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+  "apiVersion": "2026-04-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "1aadb1ec09de3eaedabe8781411e8bea9d24ad932a61989148835b6e46ad83c2",
+  "observedSha256": "abe4e4be6c8f52f32a4b551a773481a221fc46f3f11d7f4ffc675ffeda16ed8b",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_28390aa403f93d1b5f7d2d68e639315e\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_d0600c17c3f3f6cb5d12b3c7fd9489ba\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "21a16337d74d5583aae6d681eaa9a7d81a474be10852d8cbed49b217dc25acaa"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Compute",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 52,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 12,
+  "capturedSuppressedCount": 12,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'hibernate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 217,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.deallocate",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "   */\n  @tag(\"VirtualMachineScaleSets\")\n  deallocate is ComputeResourceActionAsync<\n    VirtualMachineScaleSet,\n    Request = VirtualMachineScaleSetVMInstanceIDs,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.deallocate",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/deallocate",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "hibernate",
+      "authoredPropertyName": "hibernate",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 217,
+        "column": 7,
+        "firstLine": 215,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing deallocate POST contract uses hibernate in the query; preserve wire compatibility.\"\n      @query(\"hibernate\")\n      hibernate?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader &"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'forceDeletion' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 239,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.deleteInstances",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 229,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 229,
+        "column": 3,
+        "firstLine": 227,
+        "text": "  @tag(\"VirtualMachineScaleSets\")\n  @action(\"delete\")\n  deleteInstances is ComputeResourceActionAsync<\n    VirtualMachineScaleSet,\n    VirtualMachineScaleSetVMInstanceRequiredIDs,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.deleteInstances",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 229,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/delete",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "forceDeletion",
+      "authoredPropertyName": "forceDeletion",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 239,
+        "column": 7,
+        "firstLine": 237,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing deleteInstances POST contract uses forceDeletion in the query; preserve wire compatibility.\"\n      @query(\"forceDeletion\")\n      forceDeletion?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader & Azure.Core.Foundations.RetryAfterHeader"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'platformUpdateDomain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 258,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3,
+        "firstLine": 246,
+        "text": "   */\n  @tag(\"VirtualMachineScaleSets\")\n  forceRecoveryServiceFabricPlatformUpdateDomainWalk is ComputeResourceActionSync<\n    VirtualMachineScaleSet,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 248,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionSync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 201,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "platformUpdateDomain",
+      "authoredPropertyName": "platformUpdateDomain",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 258,
+        "column": 7,
+        "firstLine": 256,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing forceRecoveryServiceFabricPlatformUpdateDomainWalk POST contract uses platformUpdateDomain in the query; preserve wire compatibility.\"\n      @query(\"platformUpdateDomain\")\n      platformUpdateDomain: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'zone' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 265,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3,
+        "firstLine": 246,
+        "text": "   */\n  @tag(\"VirtualMachineScaleSets\")\n  forceRecoveryServiceFabricPlatformUpdateDomainWalk is ComputeResourceActionSync<\n    VirtualMachineScaleSet,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 248,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionSync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 201,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "zone",
+      "authoredPropertyName": "zone",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 265,
+        "column": 7,
+        "firstLine": 263,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing forceRecoveryServiceFabricPlatformUpdateDomainWalk POST contract uses zone in the query; preserve wire compatibility.\"\n      @query(\"zone\")\n      zone?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'placementGroupId' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 272,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 248,
+        "column": 3,
+        "firstLine": 246,
+        "text": "   */\n  @tag(\"VirtualMachineScaleSets\")\n  forceRecoveryServiceFabricPlatformUpdateDomainWalk is ComputeResourceActionSync<\n    VirtualMachineScaleSet,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 248,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionSync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 201,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/forceRecoveryServiceFabricPlatformUpdateDomainWalk",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "placementGroupId",
+      "authoredPropertyName": "placementGroupId",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 272,
+        "column": 7,
+        "firstLine": 270,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing forceRecoveryServiceFabricPlatformUpdateDomainWalk POST contract uses placementGroupId in the query; preserve wire compatibility.\"\n      @query(\"placementGroupId\")\n      placementGroupId?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skipShutdown' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSet.tsp",
+      "line": 345,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSets.powerOff",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 335,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 335,
+        "column": 3,
+        "firstLine": 333,
+        "text": "  @tag(\"VirtualMachineScaleSets\")\n  @action(\"poweroff\")\n  powerOff is ComputeResourceActionAsync<\n    VirtualMachineScaleSet,\n    Request = VirtualMachineScaleSetVMInstanceIDs,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSets.powerOff",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSet.tsp",
+            "line": 335,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/poweroff",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skipShutdown",
+      "authoredPropertyName": "skipShutdown",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSet.tsp",
+        "line": 345,
+        "column": 7,
+        "firstLine": 343,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing powerOff POST contract uses skipShutdown in the query; preserve wire compatibility.\"\n      @query(\"skipShutdown\")\n      skipShutdown?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader &"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skipShutdown' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetVM.tsp",
+      "line": 313,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMS.powerOff",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 303,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 303,
+        "column": 3,
+        "firstLine": 301,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"VirtualMachineScaleSetVMs_PowerOff\")\n  powerOff is ComputeResourceActionAsync<\n    VirtualMachineScaleSetVM,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSetVMS.powerOff",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSetVM.tsp",
+            "line": 303,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}/powerOff",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skipShutdown",
+      "authoredPropertyName": "skipShutdown",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 313,
+        "column": 7,
+        "firstLine": 311,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing powerOff POST contract uses skipShutdown in the query; preserve wire compatibility.\"\n      @query(\"skipShutdown\")\n      skipShutdown?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader & Azure.Core.Foundations.RetryAfterHeader"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUriExpirationTimeInMinutes' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachineScaleSetVM.tsp",
+      "line": 357,
+      "column": 7,
+      "operation": "Compute.VirtualMachineScaleSetVMS.retrieveBootDiagnosticsData",
+      "operationSource": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 347,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 347,
+        "column": 3,
+        "firstLine": 345,
+        "text": "  #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"non-standard operations\"\n  @operationId(\"VirtualMachineScaleSetVMs_RetrieveBootDiagnosticsData\")\n  retrieveBootDiagnosticsData is ComputeResourceActionSync<\n    VirtualMachineScaleSetVM,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachineScaleSetVMS.retrieveBootDiagnosticsData",
+          "source": {
+            "sourceFile": "VirtualMachineScaleSetVM.tsp",
+            "line": 347,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionSync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 201,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmScaleSetName}/virtualMachines/{instanceId}/retrieveBootDiagnosticsData",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmScaleSetName",
+          "authoredPropertyName": "vmScaleSetName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "instanceId",
+          "authoredPropertyName": "instanceId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUriExpirationTimeInMinutes",
+      "authoredPropertyName": "sasUriExpirationTimeInMinutes",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachineScaleSetVM.tsp",
+        "line": 357,
+        "column": 7,
+        "firstLine": 355,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing retrieveBootDiagnosticsData POST contract uses sasUriExpirationTimeInMinutes in the query; preserve wire compatibility.\"\n      @query(\"sasUriExpirationTimeInMinutes\")\n      sasUriExpirationTimeInMinutes?: int32;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'hibernate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 255,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.deallocate",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 245,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 245,
+        "column": 3,
+        "firstLine": 243,
+        "text": "   * Shuts down the virtual machine and releases the compute resources. You are not billed for the compute resources that this virtual machine uses.\n   */\n  deallocate is ComputeResourceActionAsync<\n    VirtualMachine,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachines.deallocate",
+          "source": {
+            "sourceFile": "VirtualMachine.tsp",
+            "line": 245,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/deallocate",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "hibernate",
+      "authoredPropertyName": "hibernate",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 255,
+        "column": 7,
+        "firstLine": 253,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing deallocate POST contract uses hibernate in the query; preserve wire compatibility.\"\n      @query(\"hibernate\")\n      hibernate?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'forceDeallocate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 263,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.deallocate",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 245,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 245,
+        "column": 3,
+        "firstLine": 243,
+        "text": "   * Shuts down the virtual machine and releases the compute resources. You are not billed for the compute resources that this virtual machine uses.\n   */\n  deallocate is ComputeResourceActionAsync<\n    VirtualMachine,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachines.deallocate",
+          "source": {
+            "sourceFile": "VirtualMachine.tsp",
+            "line": 245,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/deallocate",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "forceDeallocate",
+      "authoredPropertyName": "forceDeallocate",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 263,
+        "column": 7,
+        "firstLine": 261,
+        "text": "      @added(Versions.v2025_11_01)\n      @query(\"forceDeallocate\")\n      forceDeallocate?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader & Azure.Core.Foundations.RetryAfterHeader"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'skipShutdown' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 316,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.powerOff",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 306,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 306,
+        "column": 3,
+        "firstLine": 304,
+        "text": "   * The operation to power off (stop) a virtual machine. The virtual machine can be restarted with the same provisioned resources. You are still charged for this virtual machine.\n   */\n  powerOff is ComputeResourceActionAsync<\n    VirtualMachine,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachines.powerOff",
+          "source": {
+            "sourceFile": "VirtualMachine.tsp",
+            "line": 306,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionAsync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 220,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/powerOff",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "skipShutdown",
+      "authoredPropertyName": "skipShutdown",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 316,
+        "column": 7,
+        "firstLine": 314,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing powerOff POST contract uses skipShutdown in the query; preserve wire compatibility.\"\n      @query(\"skipShutdown\")\n      skipShutdown?: boolean;\n    },\n    LroHeaders = ArmLroLocationHeader & Azure.Core.Foundations.RetryAfterHeader"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUriExpirationTimeInMinutes' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "VirtualMachine.tsp",
+      "line": 376,
+      "column": 7,
+      "operation": "Compute.VirtualMachines.retrieveBootDiagnosticsData",
+      "operationSource": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 366,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 366,
+        "column": 3,
+        "firstLine": 364,
+        "text": "   * The operation to retrieve SAS URIs for a virtual machine's boot diagnostic logs.\n   */\n  retrieveBootDiagnosticsData is ComputeResourceActionSync<\n    VirtualMachine,\n    void,"
+      },
+      "operationNamespace": "Compute",
+      "interfaceNamespace": "Compute",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Compute.VirtualMachines.retrieveBootDiagnosticsData",
+          "source": {
+            "sourceFile": "VirtualMachine.tsp",
+            "line": 366,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Common.ComputeResourceActionSync",
+          "source": {
+            "sourceFile": "../common/operations.tsp",
+            "line": 201,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachines/{vmName}/retrieveBootDiagnosticsData",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "vmName",
+          "authoredPropertyName": "vmName",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUriExpirationTimeInMinutes",
+      "authoredPropertyName": "sasUriExpirationTimeInMinutes",
+      "sourceExcerpt": {
+        "sourceFile": "VirtualMachine.tsp",
+        "line": 376,
+        "column": 7,
+        "firstLine": 374,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing retrieveBootDiagnosticsData POST contract uses sasUriExpirationTimeInMinutes in the query; preserve wire compatibility.\"\n      @query(\"sasUriExpirationTimeInMinutes\")\n      sasUriExpirationTimeInMinutes?: int32;\n    }\n  >;"
+      }
+    }
+  ],
+  "originalReceiptSha256": "ec6306ef0e0f8eee1e83d450fe74663e3992cd6cf2587faf896d7423d234c4e1"
+}

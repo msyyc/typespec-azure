@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration",
+  "apiVersion": "2025-08-01-preview",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "dd22075c7c7b21144207b0e5c30e10b6533fb303b46a5b11b36a75a3014267e9",
+  "observedSha256": "8f228738e84149b643a2b79ffa3e668d9350b83c29317af64454171ea036a0e0",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.AppConfiguration",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 41,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 1,
+  "capturedSuppressedCount": 1,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$skipToken' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "ConfigurationStore.tsp",
+      "line": 129,
+      "column": 7,
+      "operation": "Microsoft.AppConfiguration.ConfigurationStores.listKeys",
+      "operationSource": {
+        "sourceFile": "ConfigurationStore.tsp",
+        "line": 119,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ConfigurationStore.tsp",
+        "line": 119,
+        "column": 3,
+        "firstLine": 117,
+        "text": "   */\n  @list\n  listKeys is ArmResourceActionSync<\n    ConfigurationStore,\n    void,"
+      },
+      "operationNamespace": "Microsoft.AppConfiguration",
+      "interfaceNamespace": "Microsoft.AppConfiguration",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.AppConfiguration.ConfigurationStores.listKeys",
+          "source": {
+            "sourceFile": "ConfigurationStore.tsp",
+            "line": 119,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.AppConfiguration/configurationStores/{configStoreName}/listKeys",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "configStoreName",
+          "authoredPropertyName": "configStoreName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$skipToken",
+      "authoredPropertyName": "$skipToken",
+      "sourceExcerpt": {
+        "sourceFile": "ConfigurationStore.tsp",
+        "line": 129,
+        "column": 7,
+        "firstLine": 127,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listKeys POST contract uses $skipToken in the query; preserve wire compatibility.\"\n      @query(\"$skipToken\")\n      $skipToken?: string;\n    }\n  >;"
+      }
+    }
+  ],
+  "originalReceiptSha256": "f78e34a70efdfb80b0b448323b4df732f6de898c27ee5e18c76907b463f53d99"
+}

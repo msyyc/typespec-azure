@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+  "apiVersion": "2024-04-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "a85a35611339a122216dfc4556f7929575cb77ed019b12fd735f1703cc0dda40",
+  "observedSha256": "3b22c0a036258041e0e7c8fe3ff7f8d2c2f52e5da321df597162072021df7a71",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_28390aa403f93d1b5f7d2d68e639315e\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_d0600c17c3f3f6cb5d12b3c7fd9489ba\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "21a16337d74d5583aae6d681eaa9a7d81a474be10852d8cbed49b217dc25acaa"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Billing",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 64,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 11,
+  "capturedSuppressedCount": 11,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'documentName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Invoice.tsp",
+      "line": 165,
+      "column": 7,
+      "operation": "Microsoft.Billing.Invoices.downloadByBillingAccount",
+      "operationSource": {
+        "sourceFile": "Invoice.tsp",
+        "line": 155,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Invoice.tsp",
+        "line": 155,
+        "column": 3,
+        "firstLine": 153,
+        "text": "  @tag(\"Invoice\")\n  @action(\"download\")\n  downloadByBillingAccount is InvoiceOps.ActionAsync<\n    Invoice,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.Invoices.downloadByBillingAccount",
+          "source": {
+            "sourceFile": "Invoice.tsp",
+            "line": 155,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/invoices/{invoiceName}/download",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "Invoice.tsp",
+          "line": 51,
+          "column": 5
+        },
+        {
+          "httpName": "invoiceName",
+          "authoredPropertyName": "invoiceName",
+          "sourceFile": "Invoice.tsp",
+          "line": 60,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "documentName",
+      "authoredPropertyName": "documentName",
+      "sourceExcerpt": {
+        "sourceFile": "Invoice.tsp",
+        "line": 165,
+        "column": 7,
+        "firstLine": 163,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing downloadByBillingAccount POST contract uses documentName in the query; preserve wire compatibility.\"\n      @query(\"documentName\")\n      documentName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "BillingAccount.tsp",
+      "line": 138,
+      "column": 7,
+      "operation": "Microsoft.Billing.BillingAccounts.listInvoiceSectionsByCreateSubscriptionPermission",
+      "operationSource": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 127,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 127,
+        "column": 3,
+        "firstLine": 125,
+        "text": "  @list\n  @action(\"listInvoiceSectionsWithCreateSubscriptionPermission\")\n  listInvoiceSectionsByCreateSubscriptionPermission is ArmResourceActionSync<\n    BillingAccount,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.BillingAccounts.listInvoiceSectionsByCreateSubscriptionPermission",
+          "source": {
+            "sourceFile": "BillingAccount.tsp",
+            "line": 127,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/listInvoiceSectionsWithCreateSubscriptionPermission",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "filter",
+      "authoredPropertyName": "filter",
+      "sourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 138,
+        "column": 7,
+        "firstLine": 136,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listInvoiceSectionsByCreateSubscriptionPermission POST contract uses filter in the query; preserve wire compatibility.\"\n      @query(\"filter\")\n      filter?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'resolveScopeDisplayNames' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "BillingAccount.tsp",
+      "line": 474,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingAccounts.resolveByBillingAccount",
+      "operationSource": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 260,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 260,
+        "column": 3,
+        "firstLine": 258,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByBillingAccount is ArmResourceActionAsync<\n    BillingAccount,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.BillingAccounts.resolveByBillingAccount",
+          "source": {
+            "sourceFile": "BillingAccount.tsp",
+            "line": 260,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "resolveScopeDisplayNames",
+      "authoredPropertyName": "resolveScopeDisplayNames",
+      "sourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 474,
+        "column": 3,
+        "firstLine": 472,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByBillingAccountParameters.resolveScopeDisplayNames retain the resolveScopeDisplayNames query parameter for wire compatibility.\"\n  @query(\"resolveScopeDisplayNames\")\n  resolveScopeDisplayNames?: boolean = false;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "BillingAccount.tsp",
+      "line": 481,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingAccounts.resolveByBillingAccount",
+      "operationSource": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 260,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 260,
+        "column": 3,
+        "firstLine": 258,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByBillingAccount is ArmResourceActionAsync<\n    BillingAccount,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.BillingAccounts.resolveByBillingAccount",
+          "source": {
+            "sourceFile": "BillingAccount.tsp",
+            "line": 260,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "filter",
+      "authoredPropertyName": "filter",
+      "sourceExcerpt": {
+        "sourceFile": "BillingAccount.tsp",
+        "line": 481,
+        "column": 3,
+        "firstLine": 479,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByBillingAccountParameters.filter retain the filter query parameter for wire compatibility.\"\n  @query(\"filter\")\n  filter?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'resolveScopeDisplayNames' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "BillingProfile.tsp",
+      "line": 508,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingProfiles.resolveByBillingProfile",
+      "operationSource": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 210,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 210,
+        "column": 3,
+        "firstLine": 208,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByBillingProfile is ArmResourceActionAsync<\n    BillingProfile,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.BillingProfiles.resolveByBillingProfile",
+          "source": {
+            "sourceFile": "BillingProfile.tsp",
+            "line": 210,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "resolveScopeDisplayNames",
+      "authoredPropertyName": "resolveScopeDisplayNames",
+      "sourceExcerpt": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 508,
+        "column": 3,
+        "firstLine": 506,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByBillingProfileParameters.resolveScopeDisplayNames retain the resolveScopeDisplayNames query parameter for wire compatibility.\"\n  @query(\"resolveScopeDisplayNames\")\n  resolveScopeDisplayNames?: boolean = false;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "BillingProfile.tsp",
+      "line": 515,
+      "column": 3,
+      "operation": "Microsoft.Billing.BillingProfiles.resolveByBillingProfile",
+      "operationSource": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 210,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 210,
+        "column": 3,
+        "firstLine": 208,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByBillingProfile is ArmResourceActionAsync<\n    BillingProfile,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.BillingProfiles.resolveByBillingProfile",
+          "source": {
+            "sourceFile": "BillingProfile.tsp",
+            "line": 210,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "filter",
+      "authoredPropertyName": "filter",
+      "sourceExcerpt": {
+        "sourceFile": "BillingProfile.tsp",
+        "line": 515,
+        "column": 3,
+        "firstLine": 513,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByBillingProfileParameters.filter retain the filter query parameter for wire compatibility.\"\n  @query(\"filter\")\n  filter?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'resolveScopeDisplayNames' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Customer.tsp",
+      "line": 596,
+      "column": 3,
+      "operation": "Microsoft.Billing.Customers.resolveByCustomer",
+      "operationSource": {
+        "sourceFile": "Customer.tsp",
+        "line": 270,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Customer.tsp",
+        "line": 270,
+        "column": 3,
+        "firstLine": 268,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByCustomer is CustomerOps.ActionAsync<\n    Customer,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.Customers.resolveByCustomer",
+          "source": {
+            "sourceFile": "Customer.tsp",
+            "line": 270,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "Customer.tsp",
+          "line": 50,
+          "column": 5
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "Customer.tsp",
+          "line": 57,
+          "column": 5
+        },
+        {
+          "httpName": "customerName",
+          "authoredPropertyName": "customerName",
+          "sourceFile": "Customer.tsp",
+          "line": 66,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "resolveScopeDisplayNames",
+      "authoredPropertyName": "resolveScopeDisplayNames",
+      "sourceExcerpt": {
+        "sourceFile": "Customer.tsp",
+        "line": 596,
+        "column": 3,
+        "firstLine": 594,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByCustomerParameters.resolveScopeDisplayNames retain the resolveScopeDisplayNames query parameter for wire compatibility.\"\n  @query(\"resolveScopeDisplayNames\")\n  resolveScopeDisplayNames?: boolean = false;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Customer.tsp",
+      "line": 603,
+      "column": 3,
+      "operation": "Microsoft.Billing.Customers.resolveByCustomer",
+      "operationSource": {
+        "sourceFile": "Customer.tsp",
+        "line": 270,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Customer.tsp",
+        "line": 270,
+        "column": 3,
+        "firstLine": 268,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByCustomer is CustomerOps.ActionAsync<\n    Customer,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.Customers.resolveByCustomer",
+          "source": {
+            "sourceFile": "Customer.tsp",
+            "line": 270,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "Customer.tsp",
+          "line": 50,
+          "column": 5
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "Customer.tsp",
+          "line": 57,
+          "column": 5
+        },
+        {
+          "httpName": "customerName",
+          "authoredPropertyName": "customerName",
+          "sourceFile": "Customer.tsp",
+          "line": 66,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "filter",
+      "authoredPropertyName": "filter",
+      "sourceExcerpt": {
+        "sourceFile": "Customer.tsp",
+        "line": 603,
+        "column": 3,
+        "firstLine": 601,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByCustomerParameters.filter retain the filter query parameter for wire compatibility.\"\n  @query(\"filter\")\n  filter?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'documentName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Invoice.tsp",
+      "line": 396,
+      "column": 7,
+      "operation": "Microsoft.Billing.InvoiceByBillingSubscription.downloadByBillingSubscription",
+      "operationSource": {
+        "sourceFile": "Invoice.tsp",
+        "line": 386,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Invoice.tsp",
+        "line": 386,
+        "column": 3,
+        "firstLine": 384,
+        "text": "  @tag(\"Invoice\")\n  @action(\"download\")\n  downloadByBillingSubscription is InvoiceByBillingSubscriptionOps.ActionAsync<\n    Invoice,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.InvoiceByBillingSubscription.downloadByBillingSubscription",
+          "source": {
+            "sourceFile": "Invoice.tsp",
+            "line": 386,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/default/billingSubscriptions/{subscriptionId}/invoices/{invoiceName}/download",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "Invoice.tsp",
+          "line": 295,
+          "column": 5
+        },
+        {
+          "httpName": "invoiceName",
+          "authoredPropertyName": "invoiceName",
+          "sourceFile": "Invoice.tsp",
+          "line": 304,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "documentName",
+      "authoredPropertyName": "documentName",
+      "sourceExcerpt": {
+        "sourceFile": "Invoice.tsp",
+        "line": 396,
+        "column": 7,
+        "firstLine": 394,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing downloadByBillingSubscription POST contract uses documentName in the query; preserve wire compatibility.\"\n      @query(\"documentName\")\n      documentName?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'resolveScopeDisplayNames' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "InvoiceSection.tsp",
+      "line": 390,
+      "column": 3,
+      "operation": "Microsoft.Billing.InvoiceSections.resolveByInvoiceSection",
+      "operationSource": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 223,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 223,
+        "column": 3,
+        "firstLine": 221,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByInvoiceSection is ArmResourceActionAsync<\n    InvoiceSection,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.InvoiceSections.resolveByInvoiceSection",
+          "source": {
+            "sourceFile": "InvoiceSection.tsp",
+            "line": 223,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "invoiceSectionName",
+          "authoredPropertyName": "invoiceSectionName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "resolveScopeDisplayNames",
+      "authoredPropertyName": "resolveScopeDisplayNames",
+      "sourceExcerpt": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 390,
+        "column": 3,
+        "firstLine": 388,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByInvoiceSectionParameters.resolveScopeDisplayNames retain the resolveScopeDisplayNames query parameter for wire compatibility.\"\n  @query(\"resolveScopeDisplayNames\")\n  resolveScopeDisplayNames?: boolean = false;\n\n  /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "InvoiceSection.tsp",
+      "line": 397,
+      "column": 3,
+      "operation": "Microsoft.Billing.InvoiceSections.resolveByInvoiceSection",
+      "operationSource": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 223,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 223,
+        "column": 3,
+        "firstLine": 221,
+        "text": "  @tag(\"BillingRoleAssignment\")\n  @action(\"resolveBillingRoleAssignments\")\n  resolveByInvoiceSection is ArmResourceActionAsync<\n    InvoiceSection,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Billing",
+      "interfaceNamespace": "Microsoft.Billing",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Billing.InvoiceSections.resolveByInvoiceSection",
+          "source": {
+            "sourceFile": "InvoiceSection.tsp",
+            "line": 223,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 681,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionAsyncBase",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 648,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/resolveBillingRoleAssignments",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountName",
+          "authoredPropertyName": "billingAccountName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "billingProfileName",
+          "authoredPropertyName": "billingProfileName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "invoiceSectionName",
+          "authoredPropertyName": "invoiceSectionName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "filter",
+      "authoredPropertyName": "filter",
+      "sourceExcerpt": {
+        "sourceFile": "InvoiceSection.tsp",
+        "line": 397,
+        "column": 3,
+        "firstLine": 395,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using BillingRoleAssignmentsResolveByInvoiceSectionParameters.filter retain the filter query parameter for wire compatibility.\"\n  @query(\"filter\")\n  filter?: string;\n};\n"
+      }
+    }
+  ],
+  "originalReceiptSha256": "45331a2038b684a711c02966ac224555fc55813b684ed40f7a21e5eb63f866d9"
+}

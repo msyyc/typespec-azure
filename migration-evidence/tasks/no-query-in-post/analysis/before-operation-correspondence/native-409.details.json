@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth",
+  "apiVersion": "2026-07-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "91569ddfb933044f959fab60c64b5e55c49c7f64651c67681fd046362898e1b2",
+  "observedSha256": "ed4e2ec00abc2549335a8ba6eb9da2f76653a7ffdf28bc1602b2874dd5b37f05",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.ResourceHealth",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 38,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 2,
+  "capturedSuppressedCount": 2,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 110,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.EventOperationGroup.listBySubscriptionIdAndEventId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 101,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 101,
+        "column": 3,
+        "firstLine": 99,
+        "text": "  @action(\"listSecurityAdvisoryImpactedResources\")\n  @tag(\"SecurityAdvisoryImpactedResources\")\n  listBySubscriptionIdAndEventId is EventOperationGroupOps.ActionSync<\n    Event,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ResourceHealth.EventOperationGroup.listBySubscriptionIdAndEventId",
+          "source": {
+            "sourceFile": "Event.tsp",
+            "line": 101,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 329,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.ResourceHealth/events/{eventTrackingId}/listSecurityAdvisoryImpactedResources",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 43,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 110,
+        "column": 7,
+        "firstLine": 108,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listBySubscriptionIdAndEventId POST contract uses $filter in the query; preserve wire compatibility.\"\n      @query(\"$filter\")\n      $filter?: string;\n    },\n    Response = eventImpactedResourceListResult,"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Event.tsp",
+      "line": 227,
+      "column": 7,
+      "operation": "Microsoft.ResourceHealth.TenantEventOperationGroup.listByTenantIdAndEventId",
+      "operationSource": {
+        "sourceFile": "Event.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 218,
+        "column": 3,
+        "firstLine": 216,
+        "text": "  @action(\"listSecurityAdvisoryImpactedResources\")\n  @tag(\"SecurityAdvisoryImpactedResources\")\n  listByTenantIdAndEventId is TenantEventOperationGroupOps.ActionSync<\n    Event,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ResourceHealth",
+      "interfaceNamespace": "Microsoft.ResourceHealth",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ResourceHealth.TenantEventOperationGroup.listByTenantIdAndEventId",
+          "source": {
+            "sourceFile": "Event.tsp",
+            "line": 218,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/extension.tsp",
+            "line": 329,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.ResourceHealth/events/{eventTrackingId}/listSecurityAdvisoryImpactedResources",
+      "pathParameters": [
+        {
+          "httpName": "eventTrackingId",
+          "authoredPropertyName": "eventTrackingId",
+          "sourceFile": "Event.tsp",
+          "line": 160,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "Event.tsp",
+        "line": 227,
+        "column": 7,
+        "firstLine": 225,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listByTenantIdAndEventId POST contract uses $filter in the query; preserve wire compatibility.\"\n      @query(\"$filter\")\n      $filter?: string;\n    },\n    Response = eventImpactedResourceListResult,"
+      }
+    }
+  ],
+  "originalReceiptSha256": "a45cde2b70d2b4fc2d761a10b4fdcac32077237c87eedd98b077f5b5e00fcc84"
+}

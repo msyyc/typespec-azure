@@ -1,0 +1,129 @@
+
+ RUN  v5.1.2 <native>/packages/typespec-azure-resource-manager
+
+ ❯ test/rules/no-query-in-post.test.ts (11 tests | 5 failed) 10439ms
+   × reports a project-local POST template alias once at the authored parameter 714ms
+   × reports each invalid parameter of a POST template alias without duplicate warnings 701ms
+   × checks concrete POST operations inherited from generic interfaces 663ms
+   × reports both direct POST endpoints sharing an authored parameter 657ms
+   × reports both POST aliases sharing a template instantiation 656ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/rules/no-query-in-post.test.ts > reports a project-local POST template alias once at the authored parameter
+AssertionError: Expected 1 diagnostics but found 2:
+ Z:/test/main.tsp:15:26 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:15:26 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-post.test.ts:200:3
+    198|
+    199| it("reports a project-local POST template alias once at the authored p…
+    200|   await tester
+       |   ^
+    201|     .expect(
+    202|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  test/rules/no-query-in-post.test.ts > reports each invalid parameter of a POST template alias without duplicate warnings
+AssertionError: Expected 2 diagnostics but found 4:
+ Z:/test/main.tsp:15:24 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:16:37 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:15:24 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:16:37 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-post.test.ts:221:3
+    219|
+    220| it("reports each invalid parameter of a POST template alias without du…
+    221|   await tester
+       |   ^
+    222|     .expect(
+    223|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  test/rules/no-query-in-post.test.ts > checks concrete POST operations inherited from generic interfaces
+AssertionError: Diagnostic at index 0 has non-matching start position.
+
+353 !== 370
+
+
+- Expected
++ Received
+
+- 370
++ 353
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:130:9
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-post.test.ts:246:3
+    244|
+    245| it("checks concrete POST operations inherited from generic interfaces"…
+    246|   await tester
+       |   ^
+    247|     .expect(
+    248|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  test/rules/no-query-in-post.test.ts > reports both direct POST endpoints sharing an authored parameter
+AssertionError: Diagnostic at index 0 has non-matching start position.
+
+353 !== 370
+
+
+- Expected
++ Received
+
+- 370
++ 353
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:130:9
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-post.test.ts:268:3
+    266|
+    267| it("reports both direct POST endpoints sharing an authored parameter",…
+    268|   await tester
+       |   ^
+    269|     .expect(
+    270|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  test/rules/no-query-in-post.test.ts > reports both POST aliases sharing a template instantiation
+AssertionError: Expected 2 diagnostics but found 3:
+ Z:/test/main.tsp:15:26 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:15:26 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+Z:/test/main.tsp:15:26 - warning @azure-tools/typespec-azure-resource-manager/no-query-in-post: Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.
+
+simple
+
+ ❯ expectDiagnostics ../../core/packages/compiler/src/testing/expect.ts:76:5
+ ❯ Object.toEmitDiagnostics ../../core/packages/compiler/src/testing/rule-tester.ts:136:7
+ ❯ test/rules/no-query-in-post.test.ts:294:3
+    292|
+    293| it("reports both POST aliases sharing a template instantiation", async…
+    294|   await tester
+       |   ^
+    295|     .expect(
+    296|       `
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 6 passed (11)
+   Start at  04:25:16
+   Duration  18.27s (tests 59%, transform 35%, import 5%)
+
+undefined
+<native>\packages\typespec-azure-resource-manager:
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command failed with exit code 1: vitest run "test\rules\no-query-in-post.test.ts" "--maxWorkers=1"

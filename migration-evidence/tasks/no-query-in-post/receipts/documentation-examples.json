@@ -1,0 +1,38 @@
+{
+  "document": "website/src/content/docs/docs/libraries/azure-resource-manager/rules/no-query-in-post.md",
+  "documentSha256": "a4f242ff470b20e4641d4acebd244c8c1124c51a3d1c60da0ece4ff18970fca6",
+  "explicitlyEnabledRule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+  "result": "passed",
+  "examples": [
+    {
+      "heading": "## \u274c Incorrect",
+      "audience": "ARM resource authors",
+      "template": "ArmResourceActionSync",
+      "customization": "Parameters = ActionParameters only in incorrect snippet",
+      "snippetSha256": "727f885082e28ee1186411856e259a50f7ae5c271f74e0017de125bbabc8f5d7",
+      "setup": "Configured package Tester imports HTTP/REST/Versioning/Azure libraries and usings; complete provider/service setup is the published snippet.",
+      "diagnostics": [
+        {
+          "code": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+          "severity": "warning",
+          "message": "Query parameter 'mode' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+          "location": {
+            "file": "Z:/test/main.tsp",
+            "pos": 492,
+            "end": 512
+          }
+        }
+      ]
+    },
+    {
+      "heading": "## \u2705 Correct",
+      "audience": "ARM resource authors",
+      "template": "ArmResourceActionSync",
+      "customization": "Parameters = ActionParameters only in incorrect snippet",
+      "snippetSha256": "64f6bea8191828f06d7d77b6257b92350a4ce580ab123c44ae26434eb9f7aace",
+      "setup": "Configured package Tester imports HTTP/REST/Versioning/Azure libraries and usings; complete provider/service setup is the published snippet.",
+      "diagnostics": []
+    }
+  ],
+  "originalReceiptSha256": "76a3c69cfd796a7c2ab9070153075bb7de543ec7be252cb95d7b2d083511216f"
+}

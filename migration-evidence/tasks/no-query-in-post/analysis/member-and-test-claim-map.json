@@ -1,0 +1,152 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "cycle": 0,
+  "authority": "6468-task-contract.json and all13 verified pinned instruction hashes",
+  "sourceHypothesis": "Native POST listener visits project-local instantiated template sources as well as exposed aliases. Exclude only template operation sources and operations on uninstantiated template interfaces, preserving exposed inherited operations and independent endpoints.",
+  "upstream": {
+    "repository": "Azure/azure-openapi-validator",
+    "commit": "55717c46eebaa1e25b403510c9f131f3aaa395e9",
+    "function": "packages/rulesets/src/spectral/functions/parameters-in-post.ts",
+    "registration": "packages/rulesets/src/spectral/az-arm.ts",
+    "docs": "docs/parameters-in-post.md",
+    "selector": "$[paths,'x-ms-paths'].*[post][parameters]",
+    "audience": "ARM OpenAPI2",
+    "severity": "error",
+    "resolved": true,
+    "unit": "one result per query parameter except name exactly api-version",
+    "nativeDifferences": "Native warning on authored property in ARM provider namespace; source scope is not latest-emitted-version equivalence."
+  },
+  "required": [
+    {
+      "check": "red-green canonical suite",
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager exec vitest run test\\rules\\no-query-in-post.test.ts --maxWorkers=1",
+      "testTimeoutMs": 10000,
+      "hookTimeoutMs": 10000
+    },
+    {
+      "check": "owning build/lint",
+      "commands": [
+        "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager build",
+        "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager lint"
+      ]
+    },
+    {
+      "check": "complete ARM package population",
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager exec vitest run --maxWorkers=1",
+      "testTimeoutMs": 10000,
+      "hookTimeoutMs": 10000
+    },
+    {
+      "check": "rulesets build and complete tests",
+      "commands": [
+        "mise exec -- pnpm --filter @azure-tools/typespec-azure-rulesets build",
+        "mise exec -- pnpm --filter @azure-tools/typespec-azure-rulesets exec vitest run --maxWorkers=1"
+      ]
+    },
+    {
+      "check": "docs",
+      "command": "mise exec -- pnpm --filter @azure-tools/typespec-azure-resource-manager regen-docs",
+      "followUp": "Inspect generated target, validate actual incorrect/correct snippets with explicitly enabled rule, exact expected diagnostic targets and no unrelated diagnostics."
+    },
+    {
+      "check": "format",
+      "scope": "Explicit native source/test/docs/manual ARM row/Chronus plus generated README/linter/target page; ignore-path NUL only for explicit docs; no root formatting."
+    },
+    {
+      "check": "diff and Chronus",
+      "scope": "Explicit intended files, unchanged registration/enablement, Chronus status, git diff --check."
+    },
+    {
+      "check": "independent local development review",
+      "reviewer": "0e79b772-3eb8-4f15-b5ff-426265ddd9c2",
+      "early": "Full source diff before packing/corpus",
+      "final": "Same reviewer full source/artifact/coverage acceptance"
+    },
+    {
+      "check": "immutable clean validation snapshot",
+      "scope": "Clean tested source tree and artifact identities; final published tree must equal tested tree."
+    },
+    {
+      "check": "injected controls",
+      "scope": "Original base15 explicitly injected before BEFORE controls; fixed immutable candidate before FIXED controls; fresh directories, identity, raw/configured/pre-suppression reconciliation."
+    },
+    {
+      "check": "before and fixed full490 native",
+      "nativeMode": "configured",
+      "scope": "source",
+      "captureSuppressed": true,
+      "baselinePolicy": "frozen-reference",
+      "baselineId": "swagger-arm-20261117-6eeeaa99",
+      "cost": "Prior full490 runs take hours including integrity/setup; no user-imposed ceiling.",
+      "purpose": "Verify template-source duplicate removal and preserved actionable concrete POST diagnostics over every frozen project; investigate every residual in both directions."
+    },
+    {
+      "check": "canonical draft and A/B reviews",
+      "scope": "Development acceptance before create; separate Balanced five-round invocations with persistent follow-up-verified collector/fixer pairs; independent readiness local reviewer."
+    },
+    {
+      "check": "CI/consumer assessment",
+      "scope": "Exact-head required/public CI; private evidence within actual authorization only, no private dispatch authorized."
+    },
+    {
+      "check": "publication and recovery",
+      "scope": "Stable coherent report, sanitized inventory-bound copies, exact committed blobs/hashes/links, fresh-checkout source/artifact/input/reanalysis recovery and exact owned cleanup."
+    }
+  ],
+  "claimMap": [
+    {
+      "claim": "one authored-property warning for local template alias",
+      "test": "reports a project-local POST template alias once at the authored parameter",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "per-invalid-query multiplicity and serialized name",
+      "test": "reports each invalid parameter of a POST template alias without duplicate warnings",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "no blanket template-instance exclusion",
+      "test": "checks concrete POST operations inherited from generic interfaces",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "no location dedup across direct endpoints",
+      "test": "reports both direct POST endpoints sharing an authored parameter",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "no source-instantiation dedup across distinct aliases",
+      "test": "reports both POST aliases sharing a template instantiation",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "exact api-version exemption",
+      "test": "allows exact api-version on a project-local POST template alias",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "standard action, direct non-resource POST, mixed-case warning, non-ARM exclusion",
+      "test": "all original5 unchanged",
+      "layer": "canonical rule"
+    },
+    {
+      "claim": "registration and activation unchanged",
+      "layer": "existing package/rulesets tests and source diff",
+      "noNewFrameworkTests": true
+    },
+    {
+      "claim": "published examples",
+      "layer": "one-time actual generated snippets",
+      "audience": "ARM resource authors",
+      "template": "ArmResourceActionSync named Parameters customization"
+    }
+  ],
+  "noSupplementalBroadSuite": "Root format/build/validate:pr not justified; do not rewrite generated artifacts or install unrelated playground closures.",
+  "recoveryCountersInherited": {
+    "developmentDraftCorrections": 1,
+    "allOtherCounters": 0
+  },
+  "notifications": "coordinator only; worker/reviewers never send",
+  "reviewFollowUpTokenVerified": "token6468-local-dev-20261221T2028",
+  "originalReceiptSha256": "d67a02799afe8d69dac98c544d116ce8afb3cec7792ba59ffa5479d317532130"
+}

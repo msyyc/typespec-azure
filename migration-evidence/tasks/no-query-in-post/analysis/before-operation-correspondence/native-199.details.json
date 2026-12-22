@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+  "apiVersion": "2026-09-02-preview",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "0267bb0459625b9a9be1ae55fa55ce7e92e761441b33738786f7731922c3ab7e",
+  "observedSha256": "03e1d407b885521603ac6a7109479a179a89f7b46cba786f32cfcd6d0410c860",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.ContainerService",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 56,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 4,
+  "capturedSuppressedCount": 4,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'server-fqdn' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "ManagedCluster.tsp",
+      "line": 397,
+      "column": 7,
+      "operation": "Microsoft.ContainerService.ManagedClusters.listClusterAdminCredentials",
+      "operationSource": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 386,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 386,
+        "column": 3,
+        "firstLine": 384,
+        "text": "  @tag(\"ManagedClusters\")\n  @action(\"listClusterAdminCredential\")\n  listClusterAdminCredentials is ArmResourceActionSync<\n    ManagedCluster,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ContainerService",
+      "interfaceNamespace": "Microsoft.ContainerService",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ContainerService.ManagedClusters.listClusterAdminCredentials",
+          "source": {
+            "sourceFile": "ManagedCluster.tsp",
+            "line": 386,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/managedClusters/{resourceName}/listClusterAdminCredential",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "server-fqdn",
+      "authoredPropertyName": "server-fqdn",
+      "sourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 397,
+        "column": 7,
+        "firstLine": 395,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listClusterAdminCredentials POST contract uses server-fqdn in the query; preserve wire compatibility.\"\n      @query(\"server-fqdn\")\n      `server-fqdn`?: string;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'server-fqdn' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "ManagedCluster.tsp",
+      "line": 417,
+      "column": 7,
+      "operation": "Microsoft.ContainerService.ManagedClusters.listClusterUserCredentials",
+      "operationSource": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 406,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 406,
+        "column": 3,
+        "firstLine": 404,
+        "text": "  @tag(\"ManagedClusters\")\n  @action(\"listClusterUserCredential\")\n  listClusterUserCredentials is ArmResourceActionSync<\n    ManagedCluster,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ContainerService",
+      "interfaceNamespace": "Microsoft.ContainerService",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ContainerService.ManagedClusters.listClusterUserCredentials",
+          "source": {
+            "sourceFile": "ManagedCluster.tsp",
+            "line": 406,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/managedClusters/{resourceName}/listClusterUserCredential",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "server-fqdn",
+      "authoredPropertyName": "server-fqdn",
+      "sourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 417,
+        "column": 7,
+        "firstLine": 415,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listClusterUserCredentials POST contract uses server-fqdn in the query; preserve wire compatibility.\"\n      @query(\"server-fqdn\")\n      `server-fqdn`?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'format' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "ManagedCluster.tsp",
+      "line": 424,
+      "column": 7,
+      "operation": "Microsoft.ContainerService.ManagedClusters.listClusterUserCredentials",
+      "operationSource": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 406,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 406,
+        "column": 3,
+        "firstLine": 404,
+        "text": "  @tag(\"ManagedClusters\")\n  @action(\"listClusterUserCredential\")\n  listClusterUserCredentials is ArmResourceActionSync<\n    ManagedCluster,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ContainerService",
+      "interfaceNamespace": "Microsoft.ContainerService",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ContainerService.ManagedClusters.listClusterUserCredentials",
+          "source": {
+            "sourceFile": "ManagedCluster.tsp",
+            "line": 406,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/managedClusters/{resourceName}/listClusterUserCredential",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "format",
+      "authoredPropertyName": "format",
+      "sourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 424,
+        "column": 7,
+        "firstLine": 422,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listClusterUserCredentials POST contract uses format in the query; preserve wire compatibility.\"\n      @query(\"format\")\n      format?: Format;\n    }\n  >;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'server-fqdn' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "ManagedCluster.tsp",
+      "line": 444,
+      "column": 7,
+      "operation": "Microsoft.ContainerService.ManagedClusters.listClusterMonitoringUserCredentials",
+      "operationSource": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 433,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 433,
+        "column": 3,
+        "firstLine": 431,
+        "text": "  @tag(\"ManagedClusters\")\n  @action(\"listClusterMonitoringUserCredential\")\n  listClusterMonitoringUserCredentials is ArmResourceActionSync<\n    ManagedCluster,\n    void,"
+      },
+      "operationNamespace": "Microsoft.ContainerService",
+      "interfaceNamespace": "Microsoft.ContainerService",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.ContainerService.ManagedClusters.listClusterMonitoringUserCredentials",
+          "source": {
+            "sourceFile": "ManagedCluster.tsp",
+            "line": 433,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/managedClusters/{resourceName}/listClusterMonitoringUserCredential",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "resourceName",
+          "authoredPropertyName": "resourceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "server-fqdn",
+      "authoredPropertyName": "server-fqdn",
+      "sourceExcerpt": {
+        "sourceFile": "ManagedCluster.tsp",
+        "line": 444,
+        "column": 7,
+        "firstLine": 442,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listClusterMonitoringUserCredentials POST contract uses server-fqdn in the query; preserve wire compatibility.\"\n      @query(\"server-fqdn\")\n      `server-fqdn`?: string;\n    }\n  >;"
+      }
+    }
+  ],
+  "originalReceiptSha256": "bd3c0ccdb79960474bc447463ad1b23a310f9774b06a23549b19e4b63bc7aa3a"
+}

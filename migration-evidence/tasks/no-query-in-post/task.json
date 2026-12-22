@@ -1,0 +1,101 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "flowVersion": "native-first",
+  "members": ["ParametersInPost"],
+  "nativeRule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+  "nativeRepository": "Azure/typespec-azure",
+  "nativeBase": "466cb5d1b54a85f6103ed8a7f4dd9264eb656c5a",
+  "nativeHeadBranch": "fix/no-query-in-post-template-traversal-6468",
+  "nativeCommit": "620c969016b6b053e399266f6ccdb6d8b31e674d",
+  "validatedSnapshot": "5095842868a8ba0083cb4fdd16ad7c9bbe5f395f",
+  "validatedTree": "d0dbd3f85c767ed0297db5c723b1fa16f948e6f6",
+  "coreCommit": "0c32d530fe090044ad1361ab6bc032e042c2b27a",
+  "toolingRepository": "Azure/typespec-azure",
+  "toolingCommit": "f3c2c40d1a102cc4db530249784899c62400d604",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "baseline": {
+    "schemaVersion": 1,
+    "baselineId": "swagger-arm-20261117-6eeeaa99",
+    "assessmentMode": "swagger-baseline",
+    "source": {
+      "repository": "Azure/azure-rest-api-specs",
+      "commit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "preservationRepository": "msyyc/azure-rest-api-specs",
+      "preservationRef": "evidence/shared-swagger-baseline-20261117-source"
+    },
+    "producer": {
+      "candidateRepository": "Azure/typespec-azure",
+      "candidateCommit": "42a033215c7512522f4117a71b02dc60b8aff060",
+      "coreCommit": "683031f809a3394a374c21ed587979277f6dd5c7",
+      "toolingRepository": "Azure/typespec-azure",
+      "toolingCommit": "94c56c98244805405ea1b842943274ac37faee46",
+      "nodeVersion": "v26.5.0",
+      "scope": "source",
+      "selection": {
+        "serviceType": "resource-manager",
+        "filter": null,
+        "limit": null
+      },
+      "observedAt": "2026-11-18T04:31:51.949Z"
+    },
+    "dataset": {
+      "projects": 490,
+      "swaggerFiles": 652,
+      "compileFailures": 0,
+      "validationFailures": 0,
+      "observations": 223291,
+      "rulesWithFindings": 121
+    },
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archive": {
+      "repository": "msyyc/azure-rest-api-specs",
+      "release": "swagger-lint-baseline-20261117-6eeeaa99",
+      "name": "swagger-arm-20261117-6eeeaa99.tar.gz",
+      "sha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "bytes": 53558923
+    }
+  },
+  "recoveryCounters": {
+    "cycle": 0,
+    "sourceRepairs": 0,
+    "orchestrationRetries": 0,
+    "developmentDraftCorrections": 8,
+    "readinessDraftCorrections": 0,
+    "coordinatorReserve": 0,
+    "nativeTimeoutDiagnostics": 0,
+    "setupHookDiagnostics": 0,
+    "setupHookCorrections": 0,
+    "utf8Corrections": 0,
+    "baselineComparisons": 0,
+    "publicationCorrections": 0,
+    "publicationRetries": 0
+  },
+  "reviewState": {
+    "owner": "worker",
+    "observedTools": ["functions.task timeout:0", "functions.write_agent", "functions.read_agent"],
+    "followUpDeliveryVerified": "token6468-local-dev-20261221T2028 echoed by retained reviewer",
+    "localDevelopment": "0e79b772-3eb8-4f15-b5ff-426265ddd9c2",
+    "localDevelopmentArtifactStage": "worker6468\\intermediate-local-artifact-review.json: same retained reviewer found no significant issues; final FIXED/source-publication/reviews/CI/recovery explicitly pending",
+    "localDevelopmentFinal": "worker6468\\final-local-development-review.json: accepted source/artifact/corpus/evidence, no significant issues/material blockers; final source commit then verified exact tree",
+    "localReadiness": null,
+    "checkpointA": {
+      "status": "not-run",
+      "checkpoint": "development-review",
+      "roundsUsed": 0,
+      "roundBudget": 5,
+      "requestAttempts": 0,
+      "reason": "Not yet run; canonical draft publication remains required before these separate review invocations."
+    },
+    "checkpointB": {
+      "status": "not-run",
+      "checkpoint": "release-readiness-review",
+      "roundsUsed": 0,
+      "roundBudget": 5,
+      "requestAttempts": 0,
+      "reason": "Not yet run; canonical draft publication remains required before these separate review invocations."
+    }
+  },
+  "publication": "Development accepted, tested source committed locally with exact tree binding; first normal publication pending staged/committed gates, then A/B/current CI/recovery remain required.",
+  "privateConsumer": "No private diagnostic dispatch authorized or performed; current-head evidence not assessed.",
+  "publicConsumer": "Current-head evidence pending canonical native PR publication."
+}

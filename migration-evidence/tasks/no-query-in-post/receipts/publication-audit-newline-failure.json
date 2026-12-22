@@ -1,0 +1,14 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "shell": "352",
+  "exitCode": 1,
+  "component": "publication privacy/text-byte audit",
+  "error": "AssertionError: tools/analyze-saved-observations.py",
+  "failedInvariant": "Publication text must be UTF-8/LF; the exact copied executed helper still contained CRLF.",
+  "cause": "Own publisher copied executed helper bytes verbatim, but Windows-created local helpers use CRLF. Formatting intentionally preserved tool bytes and therefore did not normalize them.",
+  "sideEffects": "Current-commit publication draft and formatting completed; audit stopped before saving its result. No source/artifact/raw receipt/Git staging/commit/push/PR changes from this command. No complete privacy scan result is claimed.",
+  "correction": "Normalize only published helper copies to LF, preserve original executed helpers unchanged, and record original/published hashes plus exact CRLF-line reconstruction mask. No scanner weakening.",
+  "budget": "developmentDraftCorrections6 prospectively debited",
+  "rerunScope": "Refresh current-commit derived publication, entire publication text format/report scope and complete privacy audit. Reuse unchanged passing native/corpus/review evidence.",
+  "originalReceiptSha256": "9c5c40fde994e350d2d69345cd2b896a3db5bec73c64e103fe8f4384272df790"
+}

@@ -1,0 +1,112 @@
+{
+  "label": "before",
+  "helperSha256": "7683a38bb5a8ebf9432bf7008b6fe495faabed3cfb382ad7815df979b5d594b1",
+  "workerSha256": "737898f09d99a07fdaf28d4bc6470532175d2974ec4878b778168038cda29ca3",
+  "cases": [
+    {
+      "name": "project-template-alias",
+      "count": 2
+    },
+    {
+      "name": "two-invalid-query-parameters",
+      "count": 4
+    },
+    {
+      "name": "standard-arm-action-template",
+      "count": 1
+    },
+    {
+      "name": "inherited-generic-interface-endpoint",
+      "count": 1
+    },
+    {
+      "name": "two-direct-endpoints-shared-property",
+      "count": 2
+    },
+    {
+      "name": "two-aliases-shared-instantiation",
+      "count": 3
+    },
+    {
+      "name": "exact-api-version-template-compliance",
+      "count": 0
+    },
+    {
+      "name": "mixed-case-api-version-still-warns",
+      "count": 1
+    },
+    {
+      "name": "other-verbs-compliant",
+      "count": 0
+    },
+    {
+      "name": "non-arm-post-compliant",
+      "count": 0
+    },
+    {
+      "name": "suppression-capture-and-reconciliation",
+      "count": 2,
+      "suppressed": 2
+    },
+    {
+      "name": "compliant-standard-arm-action",
+      "count": 0
+    },
+    {
+      "name": "configured-resource-manager-ruleset",
+      "count": 2,
+      "default_count": 2,
+      "config": "linter:\n  extends:\n    - '@azure-tools/typespec-azure-rulesets/resource-manager'\n"
+    },
+    {
+      "name": "missing-native-rule-fails-explicitly",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-resource-manager/not-a-real-rule"]
+      },
+      "error": "does not register"
+    },
+    {
+      "name": "unknown-swagger-rule-fails-explicitly",
+      "overrides": {
+        "validatorRule": "NotARealValidatorRule"
+      },
+      "error": "Unknown production ARM validator rule"
+    },
+    {
+      "name": "directly-configured-target-options",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  enable:\n    \"@azure-tools/typespec-azure-core/casing-style\":\n      modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "inherited-target-options-and-disable-override",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  extends:\n    - file:./rules.yaml\n  disable:\n    \"@azure-tools/typespec-azure-core/casing-style\": \"Control: explicit opt-in.\"\n",
+      "ruleset": "enable:\n  \"@azure-tools/typespec-azure-core/casing-style\":\n    modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "empty-target-fails-explicitly",
+      "overrides": {
+        "tspRules": []
+      },
+      "error": "No native lint"
+    },
+    {
+      "name": "target-only-default-honestly-unassessed",
+      "overrides": {
+        "nativeMode": "target-only"
+      },
+      "count": 2,
+      "default_unassessed": true
+    }
+  ],
+  "portableControlBasis": "Pinned worker source/configuration controls plus rule6468 discriminating matrix; real injected packages.",
+  "nonApplicableControls": "Boolean HTTP/version/reference alignment and unrelated migration/library-diagnostic fixtures; selected source/query registered-rule lane.",
+  "placement": "Owned fixtures under isolated specs node_modules, no OS temporary paths or writable junctions.",
+  "originalReceiptSha256": "1b1e4d0d09a76024739a027c364b4a81aa6218e513312135350005612d081e4b"
+}

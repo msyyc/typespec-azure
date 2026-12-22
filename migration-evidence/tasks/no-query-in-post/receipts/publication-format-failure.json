@@ -1,0 +1,13 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "shell": "349",
+  "exitCode": 1,
+  "component": "publication formatter preflight",
+  "error": "ENOENT: no such file or directory, open '<evidence>\\.prettierrc.json'",
+  "cause": "Own helper assumed the evidence-only checkout carried root formatting configuration. It does not; the prepared native checkout supplies the authoritative configuration.",
+  "sideEffects": "None: failed during configuration preflight before reading the publication path list or modifying payloads. The report validator was not run.",
+  "correction": "Record absent evidence configuration, reject any distinct nested configuration, resolve options using the corresponding native-root-relative path, retain native editorconfig/overrides/plugins and use resolveConfig:false for actual target inference.",
+  "budget": "developmentDraftCorrections5 prospectively debited",
+  "rerunScope": "Original entire explicit publication text format scope and both report validators only; no native test or corpus rerun.",
+  "originalReceiptSha256": "f18ed58ba2e894b2684ed0c0f1f91def64e32b478e98cf8294d5044db1d13117"
+}

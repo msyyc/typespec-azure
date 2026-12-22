@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/purview/resource-manager/Microsoft.Purview/Purview",
+  "apiVersion": "2024-04-01-preview",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "9ec7a5731c9b453a1ef6996529c0231d9ef22a715b1b2a53cbb63dc5c5fe23b4",
+  "observedSha256": "7c2fddf12eaed16bea233a0bdb1b2b0bbdf2c2e10439764efc87db45a342a112",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Purview",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 37,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 3,
+  "capturedSuppressedCount": 3,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'scopeTenantId' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 39,
+      "column": 3,
+      "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3,
+        "firstLine": 74,
+        "text": "  @autoRoute\n  @action(\"removeDefaultAccount\")\n  remove is ArmProviderActionSync<\n    Response =\n      | {"
+      },
+      "operationNamespace": "Microsoft.Purview",
+      "interfaceNamespace": "Microsoft.Purview",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 76,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Purview/removeDefaultAccount",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "scopeTenantId",
+      "authoredPropertyName": "scopeTenantId",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 39,
+        "column": 3,
+        "firstLine": 37,
+        "text": "  @format(\"uuid\")\n  @query(\"scopeTenantId\")\n  scopeTenantId: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'scopeType' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 90,
+      "column": 7,
+      "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3,
+        "firstLine": 74,
+        "text": "  @autoRoute\n  @action(\"removeDefaultAccount\")\n  remove is ArmProviderActionSync<\n    Response =\n      | {"
+      },
+      "operationNamespace": "Microsoft.Purview",
+      "interfaceNamespace": "Microsoft.Purview",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 76,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Purview/removeDefaultAccount",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "scopeType",
+      "authoredPropertyName": "scopeType",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 90,
+        "column": 7,
+        "firstLine": 88,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing remove POST contract uses scopeType in the query; preserve wire compatibility.\"\n      @query(\"scopeType\")\n      scopeType: ScopeType;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'scope' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 97,
+      "column": 7,
+      "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 76,
+        "column": 3,
+        "firstLine": 74,
+        "text": "  @autoRoute\n  @action(\"removeDefaultAccount\")\n  remove is ArmProviderActionSync<\n    Response =\n      | {"
+      },
+      "operationNamespace": "Microsoft.Purview",
+      "interfaceNamespace": "Microsoft.Purview",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Purview.DefaultAccountsOperationGroup.remove",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 76,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.Purview/removeDefaultAccount",
+      "pathParameters": [],
+      "verb": "post",
+      "queryName": "scope",
+      "authoredPropertyName": "scope",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 97,
+        "column": 7,
+        "firstLine": 95,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing remove POST contract uses scope in the query; preserve wire compatibility.\"\n      @query(\"scope\")\n      scope?: string;\n    },\n    Error = ErrorResponseModel"
+      }
+    }
+  ],
+  "originalReceiptSha256": "103a2d2f0d29fc2f9d5ff4df340b97cb179d526fba0667cf91c5af82c0b07072"
+}

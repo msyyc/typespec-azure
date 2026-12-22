@@ -1,0 +1,13 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "shell": "369",
+  "exitCode": 1,
+  "component": "administrative publication task-state update",
+  "error": "TypeError: 'NoneType' object does not support item assignment",
+  "cause": "Own metadata writer assumed the historical prepared task.json checkpointA/B values were dictionaries; they are null because those invocations have not started.",
+  "authoritativeFacts": "Source/tests/artifacts/corpus remain passed. The five EOF-only publication corrections and their bridge completed successfully before this recording error.",
+  "sideEffects": "Five derived text copies normalized and two receipt JSONs created. task.json, path listing and formatter were not updated/executed after the exception. No commit/push.",
+  "correction": "Directly reconcile actual nullable checkpoint shape using verified not-run facts; preserve existing receipts and do not rerun EOF mutations, native checks or corpus.",
+  "budget": "developmentDraftCorrections8 prospectively debited",
+  "rerunScope": "Remaining administrative metadata/path-list recording, affected metadata format/privacy/inventory and original full staged whitespace/blob gate."
+}

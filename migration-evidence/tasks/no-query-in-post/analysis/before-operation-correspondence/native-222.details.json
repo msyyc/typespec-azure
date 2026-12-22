@@ -1,0 +1,1590 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+  "apiVersion": "2026-11-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "e936a1359ae802f18426fe8470aaaf60c63130b326bc5b58f9ac1570f7e22a97",
+  "observedSha256": "1eb6a8b02af703fccf0f5b0a962c15f534be49f2c3158e4fe7edfd67d6f9ebdc",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Devices",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 38,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 16,
+  "capturedSuppressedCount": 16,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.name' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 42,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.name",
+      "authoredPropertyName": "certificate.name",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery1.certificate.name retain the certificate.name query parameter for wire compatibility.\"\n  @query(\"certificate.name\")\n  `certificate.name`?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.rawBytes' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 186,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.rawBytes",
+      "authoredPropertyName": "certificateRawBytes",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 186,
+        "column": 7,
+        "firstLine": 184,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing generateVerificationCode POST contract uses certificate.rawBytes in the query; preserve wire compatibility.\"\n      @query(\"certificate.rawBytes\")\n      certificateRawBytes?: bytes;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.isVerified' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 193,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.isVerified",
+      "authoredPropertyName": "certificateIsVerified",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 193,
+        "column": 7,
+        "firstLine": 191,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing generateVerificationCode POST contract uses certificate.isVerified in the query; preserve wire compatibility.\"\n      @query(\"certificate.isVerified\")\n      certificateIsVerified?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.purpose' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 200,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.purpose",
+      "authoredPropertyName": "certificatePurpose",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 200,
+        "column": 7,
+        "firstLine": 198,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing generateVerificationCode POST contract uses certificate.purpose in the query; preserve wire compatibility.\"\n      @query(\"certificate.purpose\")\n      certificatePurpose?: CertificatePurpose;\n\n      ...CertificateNameQuery3;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.created' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 60,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.created",
+      "authoredPropertyName": "certificateCreated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery3.certificateCreated retain the certificate.created query parameter for wire compatibility.\"\n  @query(\"certificate.created\")\n  certificateCreated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.lastUpdated' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 69,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.lastUpdated",
+      "authoredPropertyName": "certificateLastUpdated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 69,
+        "column": 3,
+        "firstLine": 67,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery4.certificateLastUpdated retain the certificate.lastUpdated query parameter for wire compatibility.\"\n  @query(\"certificate.lastUpdated\")\n  certificateLastUpdated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.hasPrivateKey' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 210,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.hasPrivateKey",
+      "authoredPropertyName": "certificateHasPrivateKey",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 210,
+        "column": 7,
+        "firstLine": 208,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing generateVerificationCode POST contract uses certificate.hasPrivateKey in the query; preserve wire compatibility.\"\n      @query(\"certificate.hasPrivateKey\")\n      certificateHasPrivateKey?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.nonce' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 217,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 168,
+        "column": 3,
+        "firstLine": 166,
+        "text": "   * Generate verification code for Proof of Possession.\n   */\n  generateVerificationCode is ArmResourceActionSync<\n    CertificateResponse,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.generateVerificationCode",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 168,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/generateVerificationCode",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.nonce",
+      "authoredPropertyName": "certificateNonce",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 217,
+        "column": 7,
+        "firstLine": 215,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing generateVerificationCode POST contract uses certificate.nonce in the query; preserve wire compatibility.\"\n      @query(\"certificate.nonce\")\n      certificateNonce?: string;\n    },\n    Error = ErrorDetails"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.name' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 42,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.name",
+      "authoredPropertyName": "certificate.name",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 42,
+        "column": 3,
+        "firstLine": 40,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery1.certificate.name retain the certificate.name query parameter for wire compatibility.\"\n  @query(\"certificate.name\")\n  `certificate.name`?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.rawBytes' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 244,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.rawBytes",
+      "authoredPropertyName": "certificateRawBytes",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 244,
+        "column": 7,
+        "firstLine": 242,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing verifyCertificate POST contract uses certificate.rawBytes in the query; preserve wire compatibility.\"\n      @query(\"certificate.rawBytes\")\n      certificateRawBytes?: bytes;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.isVerified' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 251,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.isVerified",
+      "authoredPropertyName": "certificateIsVerified",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 251,
+        "column": 7,
+        "firstLine": 249,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing verifyCertificate POST contract uses certificate.isVerified in the query; preserve wire compatibility.\"\n      @query(\"certificate.isVerified\")\n      certificateIsVerified?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.purpose' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 258,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.purpose",
+      "authoredPropertyName": "certificatePurpose",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 258,
+        "column": 7,
+        "firstLine": 256,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing verifyCertificate POST contract uses certificate.purpose in the query; preserve wire compatibility.\"\n      @query(\"certificate.purpose\")\n      certificatePurpose?: CertificatePurpose;\n\n      ...CertificateNameQuery3;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.created' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 60,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.created",
+      "authoredPropertyName": "certificateCreated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 60,
+        "column": 3,
+        "firstLine": 58,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery3.certificateCreated retain the certificate.created query parameter for wire compatibility.\"\n  @query(\"certificate.created\")\n  certificateCreated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.lastUpdated' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 69,
+      "column": 3,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.lastUpdated",
+      "authoredPropertyName": "certificateLastUpdated",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 69,
+        "column": 3,
+        "firstLine": 67,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using CertificateNameQuery4.certificateLastUpdated retain the certificate.lastUpdated query parameter for wire compatibility.\"\n  @query(\"certificate.lastUpdated\")\n  certificateLastUpdated?: utcDateTime;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.hasPrivateKey' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 268,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.hasPrivateKey",
+      "authoredPropertyName": "certificateHasPrivateKey",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 268,
+        "column": 7,
+        "firstLine": 266,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing verifyCertificate POST contract uses certificate.hasPrivateKey in the query; preserve wire compatibility.\"\n      @query(\"certificate.hasPrivateKey\")\n      certificateHasPrivateKey?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'certificate.nonce' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "CertificateResponse.tsp",
+      "line": 275,
+      "column": 7,
+      "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+      "operationSource": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "   */\n  @action(\"verify\")\n  verifyCertificate is ArmResourceActionSync<\n    CertificateResponse,\n    VerificationCodeRequest,"
+      },
+      "operationNamespace": "Microsoft.Devices",
+      "interfaceNamespace": "Microsoft.Devices",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Devices.CertificateResponses.verifyCertificate",
+          "source": {
+            "sourceFile": "CertificateResponse.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{provisioningServiceName}/certificates/{certificateName}/verify",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "provisioningServiceName",
+          "authoredPropertyName": "provisioningServiceName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "certificateName",
+          "authoredPropertyName": "certificateName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "certificate.nonce",
+      "authoredPropertyName": "certificateNonce",
+      "sourceExcerpt": {
+        "sourceFile": "CertificateResponse.tsp",
+        "line": 275,
+        "column": 7,
+        "firstLine": 273,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing verifyCertificate POST contract uses certificate.nonce in the query; preserve wire compatibility.\"\n      @query(\"certificate.nonce\")\n      certificateNonce?: string;\n    },\n    Error = ErrorDetails"
+      }
+    }
+  ],
+  "originalReceiptSha256": "8f513c1a62d57e50cc4d3cf24df26755c7533d830c4dc2175ed6cd4e107ddc41"
+}

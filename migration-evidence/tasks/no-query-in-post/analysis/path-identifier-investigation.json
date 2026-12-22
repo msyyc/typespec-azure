@@ -1,0 +1,205 @@
+{
+  "status": "complete-read-scope",
+  "rows": [
+    {
+      "side": "Swagger",
+      "key": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/disable",
+        "post",
+        "environmentName"
+      ],
+      "version": "2026-09-01",
+      "document": "<evidence>\\.lintdiff-local\\shared-inputs\\swagger-arm-20261117-6eeeaa99\\dataset\\projects\\specification\\web\\resource-manager\\Microsoft.Web\\AppService\\swagger\\stable\\2026-09-01\\openapi.json",
+      "operationId": "Recommendations_DisableAllForHostingEnvironment",
+      "parameters": [
+        {
+          "name": "api-version",
+          "in": "query",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "subscriptionId",
+          "in": "path",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "resourceGroupName",
+          "in": "path",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "hostingEnvironmentName",
+          "in": "path",
+          "type": "string",
+          "origin": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json"
+        },
+        {
+          "name": "environmentName",
+          "in": "query",
+          "type": "string",
+          "origin": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json"
+        }
+      ]
+    },
+    {
+      "side": "Swagger",
+      "key": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/reset",
+        "post",
+        "environmentName"
+      ],
+      "version": "2026-09-01",
+      "document": "<evidence>\\.lintdiff-local\\shared-inputs\\swagger-arm-20261117-6eeeaa99\\dataset\\projects\\specification\\web\\resource-manager\\Microsoft.Web\\AppService\\swagger\\stable\\2026-09-01\\openapi.json",
+      "operationId": "Recommendations_ResetAllFiltersForHostingEnvironment",
+      "parameters": [
+        {
+          "name": "api-version",
+          "in": "query",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "subscriptionId",
+          "in": "path",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "resourceGroupName",
+          "in": "path",
+          "type": "string",
+          "origin": "common-types/resource-management/v5/types.json"
+        },
+        {
+          "name": "hostingEnvironmentName",
+          "in": "path",
+          "type": "string",
+          "origin": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json"
+        },
+        {
+          "name": "environmentName",
+          "in": "query",
+          "type": "string",
+          "origin": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json"
+        }
+      ]
+    },
+    {
+      "side": "TypeSpec",
+      "key": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/disable",
+        "post",
+        "environmentName"
+      ],
+      "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.disableAllForHostingEnvironment",
+      "sourceFile": "AppServiceEnvironmentResource.tsp",
+      "line": 476,
+      "column": 7,
+      "operationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 466,
+        "column": 3,
+        "firstLine": 464,
+        "text": "    \"hostingEnvironmentName\"\n  )\n  disableAllForHostingEnvironment is ArmResourceActionSync<\n    AppServiceEnvironmentResource,\n    void,"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 476,
+        "column": 7,
+        "firstLine": 474,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing disableAllForHostingEnvironment POST contract uses environmentName in the query; preserve wire compatibility.\"\n      @query(\"environmentName\")\n      environmentName: string;\n    },\n    Error = DefaultErrorResponse"
+      },
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "side": "TypeSpec",
+      "key": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/reset",
+        "post",
+        "environmentName"
+      ],
+      "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.resetAllFiltersForHostingEnvironment",
+      "sourceFile": "AppServiceEnvironmentResource.tsp",
+      "line": 501,
+      "column": 7,
+      "operationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 491,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 491,
+        "column": 3,
+        "firstLine": 489,
+        "text": "    \"hostingEnvironmentName\"\n  )\n  resetAllFiltersForHostingEnvironment is ArmResourceActionSync<\n    AppServiceEnvironmentResource,\n    void,"
+      },
+      "sourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 501,
+        "column": 7,
+        "firstLine": 499,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing resetAllFiltersForHostingEnvironment POST contract uses environmentName in the query; preserve wire compatibility.\"\n      @query(\"environmentName\")\n      environmentName: string;\n    },\n    Error = DefaultErrorResponse"
+      },
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "correction": "Relative dataset root canonicalized; no semantic/selection changes.",
+  "originalReceiptSha256": "2890939e5457858af0fa2e798d5a90633a6cfb295cf8283ec9f6b389c2e137d4"
+}

@@ -1,0 +1,13 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "component": "read-only AppService path-identifier investigation",
+  "shell": "338",
+  "exitCode": 1,
+  "error": "ValueError: '.lintdiff-local\\shared-inputs\\swagger-arm-20261117-6eeeaa99\\dataset\\projects\\specification\\web\\resource-manager\\Microsoft.Web\\AppService\\swagger\\stable\\2026-09-01\\openapi.json' is not in the subpath of '<evidence>\\.lintdiff-local\\shared-inputs\\swagger-arm-20261117-6eeeaa99\\dataset'",
+  "cause": "Own inline reader passed a relative document path to Locator.resolve_parameter; direct non-reference parameters retain their source spelling, then relative_to was incorrectly given an absolute root.",
+  "sideEffects": "None: only local immutable JSON reads; failure occurred before first result output, no source/runtime/coverage/publication mutation.",
+  "correction": "Resolve the dataset root once before constructing documents, preserving identical selected AppService contexts and resolver semantics.",
+  "budget": "developmentDraftCorrections4 prospectively debited",
+  "rerunScope": "Original read-only two Swagger/two TypeSpec AppService context investigation only. No product test/corpus rerun.",
+  "originalReceiptSha256": "3582afd1a198e06746a0df5d9ba620a2edce3ee3ee94c645430ca7369ae9067e"
+}

@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+  "apiVersion": "2026-06-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "00b3b404389f651625b2b32d46b2fa43057ae33873f809a39b467b6c31a7ec3c",
+  "observedSha256": "a5607bcd4fdfe08580bbe8784e063513ec2e2bfd24afab004b775dad13a35cfc",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_28390aa403f93d1b5f7d2d68e639315e\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_d0600c17c3f3f6cb5d12b3c7fd9489ba\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "21a16337d74d5583aae6d681eaa9a7d81a474be10852d8cbed49b217dc25acaa"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.CostManagement",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 42,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 6,
+  "capturedSuppressedCount": 6,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 665,
+      "column": 5,
+      "operation": "Microsoft.CostManagement.ForecastOperationGroup.usage",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 657,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 657,
+        "column": 3,
+        "firstLine": 655,
+        "text": "  @action(\"forecast\")\n  @autoRoute\n  usage(\n    ...ApiVersionParameter,\n"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.ForecastOperationGroup.usage",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 657,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/{scope}/providers/Microsoft.CostManagement/forecast",
+      "pathParameters": [
+        {
+          "httpName": "scope",
+          "authoredPropertyName": "scope",
+          "sourceFile": "routes.tsp",
+          "line": 671,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 665,
+        "column": 5,
+        "firstLine": 663,
+        "text": "    #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing usage POST contract uses $filter in the query; preserve wire compatibility.\"\n    @query(\"$filter\")\n    $filter?: string,\n\n    /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 699,
+      "column": 7,
+      "operation": "Microsoft.CostManagement.ForecastOperationGroup.externalCloudProviderUsage",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 690,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 690,
+        "column": 3,
+        "firstLine": 688,
+        "text": "  @autoRoute\n  @action(\"forecast\")\n  externalCloudProviderUsage is ArmProviderActionSync<\n    Request = ForecastDefinition,\n    Response = ForecastResult,"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.ForecastOperationGroup.externalCloudProviderUsage",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 690,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/Microsoft.CostManagement/{externalCloudProviderType}/{externalCloudProviderId}/forecast",
+      "pathParameters": [
+        {
+          "httpName": "externalCloudProviderType",
+          "authoredPropertyName": "externalCloudProviderType",
+          "sourceFile": "routes.tsp",
+          "line": 705,
+          "column": 7
+        },
+        {
+          "httpName": "externalCloudProviderId",
+          "authoredPropertyName": "externalCloudProviderId",
+          "sourceFile": "routes.tsp",
+          "line": 711,
+          "column": 7
+        }
+      ],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 699,
+        "column": 7,
+        "firstLine": 697,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing externalCloudProviderUsage POST contract uses $filter in the query; preserve wire compatibility.\"\n      @query(\"$filter\")\n      $filter?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startDate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 914,
+      "column": 5,
+      "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingAccountId",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 891,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 891,
+        "column": 3,
+        "firstLine": 889,
+        "text": "  @post\n  @armResourceCollectionAction\n  byBillingAccountId(\n    ...ApiVersionParameter,\n"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingAccountId",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 891,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.CostManagement/generateReservationDetailsReport",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "routes.tsp",
+          "line": 905,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "startDate",
+      "authoredPropertyName": "startDate",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 914,
+        "column": 5,
+        "firstLine": 912,
+        "text": "    #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing byBillingAccountId POST contract uses startDate in the query; preserve wire compatibility.\"\n    @query(\"startDate\")\n    startDate: string,\n\n    /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endDate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 921,
+      "column": 5,
+      "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingAccountId",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 891,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 891,
+        "column": 3,
+        "firstLine": 889,
+        "text": "  @post\n  @armResourceCollectionAction\n  byBillingAccountId(\n    ...ApiVersionParameter,\n"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingAccountId",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 891,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/microsoft.Billing/billingAccounts/{billingAccountId}/providers/Microsoft.CostManagement/generateReservationDetailsReport",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "routes.tsp",
+          "line": 905,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "endDate",
+      "authoredPropertyName": "endDate",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 921,
+        "column": 5,
+        "firstLine": 919,
+        "text": "    #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing byBillingAccountId POST contract uses endDate in the query; preserve wire compatibility.\"\n    @query(\"endDate\")\n    endDate: string,\n  ):\n    | ArmResponse<OperationStatus>"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startDate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 966,
+      "column": 5,
+      "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingProfileId",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 936,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 936,
+        "column": 3,
+        "firstLine": 934,
+        "text": "  @post\n  @armResourceCollectionAction\n  byBillingProfileId(\n    ...ApiVersionParameter,\n"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingProfileId",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 936,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.CostManagement/generateReservationDetailsReport",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "routes.tsp",
+          "line": 950,
+          "column": 5
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "routes.tsp",
+          "line": 957,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "startDate",
+      "authoredPropertyName": "startDate",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 966,
+        "column": 5,
+        "firstLine": 964,
+        "text": "    #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing byBillingProfileId POST contract uses startDate in the query; preserve wire compatibility.\"\n    @query(\"startDate\")\n    startDate: string,\n\n    /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endDate' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 973,
+      "column": 5,
+      "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingProfileId",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 936,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 936,
+        "column": 3,
+        "firstLine": 934,
+        "text": "  @post\n  @armResourceCollectionAction\n  byBillingProfileId(\n    ...ApiVersionParameter,\n"
+      },
+      "operationNamespace": "Microsoft.CostManagement",
+      "interfaceNamespace": "Microsoft.CostManagement",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.CostManagement.GenerateReservationDetailsReportOperationGroup.byBillingProfileId",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 936,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/providers/microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/providers/Microsoft.CostManagement/generateReservationDetailsReport",
+      "pathParameters": [
+        {
+          "httpName": "billingAccountId",
+          "authoredPropertyName": "billingAccountId",
+          "sourceFile": "routes.tsp",
+          "line": 950,
+          "column": 5
+        },
+        {
+          "httpName": "billingProfileId",
+          "authoredPropertyName": "billingProfileId",
+          "sourceFile": "routes.tsp",
+          "line": 957,
+          "column": 5
+        }
+      ],
+      "verb": "post",
+      "queryName": "endDate",
+      "authoredPropertyName": "endDate",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 973,
+        "column": 5,
+        "firstLine": 971,
+        "text": "    #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing byBillingProfileId POST contract uses endDate in the query; preserve wire compatibility.\"\n    @query(\"endDate\")\n    endDate: string,\n  ):\n    | ArmResponse<OperationStatus>"
+      }
+    }
+  ],
+  "originalReceiptSha256": "dce3f017feef48deaeab3b3213124abbf498c40b83d163c7794e6210ac5e2ac6"
+}

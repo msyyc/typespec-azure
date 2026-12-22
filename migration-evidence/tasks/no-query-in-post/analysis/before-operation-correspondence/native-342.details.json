@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi",
+  "apiVersion": "2024-02-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "af721a34b4a193d3c2abc0c8de43e0f3c2f3f8f839377bddf5def6c1328c4f32",
+  "observedSha256": "bcb01c19a00dac5c2292db943205393b5c287d94df4566cc0d679abf44ae8150",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "MetricsApi",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 34,
+        "column": 11
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 13,
+  "capturedSuppressedCount": 13,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'region' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 217,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "region",
+      "authoredPropertyName": "region",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 217,
+        "column": 7,
+        "firstLine": 215,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses region in the query; preserve wire compatibility.\"\n      @query(\"region\")\n      region: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'timespan' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 224,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "timespan",
+      "authoredPropertyName": "timespan",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 224,
+        "column": 7,
+        "firstLine": 222,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses timespan in the query; preserve wire compatibility.\"\n      @query(\"timespan\")\n      timespan?: string;\n\n      ...IntervalQueryParameter;"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'interval' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 24,
+      "column": 3,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "interval",
+      "authoredPropertyName": "interval",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 24,
+        "column": 3,
+        "firstLine": 22,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing POST contracts using IntervalQueryParameter.interval retain the interval query parameter for wire compatibility.\"\n  @query(\"interval\")\n  interval?: string;\n};\n"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'metricnames' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 233,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "metricnames",
+      "authoredPropertyName": "metricnames",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 233,
+        "column": 7,
+        "firstLine": 231,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses metricnames in the query; preserve wire compatibility.\"\n      @query(\"metricnames\")\n      metricnames?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'aggregation' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 241,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "aggregation",
+      "authoredPropertyName": "aggregation",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 241,
+        "column": 7,
+        "firstLine": 239,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses aggregation in the query; preserve wire compatibility.\"\n      @query(\"aggregation\")\n      aggregation?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'top' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 250,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "top",
+      "authoredPropertyName": "top",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 250,
+        "column": 7,
+        "firstLine": 248,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses top in the query; preserve wire compatibility.\"\n      @query(\"top\")\n      top?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'orderby' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 259,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "orderby",
+      "authoredPropertyName": "orderby",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 259,
+        "column": 7,
+        "firstLine": 257,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses orderby in the query; preserve wire compatibility.\"\n      @query(\"orderby\")\n      orderby?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter '$filter' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 266,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "$filter",
+      "authoredPropertyName": "$filter",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 266,
+        "column": 7,
+        "firstLine": 264,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses $filter in the query; preserve wire compatibility.\"\n      @query(\"$filter\")\n      $filter?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'resultType' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 273,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "resultType",
+      "authoredPropertyName": "resultType",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 273,
+        "column": 7,
+        "firstLine": 271,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses resultType in the query; preserve wire compatibility.\"\n      @query(\"resultType\")\n      resultType?: MetricResultType;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'metricnamespace' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 280,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "metricnamespace",
+      "authoredPropertyName": "metricnamespace",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 280,
+        "column": 7,
+        "firstLine": 278,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses metricnamespace in the query; preserve wire compatibility.\"\n      @query(\"metricnamespace\")\n      metricnamespace?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'AutoAdjustTimegrain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 288,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "AutoAdjustTimegrain",
+      "authoredPropertyName": "AutoAdjustTimegrain",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 288,
+        "column": 7,
+        "firstLine": 286,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses AutoAdjustTimegrain in the query; preserve wire compatibility.\"\n      @query(\"AutoAdjustTimegrain\")\n      AutoAdjustTimegrain?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'ValidateDimensions' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 296,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "ValidateDimensions",
+      "authoredPropertyName": "ValidateDimensions",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 296,
+        "column": 7,
+        "firstLine": 294,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses ValidateDimensions in the query; preserve wire compatibility.\"\n      @query(\"ValidateDimensions\")\n      ValidateDimensions?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'rollupby' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "routes.tsp",
+      "line": 303,
+      "column": 7,
+      "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+      "operationSource": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 207,
+        "column": 3,
+        "firstLine": 205,
+        "text": "  @action(\"metrics\")\n  @tag(\"Metrics\")\n  listAtSubscriptionScopePost is ArmProviderActionSync<\n    Request = SubscriptionScopeMetricsRequestBodyParameters,\n    Response = Response,"
+      },
+      "operationNamespace": "MetricsApi",
+      "interfaceNamespace": "MetricsApi",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "MetricsApi.MetricsOperationGroup.listAtSubscriptionScopePost",
+          "source": {
+            "sourceFile": "routes.tsp",
+            "line": 207,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmProviderActionSync",
+          "source": {
+            "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 943,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/metrics",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "rollupby",
+      "authoredPropertyName": "rollupby",
+      "sourceExcerpt": {
+        "sourceFile": "routes.tsp",
+        "line": 303,
+        "column": 7,
+        "firstLine": 301,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing listAtSubscriptionScopePost POST contract uses rollupby in the query; preserve wire compatibility.\"\n      @query(\"rollupby\")\n      rollupby?: string;\n    },\n    OptionalRequestBody = true,"
+      }
+    }
+  ],
+  "originalReceiptSha256": "8bc6846e47f0ec03a8c5bd404fdb385daea7845f27e3b62bd9ed97c2ddcf48f0"
+}

@@ -1,0 +1,19 @@
+{
+  "taskId": "repair-no-query-in-post-6468",
+  "shell": "368",
+  "exitCode": 1,
+  "component": "staged publication whitespace gate",
+  "gitDiffCheckExitCode": 2,
+  "errors": [
+    "receipts/output/chronus-status.stdout.txt:10: new blank line at EOF.",
+    "receipts/output/focused-green.txt:9: new blank line at EOF.",
+    "receipts/output/owning-build.txt:15: new blank line at EOF.",
+    "receipts/output/owning-full-tests.stdout.txt:9: new blank line at EOF.",
+    "receipts/output/rulesets-tests.stdout.txt:9: new blank line at EOF."
+  ],
+  "sideEffects": "Exact1328 inventoried paths staged; no commit/push. Byte verifier stopped at required whitespace check before claiming staged blob verification.",
+  "cause": "Own derived text publication copies preserved terminal empty lines from original command captures.",
+  "correction": "Normalize terminal LF only in the five publication copies, preserve all original captures, retain original/published hash bridge, fresh-check affected/new metadata and rebuild exact inventory/staging.",
+  "budget": "developmentDraftCorrections7 prospectively debited",
+  "rerunScope": "Original entire staged whitespace/blob gate, plus affected inventory/metadata formatting/privacy checks; no product validation replay."
+}

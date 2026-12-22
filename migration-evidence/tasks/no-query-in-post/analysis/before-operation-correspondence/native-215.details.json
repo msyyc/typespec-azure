@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+  "apiVersion": "2018-06-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "04b953624bc12ee86dd19a15d106871dad2476f370c1d58f0da626f9cc34c0fb",
+  "observedSha256": "47b8dea76660e2ac928116d8d39509a7cc4fde96e0fdd2864291706a6ed92ef8",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_53b4c4ffc62840526c55ff6e55a7aeef\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_a1a54278827b7382c669e030bf12cc9c\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "ffa05342fc3240a3d6dff8fec7df6224f3856b73775bb20dd2e90839a872efdd"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.DataFactory",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 45,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 5,
+  "capturedSuppressedCount": 5,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'isRecursive' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Factory.tsp",
+      "line": 242,
+      "column": 7,
+      "operation": "Microsoft.DataFactory.Factories.cancel",
+      "operationSource": {
+        "sourceFile": "Factory.tsp",
+        "line": 226,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Factory.tsp",
+        "line": 226,
+        "column": 3,
+        "firstLine": 224,
+        "text": "  @tag(\"pipelineruns\")\n  @route(\"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelineruns/{runId}/cancel\")\n  cancel is PipelineRunsOps.ActionSync<\n    Factory,\n    void,"
+      },
+      "operationNamespace": "Microsoft.DataFactory",
+      "interfaceNamespace": "Microsoft.DataFactory",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.DataFactory.Factories.cancel",
+          "source": {
+            "sourceFile": "Factory.tsp",
+            "line": 226,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelineruns/{runId}/cancel",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "factoryName",
+          "authoredPropertyName": "factoryName",
+          "sourceFile": "Factory.tsp",
+          "line": 59,
+          "column": 5
+        },
+        {
+          "httpName": "runId",
+          "authoredPropertyName": "runId",
+          "sourceFile": "Factory.tsp",
+          "line": 235,
+          "column": 7
+        }
+      ],
+      "verb": "post",
+      "queryName": "isRecursive",
+      "authoredPropertyName": "isRecursive",
+      "sourceExcerpt": {
+        "sourceFile": "Factory.tsp",
+        "line": 242,
+        "column": 7,
+        "firstLine": 240,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing cancel POST contract uses isRecursive in the query; preserve wire compatibility.\"\n      @query(\"isRecursive\")\n      isRecursive?: boolean;\n    },\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'referencePipelineRunId' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PipelineResource.tsp",
+      "line": 101,
+      "column": 7,
+      "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+      "operationSource": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing createRun retains its request-body shape; preserve wire compatibility.\"\n  @tag(\"pipelines\")\n  createRun is ArmResourceActionSync<\n    PipelineResource,\n    Record<unknown>,"
+      },
+      "operationNamespace": "Microsoft.DataFactory",
+      "interfaceNamespace": "Microsoft.DataFactory",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+          "source": {
+            "sourceFile": "PipelineResource.tsp",
+            "line": 91,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelines/{pipelineName}/createRun",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "factoryName",
+          "authoredPropertyName": "factoryName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "pipelineName",
+          "authoredPropertyName": "pipelineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "referencePipelineRunId",
+      "authoredPropertyName": "referencePipelineRunId",
+      "sourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 101,
+        "column": 7,
+        "firstLine": 99,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing createRun POST contract uses referencePipelineRunId in the query; preserve wire compatibility.\"\n      @query(\"referencePipelineRunId\")\n      referencePipelineRunId?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'isRecovery' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PipelineResource.tsp",
+      "line": 108,
+      "column": 7,
+      "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+      "operationSource": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing createRun retains its request-body shape; preserve wire compatibility.\"\n  @tag(\"pipelines\")\n  createRun is ArmResourceActionSync<\n    PipelineResource,\n    Record<unknown>,"
+      },
+      "operationNamespace": "Microsoft.DataFactory",
+      "interfaceNamespace": "Microsoft.DataFactory",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+          "source": {
+            "sourceFile": "PipelineResource.tsp",
+            "line": 91,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelines/{pipelineName}/createRun",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "factoryName",
+          "authoredPropertyName": "factoryName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "pipelineName",
+          "authoredPropertyName": "pipelineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "isRecovery",
+      "authoredPropertyName": "isRecovery",
+      "sourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 108,
+        "column": 7,
+        "firstLine": 106,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing createRun POST contract uses isRecovery in the query; preserve wire compatibility.\"\n      @query(\"isRecovery\")\n      isRecovery?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startActivityName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PipelineResource.tsp",
+      "line": 115,
+      "column": 7,
+      "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+      "operationSource": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing createRun retains its request-body shape; preserve wire compatibility.\"\n  @tag(\"pipelines\")\n  createRun is ArmResourceActionSync<\n    PipelineResource,\n    Record<unknown>,"
+      },
+      "operationNamespace": "Microsoft.DataFactory",
+      "interfaceNamespace": "Microsoft.DataFactory",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+          "source": {
+            "sourceFile": "PipelineResource.tsp",
+            "line": 91,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelines/{pipelineName}/createRun",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "factoryName",
+          "authoredPropertyName": "factoryName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "pipelineName",
+          "authoredPropertyName": "pipelineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "startActivityName",
+      "authoredPropertyName": "startActivityName",
+      "sourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 115,
+        "column": 7,
+        "firstLine": 113,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing createRun POST contract uses startActivityName in the query; preserve wire compatibility.\"\n      @query(\"startActivityName\")\n      startActivityName?: string;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startFromFailure' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "PipelineResource.tsp",
+      "line": 122,
+      "column": 7,
+      "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+      "operationSource": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 91,
+        "column": 3,
+        "firstLine": 89,
+        "text": "  #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing createRun retains its request-body shape; preserve wire compatibility.\"\n  @tag(\"pipelines\")\n  createRun is ArmResourceActionSync<\n    PipelineResource,\n    Record<unknown>,"
+      },
+      "operationNamespace": "Microsoft.DataFactory",
+      "interfaceNamespace": "Microsoft.DataFactory",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.DataFactory.PipelineResources.createRun",
+          "source": {
+            "sourceFile": "PipelineResource.tsp",
+            "line": 91,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DataFactory/factories/{factoryName}/pipelines/{pipelineName}/createRun",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "factoryName",
+          "authoredPropertyName": "factoryName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        },
+        {
+          "httpName": "pipelineName",
+          "authoredPropertyName": "pipelineName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_4a0ff41ee0c1323934f65471e393d651/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "startFromFailure",
+      "authoredPropertyName": "startFromFailure",
+      "sourceExcerpt": {
+        "sourceFile": "PipelineResource.tsp",
+        "line": 122,
+        "column": 7,
+        "firstLine": 120,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing createRun POST contract uses startFromFailure in the query; preserve wire compatibility.\"\n      @query(\"startFromFailure\")\n      startFromFailure?: boolean;\n    },\n    Error = CloudError,"
+      }
+    }
+  ],
+  "originalReceiptSha256": "7772f8271f05609e5ad42d81b417fbc78017e82e2d9b69dae296999cf661001d"
+}

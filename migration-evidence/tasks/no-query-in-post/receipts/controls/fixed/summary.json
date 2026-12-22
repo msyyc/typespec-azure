@@ -1,0 +1,287 @@
+{
+  "label": "fixed",
+  "helperSha256": "7683a38bb5a8ebf9432bf7008b6fe495faabed3cfb382ad7815df979b5d594b1",
+  "workerSha256": "737898f09d99a07fdaf28d4bc6470532175d2974ec4878b778168038cda29ca3",
+  "cases": [
+    {
+      "name": "project-template-alias",
+      "count": 1
+    },
+    {
+      "name": "two-invalid-query-parameters",
+      "count": 2
+    },
+    {
+      "name": "standard-arm-action-template",
+      "count": 1
+    },
+    {
+      "name": "inherited-generic-interface-endpoint",
+      "count": 1
+    },
+    {
+      "name": "two-direct-endpoints-shared-property",
+      "count": 2
+    },
+    {
+      "name": "two-aliases-shared-instantiation",
+      "count": 2
+    },
+    {
+      "name": "exact-api-version-template-compliance",
+      "count": 0
+    },
+    {
+      "name": "mixed-case-api-version-still-warns",
+      "count": 1
+    },
+    {
+      "name": "other-verbs-compliant",
+      "count": 0
+    },
+    {
+      "name": "non-arm-post-compliant",
+      "count": 0
+    },
+    {
+      "name": "suppression-capture-and-reconciliation",
+      "count": 1,
+      "suppressed": 1
+    },
+    {
+      "name": "compliant-standard-arm-action",
+      "count": 0
+    },
+    {
+      "name": "configured-resource-manager-ruleset",
+      "count": 1,
+      "default_count": 1,
+      "config": "linter:\n  extends:\n    - '@azure-tools/typespec-azure-rulesets/resource-manager'\n"
+    },
+    {
+      "name": "missing-native-rule-fails-explicitly",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-resource-manager/not-a-real-rule"]
+      },
+      "error": "does not register"
+    },
+    {
+      "name": "unknown-swagger-rule-fails-explicitly",
+      "overrides": {
+        "validatorRule": "NotARealValidatorRule"
+      },
+      "error": "Unknown production ARM validator rule"
+    },
+    {
+      "name": "directly-configured-target-options",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  enable:\n    \"@azure-tools/typespec-azure-core/casing-style\":\n      modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "inherited-target-options-and-disable-override",
+      "overrides": {
+        "tspRules": ["@azure-tools/typespec-azure-core/casing-style"]
+      },
+      "config": "linter:\n  extends:\n    - file:./rules.yaml\n  disable:\n    \"@azure-tools/typespec-azure-core/casing-style\": \"Control: explicit opt-in.\"\n",
+      "ruleset": "enable:\n  \"@azure-tools/typespec-azure-core/casing-style\":\n    modelProperty: PascalCase\n",
+      "count": 0
+    },
+    {
+      "name": "empty-target-fails-explicitly",
+      "overrides": {
+        "tspRules": []
+      },
+      "error": "No native lint"
+    },
+    {
+      "name": "target-only-default-honestly-unassessed",
+      "overrides": {
+        "nativeMode": "target-only"
+      },
+      "count": 1,
+      "default_unassessed": true
+    }
+  ],
+  "portableControlBasis": "Pinned worker source/configuration controls plus rule6468 discriminating matrix; real injected packages.",
+  "nonApplicableControls": "Boolean HTTP/version/reference alignment and unrelated migration/library-diagnostic fixtures; selected source/query registered-rule lane.",
+  "placement": "Owned fixtures under isolated specs node_modules, no OS temporary paths or writable junctions.",
+  "status": "passed",
+  "passed": 19,
+  "results": [
+    {
+      "name": "project-template-alias",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "a6d5e9bdda207203f0d7d5567a3a113fa9d42b2f66345b41e654973ec873d3e9"
+    },
+    {
+      "name": "two-invalid-query-parameters",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "f13b1cbe4ea10c4982c09591af3267e3eb3469d9d24b4a300db2d743f216c780"
+    },
+    {
+      "name": "standard-arm-action-template",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "763f9ae2480fade9f37b4b44d4fc41b23829732d63c7f30d8adfc165ea55416c"
+    },
+    {
+      "name": "inherited-generic-interface-endpoint",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "a4f4e70371cba052f128d2ef24c89d533417ff174d808329f95b4a2bdc5101d7"
+    },
+    {
+      "name": "two-direct-endpoints-shared-property",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "f7a56bb3ae3d33e7bedb49e3c777675fc7bcfbbd2a57a6c3b934e4f42c4470c3"
+    },
+    {
+      "name": "two-aliases-shared-instantiation",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 2,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "f2cfad71c6737ac76d96bb3f4595b5e6b10872c2ac6eadafa96861b6237eee58"
+    },
+    {
+      "name": "exact-api-version-template-compliance",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "25dff2518e3d1840c211711465bd178d0fa47515f5c63214e239f5ea583847c6"
+    },
+    {
+      "name": "mixed-case-api-version-still-warns",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "c7d2043f2ba9944129dc4d47d84dd88f64729e19567e3566261858841d16930f"
+    },
+    {
+      "name": "other-verbs-compliant",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "000f78b814fbf1cec6a856e83522ec835168dd3462fa68e1eedede26263b323a"
+    },
+    {
+      "name": "non-arm-post-compliant",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "dd507b666bfd66ec24fb4eddc148b2a0c7416804fb51b91a08cba06e0dcca009"
+    },
+    {
+      "name": "suppression-capture-and-reconciliation",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 1,
+      "receiptSha256": "3896a204eba81dc80d7593e775d3f284fa5afa8154ac81b7cc014aa7e5230500"
+    },
+    {
+      "name": "compliant-standard-arm-action",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "243b67a46169ee84888143277502cd5becaae042f1bd9151ada8525b1cb964dc"
+    },
+    {
+      "name": "configured-resource-manager-ruleset",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "e6c3e0ac3286ae088505616d6a1ac6614929e01c47e252a6613d6aff524f7062"
+    },
+    {
+      "name": "missing-native-rule-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "7bff052f00849b0755d3b6d587ed5174875ff7317f5c1f4828e085a62e803f9e"
+    },
+    {
+      "name": "unknown-swagger-rule-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "64fcd7b39a3461e0ea4efa0deba6793a99571c10b878cb1cfecba142f85d10bf"
+    },
+    {
+      "name": "directly-configured-target-options",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "4628729f78b302681b6a853a5353ea2443273d8a9b0c788cc0cfc295633b0f4b"
+    },
+    {
+      "name": "inherited-target-options-and-disable-override",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "1ab57526ab32f96270973112cf97cb1b615a70645cbf8fa006f6f94d8f5dba0b"
+    },
+    {
+      "name": "empty-target-fails-explicitly",
+      "status": "passed",
+      "workerExit": 1,
+      "expectedNegative": true,
+      "rawDiagnostics": 0,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "a09aa5a7129e68e7db9c093741df9c6426e18b63e1c53627dfdcc5ecb8d338fb"
+    },
+    {
+      "name": "target-only-default-honestly-unassessed",
+      "status": "passed",
+      "workerExit": 0,
+      "expectedNegative": false,
+      "rawDiagnostics": 1,
+      "suppressedDiagnostics": 0,
+      "receiptSha256": "36509cca54e256471598991249177e763ae66d34986f9e0907d8688fa513a0ce"
+    }
+  ],
+  "originalReceiptSha256": "91a4dd6f5878b1c7234aac33c82cc5902290ad4f8351ec46d7e1bb6257635fdf"
+}

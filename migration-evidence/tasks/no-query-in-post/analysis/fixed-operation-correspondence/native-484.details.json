@@ -1,0 +1,3730 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+  "apiVersion": "2026-09-01",
+  "purpose": "Correspondence metadata only; no Swagger regeneration or replacement coverage",
+  "method": "Same configured flags and installed rule listener, same compiler project-target filter, exact post/pre-suppression multisets reconciled to completed native receipt.",
+  "requestSha256": "3b25441ba78fa2d08dcf36e1c3ea4268d39c99029c897d6619f354d184ed927f",
+  "observedSha256": "aa21d5470d4e9962dcf2b9428f0b2b7b81e931583e44826b9767933b8d5528d7",
+  "helperSha256": "bb64fec8cec4688cca0b257c88b6e18aefcb0a29d25bb8b9ed3d98739b83a7f7",
+  "packages": [
+    {
+      "name": "@typespec/compiler",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+compiler@file+..+_28390aa403f93d1b5f7d2d68e639315e\\node_modules\\@typespec\\compiler\\dist\\src\\index.js",
+      "sha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b"
+    },
+    {
+      "name": "@typespec/http",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@typespec+http@file+..+evid_d0600c17c3f3f6cb5d12b3c7fd9489ba\\node_modules\\@typespec\\http\\dist\\src\\index.js",
+      "sha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50"
+    },
+    {
+      "name": "@azure-tools/typespec-azure-resource-manager",
+      "entrypoint": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\index.js",
+      "sha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\utils.js",
+      "sha256": "1a3f22c15e0817a5da77ce5006a1d052105f8717402f3622dc0ad8a88f3c4c84"
+    },
+    {
+      "file": "<specs>\\node_modules\\.pnpm\\@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3\\node_modules\\@azure-tools\\typespec-azure-resource-manager\\dist\\src\\rules\\no-query-in-post.js",
+      "sha256": "21a16337d74d5583aae6d681eaa9a7d81a474be10852d8cbed49b217dc25acaa"
+    }
+  ],
+  "services": [
+    {
+      "namespace": "Microsoft.Web",
+      "source": {
+        "sourceFile": "main.tsp",
+        "line": 106,
+        "column": 21
+      }
+    }
+  ],
+  "configuredCount": 0,
+  "preSuppressionCount": 38,
+  "capturedSuppressedCount": 38,
+  "findings": [
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'environmentName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AppServiceEnvironmentResource.tsp",
+      "line": 476,
+      "column": 7,
+      "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.disableAllForHostingEnvironment",
+      "operationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 466,
+        "column": 3,
+        "firstLine": 464,
+        "text": "    \"hostingEnvironmentName\"\n  )\n  disableAllForHostingEnvironment is ArmResourceActionSync<\n    AppServiceEnvironmentResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.disableAllForHostingEnvironment",
+          "source": {
+            "sourceFile": "AppServiceEnvironmentResource.tsp",
+            "line": 466,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/disable",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "environmentName",
+      "authoredPropertyName": "environmentName",
+      "sourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 476,
+        "column": 7,
+        "firstLine": 474,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing disableAllForHostingEnvironment POST contract uses environmentName in the query; preserve wire compatibility.\"\n      @query(\"environmentName\")\n      environmentName: string;\n    },\n    Error = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'environmentName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AppServiceEnvironmentResource.tsp",
+      "line": 501,
+      "column": 7,
+      "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.resetAllFiltersForHostingEnvironment",
+      "operationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 491,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 491,
+        "column": 3,
+        "firstLine": 489,
+        "text": "    \"hostingEnvironmentName\"\n  )\n  resetAllFiltersForHostingEnvironment is ArmResourceActionSync<\n    AppServiceEnvironmentResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AppServiceEnvironmentRecommendations.resetAllFiltersForHostingEnvironment",
+          "source": {
+            "sourceFile": "AppServiceEnvironmentResource.tsp",
+            "line": 491,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/reset",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "environmentName",
+      "authoredPropertyName": "environmentName",
+      "sourceExcerpt": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 501,
+        "column": 7,
+        "firstLine": 499,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing resetAllFiltersForHostingEnvironment POST contract uses environmentName in the query; preserve wire compatibility.\"\n      @query(\"environmentName\")\n      environmentName: string;\n    },\n    Error = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2196,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3,
+        "firstLine": 2184,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2196,
+        "column": 7,
+        "firstLine": 2194,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceSlot POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2203,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3,
+        "firstLine": 2184,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2203,
+        "column": 7,
+        "firstLine": 2201,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceSlot POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2211,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2186,
+        "column": 3,
+        "firstLine": 2184,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2211,
+        "column": 7,
+        "firstLine": 2209,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceSlot POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2237,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3,
+        "firstLine": 2220,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperationSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2222,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2237,
+        "column": 7,
+        "firstLine": 2235,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperationSlot POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2244,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3,
+        "firstLine": 2220,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperationSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2222,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2244,
+        "column": 7,
+        "firstLine": 2242,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperationSlot POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2252,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2222,
+        "column": 3,
+        "firstLine": 2220,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperationSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startWebSiteNetworkTraceOperationSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2222,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2252,
+        "column": 7,
+        "firstLine": 2250,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperationSlot POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'softRestart' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2466,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.restartSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2454,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2454,
+        "column": 3,
+        "firstLine": 2452,
+        "text": "  @summary(\"Restarts an app (or deployment slot, if specified).\")\n  @action(\"restart\")\n  restartSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.restartSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2454,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/restart",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "softRestart",
+      "authoredPropertyName": "softRestart",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2466,
+        "column": 7,
+        "firstLine": 2464,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing restartSlot POST contract uses softRestart in the query; preserve wire compatibility.\"\n      @query(\"softRestart\")\n      softRestart?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'synchronous' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2473,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.restartSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2454,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2454,
+        "column": 3,
+        "firstLine": 2452,
+        "text": "  @summary(\"Restarts an app (or deployment slot, if specified).\")\n  @action(\"restart\")\n  restartSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.restartSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2454,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/restart",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "synchronous",
+      "authoredPropertyName": "synchronous",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2473,
+        "column": 7,
+        "firstLine": 2471,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing restartSlot POST contract uses synchronous in the query; preserve wire compatibility.\"\n      @query(\"synchronous\")\n      synchronous?: boolean;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2620,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3,
+        "firstLine": 2602,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"startNetworkTrace\")\n  startNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2604,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2620,
+        "column": 7,
+        "firstLine": 2618,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTraceSlot POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2627,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3,
+        "firstLine": 2602,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"startNetworkTrace\")\n  startNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2604,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2627,
+        "column": 7,
+        "firstLine": 2625,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTraceSlot POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 2635,
+      "column": 7,
+      "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2604,
+        "column": 3,
+        "firstLine": 2602,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"startNetworkTrace\")\n  startNetworkTraceSlot is WebAppOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.WebApps.startNetworkTraceSlot",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 2604,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 1506,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "Site.tsp",
+          "line": 1513,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 2635,
+        "column": 7,
+        "firstLine": 2633,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTraceSlot POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'softRestart' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AppServicePlan.tsp",
+      "line": 235,
+      "column": 7,
+      "operation": "Microsoft.Web.AppServicePlans.restartWebApps",
+      "operationSource": {
+        "sourceFile": "AppServicePlan.tsp",
+        "line": 225,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AppServicePlan.tsp",
+        "line": 225,
+        "column": 3,
+        "firstLine": 223,
+        "text": "  @summary(\"Restart all apps in an App Service plan.\")\n  @action(\"restartSites\")\n  restartWebApps is ArmResourceActionSync<\n    AppServicePlan,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AppServicePlans.restartWebApps",
+          "source": {
+            "sourceFile": "AppServicePlan.tsp",
+            "line": 225,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.ArmResourceActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/operations.tsp",
+            "line": 764,
+            "column": 4
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/serverfarms/{name}/restartSites",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+          "line": 45,
+          "column": 3
+        }
+      ],
+      "verb": "post",
+      "queryName": "softRestart",
+      "authoredPropertyName": "softRestart",
+      "sourceExcerpt": {
+        "sourceFile": "AppServicePlan.tsp",
+        "line": 235,
+        "column": 7,
+        "firstLine": 233,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing restartWebApps POST contract uses softRestart in the query; preserve wire compatibility.\"\n      @query(\"softRestart\")\n      softRestart?: boolean;\n    },\n    Error = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 102,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysis is AnalysisDefinitionOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 102,
+        "column": 7,
+        "firstLine": 100,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteAnalysis POST contract uses startTime in the query; preserve wire compatibility.\"\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 109,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysis is AnalysisDefinitionOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 109,
+        "column": 7,
+        "firstLine": 107,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteAnalysis POST contract uses endTime in the query; preserve wire compatibility.\"\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'timeGrain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 117,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysis is AnalysisDefinitionOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitions.executeSiteAnalysis",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 117,
+        "column": 7,
+        "firstLine": 115,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 196,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysisSlot is AnalysisDefinitionOperationGroupOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 196,
+        "column": 7,
+        "firstLine": 194,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteAnalysisSlot POST contract uses startTime in the query; preserve wire compatibility.\"\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 203,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysisSlot is AnalysisDefinitionOperationGroupOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 203,
+        "column": 7,
+        "firstLine": 201,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteAnalysisSlot POST contract uses endTime in the query; preserve wire compatibility.\"\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'timeGrain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "AnalysisDefinition.tsp",
+      "line": 211,
+      "column": 7,
+      "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+      "operationSource": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Analysis\")\n  @action(\"execute\")\n  executeSiteAnalysisSlot is AnalysisDefinitionOperationGroupOps.ActionSync<\n    AnalysisDefinition,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.AnalysisDefinitionOperationGroup.executeSiteAnalysisSlot",
+          "source": {
+            "sourceFile": "AnalysisDefinition.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/analyses/{analysisName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "analysisName",
+          "authoredPropertyName": "analysisName",
+          "sourceFile": "AnalysisDefinition.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "AnalysisDefinition.tsp",
+        "line": 211,
+        "column": 7,
+        "firstLine": 209,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 102,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetector is DetectorDefinitionResourceOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 102,
+        "column": 7,
+        "firstLine": 100,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteDetector POST contract uses startTime in the query; preserve wire compatibility.\"\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 109,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetector is DetectorDefinitionResourceOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 109,
+        "column": 7,
+        "firstLine": 107,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteDetector POST contract uses endTime in the query; preserve wire compatibility.\"\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'timeGrain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 117,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 92,
+        "column": 3,
+        "firstLine": 90,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetector is DetectorDefinitionResourceOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResources.executeSiteDetector",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 92,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 47,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 53,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 60,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 117,
+        "column": 7,
+        "firstLine": 115,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'startTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 196,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetectorSlot is DetectorDefinitionResourceOperationGroupOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "startTime",
+      "authoredPropertyName": "startTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 196,
+        "column": 7,
+        "firstLine": 194,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteDetectorSlot POST contract uses startTime in the query; preserve wire compatibility.\"\n      @query(\"startTime\")\n      startTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'endTime' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 203,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetectorSlot is DetectorDefinitionResourceOperationGroupOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "endTime",
+      "authoredPropertyName": "endTime",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 203,
+        "column": 7,
+        "firstLine": 201,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing executeSiteDetectorSlot POST contract uses endTime in the query; preserve wire compatibility.\"\n      @query(\"endTime\")\n      endTime?: utcDateTime;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'timeGrain' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "DetectorDefinitionResource.tsp",
+      "line": 211,
+      "column": 7,
+      "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+      "operationSource": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 186,
+        "column": 3,
+        "firstLine": 184,
+        "text": "  @summary(\"Execute Detector\")\n  @action(\"execute\")\n  executeSiteDetectorSlot is DetectorDefinitionResourceOperationGroupOps.ActionSync<\n    DetectorDefinitionResource,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.DetectorDefinitionResourceOperationGroup.executeSiteDetectorSlot",
+          "source": {
+            "sourceFile": "DetectorDefinitionResource.tsp",
+            "line": 186,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slot}/diagnostics/{diagnosticCategory}/detectors/{detectorName}/execute",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "siteName",
+          "authoredPropertyName": "siteName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 135,
+          "column": 9
+        },
+        {
+          "httpName": "slot",
+          "authoredPropertyName": "slot",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 141,
+          "column": 9
+        },
+        {
+          "httpName": "diagnosticCategory",
+          "authoredPropertyName": "diagnosticCategory",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 147,
+          "column": 9
+        },
+        {
+          "httpName": "detectorName",
+          "authoredPropertyName": "detectorName",
+          "sourceFile": "DetectorDefinitionResource.tsp",
+          "line": 154,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "timeGrain",
+      "authoredPropertyName": "timeGrain",
+      "sourceExcerpt": {
+        "sourceFile": "DetectorDefinitionResource.tsp",
+        "line": 211,
+        "column": 7,
+        "firstLine": 209,
+        "text": "      @pattern(\"PT[1-9][0-9]+[SMH]\")\n      @query(\"timeGrain\")\n      timeGrain?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'environmentName' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "RecommendationRule.tsp",
+      "line": 99,
+      "column": 7,
+      "operation": "Microsoft.Web.RecommendationRules.disableRecommendationForHostingEnvironment",
+      "operationSource": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 87,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 87,
+        "column": 3,
+        "firstLine": 85,
+        "text": "  @summary(\"Disables the specific rule for a web site permanently.\")\n  @action(\"disable\")\n  disableRecommendationForHostingEnvironment is RecommendationRuleOps.ActionSync<\n    RecommendationRule,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.RecommendationRules.disableRecommendationForHostingEnvironment",
+          "source": {
+            "sourceFile": "RecommendationRule.tsp",
+            "line": 87,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/{name}/disable",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "hostingEnvironmentName",
+          "authoredPropertyName": "hostingEnvironmentName",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 45,
+          "column": 9
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "RecommendationRule.tsp",
+          "line": 52,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "environmentName",
+      "authoredPropertyName": "environmentName",
+      "sourceExcerpt": {
+        "sourceFile": "RecommendationRule.tsp",
+        "line": 99,
+        "column": 7,
+        "firstLine": 97,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing disableRecommendationForHostingEnvironment POST contract uses environmentName in the query; preserve wire compatibility.\"\n      @query(\"environmentName\")\n      environmentName: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 827,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3,
+        "firstLine": 815,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 817,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 827,
+        "column": 7,
+        "firstLine": 825,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTrace POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 834,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3,
+        "firstLine": 815,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 817,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 834,
+        "column": 7,
+        "firstLine": 832,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTrace POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 842,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 817,
+        "column": 3,
+        "firstLine": 815,
+        "text": "  @summary(\"Start capturing network packets for the site (To be deprecated).\")\n  @action(\"networkTrace/start\")\n  startWebSiteNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 817,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/start",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 842,
+        "column": 7,
+        "firstLine": 840,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTrace POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 868,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3,
+        "firstLine": 851,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperation is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 853,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 868,
+        "column": 7,
+        "firstLine": 866,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperation POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 875,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3,
+        "firstLine": 851,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperation is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 853,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 875,
+        "column": 7,
+        "firstLine": 873,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperation POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 883,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 853,
+        "column": 3,
+        "firstLine": 851,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @action(\"networkTrace/startOperation\")\n  startWebSiteNetworkTraceOperation is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startWebSiteNetworkTraceOperation",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 853,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/networkTrace/startOperation",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 883,
+        "column": 7,
+        "firstLine": 881,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startWebSiteNetworkTraceOperation POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'softRestart' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1099,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.restart",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1087,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1087,
+        "column": 3,
+        "firstLine": 1085,
+        "text": "   */\n  @summary(\"Restarts an app (or deployment slot, if specified).\")\n  restart is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.restart",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 1087,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/restart",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "softRestart",
+      "authoredPropertyName": "softRestart",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1099,
+        "column": 7,
+        "firstLine": 1097,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing restart POST contract uses softRestart in the query; preserve wire compatibility.\"\n      @query(\"softRestart\")\n      softRestart?: boolean;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'synchronous' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1106,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.restart",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1087,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1087,
+        "column": 3,
+        "firstLine": 1085,
+        "text": "   */\n  @summary(\"Restarts an app (or deployment slot, if specified).\")\n  restart is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.restart",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 1087,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/restart",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "synchronous",
+      "authoredPropertyName": "synchronous",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1106,
+        "column": 7,
+        "firstLine": 1104,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing restart POST contract uses synchronous in the query; preserve wire compatibility.\"\n      @query(\"synchronous\")\n      synchronous?: boolean;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'durationInSeconds' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1250,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3,
+        "firstLine": 1232,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @operationId(\"WebApps_StartNetworkTrace\")\n  startNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 1234,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "durationInSeconds",
+      "authoredPropertyName": "durationInSeconds",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1250,
+        "column": 7,
+        "firstLine": 1248,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTrace POST contract uses durationInSeconds in the query; preserve wire compatibility.\"\n      @query(\"durationInSeconds\")\n      durationInSeconds?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'maxFrameLength' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1257,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3,
+        "firstLine": 1232,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @operationId(\"WebApps_StartNetworkTrace\")\n  startNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 1234,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "maxFrameLength",
+      "authoredPropertyName": "maxFrameLength",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1257,
+        "column": 7,
+        "firstLine": 1255,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTrace POST contract uses maxFrameLength in the query; preserve wire compatibility.\"\n      @query(\"maxFrameLength\")\n      maxFrameLength?: int32;\n\n      /**"
+      }
+    },
+    {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-query-in-post",
+      "message": "Query parameter 'sasUrl' should be moved into the POST request body. POST operations must not contain query parameters other than api-version.",
+      "sourceFile": "Site.tsp",
+      "line": 1265,
+      "column": 7,
+      "operation": "Microsoft.Web.Sites.startNetworkTrace",
+      "operationSource": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3
+      },
+      "operationSourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1234,
+        "column": 3,
+        "firstLine": 1232,
+        "text": "  @summary(\"Start capturing network packets for the site.\")\n  @operationId(\"WebApps_StartNetworkTrace\")\n  startNetworkTrace is SiteOps.ActionSync<\n    Site,\n    void,"
+      },
+      "operationNamespace": "Microsoft.Web",
+      "interfaceNamespace": "Microsoft.Web",
+      "templateDeclarationOrInstance": false,
+      "templateInstance": false,
+      "templatedInterfaceOperation": false,
+      "templateSourceExclusion": false,
+      "interfaceTemplateDeclaration": false,
+      "sourceChain": [
+        {
+          "operation": "Microsoft.Web.Sites.startNetworkTrace",
+          "source": {
+            "sourceFile": "Site.tsp",
+            "line": 1234,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": false,
+          "templateInstance": false,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": false,
+          "interfaceTemplateDeclaration": false
+        },
+        {
+          "operation": "Azure.ResourceManager.Legacy.ActionSync",
+          "source": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/legacy-types/operations.tsp",
+            "line": 368,
+            "column": 3
+          },
+          "templateDeclarationOrInstance": true,
+          "templateInstance": true,
+          "templatedInterfaceOperation": false,
+          "templateSourceExclusion": true,
+          "interfaceTemplateDeclaration": false
+        }
+      ],
+      "httpPath": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/startNetworkTrace",
+      "pathParameters": [
+        {
+          "httpName": "subscriptionId",
+          "authoredPropertyName": "subscriptionId",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 552,
+          "column": 3
+        },
+        {
+          "httpName": "resourceGroupName",
+          "authoredPropertyName": "resourceGroupName",
+          "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d1daa665436cc08f59ea83a14bf681c3/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+          "line": 540,
+          "column": 3
+        },
+        {
+          "httpName": "name",
+          "authoredPropertyName": "name",
+          "sourceFile": "Site.tsp",
+          "line": 56,
+          "column": 9
+        }
+      ],
+      "verb": "post",
+      "queryName": "sasUrl",
+      "authoredPropertyName": "sasUrl",
+      "sourceExcerpt": {
+        "sourceFile": "Site.tsp",
+        "line": 1265,
+        "column": 7,
+        "firstLine": 1263,
+        "text": "      #suppress \"@azure-tools/typespec-azure-resource-manager/no-query-in-post\" \"Back compat: Existing startNetworkTrace POST contract uses sasUrl in the query; preserve wire compatibility.\"\n      @query(\"sasUrl\")\n      sasUrl?: string;\n    },\n    OverrideErrorType = DefaultErrorResponse"
+      }
+    }
+  ],
+  "originalReceiptSha256": "798f27021251f29490db168c5ac26cce34ae5ce6a55ec864080fa8d5d2d07120"
+}

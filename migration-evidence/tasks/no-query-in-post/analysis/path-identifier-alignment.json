@@ -1,0 +1,90 @@
+{
+  "status": "verified-source-backed-identifier-alignment",
+  "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "sourceFiles": {
+    "specification/web/resource-manager/Microsoft.Web/AppService/AppServiceEnvironmentResource.tsp": "aa02c58771e0420b3d03f10ab7d57ab29497a1ae73d2082a76a654c57273b567"
+  },
+  "legacyImplementation": {
+    "repository": "Azure/typespec-azure",
+    "commit": "466cb5d1b54a85f6103ed8a7f4dd9264eb656c5a",
+    "file": "packages/typespec-azure-resource-manager/src/operations.ts",
+    "lines": [665, 750],
+    "sha256": "bce700fb5fcb5c91232276a87b5357ce1348157fd6dda71156d328ed48bfbf72"
+  },
+  "method": "Two exact source-target-bound POST/query pairs only. Same project, literal route segments/case, POST, serialized query name and explicit Legacy.renamePathParameter declarations. The installed metadata path parameter name/property-name relation and saved Swagger path/query declarations independently bind each pair. Raw messages, counts, targets and source/Swagger records remain unchanged.",
+  "metadataFieldNote": "pathParameters.authoredPropertyName records observed ModelProperty.name after legacy mutation; it need not equal the original AST spelling on ResourceNameParameter.",
+  "limitation": "Established from complete BEFORE data and frozen source. Final actual FIXED endpoint/multiset comparison remains required; this is not FIXED execution evidence.",
+  "pairs": [
+    {
+      "nativeKey": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/disable",
+        "post",
+        "environmentName"
+      ],
+      "swaggerKey": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/disable",
+        "post",
+        "environmentName"
+      ],
+      "nativeOperation": "Microsoft.Web.AppServiceEnvironmentRecommendations.disableAllForHostingEnvironment",
+      "nativeTarget": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 476,
+        "column": 7
+      },
+      "nativeOperationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 466,
+        "column": 3
+      },
+      "swaggerOperationId": "Recommendations_DisableAllForHostingEnvironment",
+      "swaggerApiVersion": "2026-09-01",
+      "slotRenames": [
+        {
+          "nativeLabel": "name",
+          "swaggerLabel": "hostingEnvironmentName"
+        }
+      ],
+      "sourceFile": "specification/web/resource-manager/Microsoft.Web/AppService/AppServiceEnvironmentResource.tsp",
+      "sourceExcerpt": "  /**\n   * Description for Disable all recommendations for an app.\n   */\n  #suppress \"@azure-tools/typespec-azure-core/no-legacy-usage\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Disable all recommendations for an app.\")\n  @post\n  @action(\"recommendations/disable\")\n  @Azure.ResourceManager.Legacy.renamePathParameter(\n    \"name\",\n    \"hostingEnvironmentName\"\n  )\n  disableAllForHostingEnvironment is ArmResourceActionSync<"
+    },
+    {
+      "nativeKey": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/recommendations/reset",
+        "post",
+        "environmentName"
+      ],
+      "swaggerKey": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{hostingEnvironmentName}/recommendations/reset",
+        "post",
+        "environmentName"
+      ],
+      "nativeOperation": "Microsoft.Web.AppServiceEnvironmentRecommendations.resetAllFiltersForHostingEnvironment",
+      "nativeTarget": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 501,
+        "column": 7
+      },
+      "nativeOperationSource": {
+        "sourceFile": "AppServiceEnvironmentResource.tsp",
+        "line": 491,
+        "column": 3
+      },
+      "swaggerOperationId": "Recommendations_ResetAllFiltersForHostingEnvironment",
+      "swaggerApiVersion": "2026-09-01",
+      "slotRenames": [
+        {
+          "nativeLabel": "name",
+          "swaggerLabel": "hostingEnvironmentName"
+        }
+      ],
+      "sourceFile": "specification/web/resource-manager/Microsoft.Web/AppService/AppServiceEnvironmentResource.tsp",
+      "sourceExcerpt": "  /**\n   * Description for Reset all recommendation opt-out settings for an app.\n   */\n  #suppress \"@azure-tools/typespec-azure-core/no-legacy-usage\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @summary(\"Reset all recommendation opt-out settings for an app.\")\n  @post\n  @action(\"recommendations/reset\")\n  @Azure.ResourceManager.Legacy.renamePathParameter(\n    \"name\",\n    \"hostingEnvironmentName\"\n  )\n  resetAllFiltersForHostingEnvironment is ArmResourceActionSync<"
+    }
+  ],
+  "originalReceiptSha256": "bfd419091967d67c65564c6ae4b57992a1d77e307bf1a0d00bf4bdd169f3caa9"
+}
