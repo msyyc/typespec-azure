@@ -1,0 +1,576 @@
+[
+  {
+    "case": {
+      "id": "typespec-013eb3cf295528de1fb7",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "ConfigTemplateVersion.tsp",
+      "line": 24,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["39780faf394591ea823d6d1cd64e55e9f8febfeb0e87def4ed948bf79200ce80"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "ConfigTemplateVersionProperties", "properties", "configurations"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Configuration values"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "configurations",
+          "fullName": "Microsoft.Edge.ConfigTemplateVersionProperties.configurations",
+          "owner": "Microsoft.Edge.ConfigTemplateVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp",
+          "sourceFile": "ConfigTemplateVersion.tsp",
+          "line": 24,
+          "column": 3,
+          "sha256": "0b06c9880faed7929c59423abca4345c7d1190e5726a297d3519aafb5509699d"
+        }
+      },
+      {
+        "path": [
+          "definitions",
+          "ConfigTemplateVersionPropertiesUpdate",
+          "properties",
+          "configurations"
+        ],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Configuration values"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "configurations",
+          "fullName": "Microsoft.Edge.ConfigTemplateVersionProperties.configurations",
+          "owner": "Microsoft.Edge.ConfigTemplateVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp",
+          "sourceFile": "ConfigTemplateVersion.tsp",
+          "line": 24,
+          "column": 3,
+          "sha256": "0b06c9880faed7929c59423abca4345c7d1190e5726a297d3519aafb5509699d"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-1a81545aea05cc178ba3",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "ConfigTemplateSchema.tsp",
+      "line": 28,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["b60c85465249a510a6ecd2e65df08edd56b8cdeb44572c80fd7845de2e4c7c8b"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "ConfigTemplateSchemaProperties", "properties", "value"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Value of schema",
+          "readOnly": true
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "value",
+          "fullName": "Microsoft.Edge.ConfigTemplateSchemaProperties.value",
+          "owner": "Microsoft.Edge.ConfigTemplateSchemaProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp",
+          "sourceFile": "ConfigTemplateSchema.tsp",
+          "line": 28,
+          "column": 3,
+          "sha256": "d0a1057176ead979fd01b9db8e7f21f17e95a2cf9e43a11e069991e17a49a373"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-2d6bbfbb180e4edaea71",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "SolutionVersion.tsp",
+      "line": 40,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["5c549c223333c6472afd9317e78088e1ceee5a26bb2d8c8e449f6ce351190ea8"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "SolutionVersionProperties", "properties", "configuration"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Resolved configuration values",
+          "readOnly": true
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "configuration",
+          "fullName": "Microsoft.Edge.SolutionVersionProperties.configuration",
+          "owner": "Microsoft.Edge.SolutionVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp",
+          "sourceFile": "SolutionVersion.tsp",
+          "line": 40,
+          "column": 3,
+          "sha256": "d6547981e0245d9bd0c5068911eb6cb00072755ee334bc7e020806154485602d"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-6a04a09f60f3d18a0fd8",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "SchemaVersion.tsp",
+      "line": 25,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["ddf145bd3459b65ea000c1a9b9ad79ce4f726e9f522e04191d78ca8acd9a85f3"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "SchemaVersionProperties", "properties", "value"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Value of schema version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "value",
+          "fullName": "Microsoft.Edge.SchemaVersionProperties.value",
+          "owner": "Microsoft.Edge.SchemaVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp",
+          "sourceFile": "SchemaVersion.tsp",
+          "line": 25,
+          "column": 3,
+          "sha256": "17ac76e2bb47a8f907341ba98232fb576cfc8d1a0b784784a5bfb64856dd9b07"
+        }
+      },
+      {
+        "path": ["definitions", "SchemaVersionPropertiesUpdate", "properties", "value"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Value of schema version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "value",
+          "fullName": "Microsoft.Edge.SchemaVersionProperties.value",
+          "owner": "Microsoft.Edge.SchemaVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp",
+          "sourceFile": "SchemaVersion.tsp",
+          "line": 25,
+          "column": 3,
+          "sha256": "17ac76e2bb47a8f907341ba98232fb576cfc8d1a0b784784a5bfb64856dd9b07"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-706daef79435cf77fecb",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurations",
+      "sourceFile": "DynamicConfigurationVersion.tsp",
+      "line": 26,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["82a8af778a4cfc80574a360d6b4970582b31542e375f8047b5e40f3075d58976"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "DynamicConfigurationVersionProperties", "properties", "values"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Values of configuration version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "values",
+          "fullName": "Microsoft.Edge.DynamicConfigurationVersionProperties.values",
+          "owner": "Microsoft.Edge.DynamicConfigurationVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp",
+          "sourceFile": "DynamicConfigurationVersion.tsp",
+          "line": 26,
+          "column": 3,
+          "sha256": "bfc509e2511a485582e63018275fab2b6399e2c2b69cb62d8001d7b40a89823e"
+        }
+      },
+      {
+        "path": [
+          "definitions",
+          "DynamicConfigurationVersionPropertiesUpdate",
+          "properties",
+          "values"
+        ],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Values of configuration version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "values",
+          "fullName": "Microsoft.Edge.DynamicConfigurationVersionProperties.values",
+          "owner": "Microsoft.Edge.DynamicConfigurationVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp",
+          "sourceFile": "DynamicConfigurationVersion.tsp",
+          "line": 26,
+          "column": 3,
+          "sha256": "bfc509e2511a485582e63018275fab2b6399e2c2b69cb62d8001d7b40a89823e"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-7a59ce0d30cb82e9622a",
+      "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "sourceFile": "models.tsp",
+      "line": 29,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["fa4034f1216757218d2c2c6307b93eca49f61e72a4709a1e78b6043a3d17b7a7"],
+      "previousStatus": "pending-shared-policy"
+    },
+    "views": [
+      {
+        "path": ["definitions", "Dataset", "properties", "schema"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "Columns that define the physical type schema of the dataset. Type: array (or Expression with resultType array), itemType: DatasetSchemaDataElement."
+        },
+        "dictionaryPaths": [["items"]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Microsoft.DataFactory.DatasetSchemaDataElement[]",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "ODataLinkedServiceTypeProperties", "properties", "authHeaders"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "The additional HTTP headers in the request to RESTful API used for authorization. Type: key value pairs (value should be string type)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "HttpLinkedServiceTypeProperties", "properties", "authHeaders"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "The additional HTTP headers in the request to RESTful API used for authorization. Type: key value pairs (value should be string type)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": [
+          "definitions",
+          "AzureMLExecutePipelineActivityTypeProperties",
+          "properties",
+          "mlPipelineParameters"
+        ],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "Key,Value pairs to be passed to the published Azure ML pipeline endpoint. Keys must match the names of pipeline parameters defined in the published pipeline. Values will be passed in the ParameterAssignments property of the published pipeline execution request. Type: object with key value pairs (or Expression with resultType object)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "RestSource", "properties", "additionalColumns"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "Specifies the additional columns to be added to source data. Type: key value pairs (value should be string type)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "RestSink", "properties", "additionalHeaders"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "The additional HTTP headers in the request to the RESTful API. Type: key value pairs (value should be string type)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "XmlReadSettings", "properties", "namespacePrefixes"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "Namespace uri to prefix mappings to override the prefixes in column names when namespace is enabled, if no prefix is defined for a namespace uri, the prefix of xml element/attribute name in the xml data file will be used. Example: \"{\"http://www.example.com/xml\":\"prefix\"}\" Type: object (or Expression with resultType object)."
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      },
+      {
+        "path": ["definitions", "TeradataImportCommand", "properties", "additionalFormatOptions"],
+        "typeKind": "Union",
+        "typeName": "Microsoft.DataFactory.Dfe",
+        "schema": {
+          "description": "Additional format options for Teradata Copy Command. The format options only applies to direct copy from CSV source. Type: key value pairs (value should be string type) (or Expression with resultType object). Example: \"additionalFormatOptions\": { \"timeFormat\": \"HHhMImSSs\" }"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "unionVariant",
+          "kind": "UnionVariant",
+          "fullName": "Record<string>",
+          "file": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp",
+          "sourceFile": "models.tsp",
+          "line": 29,
+          "column": 3,
+          "sha256": "4cb80036928109c2bc5d79f563ca67de34563d429e7e92b5c13ba86339def943"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-ab9ad997f43b4936b1de",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "SolutionTemplateVersion.tsp",
+      "line": 33,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["7bca8faeeb7dd4fff1aaceb9d1c90db7c167130fb31ddbf74bf16e2c1dd39455"]
+    },
+    "views": [
+      {
+        "path": [
+          "definitions",
+          "SolutionTemplateVersionProperties",
+          "properties",
+          "configurations"
+        ],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Config expressions for this solution version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "configurations",
+          "fullName": "Microsoft.Edge.SolutionTemplateVersionProperties.configurations",
+          "owner": "Microsoft.Edge.SolutionTemplateVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp",
+          "sourceFile": "SolutionTemplateVersion.tsp",
+          "line": 33,
+          "column": 3,
+          "sha256": "815a97ed53cd815c7f8bd4704f6b85f41fc1aaec29864b614fd7fc8fc233e5fb"
+        }
+      },
+      {
+        "path": [
+          "definitions",
+          "SolutionTemplateVersionPropertiesUpdate",
+          "properties",
+          "configurations"
+        ],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Config expressions for this solution version"
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "configurations",
+          "fullName": "Microsoft.Edge.SolutionTemplateVersionProperties.configurations",
+          "owner": "Microsoft.Edge.SolutionTemplateVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp",
+          "sourceFile": "SolutionTemplateVersion.tsp",
+          "line": 33,
+          "column": 3,
+          "sha256": "815a97ed53cd815c7f8bd4704f6b85f41fc1aaec29864b614fd7fc8fc233e5fb"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-b04423776443446aed11",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "SolutionVersion.tsp",
+      "line": 47,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["ab5640159c86856ffab3f0aaeea4466a12b58ea9754abae4abacff008641fd80"]
+    },
+    "views": [
+      {
+        "path": [
+          "definitions",
+          "SolutionVersionProperties",
+          "properties",
+          "targetLevelConfiguration"
+        ],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Configuration on the line level across all solution template versions",
+          "readOnly": true
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "targetLevelConfiguration",
+          "fullName": "Microsoft.Edge.SolutionVersionProperties.targetLevelConfiguration",
+          "owner": "Microsoft.Edge.SolutionVersionProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp",
+          "sourceFile": "SolutionVersion.tsp",
+          "line": 47,
+          "column": 3,
+          "sha256": "d6547981e0245d9bd0c5068911eb6cb00072755ee334bc7e020806154485602d"
+        }
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "typespec-d1b85443e279e5b97610",
+      "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "sourceFile": "SolutionSchema.tsp",
+      "line": 28,
+      "column": 3,
+      "rule": "@azure-tools/typespec-azure-resource-manager/arm-no-record",
+      "message": "Model properties or operation parameters should not be of type Record. ARM requires Resource provider teams to define types explicitly.",
+      "status": "confirmed-valid-shared-policy",
+      "rawObservationIds": ["5a2235f150190ae27e4bc716b55f6f2e25a8ffb94301dbd69bf4f93fb3d8d1f4"]
+    },
+    "views": [
+      {
+        "path": ["definitions", "SolutionSchemaProperties", "properties", "value"],
+        "typeKind": "Union",
+        "typeName": "string | Record<unknown>",
+        "schema": {
+          "description": "Value of schema",
+          "readOnly": true
+        },
+        "dictionaryPaths": [[]],
+        "source": {
+          "edge": "actual",
+          "kind": "ModelProperty",
+          "name": "value",
+          "fullName": "Microsoft.Edge.SolutionSchemaProperties.value",
+          "owner": "Microsoft.Edge.SolutionSchemaProperties",
+          "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp",
+          "sourceFile": "SolutionSchema.tsp",
+          "line": 28,
+          "column": 3,
+          "sha256": "b5cad8249b93842cf52fbb166df9ec5eac5518fb0c50ae8a455c84314b979b66"
+        }
+      }
+    ]
+  }
+]

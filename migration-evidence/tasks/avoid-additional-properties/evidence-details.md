@@ -3,7 +3,7 @@
 > Historical attribution005/class006 supporting evidence. The source examples,
 > raw scope decisions and recovery records below remain frozen. Current
 > independent validity, matching, file counts and remaining questions are in the
-> [offline reassessment](report-authoring/assessment-20261222/README.md).
+> [source-to-wire supplement](report-authoring/relationships-20261222/README.md).
 > In particular, the nine containing-map selections must not be called false
 > positives solely because they are not schema nodes: the original documented
 > rule also forbids the literal `additionalProperties` field name.
@@ -596,7 +596,7 @@ userAssignedIdentities?: Record<UserAssignedIdentitiesValue>;
 
 That captured lowercase immediate-key warning is excluded from the original policy. It is not credited to the distinct capitalized external definitions.UserAssignedIdentities. The+3 shared-schema responsibility remains a reviewer decision, not automatic retirement or production JSON/reference parsing.
 
-BatchPricings' [retained external-source example](https://github.com/msyyc/typespec-azure/blob/a70dc555f84c76aa7921d741b64ea3fde5840a90/migration-evidence/tasks/avoid-additional-properties/evidence-details.md#external-reference) still has two external Extension.additionalExtensionProperties occurrences behind an empty authored @useRef placeholder and zero corresponding source dictionary warnings. Its unrelated tags warning remains excluded. No project-overlap credit is taken.
+BatchPricings has two external Extension.additionalExtensionProperties occurrences and zero corresponding authored source dictionary warnings. The earlier description of an empty `@useRef` argument was incorrect: the frozen source has `@useRef("./pricings.json#/definitions/PricingProperties")` on an empty model body. The [current dependency proof and policy question](report-authoring/relationships-20261222/README.md#a-nonempty-external-reference-is-not-an-authored-dictionary) supersede that source interpretation. Its unrelated tags warning remains excluded; no project-overlap credit is taken.
 
 ## Copied semantic owners
 

@@ -1,0 +1,244 @@
+"""Replay the source-to-wire supplement without compiling or changing the baseline."""
+
+import argparse
+import collections
+import gzip
+import hashlib
+import json
+import pathlib
+import posixpath
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def read(path):
+    data = path.read_bytes()
+    return json.loads(gzip.decompress(data) if path.suffix == ".gz" else data)
+
+
+def packed(value):
+    return gzip.compress(json.dumps(value, separators=(",", ":"), ensure_ascii=False).encode(), mtime=0)
+
+
+def dictionary(schema):
+    value = schema.get("additionalProperties")
+    return isinstance(value, dict) or value is True
+
+
+def point(project, source):
+    return project, posixpath.normpath(source["sourceFile"]), source["line"], source["column"]
+
+
+def eligible(case, source):
+    if point(case["project"], case) != point(case["project"], source):
+        return False
+    expected_file = posixpath.normpath(case["project"] + "/" + case["sourceFile"])
+    if source["file"] != expected_file:
+        return False
+    if case["message"].startswith("Models should"):
+        return source["kind"] == "Model"
+    return source["kind"] in {"ModelProperty", "UnionVariant", "Operation"} or (
+        source["kind"] == "Model" and source["edge"] == "resource-properties-owner"
+    )
+
+
+def assess(old, previous, captures, decisions, projects):
+    native = {case["id"]: dict(case) for case in old["typeSpec"]}
+    swagger = {case["id"]: dict(case) for case in old["swagger"]}
+    native_points = collections.defaultdict(list)
+    for case in native.values():
+        native_points[point(case["project"], case)].append(case)
+    wire = {
+        (case["project"], tuple(case["path"])): case
+        for case in swagger.values() if case["check"] == "dictionary-schema"
+    }
+    original_edges = {(e["swagger"], e["typeSpec"]) for e in old["confirmedEdges"]}
+    edges = set(original_edges)
+    witnesses = []
+    views = collections.defaultdict(list)
+    for capture in captures["emitter"]:
+        project = capture["project"]
+        assert capture["documents"] and all(d["byteEqual"] for d in capture["documents"])
+        for doc in capture["documents"]:
+            assert doc["generatedSha256"] == doc["retainedSha256"]
+        for binding in capture["bindings"]:
+            for source in binding["sources"]:
+                for case in native_points[point(project, source)]:
+                    if not eligible(case, source):
+                        continue
+                    view = {
+                        "path": binding["path"], "typeKind": binding["typeKind"],
+                        "typeName": binding["typeName"], "schema": binding["schema"],
+                        "dictionaryPaths": binding["dictionaryPaths"], "source": source,
+                    }
+                    if view not in views[case["id"]]:
+                        views[case["id"]].append(view)
+                    match = wire.get((project, tuple(binding["path"])))
+                    if not match or not dictionary(binding["schema"]):
+                        continue
+                    edge = match["id"], case["id"]
+                    edges.add(edge)
+                    witness = {"swagger": edge[0], "typeSpec": edge[1], **view}
+                    if witness not in witnesses:
+                        witnesses.append(witness)
+
+    pending = {key for key, case in native.items() if case["status"] == "pending-shared-policy"}
+    assert pending == set(decisions["typeSpec"])
+    for key, status in decisions["typeSpec"].items():
+        native[key]["previousStatus"] = native[key]["status"]
+        native[key]["status"] = status
+    for key, status in decisions["swagger"].items():
+        swagger[key]["previousValidity"] = swagger[key]["validity"]
+        swagger[key]["validity"] = status
+    for proof in captures["referenceClosure"]:
+        assert not proof["unresolvedReferences"]
+        if proof["project"].split("/")[-1] in {"Compute", "ComputeDisk", "ComputeGallery"}:
+            assert not proof["sharedUserAssignedIdentitiesReferenced"]
+
+    matched_swagger = {w for w, _ in edges}
+    matched_native = {n for _, n in edges}
+    literal_names = {key for key, case in swagger.items() if case["check"] == "literal-property-name"}
+    assert len(literal_names) == 9 and not literal_names & matched_swagger
+    control = witnesses[0]
+    control_case = native[control["typeSpec"]]
+    assert eligible(control_case, control["source"])
+    assert not eligible(control_case, {**control["source"], "line": control["source"]["line"] + 1})
+    assert not eligible(control_case, {**control["source"], "file": "other/project/models.tsp"})
+    assert not eligible(control_case, {**control["source"], "kind": "Scalar"})
+    source_only = {
+        key for key, case in native.items()
+        if case["status"] == "confirmed-valid-shared-policy" and key not in matched_native
+    }
+    assert len(source_only) == 9
+    for key in source_only:
+        assert views[key]
+        assert any(v["typeKind"] == "Union" and v["dictionaryPaths"] for v in views[key])
+        assert all(not dictionary(v["schema"]) for v in views[key])
+
+    graph_exclusions = pending - matched_native - source_only - {"typespec-7dcec5cd8674a12a23ea"}
+    assert len(graph_exclusions) == 7
+    graphs = {g["project"]: g for g in captures["selectedGraph"]}
+    for key in graph_exclusions:
+        case = native[key]
+        graph = graphs[case["project"]]
+        assert graph["documents"] and all(d["byteEqual"] for d in graph["documents"])
+        assert graph["selectedGraphs"]
+        for selected in graph["selectedGraphs"]:
+            assert not selected["diagnostics"]
+            assert not selected["followsSourceModelsOrHistoricalTypes"]
+            assert "externally referenced" in selected["derivedTraversal"]
+            assert not any(
+                point(case["project"], item["source"]) == point(case["project"], case)
+                for item in selected["reachable"]
+            )
+    tags = views["typespec-7dcec5cd8674a12a23ea"]
+    assert tags and all(v["path"][-1] == "tags" and dictionary(v["schema"]) for v in tags)
+
+    scope = []
+    for question in previous["pendingOccurrences"]:
+        project = question["project"]
+        key = question["caseId"]
+        excluded = (
+            native[key]["status"] == "outside-shared-policy"
+            or project.endswith("/aks")
+            or (project.endswith("/Discovery.Management") and question["owner"] == "ToolUpdateProperties")
+        )
+        scope.append({
+            "observationId": question["observationId"], "caseId": key,
+            "project": project, "capturedOwner": question["owner"],
+            "originalScope": "unassessed",
+            "supplementalScope": "excluded" if excluded else "included",
+            "reason": (
+                "selected API absent, SDK-only owner, or immediate tags exemption"
+                if excluded else "actual emitted lineage or selected union branch erased by emitter"
+            ),
+        })
+    assert collections.Counter(row["supplementalScope"] for row in scope) == {"included": 14, "excluded": 12}
+    counts = {
+        "swaggerValid": sum(c["validity"] == "valid" for c in swagger.values()),
+        "swaggerExemptDependencyKeys": sum(c["validity"] == "exempt-unreferenced-common-definition" for c in swagger.values()),
+        "swaggerPolicyPending": sum(c["validity"] == "pending-predefined-reference-exception" for c in swagger.values()),
+        "typeSpecValid": sum(c["status"] == "confirmed-valid-shared-policy" for c in native.values()),
+        "typeSpecOutsidePolicy": sum(c["status"] == "outside-shared-policy" for c in native.values()),
+        "typeSpecValidityPending": sum(c["status"] == "pending-shared-policy" for c in native.values()),
+        "pairedSwagger": len(matched_swagger), "pairedTypeSpec": len(matched_native),
+        "newPairedSwagger": len(matched_swagger - {w for w, _ in original_edges}),
+        "newPairedTypeSpec": len(matched_native - {n for _, n in original_edges}),
+        "edges": len(edges), "newEdges": len(edges - original_edges),
+        "typeSpecSourceOnlyUnionKeys": len(source_only),
+        "swaggerUnpairedObserved": len(swagger) - len(matched_swagger),
+        "typeSpecUnpairedObserved": len(native) - len(matched_native),
+        "supplementalIncludedOccurrences": 1113 + 14,
+        "supplementalExcludedOccurrences": 825 + 12,
+    }
+    assert counts == {
+        "swaggerValid": 1117, "swaggerExemptDependencyKeys": 3, "swaggerPolicyPending": 1,
+        "typeSpecValid": 1070, "typeSpecOutsidePolicy": 795, "typeSpecValidityPending": 0,
+        "pairedSwagger": 1108, "pairedTypeSpec": 1061,
+        "newPairedSwagger": 83, "newPairedTypeSpec": 60,
+        "edges": 1110, "newEdges": 84, "typeSpecSourceOnlyUnionKeys": 9,
+        "swaggerUnpairedObserved": 13, "typeSpecUnpairedObserved": 804,
+        "supplementalIncludedOccurrences": 1127, "supplementalExcludedOccurrences": 837,
+    }, counts
+    for row in projects:
+        local = [q for q in scope if q["project"] == row["project"]]
+        assert row["typeSpecPending"] == len(local)
+        row["typeSpecIncluded"] += sum(q["supplementalScope"] == "included" for q in local)
+        row["typeSpecExcluded"] += sum(q["supplementalScope"] == "excluded" for q in local)
+        row["typeSpecPending"] = 0
+        difference = row["swaggerRaw"] - row["typeSpecIncluded"]
+        row["differenceBounds"] = [difference, difference]
+    assert sum(row["swaggerRaw"] for row in projects) == 1535
+    assert sum(row["typeSpecIncluded"] for row in projects) == 1127
+    assert sum(row["typeSpecExcluded"] for row in projects) == 837
+    return {
+        "summary.json": {**counts, "validKeyCoverageFractions": [[1108, 1118], [1108, 1117]],
+                         "outwardRoundedPercentageBounds": [99.10, 99.20],
+                         "remainingPolicyQuestion": decisions["remainingPolicyQuestion"]},
+        "case-ledger.json.gz": {"swagger": list(swagger.values()), "typeSpec": list(native.values()),
+                               "confirmedEdges": [{"swagger": w, "typeSpec": n} for w, n in sorted(edges)]},
+        "new-edge-witnesses.json.gz": [
+            witness for witness in witnesses
+            if (witness["swagger"], witness["typeSpec"]) not in original_edges
+        ],
+        "resolved-scope-questions.json": scope,
+        "source-only-unions.json": [{"case": native[key], "views": views[key]} for key in sorted(source_only)],
+        "project-counts.json": projects,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--proof", type=pathlib.Path, default=pathlib.Path(__file__).parent)
+    parser.add_argument("--output", type=pathlib.Path, required=True)
+    parser.add_argument("--verify-published", action="store_true")
+    args = parser.parse_args()
+    base = args.proof
+    receipt = read(base / "input-receipt.json")
+    for name, expected in receipt["files"].items():
+        assert digest((base / name).read_bytes()) == expected, name
+    old_dir = base.parent / "assessment-20261222"
+    for name, expected in receipt["previousAssessment"].items():
+        assert digest((old_dir / name).read_bytes()) == expected, name
+    captures = read(base / "captures.json.gz")
+    inventory = {row["sourcePath"]: row["sha256"] for row in read(old_dir / "input-files.json.gz")["files"]}
+    assert len(captures["sourceFiles"]) == captures["profile"]["sourceFilesVerified"] == 341
+    snapshot_sources = {name: value for name, value in captures["sourceFiles"].items() if name in inventory}
+    assert len(snapshot_sources) == 327
+    assert all(inventory[name] == value for name, value in snapshot_sources.items())
+    result = assess(read(old_dir / "case-ledger.json.gz"), read(old_dir / "summary.json"),
+                    captures, read(base / "decisions.json"),
+                    read(old_dir / "project-counts.json"))
+    args.output.mkdir(parents=True, exist_ok=False)
+    for name, value in result.items():
+        data = packed(value) if name.endswith(".gz") else (json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode()
+        (args.output / name).write_bytes(data)
+        if args.verify_published:
+            assert read(base / name) == value, name
+    print(json.dumps(result["summary.json"], indent=2))
+
+
+if __name__ == "__main__":
+    main()
