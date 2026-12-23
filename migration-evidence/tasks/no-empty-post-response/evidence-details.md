@@ -1,5 +1,13 @@
 # Evidence details: no-empty-post-response
 
+> These are the retained run-2 examples and historical execution notes. The
+> [current reassessment](report-authoring/README.md) supplies the six-section
+> report, independent valid-key totals, category ownership and measured file
+> inventory. Later public asset/source recovery completed; old pending
+> publication statements below are historical, not current receipt status.
+> Counts remain bound to assessed C `55820832`, not the later PR-head guard/core
+> changes. No captured diagnostic or source-policy finding is rewritten.
+
 ## Difference summary
 
 Only differing scoped projects and broader check groups appear here; exact matching controls and the complete 490-project inventory follow in linked data. The scorecard retains all 145 TypeSpec warnings. Selected-graph membership below explains source/wire population; it is **not** a new projected-lint total or permission to replace 145 with 140.

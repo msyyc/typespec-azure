@@ -1,10 +1,17 @@
 # Portable recovery: PostResponseCodes
 
+> Publication status update: the original 17 public assets and independent
+> source/download/extraction/reanalysis/positive-control recovery were verified
+> after the retained draft. See [current receipt scope](report-authoring/README.md#validation-and-recovery).
+> Sealed archive and asset-manifest `planned`/pending fields remain unchanged
+> capture-time facts. Recovery validates assessed C `55820832`, not the later
+> PR-head namespace/interface-guard changes.
+
 This recipe pins canonical C `55820832e75f11c63c12a12469c6d4a15b561b47`, snapshot S `a2403f2cbb7a916e2eeb7c68478a36b4a620b6e9`, tree `a2e76c0bd03bbf84502ab8d154edc090b294109c`, core `0c32d530fe090044ad1361ab6bc032e042c2b27a`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` and tooling `f3c2c40d1a102cc4db530249784899c62400d604`. Choose your own absolute checkout/cache/output paths. No original machine/session folder is needed.
 
 ## Read and verify published inputs
 
-Obtain this evidence commit independently, then use `runs/run-2-20261221-55820832/assets.json`. URLs are **planned** until the coordinator completes actual release publication/download verification. The tag's possible metadata target `e5e3e5c0254a7f8079012d9da56e9f5b4e29df1e` is not the candidate source identity.
+Obtain this evidence commit independently, then use `runs/run-2-20261221-55820832/assets.json`. The public release exists and its uploaded asset digests match that frozen manifest; its original `planned` labels are not current publication status. The tag's metadata target `e5e3e5c0254a7f8079012d9da56e9f5b4e29df1e` is not the candidate source identity.
 
 ```powershell
 python recovery\verify_assets.py --manifest runs/run-2-20261221-55820832/assets.json --cache <ASSET_CACHE> --destination <NEW_EXTRACTED_ROOT> --receipt <NEW_RECEIPT_JSON>
@@ -50,4 +57,4 @@ Run from the recovered tooling's `packages\typespec-lintdiff` directory. No filt
 
 For optional recapture of operation metadata, `recovery\probe_project.mjs` accepts `<INPUT_JSON> <FULL_RESULT_JSON> <NEW_OUTPUT_JSON> <ATTESTED_RUNTIME_JSON>` and uses the same selected-version namespace snapshot contract, no emission and original-entity invariants. It is an external data-extraction recipe, not a native unit suite or general Markdown parser.
 
-Independent fresh **published-checkout/network-download/reanalysis/positive-control** verification remains pending until the coordinator actually completes it. Local extraction/reanalysis here does not replace that gate, current-C CI review or distinct A/B checkpoints. No private payload or source is part of this recipe.
+Independent fresh **published-checkout/network-download/reanalysis/positive-control** verification completed for the recorded C/source closure; the current compact capture preserves that historical receipt. This does not certify the later PR head, rerun current-head CI or waive distinct A/B checkpoints. No private payload or source is part of this recipe.

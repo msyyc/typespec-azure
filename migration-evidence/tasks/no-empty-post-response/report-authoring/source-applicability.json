@@ -1,0 +1,34 @@
+{
+  "assessedSource": "55820832e75f11c63c12a12469c6d4a15b561b47",
+  "assessedCore": "0c32d530fe090044ad1361ab6bc032e042c2b27a",
+  "inspectedLaterPrHead": "71355a5d465defdb0685720b26e732f427cf20f4",
+  "laterCore": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+  "files": {
+    "packages/typespec-azure-resource-manager/src/rules/no-empty-post-response.ts": {
+      "assessedSha256": "2b6d3d6aa9f8dea2e029fc92adc152b1b7128c6399102e2c394994bf8c8fc74d",
+      "laterHeadSha256": "0ece4db38b904189c5e5d890fa1d60131c5f8c3937802ee3ba61f38f1b8002b0",
+      "equal": false
+    },
+    "packages/typespec-azure-resource-manager/src/rules/utils.ts": {
+      "assessedSha256": "8a31f882ac2535b5c715b6c1836659b6e2bb83ea7261a288aad6c23024900393",
+      "laterHeadSha256": "8a31f882ac2535b5c715b6c1836659b6e2bb83ea7261a288aad6c23024900393",
+      "equal": true
+    },
+    "packages/typespec-azure-resource-manager/src/namespace.ts": {
+      "assessedSha256": "243d7d9791b7355d9e6d7f0a88a1f3fa8db91d25b1d02f0ac85dfc629249229c",
+      "laterHeadSha256": "243d7d9791b7355d9e6d7f0a88a1f3fa8db91d25b1d02f0ac85dfc629249229c",
+      "equal": true
+    },
+    "packages/typespec-azure-resource-manager/test/rules/no-empty-post-response.test.ts": {
+      "assessedSha256": "7e357db6c2ce211c256e5f3f3872e7b5af3af5cff4f4a8e2d85f2e68889c73c0",
+      "laterHeadSha256": "d4428f8d8ba057272c907b728caadd02f379149d31d7294154f3c401537f165e",
+      "equal": false
+    }
+  },
+  "guardChanges": [
+    "Use containing-interface namespace before operation namespace.",
+    "Replace isTemplatedInterfaceOperation helper with explicit containing-interface isTemplateDeclarationOrInstance check."
+  ],
+  "laterHeadFullCoverageExecutedByRefresh": false,
+  "claimBoundary": "Frozen assessed-source observations only; no new-head corpus or acceptance claim."
+}
