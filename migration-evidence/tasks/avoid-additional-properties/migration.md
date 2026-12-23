@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/4d223ac68d15d9dca188b937b8d2447d8bc417d6/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/fcd090e4749c749c59bd8c8de33572ecae723e58/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`AvoidAdditionalProperties / RPC-Policy-V1-05, RPC-Put-V1-23`](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/az-arm.ts#L304-L321), [original requirement](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/docs/avoid-additional-properties.md).
 - **TypeSpec rule:** [`@azure-tools/typespec-azure-resource-manager/arm-no-record`](https://github.com/Azure/typespec-azure/blob/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4/packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts).
@@ -17,33 +17,34 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Why diagnostic counts differ
 
-The [source-to-wire supplement](report-authoring/relationships-20261222/README.md)
-resolves all 83 previously unmatched valid Swagger dictionary keys and all 13
-TypeSpec validity questions. Swagger keys are `(project, rule, literal JSON path)`,
-without input-file identity. TypeSpec keys are
-`(project, retained sourceFile, line, column, rule, message)`.
-One key can contain several raw occurrences or semantic owners.
+Equivalent cases uses one shared unit: a reviewed connected group of confirmed
+same-check source-to-wire edges within one project. Both columns count each
+[overlap group](report-authoring/relationships-20261222/README.md#shared-overlap-groups)
+once. Other grouped rows retain per-linter key units; only Raw diagnostics uses
+occurrences. Grouping does not create additional matches or merge raw warnings.
 
-| Comparison                       |                                    Swagger |                                                          TypeSpec | Explanation                                                                                                                                                                                                                                                                  |
-| -------------------------------- | -----------------------------------------: | ----------------------------------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |               1,108 paired dictionary keys |                                                 1,061 paired keys | Actual projected emitter types, visibility and source ancestry establish 1,110 edges. The 83 formerly unmatched Swagger keys now have counterparts; 60 additional TypeSpec keys are paired. This is a key relation, not a raw-occurrence bijection.                          |
-| Swagger False positives          |                     3 dependency-only keys |                                                                 - | Each Compute root references shared `CloudError`, but no reference chain reaches the reported shared `UserAssignedIdentities` definition. These are unreferenced common-type dependency matches, not missing API dictionary warnings.                                        |
-| TypeSpec False Positives         |                                          - |   0 confirmed; 4 copied-owner groups retain warning-policy review | The 837 completed scope exclusions are not automatically incorrect TypeSpec warnings. Four valid groups also contain 25 additional copied-owner occurrences; their warning multiplicity is separate from group validity.                                                     |
-| Functional issues                | 9 literal-name keys; 1 external-policy key | No independent literal-name check; no Record on the external stub | The rule checks value types, not the literal field name independently. BatchPricings uses a nonempty external reference to an actual dictionary; the ARM/API owners must decide whether its predefined-reference exception applies. No counterpart or approval is invented.  |
-| TypeSpec Improvements            |                                          - |                                9 confirmed source-only union keys | Eight Edge scalar/Record fields and one DataFactory generic union key retain concrete Record branches that the pinned Swagger emitter erases into untyped schemas. This is verified source enforcement, not nine extra Swagger findings.                                     |
-| Grouped cases (all observations) |                                      1,121 |                                                             1,865 | `1,108 paired + 13 unpaired` and `1,061 paired + 804 unpaired` reconcile all keys. The unpaired sets now have explicit dispositions below, not open technical pairing work.                                                                                                  |
-| Raw diagnostics                  |                                      1,535 |                                                             1,964 | TypeSpec retains 131 configured + 1,833 captured suppressed occurrences. The original scope ledger stays `1,113 included / 825 excluded / 26 pending`; its separate completed supplement is `1,127 / 837 / 0`. No original observation is deleted or relabeled as a new run. |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                                                                                                                                                                                 |
+| -------------------------------- | ------: | -------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |   1,059 |    1,059 | The same 1,059 confirmed overlap groups appear in both columns. Their 1,108 Swagger keys, 1,061 TypeSpec keys and 1,110 recorded edges retain source/emission multiplicity separately. All 83 formerly unmatched valid dictionary keys have counterparts.                                                                                                   |
+| Swagger False positives          |       3 |        - | Each Compute root references shared `CloudError`, but no reference chain reaches the reported shared `UserAssignedIdentities` definition. These are dependency-only false positives, not missing API dictionary warnings.                                                                                                                                   |
+| TypeSpec False Positives         |       - |        0 | No false-positive-only group is confirmed. Four valid groups also contain 25 copied-owner occurrences whose warning policy still needs review. The 837 scope exclusions are not automatically incorrect TypeSpec warnings.                                                                                                                                  |
+| Functional issues                |      10 |        0 | Ten observed unpaired Swagger check keys need a functional/policy disposition: nine literal-name checks not independently enforced by the value-type rule, plus one reachable external pricing key with an exception decision pending. No same-predicate TypeSpec counterpart is captured for these keys. The pending key is not a confirmed valid finding. |
+| TypeSpec Improvements            |       - |        9 | Eight Edge scalar/Record fields and one DataFactory generic union key retain concrete Record branches that the pinned Swagger emitter erases into untyped schemas. This is verified source enforcement, not nine extra Swagger findings.                                                                                                                    |
+| Grouped cases (all observations) |   1,121 |    1,865 | `1,108 paired + 13 unpaired` and `1,061 paired + 804 unpaired` reconcile all keys. The unpaired sets now have explicit dispositions below, not open technical pairing work.                                                                                                                                                                                 |
+| Raw diagnostics                  |   1,535 |    1,964 | TypeSpec retains 131 configured + 1,833 captured suppressed occurrences. The original scope ledger stays `1,113 included / 825 excluded / 26 pending`; its separate completed supplement is `1,127 / 837 / 0`. No original observation is deleted or relabeled as a new run.                                                                                |
 
 Matching grouped totals do not imply individual diagnostics pair, and shared keys
 do not establish operation-level, path-level, or API-version-level parity.
-The percentage measures predicate-aligned keys, not individual-defect recall.
+The percentage measures predicate-aligned Swagger keys, not the number of
+shared overlap groups or individual-defect recall.
 
 ## One-sided cases
 
 These are keys without a same-predicate edge, not automatically unique missing
 or additional defects. All listed key-level technical questions are settled;
 raw-occurrence owner bijections are not claimed. One external-contract policy
-decision remains.
+decision remains. These per-engine key counts are separate from the common
+overlap-group unit used by Equivalent cases.
 
 | Disposition                                                                                                                                                                        |                                                                                                           Swagger-only |                                                            TypeSpec-only |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------: | -----------------------------------------------------------------------: |
@@ -97,7 +98,7 @@ retains opposing project differences; cancellation does not prove equivalence.
 
 ## Notes
 
-- **Count basis:** Swagger has 1,117 confirmed valid keys, three exempt dependency keys and one policy-pending key. TypeSpec has **1,070 confirmed valid keys, zero validity-pending keys and 795 outside-policy keys**.
+- **Count basis:** Swagger keys are `(project, rule, literal JSON path)`, without input-file identity. TypeSpec keys are `(project, retained sourceFile, line, column, rule, message)`; one key can contain several occurrences or semantic owners. Swagger has 1,117 confirmed valid keys, three exempt dependency keys and one policy-pending key. TypeSpec has **1,070 confirmed valid keys, zero validity-pending keys and 795 outside-policy keys**. Equivalent cases separately counts **1,059 shared overlap groups on each side**; its endpoint sets remain distinct.
 - **TypeSpec impact and files:** **374** compiled project identities have configured or captured suppressed target-rule findings, including excluded cases. **4,338** unique `.tsp` files are measured from the frozen project snapshots, not the full installed-library/shared-import closure. [Verified inventory](report-authoring/assessment-20261222/input-files.json.gz).
 - **Percentage:** `1,108 / 1,118 .. 1,108 / 1,117` gives **99.10%-99.20%** outward-rounded predicate-aligned key coverage. The sole denominator uncertainty is the external pricing exception, not missing technical correspondence.
 - **Difference:** The per-engine valid-key difference is **47-48**, not a count of independent missing defects.

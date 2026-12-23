@@ -44,6 +44,61 @@ def eligible(case, source):
     )
 
 
+def shared_overlap_groups(swagger, native, edges):
+    adjacency = collections.defaultdict(set)
+    for wire, source in edges:
+        assert swagger[wire]["project"] == native[source]["project"]
+        assert swagger[wire]["validity"] == "valid"
+        assert swagger[wire]["check"] == "dictionary-schema"
+        assert native[source]["status"] == "confirmed-valid-shared-policy"
+        adjacency[wire].add(source)
+        adjacency[source].add(wire)
+    visited = set()
+    groups = []
+    for start in sorted(adjacency):
+        if start in visited:
+            continue
+        pending = [start]
+        members = set()
+        while pending:
+            node = pending.pop()
+            if node in members:
+                continue
+            members.add(node)
+            pending.extend(adjacency[node] - members)
+        visited.update(members)
+        wire = sorted(members & swagger.keys())
+        sources = sorted(members & native.keys())
+        actual_edges = sorted((w, n) for w in wire for n in adjacency[w])
+        project = swagger[wire[0]]["project"]
+        groups.append({
+            "id": "overlap-" + digest(json.dumps([project, wire, sources], separators=(",", ":")).encode())[:20],
+            "project": project,
+            "predicate": "dictionary-schema",
+            "swagger": wire,
+            "typeSpec": sources,
+            "edges": [{"swagger": w, "typeSpec": n} for w, n in actual_edges],
+        })
+
+    parents = {node: node for node in adjacency}
+
+    def root(node):
+        while parents[node] != node:
+            node = parents[node]
+        return node
+
+    for wire, source in edges:
+        parents[root(source)] = root(wire)
+    independent = collections.defaultdict(set)
+    for node in adjacency:
+        independent[root(node)].add(node)
+    assert {frozenset(nodes) for nodes in independent.values()} == {
+        frozenset(group["swagger"] + group["typeSpec"]) for group in groups
+    }
+    assert sum(len(group["edges"]) for group in groups) == len(edges)
+    return groups
+
+
 def assess(old, previous, captures, decisions, projects):
     native = {case["id"]: dict(case) for case in old["typeSpec"]}
     swagger = {case["id"]: dict(case) for case in old["swagger"]}
@@ -99,6 +154,13 @@ def assess(old, previous, captures, decisions, projects):
 
     matched_swagger = {w for w, _ in edges}
     matched_native = {n for _, n in edges}
+    overlap = shared_overlap_groups(swagger, native, edges)
+    assert len(overlap) == 1059
+    assert sum(len(group["swagger"]) for group in overlap) == len(matched_swagger)
+    assert sum(len(group["typeSpec"]) for group in overlap) == len(matched_native)
+    assert collections.Counter((len(g["swagger"]), len(g["typeSpec"])) for g in overlap) == {
+        (1, 1): 1017, (2, 1): 35, (3, 1): 4, (6, 1): 1, (2, 2): 1, (1, 2): 1,
+    }
     literal_names = {key for key, case in swagger.items() if case["check"] == "literal-property-name"}
     assert len(literal_names) == 9 and not literal_names & matched_swagger
     control = witnesses[0]
@@ -164,6 +226,7 @@ def assess(old, previous, captures, decisions, projects):
         "typeSpecOutsidePolicy": sum(c["status"] == "outside-shared-policy" for c in native.values()),
         "typeSpecValidityPending": sum(c["status"] == "pending-shared-policy" for c in native.values()),
         "pairedSwagger": len(matched_swagger), "pairedTypeSpec": len(matched_native),
+        "sharedOverlapGroups": len(overlap),
         "newPairedSwagger": len(matched_swagger - {w for w, _ in original_edges}),
         "newPairedTypeSpec": len(matched_native - {n for _, n in original_edges}),
         "edges": len(edges), "newEdges": len(edges - original_edges),
@@ -177,6 +240,7 @@ def assess(old, previous, captures, decisions, projects):
         "swaggerValid": 1117, "swaggerExemptDependencyKeys": 3, "swaggerPolicyPending": 1,
         "typeSpecValid": 1070, "typeSpecOutsidePolicy": 795, "typeSpecValidityPending": 0,
         "pairedSwagger": 1108, "pairedTypeSpec": 1061,
+        "sharedOverlapGroups": 1059,
         "newPairedSwagger": 83, "newPairedTypeSpec": 60,
         "edges": 1110, "newEdges": 84, "typeSpecSourceOnlyUnionKeys": 9,
         "swaggerUnpairedObserved": 13, "typeSpecUnpairedObserved": 804,
@@ -199,6 +263,7 @@ def assess(old, previous, captures, decisions, projects):
                          "remainingPolicyQuestion": decisions["remainingPolicyQuestion"]},
         "case-ledger.json.gz": {"swagger": list(swagger.values()), "typeSpec": list(native.values()),
                                "confirmedEdges": [{"swagger": w, "typeSpec": n} for w, n in sorted(edges)]},
+        "overlap-groups.json.gz": overlap,
         "new-edge-witnesses.json.gz": [
             witness for witness in witnesses
             if (witness["swagger"], witness["typeSpec"]) not in original_edges

@@ -33,6 +33,38 @@ The exact coverage bounds are `1108/1118 .. 1108/1117`, displayed outward as
 denominator remains variable. Nine literal-name predicates are not independently
 enforced. This is not operation-level recall or full functional equivalence.
 
+## Shared overlap groups
+
+The report's Equivalent cases row counts **1,059** on both sides. A display
+group is one connected portion of the confirmed same-check source-to-wire
+relation within one project. It is not the independent number of keys on either
+side. [Complete group membership and actual edges](overlap-groups.json.gz)
+preserve the distinction:
+
+| Swagger keys in a group | TypeSpec keys in a group | Groups |
+| ----------------------: | -----------------------: | -----: |
+|                       1 |                        1 |  1,017 |
+|                       2 |                        1 |     35 |
+|                       3 |                        1 |      4 |
+|                       6 |                        1 |      1 |
+|                       2 |                        2 |      1 |
+|                       1 |                        2 |      1 |
+|                   Total |                    Total |  1,059 |
+
+These members reconstruct exactly 1,108 Swagger endpoints, 1,061 TypeSpec
+endpoints and 1,110 existing edges. Graph traversal and an independent
+disjoint-set partition agree. No edge is added and no raw warning is removed.
+The Network group contains two independent LRO operations reaching one
+generated dictionary; those operations remain separate. Discovery's two-by-two
+relation retains only its recorded edges, not an inferred Cartesian product.
+Display grouping does not approve general many-to-many semantic equivalence or
+claim that every member is one actionable defect.
+
+Coverage's independent valid-key totals, one-sided key counts and the
+Swagger-key percentage keep their existing domains. Only Equivalent cases uses
+this shared display unit. Units, multiplicity and pending qualifications belong
+in the Explanation column, not in numeric count cells.
+
 ## Method and cost
 
 The pinned producer is compiler **1.18.0**, AutoRest/ARM **0.74.0**, and specs
@@ -104,6 +136,13 @@ external/predefined references. An ordinary all-version graph or a path through
 `Resource.base.derived` is not proof of selected payload exposure.
 
 ## Reusable cases
+
+The owning skill now includes a
+[reusable investigation catalog](https://github.com/Azure/typespec-azure/blob/fcd090e4749c749c59bd8c8de33572ecae723e58/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/diagnostic-gap-cases.md),
+linked from both migration workflows. It turns these pinned cases into
+conditional investigation steps, not reusable counts or automatic classifications.
+Its guide/template/checks also require a common overlap unit, numeric comparison
+cells and feedback-to-skill maintenance.
 
 ### Resource-template fields belong to the authored resource
 
