@@ -65,6 +65,62 @@ Swagger-key percentage keep their existing domains. Only Equivalent cases uses
 this shared display unit. Units, multiplicity and pending qualifications belong
 in the Explanation column, not in numeric count cells.
 
+## Reading the comparison categories
+
+The columns count **affected grouped findings**, not bugs owned by the named
+linter. Functional issues is reserved for confirmed required-behavior gaps.
+The earlier `10 / 0` mixed nine literal-name keys with the pending external
+pricing decision; its confirmed count is corrected to **9 / 0**. That is one
+missing independent TypeSpec predicate across nine observed Swagger keys, not
+nine Swagger bugs. No new production defect or diagnostic was created by this
+classification repair.
+
+| One-sided primary cause                          | Why diagnostic counts differ row                                   | Swagger / TypeSpec           | Meaning                                                                                                                                                                                                  |
+| ------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Literal-name checks not independently enforced   | Functional issues                                                  | 9 / 0                        | The selected TypeSpec rule does not independently forbid the literal field name. A dictionary-value warning on that field is a separate predicate.                                                       |
+| Unreferenced shared dependency definitions       | Swagger False positives                                            | 3 / -                        | The same dependency definition is unreferenced in three compiled projects. In One-sided cases its TypeSpec counterpart count is zero; in this linter-specific category the other column is inapplicable. |
+| Reachable external pricing schema                | No confirmed functional subtotal; pending in One-sided cases/Notes | 1 policy-pending Swagger key | Whether the predefined-reference exception applies is not yet a confirmed implementation gap.                                                                                                            |
+| Source union branches erased by Swagger emission | TypeSpec Improvements                                              | - / 9                        | These are confirmed source-only checks, not missing captured Swagger dictionary warnings.                                                                                                                |
+| Captured keys outside selected comparison policy | Observed grouping/raw accounting, not automatic false positives    | 795 TypeSpec keys            | Comparison scope is separate from finding validity.                                                                                                                                                      |
+
+[Machine-readable membership and counts](comparison-categories.json) reconstruct
+all 13 Swagger-only and 804 TypeSpec-only keys without changing any edge, source
+validity decision or raw observation. The report links its named one-sided causes
+back to the exact comparison rows.
+
+### Real example: two checks on one field
+
+SecurityInsights `RecommendationProperties` has this retained field (other
+members and descriptions omitted):
+
+```json
+{
+  "properties": {
+    "additionalProperties": {
+      "type": "object",
+      "x-nullable": true,
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}
+```
+
+The field name triggers the Swagger check at
+`definitions.RecommendationProperties.properties`
+(`swagger-7b93b1c5d57ae48d0abb`). Its dictionary value triggers a separate check
+at the child `...properties.additionalProperties`
+(`swagger-b5a9ce3146ed7c606c16`).
+The latter is paired to the captured suppressed TypeSpec value warning at
+`models.tsp:7147:3` (`typespec-66f6bd3cfa33f1920041`), whose actual declaration is
+`additionalProperties?: Record<string> | null`.
+Thus the `0` name-check counterpart count does **not** claim that TypeSpec
+reported nothing on these fields.
+
+The selected Swagger document is
+`SecurityInsights/preview/2025-10-01-preview/openapi.json`, SHA-256
+`3ffcb1f1db991e68777b11450f0cde60bf7a69d0710f7d8763e9ef7a804d28b5`.
+Its exact dataset-relative path and both case IDs remain in the full ledger.
+
 ## Method and cost
 
 The pinned producer is compiler **1.18.0**, AutoRest/ARM **0.74.0**, and specs
@@ -138,7 +194,7 @@ external/predefined references. An ordinary all-version graph or a path through
 ## Reusable cases
 
 The owning skill now includes a
-[reusable investigation catalog](https://github.com/Azure/typespec-azure/blob/fcd090e4749c749c59bd8c8de33572ecae723e58/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/diagnostic-gap-cases.md),
+[reusable investigation catalog](https://github.com/Azure/typespec-azure/blob/875aa550fd88db703fa27ea70b3c595fd6c6becb/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/diagnostic-gap-cases.md),
 linked from both migration workflows. It turns these pinned cases into
 conditional investigation steps, not reusable counts or automatic classifications.
 Its guide/template/checks also require a common overlap unit, numeric comparison
@@ -282,6 +338,10 @@ index, not only an enrichment subset.
 The accounting replay verifies [input hashes](input-receipt.json), frozen prior ledgers, all document
 identity assertions, exact source/kind matching, explicit decisions, nine
 source-only union cases, all seven selected-graph exclusions, and arithmetic.
+It also verifies the category membership against the actual comparison cells
+and requires the two questioned causes to be named in their corresponding
+Explanation cells. The earlier mixed Functional issues count of ten fails
+this focused regression; the corrected count of nine passes.
 Negative checks reject changed source coordinates, file identities and scalar
 targets. Literal-name predicates never receive dictionary-predicate edges.
 The final outputs are compared structurally with published JSON, not mistaken

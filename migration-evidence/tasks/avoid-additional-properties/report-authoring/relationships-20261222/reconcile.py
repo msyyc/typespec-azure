@@ -7,6 +7,7 @@ import hashlib
 import json
 import pathlib
 import posixpath
+import re
 
 
 def digest(data):
@@ -99,6 +100,27 @@ def shared_overlap_groups(swagger, native, edges):
     return groups
 
 
+def check_report_categories(text, categories):
+    section = text.split("## Why diagnostic counts differ", 1)[1].split("\n## ", 1)[0]
+    rows = {}
+    for line in section.splitlines():
+        if line.strip().startswith("|"):
+            cells = [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+            if len(cells) == 4:
+                rows[cells[0]] = cells
+    for category in categories:
+        counts = category["comparisonCounts"]
+        if counts is None:
+            continue
+        row = rows[category["comparisonRow"]]
+        for side, index in (("swagger", 1), ("typeSpec", 2)):
+            expected = counts[side]
+            actual = None if row[index] == "-" else int(row[index].replace(",", ""))
+            assert actual == expected, (category["comparisonRow"], side, actual, expected)
+    assert "literal-name checks not independently enforced" in rows["Functional issues"][3].lower()
+    assert "unreferenced shared dependency definitions" in rows["Swagger False positives"][3].lower()
+
+
 def assess(old, previous, captures, decisions, projects):
     native = {case["id"]: dict(case) for case in old["typeSpec"]}
     swagger = {case["id"]: dict(case) for case in old["swagger"]}
@@ -163,6 +185,15 @@ def assess(old, previous, captures, decisions, projects):
     }
     literal_names = {key for key, case in swagger.items() if case["check"] == "literal-property-name"}
     assert len(literal_names) == 9 and not literal_names & matched_swagger
+    literal_counterparts = {source for wire, source in edges if wire in literal_names}
+    exempt_dependencies = {
+        key for key, case in swagger.items()
+        if case["validity"] == "exempt-unreferenced-common-definition"
+    }
+    pending_policy = {
+        key for key, case in swagger.items()
+        if case["validity"] == "pending-predefined-reference-exception"
+    }
     control = witnesses[0]
     control_case = native[control["typeSpec"]]
     assert eligible(control_case, control["source"])
@@ -227,6 +258,9 @@ def assess(old, previous, captures, decisions, projects):
         "typeSpecValidityPending": sum(c["status"] == "pending-shared-policy" for c in native.values()),
         "pairedSwagger": len(matched_swagger), "pairedTypeSpec": len(matched_native),
         "sharedOverlapGroups": len(overlap),
+        "confirmedFunctionalSwaggerKeys": len(literal_names),
+        "confirmedFunctionalTypeSpecCounterparts": len(literal_counterparts),
+        "policyPendingKeysExcludedFromConfirmedFunctionalIssues": len(pending_policy),
         "newPairedSwagger": len(matched_swagger - {w for w, _ in original_edges}),
         "newPairedTypeSpec": len(matched_native - {n for _, n in original_edges}),
         "edges": len(edges), "newEdges": len(edges - original_edges),
@@ -241,6 +275,9 @@ def assess(old, previous, captures, decisions, projects):
         "typeSpecValid": 1070, "typeSpecOutsidePolicy": 795, "typeSpecValidityPending": 0,
         "pairedSwagger": 1108, "pairedTypeSpec": 1061,
         "sharedOverlapGroups": 1059,
+        "confirmedFunctionalSwaggerKeys": 9,
+        "confirmedFunctionalTypeSpecCounterparts": 0,
+        "policyPendingKeysExcludedFromConfirmedFunctionalIssues": 1,
         "newPairedSwagger": 83, "newPairedTypeSpec": 60,
         "edges": 1110, "newEdges": 84, "typeSpecSourceOnlyUnionKeys": 9,
         "swaggerUnpairedObserved": 13, "typeSpecUnpairedObserved": 804,
@@ -257,6 +294,50 @@ def assess(old, previous, captures, decisions, projects):
     assert sum(row["swaggerRaw"] for row in projects) == 1535
     assert sum(row["typeSpecIncluded"] for row in projects) == 1127
     assert sum(row["typeSpecExcluded"] for row in projects) == 837
+    outside_policy = {
+        key for key, case in native.items() if case["status"] == "outside-shared-policy"
+    }
+    categories = [
+        {
+            "oneSidedCause": "Literal-name checks not independently enforced",
+            "comparisonRow": "Functional issues",
+            "swaggerKeys": sorted(literal_names), "typeSpecKeys": sorted(literal_counterparts),
+            "comparisonCounts": {"swagger": len(literal_names), "typeSpec": len(literal_counterparts)},
+            "meaning": "Affected cases for a missing independent TypeSpec name predicate, not counts of engine-owned code bugs.",
+        },
+        {
+            "oneSidedCause": "Unreferenced shared dependency definitions",
+            "comparisonRow": "Swagger False positives",
+            "swaggerKeys": sorted(exempt_dependencies), "typeSpecKeys": [],
+            "comparisonCounts": {"swagger": len(exempt_dependencies), "typeSpec": None},
+            "meaning": "The other linter is inapplicable to this engine-specific category; its one-sided counterpart count is zero.",
+        },
+        {
+            "oneSidedCause": "Reachable external pricing schema: exception decision required",
+            "comparisonRow": None,
+            "swaggerKeys": sorted(pending_policy), "typeSpecKeys": [],
+            "comparisonCounts": None,
+            "meaning": "Policy-pending in One-sided cases and Notes; excluded from confirmed Functional issues.",
+        },
+        {
+            "oneSidedCause": "Concrete source union branches erased by Swagger emission",
+            "comparisonRow": "TypeSpec Improvements",
+            "swaggerKeys": [], "typeSpecKeys": sorted(source_only),
+            "comparisonCounts": {"swagger": None, "typeSpec": len(source_only)},
+            "meaning": "Confirmed source-only enforcement.",
+        },
+        {
+            "oneSidedCause": "Captured keys outside the selected comparison policy",
+            "comparisonRow": "Grouped cases (all observations) and raw accounting",
+            "swaggerKeys": [], "typeSpecKeys": sorted(outside_policy),
+            "comparisonCounts": None,
+            "meaning": "Scope exclusions, not automatically false-positive groups.",
+        },
+    ]
+    assert {key for category in categories for key in category["swaggerKeys"]} == set(swagger) - matched_swagger
+    assert {key for category in categories for key in category["typeSpecKeys"]} == set(native) - matched_native
+    assert sum(len(category["swaggerKeys"]) for category in categories) == 13
+    assert sum(len(category["typeSpecKeys"]) for category in categories) == 804
     return {
         "summary.json": {**counts, "validKeyCoverageFractions": [[1108, 1118], [1108, 1117]],
                          "outwardRoundedPercentageBounds": [99.10, 99.20],
@@ -264,6 +345,7 @@ def assess(old, previous, captures, decisions, projects):
         "case-ledger.json.gz": {"swagger": list(swagger.values()), "typeSpec": list(native.values()),
                                "confirmedEdges": [{"swagger": w, "typeSpec": n} for w, n in sorted(edges)]},
         "overlap-groups.json.gz": overlap,
+        "comparison-categories.json": categories,
         "new-edge-witnesses.json.gz": [
             witness for witness in witnesses
             if (witness["swagger"], witness["typeSpec"]) not in original_edges
@@ -296,6 +378,9 @@ def main():
     result = assess(read(old_dir / "case-ledger.json.gz"), read(old_dir / "summary.json"),
                     captures, read(base / "decisions.json"),
                     read(old_dir / "project-counts.json"))
+    if args.verify_published:
+        check_report_categories((base.parent.parent / "migration.md").read_text(encoding="utf-8"),
+                                result["comparison-categories.json"])
     args.output.mkdir(parents=True, exist_ok=False)
     for name, value in result.items():
         data = packed(value) if name.endswith(".gz") else (json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode()
