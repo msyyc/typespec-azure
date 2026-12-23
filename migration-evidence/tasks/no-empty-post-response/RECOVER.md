@@ -1,5 +1,10 @@
 # Portable recovery: PostResponseCodes
 
+> For the **current candidate `71355a5d` three-rule assessment**, use
+> [combined-assessment/RECOVER.md](combined-assessment/RECOVER.md). The recipe below
+> recovers the historical C `55820832` singleton and must not be relabeled as the
+> new source/metadata run.
+
 > Publication status update: the original 17 public assets and independent
 > source/download/extraction/reanalysis/positive-control recovery were verified
 > after the retained draft. See [current receipt scope](report-authoring/README.md#validation-and-recovery).

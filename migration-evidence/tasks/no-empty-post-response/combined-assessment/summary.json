@@ -1,0 +1,71 @@
+{
+  "executionScope": "complete",
+  "projectsAssessed": 490,
+  "swaggerRaw": 1187,
+  "swaggerGroups": 766,
+  "nativeUnfilteredConfigured": 145,
+  "nativeUnfilteredSuppressed": 519,
+  "nativeExcludedUnrelated": 329,
+  "nativeScopedRaw": 335,
+  "nativeScopedGroups": 335,
+  "nativePredicateSatisfiedGroups": 335,
+  "nativeConfirmedValidGroups": 279,
+  "nativeValidityPendingGroups": 56,
+  "nativeFalsePositiveGroups": 0,
+  "sharedRelationGroups": 252,
+  "matchedSwaggerKeys": 252,
+  "matchedNativeGroups": 252,
+  "swaggerOnly": 514,
+  "nativeOnly": 83,
+  "swaggerCauses": {
+    "Legacy marker contract has no direct owner in the three rules": 15,
+    "Library-owned diagnostic target is filtered": 186,
+    "Documented void-LRO policy differs from frozen Swagger": 169,
+    "POST omitted by registered-resource traversal": 43,
+    "Payload-result LRO missing required 200 is accepted": 39,
+    "LRO body check omitted by registered-resource traversal": 62
+  },
+  "nativeCauses": {
+    "Source finding not represented as a selected-version violation": 19,
+    "Independent response check after Swagger marker early return": 13,
+    "Documented async-status policy differs from frozen Swagger": 50,
+    "SDK-only scoped customization absent from emitted Swagger": 1
+  },
+  "swaggerCategories": {
+    "Needs investigation": 184,
+    "Functional issues - TypeSpec": 330
+  },
+  "nativeCategories": {
+    "Outside comparison scope": 20,
+    "TypeSpec Improvements": 13,
+    "Needs investigation": 50
+  },
+  "rawDifference": 852,
+  "rawReconciliation": {
+    "matchedComponentDifference": 197,
+    "unmatchedSwaggerRaw": 738,
+    "unmatchedNativeRaw": 83
+  },
+  "impactedProjectsIncludingSuppressed": 72,
+  "perRule": {
+    "@azure-tools/typespec-azure-resource-manager/no-empty-post-response": {
+      "configured": 145,
+      "scoped": 145
+    },
+    "@azure-tools/typespec-azure-resource-manager/no-response-body": {
+      "suppressed": 379,
+      "scoped": 50
+    },
+    "@azure-tools/typespec-azure-resource-manager/arm-post-operation-response-codes": {
+      "suppressed": 140,
+      "scoped": 140
+    }
+  },
+  "selectedProjectionErrors": [],
+  "perProjectDifference": {
+    "swaggerHigher": 891,
+    "typeSpecHigher": 39,
+    "absolute": 930,
+    "equalProjects": 388
+  }
+}

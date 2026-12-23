@@ -1,0 +1,407 @@
+{
+  "candidate": "71355a5d465defdb0685720b26e732f427cf20f4",
+  "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+  "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "sourceBuild": "passed; source inputs clean",
+  "owningRuleUnitTests": {
+    "passed": 57,
+    "files": 3
+  },
+  "artifactControls": {
+    "status": "passed",
+    "profiles": 2,
+    "compilations": 4,
+    "elapsedSeconds": 43.44824433326721,
+    "results": [
+      {
+        "case": "positive",
+        "configured": 1,
+        "default": 0,
+        "suppressed": 0,
+        "status": "passed"
+      },
+      {
+        "case": "compliant",
+        "configured": 0,
+        "default": 0,
+        "suppressed": 0,
+        "status": "passed"
+      }
+    ]
+  },
+  "canonicalWorkerControls": {
+    "status": "passed",
+    "profiles": 8,
+    "projects": 4,
+    "remainingSixProfilesSeconds": 32.83574938774109,
+    "results": [
+      {
+        "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+        "configured": 1,
+        "suppressed": 6,
+        "exactCanonicalDiagnosticReceipt": true,
+        "preFilterEvents": 7,
+        "sourceOperations": 56,
+        "selectedPosts": 51
+      },
+      {
+        "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+        "configured": 0,
+        "suppressed": 2,
+        "exactCanonicalDiagnosticReceipt": true,
+        "preFilterEvents": 2,
+        "sourceOperations": 5,
+        "selectedPosts": 3
+      },
+      {
+        "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts",
+        "configured": 0,
+        "suppressed": 2,
+        "exactCanonicalDiagnosticReceipt": true,
+        "preFilterEvents": 3,
+        "sourceOperations": 3,
+        "selectedPosts": 3
+      },
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "configured": 3,
+        "suppressed": 5,
+        "exactCanonicalDiagnosticReceipt": true,
+        "preFilterEvents": 8,
+        "sourceOperations": 27,
+        "selectedPosts": 25
+      }
+    ]
+  },
+  "baselineBefore": {
+    "status": "passed",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "filesVerified": 99960,
+    "bytesVerified": 899641288,
+    "projects": 490,
+    "metaSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "elapsedSeconds": 200.31806683540344,
+    "method": "Read-only complete indexed file verification; no dataset copy, generation or linter execution."
+  },
+  "baselineAfter": {
+    "status": "passed",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "filesVerified": 99960,
+    "bytesVerified": 899641288,
+    "projects": 490,
+    "metaSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "elapsedSeconds": 184.93406414985657,
+    "method": "Read-only complete indexed file verification; no dataset copy, generation or linter execution."
+  },
+  "runtimeBefore": {
+    "status": "passed",
+    "packages": [
+      {
+        "name": "@azure-tools/typespec-autorest",
+        "version": "0.75.0",
+        "archive": "azure-tools-typespec-autorest-0.75.0.tgz",
+        "archiveSha256": "cdccb1a0d7604e606a11e99a85334f0763e215eef5fa792e0160ccc4fa5b0ff1",
+        "verifiedMembers": 71,
+        "entrypointSha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-core",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-core-0.75.1.tgz",
+        "archiveSha256": "b37f0f9dcbd2b5cbf1abcaf8e3d5e774c40357c64f602570fdc68580ef8e3b51",
+        "verifiedMembers": 446,
+        "entrypointSha256": "298512e6f1a6e6cc22e66686e1e9731df4695a187e8c0c4db7066924924bd11d",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-examples",
+        "version": "0.3.1",
+        "archive": "azure-tools-typespec-azure-examples-0.3.1.tgz",
+        "archiveSha256": "492f58ae04709d44cf295fb4a0de91c626d75cd0ce3c64be0fdf4e81faad17ca",
+        "verifiedMembers": 173,
+        "entrypointSha256": "5de0e380d64345ad5a732a2c73fc4bfb4b943e8e8ad89f3bdc22d9414f567db2",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-resource-manager",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-resource-manager-0.75.1.tgz",
+        "archiveSha256": "5eff2532990dafa08c99d63ad4aea25057083e444da93116c7a0de6d105009a9",
+        "verifiedMembers": 500,
+        "entrypointSha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-rulesets",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-rulesets-0.75.1.tgz",
+        "archiveSha256": "1591cc03e3b7483d34a21dda44ca67ff6b771d0209381d74b3b92f7166918c1e",
+        "verifiedMembers": 19,
+        "entrypointSha256": "77b5852d8ec37e82157b25a8e55e2037aa4847bda1be4d65a5cc666ee44facea",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-client-generator-core",
+        "version": "0.75.2",
+        "archive": "azure-tools-typespec-client-generator-core-0.75.2.tgz",
+        "archiveSha256": "dbee7f92d1a98e0c44ed03b5ac14e8673ce7f51de32d8598b1ee574e1c77b3a6",
+        "verifiedMembers": 208,
+        "entrypointSha256": "34362d7ff20ea39c8394d3164d7b44b7417179e41f8f37c28a585d82a5c57475",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/compiler",
+        "version": "1.19.0",
+        "archive": "typespec-compiler-1.19.0.tgz",
+        "archiveSha256": "06cc0db7ed5eb1d8a5f7652a7547a78119d1df7989a775878ce096b5518ce03e",
+        "verifiedMembers": 1086,
+        "entrypointSha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/events",
+        "version": "0.89.0",
+        "archive": "typespec-events-0.89.0.tgz",
+        "archiveSha256": "aab0794310a961abda14a348edbcc0c7c2cff6641516bd0b89a8a2a5c60d4c6c",
+        "verifiedMembers": 45,
+        "entrypointSha256": "05512eaa4f8d6e1c0bc3d51ea38a44851df6d3da0577dcadde998ea608f53fdf",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/http",
+        "version": "1.19.0",
+        "archive": "typespec-http-1.19.0.tgz",
+        "archiveSha256": "03830b04cddf7e5c7c4ee206e9b57d04357800e2e4166c517b1be6787f0f0331",
+        "verifiedMembers": 181,
+        "entrypointSha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/openapi",
+        "version": "1.19.0",
+        "archive": "typespec-openapi-1.19.0.tgz",
+        "archiveSha256": "363dc61f2da36ef5ed670ea65029ccd1ff18673b841322645b9fd0979c9932c2",
+        "verifiedMembers": 42,
+        "entrypointSha256": "0b42fcde4f11c1a3d5f8339c4795f1e1d30b646a342ae62490f5a3f652c21b83",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/rest",
+        "version": "0.89.0",
+        "archive": "typespec-rest-0.89.0.tgz",
+        "archiveSha256": "a137b8b88bd1fc81199cc2583dc975a6091e647250a1b252edb568019977dca1",
+        "verifiedMembers": 58,
+        "entrypointSha256": "e6391ca3be79ceb37533f8a33c5370343ff0847f5d7a0a2c0ffb03cc973a641c",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/sse",
+        "version": "0.89.0",
+        "archive": "typespec-sse-0.89.0.tgz",
+        "archiveSha256": "d3fcdfa1a827c8f7f0e9d1f33c74059b0cfc41090ec2527714ab7a6ca77d078a",
+        "verifiedMembers": 38,
+        "entrypointSha256": "cfb3a9a8b1a5d19f8556736de26106d4a05ac5d6171660f954ba4e5d0ead289d",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/streams",
+        "version": "0.89.0",
+        "archive": "typespec-streams-0.89.0.tgz",
+        "archiveSha256": "8559cee22a13f3e96daabd3ff05f5d0781a4bd134338d9c9fd042afadef805d4",
+        "verifiedMembers": 34,
+        "entrypointSha256": "6b5c4e4c7dc170aee7084ffc5f241452885bfe5e9b7bc36ea95f09327b0037f1",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/versioning",
+        "version": "0.89.0",
+        "archive": "typespec-versioning-0.89.0.tgz",
+        "archiveSha256": "8e959efd84806484e28744438e74fc699dad3ab512415cfd68d995689d63ef53",
+        "verifiedMembers": 61,
+        "entrypointSha256": "a95fb0d5c19e77db99e15f8e2bc85d3421b85e7d042be9fa1df16aec1e202af7",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/xml",
+        "version": "0.89.0",
+        "archive": "typespec-xml-0.89.0.tgz",
+        "archiveSha256": "653714ba16d2963409e51bece2df0ee24dedd407526f05f966017d58d2b2b0c1",
+        "verifiedMembers": 43,
+        "entrypointSha256": "6ef76fe78c8c870dd4a539cf47467e5b5a95726dd9c00c3941ffa8f91c153ccd",
+        "singleCompiler": true
+      }
+    ],
+    "allPackedMembersMatch": true,
+    "sourceMetadataRestored": true,
+    "sourceSnapshotTypeSpecFilesVerified": 4338
+  },
+  "runtimeAfter": {
+    "status": "passed",
+    "packages": [
+      {
+        "name": "@azure-tools/typespec-autorest",
+        "version": "0.75.0",
+        "archive": "azure-tools-typespec-autorest-0.75.0.tgz",
+        "archiveSha256": "cdccb1a0d7604e606a11e99a85334f0763e215eef5fa792e0160ccc4fa5b0ff1",
+        "verifiedMembers": 71,
+        "entrypointSha256": "21d2dde5e6640028d82e9d90be297c22605cc125c6282a57b7a93cd37524ba1a",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-core",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-core-0.75.1.tgz",
+        "archiveSha256": "b37f0f9dcbd2b5cbf1abcaf8e3d5e774c40357c64f602570fdc68580ef8e3b51",
+        "verifiedMembers": 446,
+        "entrypointSha256": "298512e6f1a6e6cc22e66686e1e9731df4695a187e8c0c4db7066924924bd11d",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-examples",
+        "version": "0.3.1",
+        "archive": "azure-tools-typespec-azure-examples-0.3.1.tgz",
+        "archiveSha256": "492f58ae04709d44cf295fb4a0de91c626d75cd0ce3c64be0fdf4e81faad17ca",
+        "verifiedMembers": 173,
+        "entrypointSha256": "5de0e380d64345ad5a732a2c73fc4bfb4b943e8e8ad89f3bdc22d9414f567db2",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-resource-manager",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-resource-manager-0.75.1.tgz",
+        "archiveSha256": "5eff2532990dafa08c99d63ad4aea25057083e444da93116c7a0de6d105009a9",
+        "verifiedMembers": 500,
+        "entrypointSha256": "3c82cd01d326320e35f8a83d72b7624dd712e694a5f69639b227e7c779cb63ea",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-azure-rulesets",
+        "version": "0.75.1",
+        "archive": "azure-tools-typespec-azure-rulesets-0.75.1.tgz",
+        "archiveSha256": "1591cc03e3b7483d34a21dda44ca67ff6b771d0209381d74b3b92f7166918c1e",
+        "verifiedMembers": 19,
+        "entrypointSha256": "77b5852d8ec37e82157b25a8e55e2037aa4847bda1be4d65a5cc666ee44facea",
+        "singleCompiler": true
+      },
+      {
+        "name": "@azure-tools/typespec-client-generator-core",
+        "version": "0.75.2",
+        "archive": "azure-tools-typespec-client-generator-core-0.75.2.tgz",
+        "archiveSha256": "dbee7f92d1a98e0c44ed03b5ac14e8673ce7f51de32d8598b1ee574e1c77b3a6",
+        "verifiedMembers": 208,
+        "entrypointSha256": "34362d7ff20ea39c8394d3164d7b44b7417179e41f8f37c28a585d82a5c57475",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/compiler",
+        "version": "1.19.0",
+        "archive": "typespec-compiler-1.19.0.tgz",
+        "archiveSha256": "06cc0db7ed5eb1d8a5f7652a7547a78119d1df7989a775878ce096b5518ce03e",
+        "verifiedMembers": 1086,
+        "entrypointSha256": "348a5bf6f5bf52adad84f19c1d48bdaf99ada8ae6fdb5263774d7028be2a466b",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/events",
+        "version": "0.89.0",
+        "archive": "typespec-events-0.89.0.tgz",
+        "archiveSha256": "aab0794310a961abda14a348edbcc0c7c2cff6641516bd0b89a8a2a5c60d4c6c",
+        "verifiedMembers": 45,
+        "entrypointSha256": "05512eaa4f8d6e1c0bc3d51ea38a44851df6d3da0577dcadde998ea608f53fdf",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/http",
+        "version": "1.19.0",
+        "archive": "typespec-http-1.19.0.tgz",
+        "archiveSha256": "03830b04cddf7e5c7c4ee206e9b57d04357800e2e4166c517b1be6787f0f0331",
+        "verifiedMembers": 181,
+        "entrypointSha256": "7ff74c78e6b11476c3069d1c36b8066724784f5ca95300affb7b7c95e1a00e50",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/openapi",
+        "version": "1.19.0",
+        "archive": "typespec-openapi-1.19.0.tgz",
+        "archiveSha256": "363dc61f2da36ef5ed670ea65029ccd1ff18673b841322645b9fd0979c9932c2",
+        "verifiedMembers": 42,
+        "entrypointSha256": "0b42fcde4f11c1a3d5f8339c4795f1e1d30b646a342ae62490f5a3f652c21b83",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/rest",
+        "version": "0.89.0",
+        "archive": "typespec-rest-0.89.0.tgz",
+        "archiveSha256": "a137b8b88bd1fc81199cc2583dc975a6091e647250a1b252edb568019977dca1",
+        "verifiedMembers": 58,
+        "entrypointSha256": "e6391ca3be79ceb37533f8a33c5370343ff0847f5d7a0a2c0ffb03cc973a641c",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/sse",
+        "version": "0.89.0",
+        "archive": "typespec-sse-0.89.0.tgz",
+        "archiveSha256": "d3fcdfa1a827c8f7f0e9d1f33c74059b0cfc41090ec2527714ab7a6ca77d078a",
+        "verifiedMembers": 38,
+        "entrypointSha256": "cfb3a9a8b1a5d19f8556736de26106d4a05ac5d6171660f954ba4e5d0ead289d",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/streams",
+        "version": "0.89.0",
+        "archive": "typespec-streams-0.89.0.tgz",
+        "archiveSha256": "8559cee22a13f3e96daabd3ff05f5d0781a4bd134338d9c9fd042afadef805d4",
+        "verifiedMembers": 34,
+        "entrypointSha256": "6b5c4e4c7dc170aee7084ffc5f241452885bfe5e9b7bc36ea95f09327b0037f1",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/versioning",
+        "version": "0.89.0",
+        "archive": "typespec-versioning-0.89.0.tgz",
+        "archiveSha256": "8e959efd84806484e28744438e74fc699dad3ab512415cfd68d995689d63ef53",
+        "verifiedMembers": 61,
+        "entrypointSha256": "a95fb0d5c19e77db99e15f8e2bc85d3421b85e7d042be9fa1df16aec1e202af7",
+        "singleCompiler": true
+      },
+      {
+        "name": "@typespec/xml",
+        "version": "0.89.0",
+        "archive": "typespec-xml-0.89.0.tgz",
+        "archiveSha256": "653714ba16d2963409e51bece2df0ee24dedd407526f05f966017d58d2b2b0c1",
+        "verifiedMembers": 43,
+        "entrypointSha256": "6ef76fe78c8c870dd4a539cf47467e5b5a95726dd9c00c3941ffa8f91c153ccd",
+        "singleCompiler": true
+      }
+    ],
+    "allPackedMembersMatch": true,
+    "sourceMetadataRestored": true,
+    "sourceSnapshotTypeSpecFilesVerified": 4338
+  },
+  "fullCapture": {
+    "status": "complete",
+    "startedEpoch": 1798014398.2195668,
+    "finishedEpoch": 1798015978.872823,
+    "elapsedSeconds": 1580.6532561779022,
+    "budgetSeconds": 10800,
+    "projects": 490,
+    "successful": 490
+  },
+  "recoveryNegativeControls": "Missing native-result and metadata payloads fail closed; expected red observed before correction, green afterward.",
+  "localSanitizedReplay": "Current versioned replay on independent public downloads reproduces279confirmed/56pending,252pairsandallobservedmetrics; archive bundled analysis is an earlier draft.",
+  "notClaimed": [
+    "Top-level analyzer CLI seal",
+    "projected-program lint execution",
+    "normal/default activation for all 490 projects",
+    "full external-transitive dependency lock",
+    "current PR-wide CI/typecheck/full-package tests",
+    "migration acceptance or policy retirement"
+  ],
+  "publicAssetVerification": "assets-publication.json",
+  "publicPositiveControl": "public-positive-control.json",
+  "independentDataChecks": "independent-checks.json",
+  "workflowIdentity": "workflow.json",
+  "reviewedValidity": "validity-policy.json",
+  "versionedReplaySha256": "4c5a336a3da7d7011aba488d25a6cbed758a5ea4137f71c2706a7696597a189b"
+}

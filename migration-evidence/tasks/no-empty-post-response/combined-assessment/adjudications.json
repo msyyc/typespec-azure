@@ -1,0 +1,18 @@
+{
+  "nativeOverrides": [
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+      "operation": "Microsoft.Resources.DeploymentStacks.DeploymentStacksAtScope.validateStack",
+      "check": "async-status-set",
+      "category": "Outside comparison scope",
+      "cause": "SDK-only scoped customization absent from emitted Swagger",
+      "evidence": {
+        "sourceCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+        "file": "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks/client.tsp",
+        "lines": [20, 55],
+        "witness": "CSharp SDK customization declares DeploymentStacksAtScope extending DeploymentStackCommonOps<Extension.ScopeParameter>; applies @@scope(DeploymentStacksAtScope.validateStack, \"csharp\"). Actual callback identifies this concrete interface despite the copied routes.tsp source location. No matching generic-scope POST exists in any retained selected Swagger document.",
+        "limit": "This specific SDK-only source operation is outside the emitted comparison, not a heuristic exclusion of client.tsp or all inherited operations. Its source-policy diagnostic remains in scoped source totals."
+      }
+    }
+  ]
+}

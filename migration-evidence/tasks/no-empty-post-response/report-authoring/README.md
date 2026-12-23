@@ -1,7 +1,9 @@
 # PostResponseCodes saved-evidence reassessment
 
-This is the current assessment supporting the rewritten [migration report](../migration.md).
-It follows merged skill PR6490 at `afaa195c7e9fb9a5ec5175e6ee1ce214d4f72456`.
+This is the **historical C `55820832` singleton reassessment**, not the current
+three-rule capture. The [current combined assessment](../combined-assessment/README.md)
+supports the rewritten [migration report](../migration.md).
+This retained analysis follows merged skill PR6490 at `afaa195c7e9fb9a5ec5175e6ee1ce214d4f72456`.
 It does not rerun TypeSpec, either linter, Swagger generation or consumer CI.
 Original observations, diagnostic messages, source targets and frozen run files
 remain unchanged.

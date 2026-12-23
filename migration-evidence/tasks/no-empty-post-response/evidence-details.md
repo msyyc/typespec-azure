@@ -1,9 +1,10 @@
 # Evidence details: no-empty-post-response
 
-> These are the retained run-2 examples and historical execution notes. The
-> [current reassessment](report-authoring/README.md) supplies the six-section
-> report, independent valid-key totals, category ownership and measured file
-> inventory. Later public asset/source recovery completed; old pending
+> These are the retained C `55820832` run-2 examples and historical execution
+> notes. The [current three-rule assessment](combined-assessment/README.md) and
+> [current code-backed cases](combined-assessment/cases.md) supersede these counts
+> for the refreshed report. The [singleton reassessment](report-authoring/README.md)
+> remains frozen historical evidence. Later public asset/source recovery completed; old pending
 > publication statements below are historical, not current receipt status.
 > Counts remain bound to assessed C `55820832`, not the later PR-head guard/core
 > changes. No captured diagnostic or source-policy finding is rewritten.
