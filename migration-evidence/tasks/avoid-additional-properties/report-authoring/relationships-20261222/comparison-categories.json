@@ -1,6 +1,8 @@
 [
   {
     "oneSidedCause": "Literal-name checks not independently enforced",
+    "oneSidedCategory": "Functional issues - TypeSpec",
+    "responsibility": "TypeSpec mapping lacks an independent name predicate",
     "comparisonRow": "Functional issues",
     "swaggerKeys": [
       "swagger-40fc7f197b66ecf7dc23",
@@ -22,6 +24,8 @@
   },
   {
     "oneSidedCause": "Unreferenced shared dependency definitions",
+    "oneSidedCategory": "Swagger False positives",
+    "responsibility": "Swagger linter dependency-only false positives",
     "comparisonRow": "Swagger False positives",
     "swaggerKeys": [
       "swagger-6d849f22b742e2b51a68",
@@ -37,6 +41,8 @@
   },
   {
     "oneSidedCause": "Reachable external pricing schema: exception decision required",
+    "oneSidedCategory": "Needs investigation",
+    "responsibility": "ARM/API exception and ownership decision; no engine defect assigned",
     "comparisonRow": null,
     "swaggerKeys": ["swagger-52598590368ed46bafff"],
     "typeSpecKeys": [],
@@ -45,6 +51,8 @@
   },
   {
     "oneSidedCause": "Concrete source union branches erased by Swagger emission",
+    "oneSidedCategory": "TypeSpec Improvements",
+    "responsibility": "Additional TypeSpec source enforcement, not an engine defect",
     "comparisonRow": "TypeSpec Improvements",
     "swaggerKeys": [],
     "typeSpecKeys": [
@@ -66,6 +74,8 @@
   },
   {
     "oneSidedCause": "Captured keys outside the selected comparison policy",
+    "oneSidedCategory": "Outside comparison scope",
+    "responsibility": "Comparison population; not automatically false positives",
     "comparisonRow": "Grouped cases (all observations) and raw accounting",
     "swaggerKeys": [],
     "typeSpecKeys": [

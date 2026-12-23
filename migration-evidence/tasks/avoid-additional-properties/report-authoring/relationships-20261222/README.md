@@ -88,6 +88,16 @@ all 13 Swagger-only and 804 TypeSpec-only keys without changing any edge, source
 validity decision or raw observation. The report links its named one-sided causes
 back to the exact comparison rows.
 
+In the reader-facing One-sided cases table, those mechanisms are indented
+children of aligned category parents. Unreferenced Compute definitions belong
+under **Swagger False positives**. The missing name predicate belongs under
+**Functional issues - TypeSpec**, even though its unmatched observations are
+Swagger-only. A true Swagger behavior gap, if present, belongs under
+**Functional issues - Swagger**. Pending ownership remains under **Needs
+investigation**; exclusions remain under **Outside comparison scope**.
+Bold parent totals alone are additive. Their child rows are breakdowns, not
+extra cases. Zero parents apply only to this assessed unpaired-key population.
+
 ### Real example: two checks on one field
 
 SecurityInsights `RecommendationProperties` has this retained field (other
@@ -194,7 +204,7 @@ external/predefined references. An ordinary all-version graph or a path through
 ## Reusable cases
 
 The owning skill now includes a
-[reusable investigation catalog](https://github.com/Azure/typespec-azure/blob/875aa550fd88db703fa27ea70b3c595fd6c6becb/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/diagnostic-gap-cases.md),
+[reusable investigation catalog](https://github.com/Azure/typespec-azure/blob/f6cc3f718c92fd58128257728bffc5a600e5154a/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/diagnostic-gap-cases.md),
 linked from both migration workflows. It turns these pinned cases into
 conditional investigation steps, not reusable counts or automatic classifications.
 Its guide/template/checks also require a common overlap unit, numeric comparison
@@ -321,6 +331,52 @@ the key. If not, the pricing API owner must remove/approve the dictionary.
 The ARM guideline/API owners must decide; another compile cannot approve it.
 This is the sole validity bound in the current report.
 
+The selected project is
+`specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`
+at API version `2026-07-01`. The exact chain is:
+
+1. Authored `PricingBatchProperties.plansConfigurations` contains
+   `PricingBatchPlanItem[]`.
+2. `PricingBatchPlanItem.properties` has the opaque TypeSpec type
+   `PricingPropertiesReference`.
+3. In `batchPricings.json`,
+   `definitions.PricingBatchPlanItem.properties.properties` is
+   `{"$ref":"./pricings.json#/definitions/PricingProperties"}` (description omitted).
+4. `pricings.json` defines `PricingProperties.extensions` as an array whose
+   items reference `#/definitions/Extension`.
+5. `Extension.additionalExtensionProperties` is exactly this dictionary
+   (description omitted):
+
+```json
+{
+  "type": "object",
+  "additionalProperties": {}
+}
+```
+
+The field name here is **additionalExtensionProperties**, not the literal
+`additionalProperties` name from the separate nine-key gap. The inner JSON
+Schema keyword permits arbitrary key/value pairs.
+
+Both `batchPricings.json` and `pricings.json` were selected Swagger inputs.
+Their SHA-256 values are respectively
+`66be54b3ed05cafb33521fe9f7e66a0d83ead942f17a30b9b4c5e58f45e60dde`
+and `148418b10edb6ad09bf0ac8cfdc481cdfe757f09acd324c924bc82874aaa9cbe`.
+The original batch-input diagnostic has `input-fallback` provenance; the
+pricing-input diagnostic directly reports `pricings.json`. Those observations
+remain unchanged. Both have the same project/rule/JSON-path key, so they are
+**two raw observations but one pending group**.
+
+What is missing is an approved exception/applicability decision, not a reference,
+schema, source owner or diagnostic count. If the referenced dictionary is
+approved as exempt for the assessed comparison scope, exclude the key from valid
+Swagger findings. If at least one captured occurrence is a nonexempt violation,
+the key is valid and the confirmed Swagger total becomes 1,118 instead of 1,117.
+An exception must address the dictionary and scope, not merely the existence of
+a consumer `$ref`. A valid external-schema violation does not automatically
+assign a production bug to `arm-no-record`: the reviewer must choose the owning
+schema correction, native modeling or separate external-Swagger validation path.
+
 ## Replay and integrity
 
 Run the stdlib-only accounting replay with Python 3.12+:
@@ -342,6 +398,8 @@ It also verifies the category membership against the actual comparison cells
 and requires the two questioned causes to be named in their corresponding
 Explanation cells. The earlier mixed Functional issues count of ten fails
 this focused regression; the corrected count of nine passes.
+One-sided parent totals are also recomputed from the exact mechanism membership;
+an unbucketed table or a misplaced cause fails the same replay check.
 Negative checks reject changed source coordinates, file identities and scalar
 targets. Literal-name predicates never receive dictionary-predicate edges.
 The final outputs are compared structurally with published JSON, not mistaken

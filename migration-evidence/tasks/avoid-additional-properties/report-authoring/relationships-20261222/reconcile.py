@@ -9,6 +9,12 @@ import pathlib
 import posixpath
 import re
 
+ONE_SIDED_CATEGORIES = (
+    "Swagger False positives", "TypeSpec False Positives",
+    "Functional issues - Swagger", "Functional issues - TypeSpec",
+    "TypeSpec Improvements", "Needs investigation", "Outside comparison scope",
+)
+
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
@@ -119,6 +125,44 @@ def check_report_categories(text, categories):
             assert actual == expected, (category["comparisonRow"], side, actual, expected)
     assert "literal-name checks not independently enforced" in rows["Functional issues"][3].lower()
     assert "unreferenced shared dependency definitions" in rows["Swagger False positives"][3].lower()
+    section = text.split("## One-sided cases", 1)[1].split("\n## ", 1)[0]
+    parents = {}
+    children = collections.defaultdict(list)
+    current_parent = None
+    for line in section.splitlines():
+        if not line.strip().startswith("|"):
+            continue
+        cells = [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+        if len(cells) != 3:
+            continue
+        label = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[0]).strip("*`")
+        if label in ONE_SIDED_CATEGORIES:
+            current_parent = label
+            values = [
+                int(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cell).strip("*`").replace(",", ""))
+                for cell in cells[1:]
+            ]
+            parents[label] = values
+        elif cells[0].startswith("&nbsp;&nbsp;"):
+            children[current_parent].append(cells)
+    for parent in ONE_SIDED_CATEGORIES:
+        expected = [
+            sum(len(category[side]) for category in categories if category["oneSidedCategory"] == parent)
+            for side in ("swaggerKeys", "typeSpecKeys")
+        ]
+        assert parents[parent] == expected, (parent, parents[parent], expected)
+    for category in categories:
+        matched = [
+            row for row in children[category["oneSidedCategory"]]
+            if category["oneSidedCause"].lower() in row[0].lower()
+        ]
+        assert len(matched) == 1, (category["oneSidedCause"], category["oneSidedCategory"])
+        actual = [
+            int(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cell).strip("*`").replace(",", ""))
+            for cell in matched[0][1:]
+        ]
+        expected = [len(category["swaggerKeys"]), len(category["typeSpecKeys"])]
+        assert actual == expected, (category["oneSidedCause"], actual, expected)
 
 
 def assess(old, previous, captures, decisions, projects):
@@ -300,6 +344,8 @@ def assess(old, previous, captures, decisions, projects):
     categories = [
         {
             "oneSidedCause": "Literal-name checks not independently enforced",
+            "oneSidedCategory": "Functional issues - TypeSpec",
+            "responsibility": "TypeSpec mapping lacks an independent name predicate",
             "comparisonRow": "Functional issues",
             "swaggerKeys": sorted(literal_names), "typeSpecKeys": sorted(literal_counterparts),
             "comparisonCounts": {"swagger": len(literal_names), "typeSpec": len(literal_counterparts)},
@@ -307,6 +353,8 @@ def assess(old, previous, captures, decisions, projects):
         },
         {
             "oneSidedCause": "Unreferenced shared dependency definitions",
+            "oneSidedCategory": "Swagger False positives",
+            "responsibility": "Swagger linter dependency-only false positives",
             "comparisonRow": "Swagger False positives",
             "swaggerKeys": sorted(exempt_dependencies), "typeSpecKeys": [],
             "comparisonCounts": {"swagger": len(exempt_dependencies), "typeSpec": None},
@@ -314,6 +362,8 @@ def assess(old, previous, captures, decisions, projects):
         },
         {
             "oneSidedCause": "Reachable external pricing schema: exception decision required",
+            "oneSidedCategory": "Needs investigation",
+            "responsibility": "ARM/API exception and ownership decision; no engine defect assigned",
             "comparisonRow": None,
             "swaggerKeys": sorted(pending_policy), "typeSpecKeys": [],
             "comparisonCounts": None,
@@ -321,6 +371,8 @@ def assess(old, previous, captures, decisions, projects):
         },
         {
             "oneSidedCause": "Concrete source union branches erased by Swagger emission",
+            "oneSidedCategory": "TypeSpec Improvements",
+            "responsibility": "Additional TypeSpec source enforcement, not an engine defect",
             "comparisonRow": "TypeSpec Improvements",
             "swaggerKeys": [], "typeSpecKeys": sorted(source_only),
             "comparisonCounts": {"swagger": None, "typeSpec": len(source_only)},
@@ -328,6 +380,8 @@ def assess(old, previous, captures, decisions, projects):
         },
         {
             "oneSidedCause": "Captured keys outside the selected comparison policy",
+            "oneSidedCategory": "Outside comparison scope",
+            "responsibility": "Comparison population; not automatically false positives",
             "comparisonRow": "Grouped cases (all observations) and raw accounting",
             "swaggerKeys": [], "typeSpecKeys": sorted(outside_policy),
             "comparisonCounts": None,
