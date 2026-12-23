@@ -55,3 +55,6 @@ The [fresh public positive control](public-positive-control.json) used downloade
 source/worker bytes against the exact already-verified installed tarballs. It
 does not claim a fresh external-transitive dependency installation or a second
 full native run.
+The [independent public-checkout replay](public-replay.json) verified the
+published Git bytes, all downloaded archive members, the fail-closed controls
+and every reviewed metric from a fresh public checkout.
