@@ -1,39 +1,73 @@
-# PathContainsResourceGroup migration
+# Migration report: `PathContainsResourceGroup`
 
-## 1. Conclusion and scope
+## Scope
 
-The TypeSpec rule `@azure-tools/typespec-azure-resource-manager/use-scope-path-standard-name` includes
-[`PathContainsResourceGroup`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-resource-group.md) under the one admitted ARM scope-name policy.
-The material naming predicate and compliant controls are covered.
-Resource-group behavior has corpus-positive operation/reference evidence, plus violating/compliant template and serialized-name controls. Native source and immutable inputs are published. Separate independent local development/readiness reviews and both distinct Balanced GitHub checkpoints are clean for the unchanged native candidate; see the [shared final review receipts](../../runs/combined-native-20261029-cycle0/reviews/final-review-summary.json).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Actual coverage
+- **Swagger rules:** [`PathContainsResourceGroup`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-resource-group.md).
+- **TypeSpec rules:** [`use-scope-path-standard-name`](https://github.com/Azure/typespec-azure/blob/991c7ec6bd093ab253ab4a4af27e3425525c99d2/packages/typespec-azure-resource-manager/src/rules/use-scope-path-standard-name.ts), resource-group predicate.
+- **Implementation PR:** [Azure/typespec-azure#5859](https://github.com/Azure/typespec-azure/pull/5859)
 
-All 487 production ARM projects were assessed without failures. Counts are
-individual findings, not project counts; raw TypeSpec attribution to this member
-is unassessed, not inferred from messages.
+Member of the [scope-name assessment](../../migration.md).
 
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | --- |
-| Reported diagnostics | 43 | Unassessed per member;31 for the combined rule |
+## Coverage
 
-## 3. Function-level coverage
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                             Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -------------------------------------: | -------------------------: | ------------------: |
+|                             31 |                              31 | 100% (operation/member-context recall) |                          3 |                4251 |
 
-| Behavior | Result |
-| --- | --- |
-| Wrong/missing/literal name; serialized @path name | Covered in canonical semantics and actual injected controls |
-| Canonical/absent scope; case-insensitive full-path exception | Covered |
-| A-only/B-only/both/neither supported standard templates | Covered; two independent warnings when both fail |
-| Audience/method/default activation | Concrete ARM GET/PUT/PATCH/DELETE; one shared opt-in ID |
+## Why diagnostic counts differ
 
-## 4. Why diagnostic counts differ
+The common operation/member context uses exact project, path and eligible method,
+not diagnostic-message attribution.
 
-See the [combined grouped evidence](../../runs/combined-native-20261029-cycle0/evidence-details.md)
-for all differing projects, source/reference multiplicity and exact operation
-units. No per-member native diagnostic percentage is fabricated.
+| Comparison                       | Swagger |     TypeSpec | Explanation                                                                                                                        |
+| -------------------------------- | ------: | -----------: | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |      31 |           31 | All positive source and selected-version metadata contexts belong to this predicate.                                               |
+| Swagger False positives          |       0 |            - | Reference repetition retains genuine bad path names.                                                                               |
+| TypeSpec False Positives         |       - |            0 | Source predicate witnesses confirm all comparable contexts.                                                                        |
+| Functional issues                |       0 |            0 | No required naming mismatch in audited contexts.                                                                                   |
+| TypeSpec Improvements            |       - |            0 | Method expansion is count granularity, not added checks.                                                                           |
+| Grouped cases (all observations) |      31 |           31 | 15 Swagger path keys expand to 31 verified eligible operation contexts.                                                            |
+| Raw diagnostics                  |      43 | Not assessed | Raw TypeSpec per-member attribution is not recorded; combined rule has 31. Semantic context association is established separately. |
 
-## NOTES
+Matching grouped totals do not imply raw diagnostics pair or establish parity
+outside the exact operation/member and version scope.
 
-Shared immutable baseline, frozen-reference limitations, common activation,
-source/artifact identity, controls, full population and completed publication/review
-gates are in the [combined report](../../migration.md) and linked appendix.
+## One-sided cases
+
+| Disposition                       | Swagger-only | TypeSpec-only |
+| --------------------------------- | -----------: | ------------: |
+| **Swagger False positives**       |            0 |             0 |
+| **TypeSpec False Positives**      |            0 |             0 |
+| **Functional issues - Swagger**   |            0 |             0 |
+| **Functional issues - TypeSpec**  |            0 |             0 |
+| **TypeSpec Improvements**         |            0 |             0 |
+| **Needs investigation**           |            0 |             0 |
+| **Outside comparison scope**      |            0 |             0 |
+| **Total (unique observed cases)** |        **0** |         **0** |
+
+DataMigration's `@segment("resourceGroups") groupName: string` exposes 26
+operation contexts from 11 paths. Network repeats two bad paths through reference
+chains but exposes three contexts. Advisor supplies two matching controls.
+These are the [group's two count-only mechanisms](../../migration.md#one-sided-cases).
+
+## Function-level coverage
+
+| Swagger behavior                                                | TypeSpec outcome and limit                                                                                                                    |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Missing/wrong/literal group name and serialized `@path` names   | **Covered within the assessed predicate.** Source/test/control matrix and all positive contexts are retained in the group.                    |
+| Canonical/absent scope and full-path case-insensitive exception | **Covered controls.** A canonical occurrence elsewhere in a repeated path exempts the whole member; no stronger occurrence policy is claimed. |
+| Audience, methods, templates and activation                     | **Scoped.** Concrete ARM GET/PUT/PATCH/DELETE; generic/non-ARM/POST/HEAD exclusions; one shared suppression ID.                               |
+
+## Notes
+
+- **Count basis:** 31 independently valid and matched operation/member contexts; raw attribution remains unassessed.
+- **TypeSpec impact and files:** Three metadata-confirmed impacted projects; [4,251 snapshot `.tsp` inputs](../../report-recount.json) across all 487 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Proposed scoped context recall `31 / (31 + 0) = 100%`.
+- **Difference:** Valid contexts `31 - 31 = 0`.
+- **Raw difference:** Not assessed per member; combined `43 - 31 = +12` is kept in the group, not assigned by messages.
+- **Population scope:** Same 487-project production source/selected-version scope as the group; no failed projects.
+- **Revisions and run policy:** Same frozen working-tree/artifact/core identity and published source as the group; no exhaustive suppression capture or later-head relabeling.
+- **Validation:** Historical violating/compliant/template/serialized-name controls and review receipts retained; source/tests and positive metadata inspected, not rerun.
+- **Evidence:** [Group receipts and exact source hash](../../migration.md#notes); all original member links and independent context normalization are retained.
