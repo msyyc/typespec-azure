@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Compact deterministic saved-data report recount; no new corpus, emission, linter/control execution or acceptance decision.",
+  "reportId": "no-query-in-point-op",
+  "sourceReportSha": "86a08c3d70537e1c859cea8534a311d95008773c",
+  "assessedSourceSha": "c06bde4f3d7dbd6e3a4f913283c257b9f728cab3",
+  "countScope": "production GET/query contexts only; staging assessed separately",
+  "independentValidTotalsOrBounds": {
+    "swagger": 218,
+    "typespec": 218
+  },
+  "captureReference": "runs/cycle-0-before; runs/cycle-0-fixed; analysis/query-correspondence.json",
+  "recoveredCounts": {
+    "groupedContexts": 218,
+    "swaggerRaw": 551,
+    "typespecRaw": 218,
+    "impactedProjects": 42,
+    "diagnosticSourceProjectFilePairs": 130,
+    "retainedTypeSpecFiles": 0,
+    "accountingSha256": "8cceb6d5d3d2121bdd81f195b9f343700b7534d7b81d402765872bac0113fa9c",
+    "sameCheckInspection": "Original function and actual query declarations/HTTP metadata, independent validity and exact source-bound placeholder renames; full per-context proof retained.",
+    "stagingMember": {
+      "confirmedMetadataContexts": 298,
+      "remainingRawOccurrences": 97,
+      "allVerbRaw": 395,
+      "impactedProjects": 67,
+      "metadataProjects": 42,
+      "metadataVerbs": {
+        "delete": 56,
+        "get": 218,
+        "put": 18,
+        "patch": 6
+      },
+      "validGroupBounds": [
+        298,
+        395
+      ],
+      "swagger": "not evaluated in production; no matching staging supplement"
+    }
+  },
+  "limitations": [
+    "staging member not evaluated; no supplement",
+    "case-sensitive Swagger versus case-insensitive TypeSpec exemption",
+    "source/latest-version producer closure remains distinct",
+    "staging source valid groups 298-395; full impact67 separate from GET42"
+  ],
+  "inputInventory": {
+    "count": 4338,
+    "projects": 490,
+    "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "sortedPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "source": "dataset/_meta.json projects[].typespecFiles in the immutable shared baseline",
+    "scope": "Unique .tsp project-source snapshot paths across all 490 inputs, not installed/generated libraries or exhaustive compiler imports.",
+    "baselineArchiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archiveUrl": "https://github.com/msyyc/azure-rest-api-specs/releases/download/swagger-lint-baseline-20261117-6eeeaa99/swagger-arm-20261117-6eeeaa99.tar.gz"
+  }
+}
