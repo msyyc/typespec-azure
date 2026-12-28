@@ -1,0 +1,4086 @@
+{
+  "summary": {
+    "candidate": "4782bf32fc101ca7a4e961fba1180af3a9af1430",
+    "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+    "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+    "rule": "DeleteResponseBodyEmpty",
+    "swaggerRaw": 45,
+    "swaggerValidGroups": 45,
+    "typespecScopedRaw": 47,
+    "typespecValidGroups": 47,
+    "matchedContexts": 45,
+    "matchedEvents": 45,
+    "extraEvents": 2,
+    "impactedProjects": 21,
+    "unfilteredOwnerRaw": 379,
+    "excludedOwnerEvents": 332,
+    "familyTotals": {
+      "default": 66,
+      "shouldBeEmpty202": 260,
+      "shouldBeEmpty200": 41,
+      "shouldBeEmpty204": 12
+    },
+    "allDefaultFamilyValid2xx": 45,
+    "allDefaultFamilyFalsePositiveNon2xx": 21,
+    "actualCompilerInputs": 4342,
+    "projectSnapshots": 4338,
+    "comparisonMethod": "Actual event operation plus exact source/selected route, verb, status and body predicate; independent saved wire schema witness. AST candidate links alone are not matches.",
+    "rawDifference": -2,
+    "swaggerHigherExcess": 0,
+    "typespecHigherExcess": 2,
+    "equalRawProjects": 488
+  },
+  "swaggerGroups": [
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/APIKeys/{keyId}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs/swagger/stable/2015-05-01/openapi.json",
+          "operationId": "APIKeys_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ApplicationInsightsComponentAPIKey"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/exportconfiguration/{exportId}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs/swagger/stable/2015-05-01/openapi.json",
+          "operationId": "ExportConfigurations_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ApplicationInsightsComponentExportConfiguration"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "path": "/{roleAssignmentId}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment/swagger/stable/2022-04-01/authorization-RoleAssignmentsCalls.json",
+          "operationId": "RoleAssignments_DeleteById",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/RoleAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "path": "/{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment/swagger/stable/2022-04-01/authorization-RoleAssignmentsCalls.json",
+          "operationId": "RoleAssignments_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/RoleAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions",
+      "path": "/{scope}/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions/swagger/preview/2022-05-01-preview/authorization-RoleDefinitionsCalls.json",
+          "operationId": "RoleDefinitions_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/RoleDefinition"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/containerGroups/{containerGroupName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance/swagger/preview/2026-09-01-preview/containerInstance.json",
+          "operationId": "ContainerGroups_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ContainerGroup"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration/swagger/preview/2025-09-01-preview/openapi.json",
+          "operationId": "DatabaseMigrationsSqlMi_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DatabaseMigrationSqlMi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration/swagger/preview/2025-09-01-preview/openapi.json",
+          "operationId": "DatabaseMigrationsSqlVm_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DatabaseMigrationSqlVm"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevHub/workflows/{workflowName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/swagger/preview/2025-03-01-preview/openapi.json",
+          "operationId": "Workflow_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DeleteWorkflowResponse"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices/swagger/stable/2026-11-01/iotdps.json",
+          "operationId": "IotDpsResource_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/PrivateEndpointConnection"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmssName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{name}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments/swagger/stable/2024-04-05/guestconfiguration.json",
+          "operationId": "GuestConfigurationAssignmentsVMSS_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/GuestConfigurationAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/IotHubs/{resourceName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/iothub/resource-manager/Microsoft.Devices/IoTHub/swagger/stable/2026-11-01/iothub.json",
+          "operationId": "IotHubResource_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/IotHubDescription"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/iotHubs/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/iothub/resource-manager/Microsoft.Devices/IoTHub/swagger/stable/2026-11-01/iothub.json",
+          "operationId": "PrivateEndpointConnections_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/PrivateEndpointConnection"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "operationId": "MHSMPrivateEndpointConnections_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/MHSMPrivateEndpointConnection"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "operationId": "PrivateEndpointConnections_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/PrivateEndpointConnection"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance/swagger/preview/2025-10-01-preview/Maintenance.json",
+          "operationId": "ConfigurationAssignmentsForSubscriptions_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ConfigurationAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance/swagger/preview/2025-10-01-preview/Maintenance.json",
+          "operationId": "ConfigurationAssignments_DeleteParent",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ConfigurationAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance/swagger/preview/2025-10-01-preview/Maintenance.json",
+          "operationId": "ConfigurationAssignments_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ConfigurationAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance/swagger/preview/2025-10-01-preview/Maintenance.json",
+          "operationId": "ConfigurationAssignmentsForResourceGroup_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ConfigurationAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/maintenanceConfigurations/{resourceName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance/swagger/preview/2025-10-01-preview/Maintenance.json",
+          "operationId": "MaintenanceConfigurations_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/MaintenanceConfiguration"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/linkedServices/{linkedServiceName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/swagger/stable/2026-03-01/openapi.json",
+          "operationId": "LinkedServices_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/LinkedService"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "path": "/{resourceId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/swagger/stable/2024-10-01/openapi.json",
+          "operationId": "Remediations_DeleteAtResource",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/Remediation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "path": "/providers/{managementGroupsNamespace}/managementGroups/{managementGroupId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/swagger/stable/2024-10-01/openapi.json",
+          "operationId": "Remediations_DeleteAtManagementGroup",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/Remediation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/swagger/stable/2024-10-01/openapi.json",
+          "operationId": "Remediations_DeleteAtSubscription",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/Remediation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/swagger/stable/2024-10-01/openapi.json",
+          "operationId": "Remediations_DeleteAtResourceGroup",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/Remediation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql/swagger/stable/2026-10-01/openapi.json",
+          "operationId": "Migrations_Cancel",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/Migration"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "path": "/{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Authorization/policy/swagger/stable/2026-07-01/openapi.json",
+          "operationId": "PolicyAssignments_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/PolicyAssignment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/search/resource-manager/Microsoft.Search/Search/swagger/stable/2026-11-01/search.json",
+          "operationId": "PrivateEndpointConnections_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/PrivateEndpointConnection"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+          "operationId": "AutomationRules_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+          "operationId": "AutomationRules_Delete",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/databases/{databaseName}/backupLongTermRetentionPolicies/{policyName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/managedInstanceLongTermRetentionPolicies.json",
+          "operationId": "ManagedInstanceLongTermRetentionPolicies_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/ManagedInstanceLongTermRetentionPolicy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/blobServices/default/containers/{containerName}/immutabilityPolicies/default",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/storage/resource-manager/Microsoft.Storage/Storage/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "BlobContainers_DeleteImmutabilityPolicy",
+          "response": {
+            "description": "The request has succeeded.",
+            "schema": {
+              "$ref": "#/definitions/ImmutabilityPolicy"
+            },
+            "headers": {
+              "ETag": {
+                "type": "string",
+                "description": "The ETag HTTP response header. This is an opaque string. You can use it to detect whether the resource has changed between requests. In particular, you can pass the ETag to one of the If-Match or If-None-Match headers."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Network/trafficManagerUserMetricsKeys/default",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager/swagger/stable/2026-09-01/trafficmanager.json",
+          "operationId": "TrafficManagerUserMetricsKeys_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DeleteOperationResult"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager/swagger/stable/2026-09-01/trafficmanager.json",
+          "operationId": "Profiles_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DeleteOperationResult"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}/{endpointType}/{endpointName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager/swagger/stable/2026-09-01/trafficmanager.json",
+          "operationId": "Endpoints_Delete",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {
+              "$ref": "#/definitions/DeleteOperationResult"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "AppServiceEnvironments_DeleteAseCustomDnsSuffixConfiguration",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "AppServiceEnvironments_DeleteAseCustomDnsSuffixConfiguration",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "AppServiceEnvironments_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "AppServiceEnvironments_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "WebApps_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "WebApps_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "WebApps_DeletePrivateEndpointConnectionSlot",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "WebApps_DeletePrivateEndpointConnectionSlot",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "StaticSites_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "Azure operation completed successfully.",
+            "schema": {}
+          }
+        }
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "raw": 1,
+      "witnesses": [
+        {
+          "document": "projects/specification/web/resource-manager/Microsoft.Web/AppService/swagger/stable/2026-09-01/openapi.json",
+          "operationId": "StaticSites_DeletePrivateEndpointConnection",
+          "response": {
+            "description": "There is no content to send for this request, but the headers may be useful. ",
+            "schema": {}
+          }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs:0",
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "apiVersion": "2015-05-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "ComponentAPIs.APIKeysOperationGroup.delete",
+      "sourceFile": "routes.tsp",
+      "line": 169,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/APIKeys/{keyId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "ComponentAPIs.ApplicationInsightsComponentAPIKey",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "bef632f82a68dbd51cf37720330528e724aba4eca0f690308cff341eb2a15077",
+      "matchedContext": [
+        "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/APIKeys/{keyId}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs:1",
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "apiVersion": "2015-05-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "ComponentAPIs.ExportConfigurationsOperationGroup.delete",
+      "sourceFile": "routes.tsp",
+      "line": 264,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/exportconfiguration/{exportId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "ComponentAPIs.ApplicationInsightsComponentExportConfiguration",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "bef632f82a68dbd51cf37720330528e724aba4eca0f690308cff341eb2a15077",
+      "matchedContext": [
+        "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/exportconfiguration/{exportId}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment:0",
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "apiVersion": "2022-04-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.RoleAssignment.RoleAssignments.delete",
+      "sourceFile": "RoleAssignment.tsp",
+      "line": 170,
+      "column": 3,
+      "path": "/{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.RoleAssignment.RoleAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "717784072a0be87c0071a257447c364dc5f05741d548a3ebe2db22297c891d3d",
+      "matchedContext": [
+        "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+        "/{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment:1",
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "apiVersion": "2022-04-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.RoleAssignment.RoleAssignmentsByIdOperations.deleteById",
+      "sourceFile": "RoleAssignment.tsp",
+      "line": 320,
+      "column": 3,
+      "path": "/{roleAssignmentId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.RoleAssignment.RoleAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "717784072a0be87c0071a257447c364dc5f05741d548a3ebe2db22297c891d3d",
+      "matchedContext": [
+        "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+        "/{roleAssignmentId}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions:0",
+      "project": "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions",
+      "apiVersion": "2022-05-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.RoleDefinitions.RoleDefinitions.delete",
+      "sourceFile": "RoleDefinition.tsp",
+      "line": 48,
+      "column": 3,
+      "path": "/{scope}/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.RoleDefinitions.RoleDefinition",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1ec0bf1f82e76dd5e15b52a307190ff9b8bcea573bacc153b666fc2572522885",
+      "matchedContext": [
+        "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions",
+        "/{scope}/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance:0",
+      "project": "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+      "apiVersion": "2026-09-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.ContainerInstance.ContainerGroups.delete",
+      "sourceFile": "ContainerGroup.tsp",
+      "line": 78,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/containerGroups/{containerGroupName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.ContainerInstance.ContainerGroup",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.ContainerInstance.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8013c905cd3916a5fbf3deb8ab0638a35feddf01529b00c93650f965cc83be89",
+      "matchedContext": [
+        "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerInstance/containerGroups/{containerGroupName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration:1",
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlMis.delete",
+      "sourceFile": "DatabaseMigrationSqlMi.tsp",
+      "line": 96,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.DataMigration.DatabaseMigrationSqlMi",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "9f7e2ac759cb3ce37b62dd07cd5dff2c3519e2f78daac76e4e67ef1cc7898409",
+      "matchedContext": [
+        "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration:2",
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.DataMigration.DatabaseMigrationSqlVms.delete",
+      "sourceFile": "DatabaseMigrationSqlVm.tsp",
+      "line": 96,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.DataMigration.DatabaseMigrationSqlVm",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "e628174d1ee254da9dad89441ad70ba2b087bd4199bfe0085a23713291b0d528",
+      "matchedContext": [
+        "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/{sqlVirtualMachineName}/providers/Microsoft.DataMigration/databaseMigrations/{targetDbName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub:0",
+      "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "apiVersion": "2025-03-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.DevHub.Workflows.delete",
+      "sourceFile": "Workflow.tsp",
+      "line": 56,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevHub/workflows/{workflowName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.DevHub.DeleteWorkflowResponse",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "a70bdb273b59820720b46dbdd5e35c95b52aaf6aeda8c6c1df6625f3c0f4f933",
+      "matchedContext": [
+        "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevHub/workflows/{workflowName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices:0",
+      "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Devices.PrivateEndpointConnections.deletePrivateEndpointConnection",
+      "sourceFile": "PrivateEndpointConnection.tsp",
+      "line": 76,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.PrivateEndpointConnection",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.ErrorDetails",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "2dc9e9b8f39a4f46c75b15cc9adac36c60374878d89d86e56f0c0de3f1902fef",
+      "matchedContext": [
+        "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/provisioningServices/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments:2",
+      "project": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+      "apiVersion": "2024-04-05",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.GuestConfiguration.GuestConfigurationAssignmentsVMSS.delete",
+      "sourceFile": "GuestConfigurationAssignment.tsp",
+      "line": 417,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmssName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{name}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.GuestConfiguration.GuestConfigurationAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.GuestConfiguration.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "77e77d042cca7748c311898af4cdd67d7d89f97856fc88e5ee8576a9865c6871",
+      "matchedContext": [
+        "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Compute/virtualMachineScaleSets/{vmssName}/providers/Microsoft.GuestConfiguration/guestConfigurationAssignments/{name}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub:0",
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Devices.IotHubDescriptions.delete",
+      "sourceFile": "IotHubDescription.tsp",
+      "line": 115,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/IotHubs/{resourceName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.IotHubDescription",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.IotHubDescription",
+              "headers": [
+                "Azure-AsyncOperation",
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 404,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.ErrorDetails",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.ErrorDetails",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "d05ece030c5afe6b0503ea1237c8cc14a0abc2a2f70ef7042884b59f9f0a3863",
+      "matchedContext": [
+        "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/IotHubs/{resourceName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub:2",
+      "project": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Devices.PrivateEndpointConnections.delete",
+      "sourceFile": "PrivateEndpointConnection.tsp",
+      "line": 83,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/iotHubs/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.PrivateEndpointConnection",
+              "headers": [
+                "Azure-AsyncOperation",
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Devices.ErrorDetails",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "156fbaa1548ce510570819afd7edcbdf3f92c9903df604dfafa55ce56318d3fe",
+      "matchedContext": [
+        "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Devices/iotHubs/{resourceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:0",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.KeyVault.PrivateEndpointConnections.delete",
+      "sourceFile": "PrivateEndpointConnection.tsp",
+      "line": 82,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.KeyVault.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.KeyVault.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "58445d516fe249ca3b8a61c05db4a876f5050b7920f769eed82a658f10a22f37",
+      "matchedContext": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault:3",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.KeyVault.MhsmPrivateEndpointConnections.delete",
+      "sourceFile": "MhsmPrivateEndpointConnection.tsp",
+      "line": 87,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.KeyVault.MhsmPrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.KeyVault.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "a0088f1fa39cf2f46620e60e9dcfd9e43820b7edd3a8d393fd8aecb0b431b644",
+      "matchedContext": [
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance:0",
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Maintenance.MaintenanceConfigurationOperationGroup.delete",
+      "sourceFile": "MaintenanceConfiguration.tsp",
+      "line": 138,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/maintenanceConfigurations/{resourceName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceConfiguration",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "6f6b34fbaf40f27d4741b15cbd1d0b39b6801d690bf48e44d0844d7d30eb0c6e",
+      "matchedContext": [
+        "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/maintenanceConfigurations/{resourceName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance:1",
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Maintenance.ConfigurationAssignments.deleteParent",
+      "sourceFile": "ConfigurationAssignment.tsp",
+      "line": 106,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.ConfigurationAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "6700ba31a3137bed25595fd5c8f6f7f6b66f8b24b37abfd8c3832e51b3494c28",
+      "matchedContext": [
+        "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance:2",
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Maintenance.ConfigurationAssignmentOperationGroup.delete",
+      "sourceFile": "ConfigurationAssignment.tsp",
+      "line": 188,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.ConfigurationAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "6700ba31a3137bed25595fd5c8f6f7f6b66f8b24b37abfd8c3832e51b3494c28",
+      "matchedContext": [
+        "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance:3",
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Maintenance.ConfigurationAssignmentsForSubscriptions.delete",
+      "sourceFile": "ConfigurationAssignment.tsp",
+      "line": 252,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.ConfigurationAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "6700ba31a3137bed25595fd5c8f6f7f6b66f8b24b37abfd8c3832e51b3494c28",
+      "matchedContext": [
+        "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance:4",
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Maintenance.ConfigurationAssignmentsForResourceGroup.delete",
+      "sourceFile": "ConfigurationAssignment.tsp",
+      "line": 325,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.ConfigurationAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Maintenance.MaintenanceError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "6700ba31a3137bed25595fd5c8f6f7f6b66f8b24b37abfd8c3832e51b3494c28",
+      "matchedContext": [
+        "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Maintenance/configurationAssignments/{configurationAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights:1",
+      "project": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "apiVersion": "2026-03-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.OperationalInsights.LinkedServices.delete",
+      "sourceFile": "LinkedService.tsp",
+      "line": 66,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/linkedServices/{linkedServiceName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.OperationalInsights.LinkedService",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "a4a13f27464d0bbedcc34cfe8963703bca9d643883b2ac2aa7280939c6616f10",
+      "matchedContext": [
+        "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/linkedServices/{linkedServiceName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi:0",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "apiVersion": "2024-10-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "PolicyInsightsApi.Remediations.deleteAtManagementGroup",
+      "sourceFile": "Remediation.tsp",
+      "line": 142,
+      "column": 3,
+      "path": "/providers/{managementGroupsNamespace}/managementGroups/{managementGroupId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.Remediation",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8b138161568089d4855e668155699eea1238eb393dd3f6d9945c2aff9761a0bc",
+      "matchedContext": [
+        "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+        "/providers/{managementGroupsNamespace}/managementGroups/{managementGroupId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi:1",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "apiVersion": "2024-10-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "PolicyInsightsApi.Remediations.deleteAtSubscription",
+      "sourceFile": "Remediation.tsp",
+      "line": 193,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.Remediation",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8b138161568089d4855e668155699eea1238eb393dd3f6d9945c2aff9761a0bc",
+      "matchedContext": [
+        "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi:2",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "apiVersion": "2024-10-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "PolicyInsightsApi.Remediations.deleteAtResourceGroup",
+      "sourceFile": "Remediation.tsp",
+      "line": 277,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.Remediation",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8b138161568089d4855e668155699eea1238eb393dd3f6d9945c2aff9761a0bc",
+      "matchedContext": [
+        "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi:3",
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "apiVersion": "2024-10-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "PolicyInsightsApi.Remediations.deleteAtResource",
+      "sourceFile": "Remediation.tsp",
+      "line": 361,
+      "column": 3,
+      "path": "/{resourceId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.Remediation",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "PolicyInsightsApi.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8b138161568089d4855e668155699eea1238eb393dd3f6d9945c2aff9761a0bc",
+      "matchedContext": [
+        "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+        "/{resourceId}/providers/Microsoft.PolicyInsights/remediations/{remediationName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql:0",
+      "project": "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+      "apiVersion": "2026-10-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.DBforPostgreSQL.Migrations.cancel",
+      "sourceFile": "Migration.tsp",
+      "line": 52,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.DBforPostgreSQL.Migration",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "fd854c16f322ae2c5cd6a691db5b819554f3e29edbaef57784b27eca8f52f6ed",
+      "matchedContext": [
+        "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforPostgreSQL/flexibleServers/{serverName}/migrations/{migrationName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/resources/resource-manager/Microsoft.Authorization/policy:0",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Authorization.deleteById",
+      "sourceFile": "client.tsp",
+      "line": 94,
+      "column": 6,
+      "path": "/{policyAssignmentId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Authorization.PolicyAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+      "matchedContext": null,
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/resources/resource-manager/Microsoft.Authorization/policy:1",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Authorization.PolicyAssignments.delete",
+      "sourceFile": "PolicyAssignment.tsp",
+      "line": 147,
+      "column": 3,
+      "path": "/{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Authorization.PolicyAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "7d5ef9f61741ba60df6e250fe4465c898930441f9d6e0e5f188a1188f97042a6",
+      "matchedContext": [
+        "specification/resources/resource-manager/Microsoft.Authorization/policy",
+        "/{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/search/resource-manager/Microsoft.Search/Search:0",
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Search.PrivateEndpointConnections.delete",
+      "sourceFile": "PrivateEndpointConnection.tsp",
+      "line": 79,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 404,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "705efc2371c1e09d790023b5d8b7168ee8e2c6de83d01e113928f579f5276e55",
+      "matchedContext": [
+        "specification/search/resource-manager/Microsoft.Search/Search",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/search/resource-manager/Microsoft.Search/Search:2",
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Customizations.privateEndpointConnectionsDeleteCustomization",
+      "sourceFile": "client.tsp",
+      "line": 499,
+      "column": 4,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 404,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "a0e10e2641958628178263b06b73de4c09b47734198a1408763eb9f4e87dcba2",
+      "matchedContext": null,
+      "selectedCandidateCount": 0,
+      "selectedSameCheckCount": 0
+    },
+    {
+      "id": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights:0",
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.SecurityInsights.AutomationRules.delete",
+      "sourceFile": "AutomationRule.tsp",
+      "line": 101,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.SecurityInsights.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "fd2c0dd976f255306bff588e7e3ed064f897aa4380779613876f62f70d454f26",
+      "matchedContext": [
+        "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights:1",
+      "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "apiVersion": "2025-10-01-preview",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.SecurityInsights.AutomationRules.delete",
+      "sourceFile": "AutomationRule.tsp",
+      "line": 101,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.SecurityInsights.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "fd2c0dd976f255306bff588e7e3ed064f897aa4380779613876f62f70d454f26",
+      "matchedContext": [
+        "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/automationRules/{automationRuleId}",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/sql/resource-manager/Microsoft.Sql/SQL:6",
+      "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "apiVersion": "2026-08-01-preview",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Sql.ManagedInstanceLongTermRetentionPolicies.delete",
+      "sourceFile": "ManagedInstanceLongTermRetentionPolicy.tsp",
+      "line": 61,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/databases/{databaseName}/backupLongTermRetentionPolicies/{policyName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Sql.ManagedInstanceLongTermRetentionPolicy",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": [
+                "Location"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "da0ee1d2fea4f6b2f2b57ec2ecc39633e8aa1a3288934fce1ac217bc434dbb6f",
+      "matchedContext": [
+        "specification/sql/resource-manager/Microsoft.Sql/SQL",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/managedInstances/{managedInstanceName}/databases/{databaseName}/backupLongTermRetentionPolicies/{policyName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/storage/resource-manager/Microsoft.Storage/Storage:1",
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Storage.ImmutabilityPolicies.deleteImmutabilityPolicy",
+      "sourceFile": "ImmutabilityPolicy.tsp",
+      "line": 119,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/blobServices/default/containers/{containerName}/immutabilityPolicies/default",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Storage.ImmutabilityPolicy",
+              "headers": [
+                "ETag"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Storage.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "7f36e18bd8a2353c55c6caac7bbefae255434d6c92c85773a38139956b61afce",
+      "matchedContext": [
+        "specification/storage/resource-manager/Microsoft.Storage/Storage",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/blobServices/default/containers/{containerName}/immutabilityPolicies/default",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager:0",
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Network.Endpoints.delete",
+      "sourceFile": "Endpoint.tsp",
+      "line": 80,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}/{endpointType}/{endpointName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.DeleteOperationResult",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "692fcdfacc8baaed370b06f2faa8d09dc31f224c6e330ddd59520810bf9c6755",
+      "matchedContext": [
+        "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}/{endpointType}/{endpointName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager:1",
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Network.Profiles.delete",
+      "sourceFile": "Profile.tsp",
+      "line": 65,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.DeleteOperationResult",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "275538a608f89c3decd195a96f87b4c8b3401866bc8dfc8eecba11b6c56c1649",
+      "matchedContext": [
+        "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficmanagerprofiles/{profileName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager:2",
+      "project": "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Network.UserMetricsModels.delete",
+      "sourceFile": "UserMetricsModel.tsp",
+      "line": 65,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Network/trafficManagerUserMetricsKeys/default",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.DeleteOperationResult",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Network.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "7f67413f412aca834f9ccd6a69de87a6ff8040e5bc0270a880b536724df7ce0c",
+      "matchedContext": [
+        "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Network/trafficManagerUserMetricsKeys/default",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:7",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Web.CustomDnsSuffixConfigurations.deleteAseCustomDnsSuffixConfiguration",
+      "sourceFile": "CustomDnsSuffixConfiguration.tsp",
+      "line": 64,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8dc93974edf0f94c250e3f261f9f1a17a74dcb1aa79e4efc5ed9eb919a28c234",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:8",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.Web.CustomDnsSuffixConfigurations.deleteAseCustomDnsSuffixConfiguration",
+      "sourceFile": "CustomDnsSuffixConfiguration.tsp",
+      "line": 64,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "8dc93974edf0f94c250e3f261f9f1a17a74dcb1aa79e4efc5ed9eb919a28c234",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/configurations/customdnssuffix",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:12",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Web.RemotePrivateEndpointConnectionARMResources.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 96,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:14",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.Web.RemotePrivateEndpointConnectionARMResources.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 96,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/hostingEnvironments/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:16",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Web.StaticSites.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 182,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:18",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.Web.StaticSites.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 182,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/staticSites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:27",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Web.RemotePrivateEndpointConnectionARMResourceOperationGroup.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 270,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:29",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.Web.RemotePrivateEndpointConnectionARMResourceOperationGroup.deletePrivateEndpointConnection",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 270,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:31",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Web.PrivateEndpointConnectionSlotOperationGroup.deletePrivateEndpointConnectionSlot",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 364,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        200
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/web/resource-manager/Microsoft.Web/AppService:33",
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "apiVersion": "2026-09-01",
+      "messageId": "shouldBeEmpty204",
+      "operation": "Microsoft.Web.PrivateEndpointConnectionSlotOperationGroup.deletePrivateEndpointConnectionSlot",
+      "sourceFile": "RemotePrivateEndpointConnectionARMResource.tsp",
+      "line": 364,
+      "column": 3,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 204,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 202,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": [
+                "Location",
+                "Retry-After"
+              ]
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Intrinsic",
+              "bodyType": "unknown",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Web.DefaultErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "1a84ca44417e7963f44e827debe32af44abab70422fd4dde2c1776028d137c3e",
+      "matchedContext": [
+        "specification/web/resource-manager/Microsoft.Web/AppService",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/privateEndpointConnections/{privateEndpointConnectionName}",
+        "delete",
+        204
+      ],
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    }
+  ],
+  "unmatchedEvents": [
+    {
+      "id": "specification/resources/resource-manager/Microsoft.Authorization/policy:0",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Microsoft.Authorization.deleteById",
+      "sourceFile": "client.tsp",
+      "line": 94,
+      "column": 6,
+      "path": "/{policyAssignmentId}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Authorization.PolicyAssignment",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 204,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Azure.ResourceManager.CommonTypes.ErrorResponse",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+      "matchedContext": null,
+      "selectedCandidateCount": 1,
+      "selectedSameCheckCount": 1
+    },
+    {
+      "id": "specification/search/resource-manager/Microsoft.Search/Search:2",
+      "project": "specification/search/resource-manager/Microsoft.Search/Search",
+      "apiVersion": "2026-11-01",
+      "messageId": "shouldBeEmpty200",
+      "operation": "Customizations.privateEndpointConnectionsDeleteCustomization",
+      "sourceFile": "client.tsp",
+      "line": 499,
+      "column": 4,
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Search/searchServices/{searchServiceName}/{privateEndpointConnectionName}",
+      "verb": "delete",
+      "status": 200,
+      "responses": [
+        {
+          "statusCodes": 200,
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.PrivateEndpointConnection",
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": 404,
+          "variants": [
+            {
+              "hasBody": false,
+              "bodyKind": null,
+              "bodyTypeKind": null,
+              "bodyType": null,
+              "headers": []
+            }
+          ]
+        },
+        {
+          "statusCodes": "*",
+          "variants": [
+            {
+              "hasBody": true,
+              "bodyKind": "single",
+              "bodyTypeKind": "Model",
+              "bodyType": "Microsoft.Search.CloudError",
+              "headers": []
+            }
+          ]
+        }
+      ],
+      "sourceRangeSha256": "a0e10e2641958628178263b06b73de4c09b47734198a1408763eb9f4e87dcba2",
+      "matchedContext": null,
+      "selectedCandidateCount": 0,
+      "selectedSameCheckCount": 0
+    }
+  ],
+  "exclusionLedger": [
+    {
+      "messageId": "default",
+      "verb": "delete",
+      "status": "404",
+      "count": 14
+    },
+    {
+      "messageId": "default",
+      "verb": "get",
+      "status": "200",
+      "count": 25
+    },
+    {
+      "messageId": "default",
+      "verb": "get",
+      "status": "404",
+      "count": 6
+    },
+    {
+      "messageId": "default",
+      "verb": "patch",
+      "status": "200",
+      "count": 10
+    },
+    {
+      "messageId": "default",
+      "verb": "post",
+      "status": "201",
+      "count": 1
+    },
+    {
+      "messageId": "default",
+      "verb": "post",
+      "status": "404",
+      "count": 1
+    },
+    {
+      "messageId": "default",
+      "verb": "put",
+      "status": "200",
+      "count": 9
+    },
+    {
+      "messageId": "shouldBeEmpty202",
+      "verb": "delete",
+      "status": "202",
+      "count": 15
+    },
+    {
+      "messageId": "shouldBeEmpty202",
+      "verb": "get",
+      "status": "202",
+      "count": 19
+    },
+    {
+      "messageId": "shouldBeEmpty202",
+      "verb": "patch",
+      "status": "202",
+      "count": 87
+    },
+    {
+      "messageId": "shouldBeEmpty202",
+      "verb": "post",
+      "status": "202",
+      "count": 49
+    },
+    {
+      "messageId": "shouldBeEmpty202",
+      "verb": "put",
+      "status": "202",
+      "count": 90
+    },
+    {
+      "messageId": "shouldBeEmpty204",
+      "verb": "get",
+      "status": "204",
+      "count": 5
+    },
+    {
+      "messageId": "shouldBeEmpty204",
+      "verb": "post",
+      "status": "204",
+      "count": 1
+    }
+  ],
+  "broaderDefaultFalsePositives": [],
+  "packetManifestSha256": "9e454ffc0370f16bb31ae73827d5fa071844c47f6ffdfea0420b8ec308f2c932",
+  "limits": "Large raw packet is unchanged; public replay/PR-wide CI/acceptance/default activation remain unassessed. Shared379 warnings are not counted per member."
+}

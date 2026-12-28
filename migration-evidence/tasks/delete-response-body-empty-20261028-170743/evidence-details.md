@@ -1,5 +1,7 @@
 # DeleteResponseBodyEmpty supporting evidence
 
+**Historical only:** the following source2cd3/487-project suppressed/configured investigation is retained unchanged as history, not the PR6489 conclusion. The [current assessment](report-refresh-assessment.md) uses source4782bf/coreb2a/specs6eee and 47 actual DELETE200/204 captured events, not an unfiltered or message-only slice.
+
 ## Difference summary
 
 These are all seven projects whose reported counts differ. Unchanged projects
@@ -179,10 +181,10 @@ than diagnostic-message text, establishes this exclusion.
 @clientLocation(PolicyAssignments)
 @delete
 @route("/{+policyAssignmentId}")
-op deleteById(
-  ...PolicyAssignmentIdParameter,
-  ...Azure.Core.Foundations.ApiVersionParameter,
-): PolicyAssignment | ArmDeletedNoContentResponse | ErrorResponse;
+op deleteById(...PolicyAssignmentIdParameter, ...Azure.Core.Foundations.ApiVersionParameter):
+  | PolicyAssignment
+  | ArmDeletedNoContentResponse
+  | ErrorResponse;
 ```
 
 The source-mode program includes this client customization in addition to the
