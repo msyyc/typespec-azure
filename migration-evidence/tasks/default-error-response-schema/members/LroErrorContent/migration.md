@@ -1,66 +1,77 @@
-# LroErrorContent coverage
+# Migration report: `LroErrorContent`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-standard-error` is assessed against Swagger linter
-[`LroErrorContent`](https://github.com/Azure/azure-openapi-validator/blob/a970d991d2785184d2786b85e0a345dc3f37bc25/docs/lro-error-content.md).
-Original implementation: [Azure/typespec-azure#5451](https://github.com/Azure/typespec-azure/pull/5451).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [LroErrorContent](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L233-L247).
+- **TypeSpec rules:** [use-standard-error](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/src/rules/use-standard-error.ts).
+- **Implementation PR:** [Azure/typespec-azure#6478](https://github.com/Azure/typespec-azure/pull/6478)
 
-All **490 / 490** frozen ARM projects compiled without failures or exclusions.
-This member attributes `1,020` captured warnings to marked default/4xx/5xx payloads on source-LRO
-operations or exact saved LRO contexts. This source profile is broader than existing emitted
-`schema.$ref` selection. The shared `5,161` total is not attributed wholesale to this member.
-Captured suppressed findings were **0 across all 490 projects**.
+## Coverage
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |          4,178 |           1,020 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
+|                            999 |                           1,020 | 99.1% (proposed Swagger baseline context recall) |                         59 |               4,338 |
 
-**Assessed coverage:** **990 / 999** project/path/method/response-status contexts have predicate-backed
-matches; **9** unmarked explicit payload checks remain missing. The 990 matched default contexts
-correspond to 991 authored warnings, including one source multiplicity. Two literal parameter-name
-differences are resolved from actual authored annotations, not fuzzy matching.
-Observed Swagger-bearing project overlap is **57 / 58**; `deploymentStacks` contains three unmarked
-400 validation results and no selected TypeSpec finding.
+## Why diagnostic counts differ
 
-**Analysis:** Reference matching and model identity differ. The source profile also includes removed
-declarations, SDK overrides, bodyless errors and four source-metadata/emitted-flag differences.
-These are not full equivalence evidence.
-See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+Equivalent cases count the same valid project/path/method/error-status context, not engine warning endpoints. The 990 corresponding contexts reach 991 authored warnings. Two exact source-proven path-parameter renames remain explicit.
 
-## 3. Why diagnostic counts differ
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                   |
+| -------------------------------- | ------: | -------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |     990 |      990 | Captured marked-payload predicates and exact HTTP contexts establish correspondence; [investigation](../../runs/issue-6446-20261221/investigation-summary.json).              |
+| Swagger False positives          |       0 |        - | Saved true-LRO/reference witnesses support the 999 original contexts; repetitions are retained.                                                                               |
+| TypeSpec False Positives         |       - |        0 | Scoped warnings have actual marked nonstandard/bodyless payload witnesses; validity is independent of emitted matching.                                                       |
+| Functional issues                |       9 |        0 | Nine unmarked explicit payload checks remain missing from TypeSpec's marked-error predicate; [source/Swagger examples](../../evidence-details.md#unmarked-explicit-payloads). |
+| TypeSpec Improvements            |       - |        2 | Marked bodyless errors are valid TypeSpec standard-body findings outside the reference selector.                                                                              |
+| Grouped cases (all observations) |     999 |     1020 | Swagger 990 matched + 9 one-sided contexts; TypeSpec 991 corresponding + 29 unmatched warning targets.                                                                        |
+| Raw diagnostics                  |    4178 |     1020 | 4,169 repeated-input observations for the matched contexts + 9 explicit gaps; TypeSpec 1,020 configured + 0 suppressed.                                                       |
 
-Grouped checks use exact `(project, path, method, response status)` values, with the two
-[source-backed literal renames](../../runs/issue-6446-20261221/literal-path-transforms.json) applied explicitly.
+Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
 
-| Difference (with evidence)                                                                            | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis                                                                                                                                                   |
-| ----------------------------------------------------------------------------------------------------- | ----------------------------------: | --------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Matched default-reference contexts](../../evidence-details.md#matched-check-multiplicity)            |                         4,169 / 990 |                                     991 | Repeated saved inputs contribute +3,179 observations, offset by one additional authored warning at one context. Retain raw counts.                         |
-| [Unmarked explicit 400/404 payloads](../../evidence-details.md#unmarked-explicit-payloads)            |                               9 / 9 |                                       0 | Missing original check scope remains. Do not credit warnings for a different marked default.                                                               |
-| [Unavailable API-version declarations](../../evidence-details.md#source-population)                   |                               0 / 0 |                                      19 | Source/latest-version population difference; preserve source checking.                                                                                     |
-| [SDK-only declarations](../../evidence-details.md#source-population)                                  |                               0 / 0 |                                       4 | Authored SDK customizations outside emitted HTTP service graphs; retain source-mode scope.                                                                 |
-| [Bodyless marked errors](../../evidence-details.md#bodyless-errors-and-lro-metadata)                  |                               0 / 0 |                                       2 | Reference selector has no `schema.$ref` to inspect; TypeSpec still requires a standard body.                                                               |
-| [Source LRO metadata versus emitted flag](../../evidence-details.md#bodyless-errors-and-lro-metadata) |                               0 / 0 |                                       4 | Recorded source metadata includes polling/helper forms not selected by saved `x-ms-long-running-operation: true`. Keep the comparison limitation explicit. |
+## One-sided cases
 
-**Raw-count reconciliation:** `4,178 - 1,020 = (4,169 - 991) + 9 - 19 - 4 - 2 - 4 = 3,158`.
-Per-project Swagger-higher excess is **3,184**, TypeSpec-higher excess **26**, absolute difference
-sum **3,210**; 477 projects have equal counts. See the [complete ledger](../../runs/issue-6446-20261221/project-accounting.csv).
+There are **9 Swagger-only context groups** and **29 TypeSpec-only warning-target groups**.
 
-## 4. Function-level coverage
+| Disposition                                                                                                                                         | Swagger-only | TypeSpec-only |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                                                         |            0 |             0 |
+| **TypeSpec False Positives**                                                                                                                        |            0 |             0 |
+| **Functional issues - Swagger**                                                                                                                     |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                                                    |            9 |             0 |
+| &nbsp;&nbsp;Eight unmarked validation-result 400 contexts and one IoTHub 404 wrapper; [cases](../../evidence-details.md#unmarked-explicit-payloads) |            9 |             0 |
+| **TypeSpec Improvements**                                                                                                                           |            0 |             2 |
+| &nbsp;&nbsp;Marked bodyless 400/404 responses; [examples](../../evidence-details.md#bodyless-errors-and-lro-metadata)                               |            0 |             2 |
+| **Needs investigation**                                                                                                                             |            0 |             0 |
+| **Outside comparison scope**                                                                                                                        |            0 |            27 |
+| &nbsp;&nbsp;Unavailable latest-version declarations                                                                                                 |            0 |            19 |
+| &nbsp;&nbsp;SDK-only declarations                                                                                                                   |            0 |             4 |
+| &nbsp;&nbsp;Source LRO metadata versus emitted true flag                                                                                            |            0 |             4 |
+| **Total (unique observed cases)**                                                                                                                   |        **9** |        **29** |
 
-| Behavior                                                | Result                         | analysis                                                                                                        |
-| ------------------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Marked LRO default with nonstandard error payload       | Covered in observed contexts   | All 990 selected default contexts have current predicate evidence.                                              |
-| Unmarked explicit 400 validation payload or 404 wrapper | Missing original scope         | Nine exact retained checks; keep current approved policy and leave any expansion to guideline owners.           |
-| Standard marked error payload                           | Compliant                      | Real injected ARM async-template control passes.                                                                |
-| Property-presence-valid custom LRO error                | Rejected by TypeSpec           | Discriminating LRO-only control verifies standard-model enforcement independently of structural default checks. |
-| Bodyless marked 4xx/5xx                                 | Stricter TypeSpec policy       | Two latest-emitted examples lack a reference for the Swagger selector.                                          |
-| SDK, version and source/emitted LRO selection           | Different populations/profiles | All 29 unmatched TypeSpec findings have individual cause receipts; no full parity claim.                        |
+DeploymentStacks supplies `ValidationBadRequestResponse<DeploymentStackValidateResult>` with `@bodyRoot`, not `@error`; its saved 400 points to that result schema. Three original observations there have no selected TypeSpec warning. A different compliant marked default cannot cover them. Any expansion must address SDK exception compatibility; no retirement approval is claimed.
 
-## NOTES
+_Comparison limits (non-additive):_ HEAD/unmarked variants, v2+ reference matching versus any-version model identity, source/latest-version availability and SDK/emitted-flag differences remain explicit. Inherited-provider retention is observed repaired in the shared source, not still an open current miss; for [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446).
 
-- **Inputs:** [Candidate/source closure](../../runs/issue-6446-20261221/candidate.json), [frozen run](../../runs/issue-6446-20261221/manifest.json); no Swagger validation was rerun.
-- **Counting evidence:** [All investigated causes](../../runs/issue-6446-20261221/investigation-summary.json), [unmarked gaps](../../runs/issue-6446-20261221/unmarked-explicit-gaps.json), and [all TypeSpec-only LRO findings](../../runs/issue-6446-20261221/native-only-lro.json).
-- **Validation:** [Checks, reviews and CI scope](../../runs/issue-6446-20261221/validation.json). The shared TypeSpec warnings are counted only once in the group report.
+## Function-level coverage
+
+| Swagger behavior                            | TypeSpec outcome and limit                                                                                                                                                                                                                                                                  |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| LRO default/4xx/5xx standard v2+ reference  | **Partial** — 990/999 observed contexts correspond; model identity does not independently enforce the v2+ regex.                                                                                                                                                                            |
+| Marked default/explicit nonstandard payload | **Covered in matching observed contexts** — per-variant source checks and actual owner targets are retained; [tests](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/test/rules/use-standard-error.test.ts). |
+| Unmarked explicit 400/404 payload           | **Missing original branch** — nine captured checks; keep policy decisions with guideline owners.                                                                                                                                                                                            |
+| Standard/nullable/aliased marked errors     | **Recorded compliant controls** — LRO-only/default-only/both/neither controls are distinguished, not rerun.                                                                                                                                                                                 |
+| Bodyless/source-only/removed declarations   | **Stronger policy/different population** — all 29 one-sided warnings retain individual cause receipts.                                                                                                                                                                                      |
+
+## Notes
+
+- **Count basis:** 999 valid original contexts and 1,020 valid distinct scoped source warning targets; one context reaches two warnings. Member warnings overlap the default member and are counted once in the main group.
+- **TypeSpec impact and files:** 59 diagnostic-bearing projects of 490; 57/58 original-bearing projects overlap. The 4,338 unique project-source snapshot `.tsp` paths cover all assessed projects, not installed/generated or exhaustive compiler closure.
+- **Percentage:** proposed baseline context recall = 990/(990+9) × 100 = 99.1%, not full semantic equivalence.
+- **Difference:** 999 − 1,020 = −21 valid keys across different engine domains.
+- **Raw difference:** 4,178 − 1,020 = (4,169 − 991) + 9 − 19 − 4 − 2 − 4 = +3,158; Swagger-higher 3,184, TypeSpec-higher 26, absolute 3,210, 477 equal projects. [Ledger](../../runs/issue-6446-20261221/project-accounting.csv).
+- **Population scope:** shared repaired 490/490 ARM production capture, zero failures/exclusions, zero captured suppressed findings.
+- **Revisions and run policy:** source `c162e34ba4f2f9550a4c0c9dbd213bd96194b264`, core `0c32d530fe090044ad1361ab6bc032e042c2b27a`, compiler 1.19.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; [candidate](../../runs/issue-6446-20261221/candidate.json). Report-only reuse, no new corpus.
+- **Validation:** [recorded controls/reviews/CI](../../runs/issue-6446-20261221/validation.json) apply only at documented scope; enabled library versus disabled preset remains separate.
+- **Evidence:** [all LRO-only findings](../../runs/issue-6446-20261221/native-only-lro.json), [explicit gaps](../../runs/issue-6446-20261221/unmarked-explicit-gaps.json), [source/Swagger examples](../../evidence-details.md), [recount](../../report-refresh-counts.json), [main report](../../migration.md).

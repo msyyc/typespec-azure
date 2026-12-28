@@ -1,60 +1,75 @@
-# DefaultErrorResponseSchema coverage
+# Migration report: `DefaultErrorResponseSchema`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/use-standard-error` is assessed against Swagger linter
-[`DefaultErrorResponseSchema`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/default-error-response-schema.md).
-Original implementation: [Azure/typespec-azure#5451](https://github.com/Azure/typespec-azure/pull/5451);
-mapping: [Azure/typespec-azure#6178](https://github.com/Azure/typespec-azure/pull/6178).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [DefaultErrorResponseSchema / R4007](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/native/legacyRules/DefaultErrorResponseSchema.ts).
+- **TypeSpec rules:** [use-standard-error](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/src/rules/use-standard-error.ts).
+- **Implementation PR:** [Azure/typespec-azure#6478](https://github.com/Azure/typespec-azure/pull/6478)
 
-All **490 / 490** frozen ARM projects were assessed with no failures or exclusions.
-The shared rule emitted `5,161` warnings; this member includes `4,671` marked-default payload
-warnings and excludes `450` missing-marked-response and `40` explicit-only payload warnings.
-Captured suppression was **0 across all 490 projects**.
+## Coverage
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            762 |           4,671 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
+|                            273 |                           4,671 | 100% (proposed Swagger baseline context recall) |                        129 |               4,338 |
 
-**Assessed coverage:** The 762 Swagger observations occupy **273** project/path/method contexts;
-all **273 / 273** now have structural-default TypeSpec counterparts across **19 / 19** projects.
-The five historical inherited-operation misses are observed as repaired, not added arithmetically.
+## Why diagnostic counts differ
 
-**Analysis:** Model identity remains stricter than property presence, and source programs include
-SDK-only and non-latest declarations. HEAD and unmarked defaults remain policy limits.
-See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+Swagger groups are project/path/method/default contexts; TypeSpec groups are distinct operation/owner payload-warning targets. Independent schema/property and marked-payload witnesses precede matching.
 
-## 3. Why diagnostic counts differ
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                       |
+| -------------------------------- | ------: | -------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |     273 |      273 | All 273 malformed-default contexts have actual corresponding payload warnings, including five observed inherited-provider repairs.                                |
+| Swagger False positives          |       0 |        - | Saved defaults lack the required schema/nested error/code/message shape. Repetition is not invalidity.                                                            |
+| TypeSpec False Positives         |       - |        0 | Scoped captured marked custom/default payloads violate the independent standard-model requirement.                                                                |
+| Functional issues                |       0 |        0 | No confirmed missing current observed default context. HEAD/unmarked source limits remain, with no captured case count invented.                                  |
+| TypeSpec Improvements            |       - |     4285 | Property-presence-valid custom defaults are still nonstandard TypeSpec models; [verified example](../../evidence-details.md#standard-model-identity).             |
+| Grouped cases (all observations) |     273 |     4671 | Swagger 273 shared + 0 one-sided; TypeSpec 273 corresponding + 4,398 additional warning targets.                                                                  |
+| Raw diagnostics                  |     762 |     4671 | Network 528 observations for 39 contexts; other contexts 234/234. Shared owner 5,161 excludes 450 missing-response and 40 explicit-only warnings for this member. |
 
-Contexts group exact `(project, path, method)` values. Counts retain individual diagnostics and
-the complete suppression policy in section 2.
+Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
 
-| Difference (with evidence)                                                                  | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis                                                                                                                                      |
-| ------------------------------------------------------------------------------------------- | ----------------------------------: | --------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Network input-associated repetition](../../evidence-details.md#matched-check-multiplicity) |                            528 / 39 |                                      39 | All 39 contexts are covered; +489 observations are count multiplicity. Keep raw receipts and attribution limits.                              |
-| [Standard-model identity](../../evidence-details.md#standard-model-identity)                |                               0 / 0 |                                   4,285 | Saved default schemas have `error.code`/`error.message`, but custom types violate the existing TypeSpec requirement. Retain that requirement. |
-| [SDK overrides](../../evidence-details.md#source-population)                                |                               0 / 0 |                                      46 | Source-only declarations are not emitted HTTP counterparts; retain source-mode checking.                                                      |
-| [Version availability](../../evidence-details.md#source-population)                         |                               0 / 0 |                                      67 | Declarations absent from the latest selected API version remain checked in source mode.                                                       |
+## One-sided cases
 
-Another 234 matching contexts contribute equally to both totals.
-**Raw-count reconciliation:** `762 - 4,671 = (528 - 39) + (234 - 234) - 4,285 - 46 - 67 = -3,909`.
-Per-project Swagger-higher excess is **0**, TypeSpec-higher excess **3,909**; 375 projects have equal counts.
-The [complete ledger](../../runs/issue-6446-20261221/project-accounting.csv) retains every project.
+There are **0 Swagger-only**, **4,398 TypeSpec-only** and **273 shared** default contexts/target groups.
 
-## 4. Function-level coverage
+| Disposition                                                                                                                                                 | Swagger-only | TypeSpec-only |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                                                                 |            0 |             0 |
+| **TypeSpec False Positives**                                                                                                                                |            0 |             0 |
+| **Functional issues - Swagger**                                                                                                                             |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                                                            |            0 |             0 |
+| **TypeSpec Improvements**                                                                                                                                   |            0 |          4285 |
+| &nbsp;&nbsp;Custom defaults pass nested property presence but violate standard-model identity; [example](../../evidence-details.md#standard-model-identity) |            0 |          4285 |
+| **Needs investigation**                                                                                                                                     |            0 |             0 |
+| **Outside comparison scope**                                                                                                                                |            0 |           113 |
+| &nbsp;&nbsp;SDK-only overrides; [source evidence](../../evidence-details.md#source-population)                                                              |            0 |            46 |
+| &nbsp;&nbsp;Unavailable latest-version declarations; [source evidence](../../evidence-details.md#source-population)                                         |            0 |            67 |
+| **Total (unique observed cases)**                                                                                                                           |        **0** |      **4398** |
 
-| Behavior                                                          | Result                           | analysis                                                                                                              |
-| ----------------------------------------------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Existing marked default lacks schema or nested error/code/message | Covered in all observed contexts | 273 predicate-backed matches; [saved schemas and source evidence](../../evidence-details.md#standard-model-identity). |
-| Inherited provider operation with malformed default               | Repaired                         | Five actual misses now warn at authored interfaces; 37 additional identity warnings are kept separate.                |
-| Standard error, aliases and nullable standard payloads            | Compliant                        | Owning tests and injected standard controls pass.                                                                     |
-| Custom shape contains all required properties                     | Stricter TypeSpec policy         | 4,285 latest-version findings are retained, not excluded as unmatched noise.                                          |
-| HEAD or unmarked malformed default                                | Missing original scope           | Discriminating controls retain the approved exceptions; no retirement approval is inferred.                           |
+The WorkBookOperations interface now retains the inherited custom-error warning at `main.tsp:43`; its project error has top-level code/message and lacks outer error. The observed shared delta is 42 added/0 removed, not 42 new default defects: five structural misses close, 37 existing-policy identity warnings remain separate. For [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446); [source/Swagger excerpt](../../evidence-details.md#inherited-provider-repair).
 
-## NOTES
+_Comparison limits (non-additive):_ source/latest-version, HEAD/unmarked defaults, SDK customization and fallback-input attribution remain explicit. Source-backed recovery of 17 literal representations is matching repair, not another corpus.
 
-- **Inputs:** [Shared candidate](../../runs/issue-6446-20261221/candidate.json), [baseline/run](../../runs/issue-6446-20261221/manifest.json); source/latest-version populations are not identical.
-- **Counting evidence:** [Shared investigation](../../runs/issue-6446-20261221/investigation-summary.json) and full retained observations in [assets](../../runs/issue-6446-20261221/assets.json); source annotation reuse is hash-verified against current diagnostics.
-- **Validation:** [Checks, reviews and CI scope](../../runs/issue-6446-20261221/validation.json). These member counts must not be added to the shared rule's LRO counts.
+## Function-level coverage
+
+| Swagger behavior                                        | TypeSpec outcome and limit                                                                                                                                                                                                 |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Existing default lacks schema/nested error/code/message | **Covered in 273 observed contexts** — source/property witnesses and exact HTTP contexts; no missing-default requirement is invented.                                                                                      |
+| Inherited provider operation customizes error type      | **Repaired target retention** — five actual structural misses warn at authored interfaces. Independent-owner/order/suppression controls are recorded.                                                                      |
+| Standard errors, aliases and nullable standard bodies   | **Compliant in recorded controls** — [actual tests](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/test/rules/use-standard-error.test.ts). |
+| Structurally valid custom default                       | **Stronger TypeSpec model requirement** — 4,285 valid source-policy findings, not original-check recall gains.                                                                                                             |
+| HEAD/unmarked malformed defaults                        | **Missing original scope** — discriminating controls/source guards retain the limit; no policy retirement is inferred.                                                                                                     |
+
+## Notes
+
+- **Count basis:** 273 valid original default contexts and 4,671 valid distinct scoped TypeSpec warning targets; member totals overlap the LRO member and must not be added.
+- **TypeSpec impact and files:** 129 diagnostic-bearing compiling projects out of 490; 19/19 original-bearing projects overlap. The 4,338 unique frozen project-source `.tsp` paths cover all 490 inputs, not installed/generated or exhaustive compiler closure.
+- **Percentage:** proposed baseline context recall = 273/(273+0) × 100. It does not establish HEAD/unmarked semantics or full migration equivalence.
+- **Difference:** 273 − 4,671 = −4,398 valid keys in different engine domains.
+- **Raw difference:** 762 − 4,671 = (528 − 39) + (234 − 234) − 4,285 − 46 − 67 = −3,909; Swagger-higher 0, TypeSpec-higher 3,909, 375 equal projects. [Complete ledger](../../runs/issue-6446-20261221/project-accounting.csv).
+- **Population scope:** shared repaired 490/490 ARM production capture, zero failures/exclusions, zero captured suppressed findings.
+- **Revisions and run policy:** source `c162e34ba4f2f9550a4c0c9dbd213bd96194b264`, core `0c32d530fe090044ad1361ab6bc032e042c2b27a`, compiler 1.19.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; [candidate](../../runs/issue-6446-20261221/candidate.json). No new corpus or control was run.
+- **Validation:** [recorded checks/reviews/CI](../../runs/issue-6446-20261221/validation.json) apply only at documented scope; default activation remains separate from forced-rule capture.
+- **Evidence:** [main report](../../migration.md), [source/Swagger examples and controls](../../evidence-details.md), [recount](../../report-refresh-counts.json).

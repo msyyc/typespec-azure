@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Compact deterministic saved-data report recount; no new corpus, emission, linter/control execution or acceptance decision.",
+  "reportId": "default-error-response-schema",
+  "sourceReportSha": "abf74590dc1c136a847994c0874c1c169310f7a9",
+  "assessedSourceSha": "c162e34ba4f2f9550a4c0c9dbd213bd96194b264",
+  "countScope": "production original member/check contexts versus distinct marked-error operation/owner targets",
+  "independentValidTotalsOrBounds": {
+    "swagger": 1272,
+    "typespec": 4674
+  },
+  "captureReference": "runs/issue-6446-20261221",
+  "recoveredCounts": {
+    "projects": 490,
+    "rawNative": 5161,
+    "suppressedNative": 0,
+    "families": {
+      "explicit-only-payload": 40,
+      "missing-marked-response": 450,
+      "strict-identity-default": 4395,
+      "structural-default": 276
+    },
+    "comparisons": {
+      "DefaultErrorResponseSchema": {
+        "swaggerRaw": 762,
+        "typespecScoped": 4671,
+        "swaggerHigherExcess": 0,
+        "typespecHigherExcess": 3909,
+        "absoluteDifferenceSum": 3909,
+        "signedSwaggerMinusTypeSpec": -3909
+      },
+      "LroErrorContent": {
+        "swaggerRaw": 4178,
+        "typespecScoped": 1020,
+        "swaggerHigherExcess": 3184,
+        "typespecHigherExcess": 26,
+        "absoluteDifferenceSum": 3210,
+        "signedSwaggerMinusTypeSpec": 3158
+      },
+      "group": {
+        "swaggerRaw": 4940,
+        "typespecScoped": 4674,
+        "swaggerHigherExcess": 3256,
+        "typespecHigherExcess": 2990,
+        "absoluteDifferenceSum": 6246,
+        "signedSwaggerMinusTypeSpec": 266
+      }
+    },
+    "contextInvestigation": {
+      "status": "all-observed-differences-investigated",
+      "defaultContexts": {
+        "matched": 273,
+        "total": 273
+      },
+      "lroContexts": {
+        "matched": 990,
+        "total": 999,
+        "unmarkedExplicit": 9
+      },
+      "lroLiteralPathTransforms": 2,
+      "matchedWarningIds": {
+        "DefaultErrorResponseSchema": 273,
+        "LroErrorContent": 991,
+        "intersection": 65,
+        "union": 1199
+      },
+      "nativeOnlyGroupCauses": {
+        "stricter-standard-model-identity": 3359,
+        "version-unavailable-in-selected-snapshot": 67,
+        "marked-bodyless-explicit-error": 2,
+        "source-only-sdk-override": 47
+      },
+      "nativeOnlyLroCauses": {
+        "marked-bodyless-explicit-error": 2,
+        "version-unavailable-in-selected-snapshot": 19,
+        "source-lro-metadata-versus-emitted-flag": 4,
+        "source-only-sdk-override": 4
+      },
+      "countScope": "Individual scoped warnings counted once; context matches are supporting correspondence, not an equivalent-defect metric.",
+      "limits": [
+        "Source-program and latest emitted version populations differ.",
+        "HEAD and unmarked error payloads remain outside the unchanged marked-error check.",
+        "Model identity is stricter than property presence and differs from emitted reference matching.",
+        "Input-fallback source attribution and repeated Swagger observations remain preserved, not reclassified as exact originating files."
+      ]
+    }
+  },
+  "limitations": [
+    "9 unmarked explicit 400/404 required checks remain missing",
+    "HEAD/unmarked/default/reference-v2 versus any-version source-model identity boundaries",
+    "different grouped key domains; 1263 member contexts reach 1199 warnings, shared warnings counted once",
+    "source/latest-version/SDK and exact input-fallback attribution limits"
+  ],
+  "inputInventory": {
+    "count": 4338,
+    "projects": 490,
+    "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "sortedPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "source": "dataset/_meta.json projects[].typespecFiles in the immutable shared baseline",
+    "scope": "Unique .tsp project-source snapshot paths across all 490 inputs, not installed/generated libraries or exhaustive compiler imports.",
+    "baselineArchiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archiveUrl": "https://github.com/msyyc/azure-rest-api-specs/releases/download/swagger-lint-baseline-20261117-6eeeaa99/swagger-arm-20261117-6eeeaa99.tar.gz"
+  },
+  "rawCaptureArchive": {
+    "sha256": "82a4f27be6e8ba73bb410f11721983131a49ead14a7886aa81117a271a33e17d",
+    "url": "https://github.com/msyyc/typespec-azure/releases/download/lint-repair-use-standard-error-6446-20261221/use-standard-error-6446-observations.tar.gz",
+    "handling": "Fetched/hash-verified immutable saved archive; warnings re-scoped, no corpus rerun or raw byte changes."
+  },
+  "fullMemberSourceProfileOverlap": 1017,
+  "matchedWarningIntersection": 65
+}
