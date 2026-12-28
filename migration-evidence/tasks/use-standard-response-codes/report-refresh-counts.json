@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Compact deterministic saved-data report recount; no new corpus, emission, linter/control execution or acceptance decision.",
+  "reportId": "use-standard-response-codes",
+  "sourceReportSha": "571de83ffa31d939979e9a0be7eecd011af132bf",
+  "assessedSourceSha": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "countScope": "two original member/checks; mixed owner GET/explicit/PATCH contribution requires event attribution",
+  "independentValidTotalsOrBounds": {
+    "swagger": 251,
+    "typespecBounds": [
+      0,
+      398
+    ]
+  },
+  "captureReference": "runs/run-1/coverage.json; later runs/run-1/manifest.json; immutable baseline original-rule shards",
+  "recoveredCounts": {
+    "baselineMembers": {
+      "GetResponseCodes": {
+        "raw": 96,
+        "groupedKeys": 96,
+        "validGroupedKeys": 96,
+        "pendingGroupedKeys": 0,
+        "verifiedRaw": 96,
+        "projects": 15,
+        "shardSha256": "47d38a8393d9f0de8de0b5306a511a9b5cb36893fc0fe03413e216b73dbdca37"
+      },
+      "NoErrorCodeResponses": {
+        "raw": 155,
+        "groupedKeys": 155,
+        "validGroupedKeys": 155,
+        "pendingGroupedKeys": 0,
+        "verifiedRaw": 155,
+        "projects": 22,
+        "shardSha256": "73cb9c69c5c550ac587f4996c3ed2671e4ad5daddc513bf86ee9df9293241514"
+      }
+    },
+    "responseOverlap": {
+      "originalMemberCheckKeys": 251,
+      "getOperationKeys": 96,
+      "disallowedCodeOperationKeys": 153,
+      "sameWireOperationsAcrossMembers": 71,
+      "unionWireOperations": 178,
+      "multiCodeOperationKeys": 2,
+      "patchOriginalCodeOccurrences": 3,
+      "patchOriginalOperations": 2,
+      "patchOriginalProjects": [
+        "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+        "specification/web/resource-manager/Microsoft.Web/AppService"
+      ]
+    },
+    "ownerRaw": 398,
+    "nonPatchRaw": 218,
+    "nonPatchLocationMessageKeys": 215,
+    "explicitCodeRaw": 122,
+    "nonPatchDirectionalExcess": {
+      "swaggerHigher": 38,
+      "typespecHigher": 5,
+      "net": 33
+    }
+  },
+  "limitations": [
+    "215 observed non-PATCH source/message keys are not complete valid owner groups",
+    "71 wire operations overlap members; only2 actual multi-code operations",
+    "3 original PATCH code occurrences at2 operations contradict old12/168 attribution",
+    "BillingBenefits source/Swagger violation is valid but its documented TypeSpec event is not independently retained",
+    "full owner398/non-PATCH218/raw member122 remain distinct scoped subtotals",
+    "missing per-event TypeSpec operation/check/target/suppression ledger limits matching and tighter bounds"
+  ],
+  "inputInventory": {
+    "count": 4338,
+    "projects": 490,
+    "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "sortedPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "source": "dataset/_meta.json projects[].typespecFiles in the immutable shared baseline",
+    "scope": "Unique .tsp project-source snapshot paths across all 490 inputs, not installed/generated libraries or exhaustive compiler imports.",
+    "baselineArchiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archiveUrl": "https://github.com/msyyc/azure-rest-api-specs/releases/download/swagger-lint-baseline-20261117-6eeeaa99/swagger-arm-20261117-6eeeaa99.tar.gz"
+  },
+  "namedCacheRecovery": {
+    "status": "candidate raw files found; not admitted to the reported profile",
+    "gate": "Available preparation manifests are configured/running; frozen reader reports declare target-only completed captures. The named raw receipts do not retain exact invocation/target-only profile or full source-to-package payload proof. Entrypoint hashes alone do not bind all rule JS. Similar source/counts are not enough.",
+    "requiredEvidence": "Original completed driver/worker-option receipt binding these exact raw file hashes to the reported profile and source/package payload provenance, or an explicit authoritative correction of the historical profile. No new capture/compilation or private-consumer import is requested.",
+    "handling": "No unknown-profile event bodies or private-consumer diagnostics imported; no new capture/compilation."
+  }
+}
