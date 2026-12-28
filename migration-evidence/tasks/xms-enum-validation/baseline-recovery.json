@@ -1,0 +1,68 @@
+{
+  "inventory": {
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "metaSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+    "projects": 490,
+    "uniqueSpecOwnedTspSnapshotFiles": 4338,
+    "physicalLogicalCountsAgree": true,
+    "sortedSnapshotPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "basis": "Unique .tsp paths from dataset/_meta.json projects[].typespecFiles, mapped to frozen project-owned source snapshots; all exist. Excludes JSON/assets, library files not listed and unlisted shared compiler imports. Not exhaustive compiler-input inventory.",
+    "newExecution": false
+  },
+  "swaggerValidity": {
+    "rule": "XmsEnumValidation",
+    "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "shardPath": "results/by-rule/XmsEnumValidation.json",
+    "shardSha256": "9eeefc9ff3de7768e6bc1dc55065012c5ba61eae1049ee2047c0f6d92ad3a009",
+    "rawObservations": 1,
+    "observedFileIndependentGroups": 1,
+    "independentValidityGroups": {
+      "confirmed": 1
+    },
+    "rawMultiplicityByGroupStatus": {
+      "confirmed": 1
+    },
+    "causes": {
+      "actual-retained-predicate": 1
+    },
+    "projects": [
+      {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "confirmed": 1
+      }
+    ],
+    "representatives": {
+      "actual-retained-predicate": {
+        "project": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+        "observedPath": [
+          "definitions",
+          "Availability",
+          "properties",
+          "status"
+        ],
+        "actualDocument": "projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json",
+        "actualPointer": [
+          "definitions",
+          "Availability",
+          "properties",
+          "status"
+        ],
+        "actualValue": {
+          "type": "number",
+          "enum": [
+            1
+          ]
+        },
+        "originalRawOccurrencesAtKey": 1
+      }
+    },
+    "recoveredSwaggerOnlyGroups": [],
+    "secretResponseReferenceFailures": 0,
+    "discriminatorSubtypeRelations": 0,
+    "newlyConfirmedSubtypeGroups": [],
+    "discriminatorSubtypeWitnesses": [],
+    "scope": "Actual retained schema/value predicates checked only for captured groups. Source-document fallback remains explicit; a confirmed group has at least one actual valid target. No linter execution, compilation or new diagnostic capture. Secret GET/PUT/POST response/read scope includes actual reachable discriminator allOf subtypes and explicit mappings, not arbitrary descendants of non-discriminator external bases. Unresolved references/ambiguous discriminator ancestry retain pending groups."
+  }
+}
