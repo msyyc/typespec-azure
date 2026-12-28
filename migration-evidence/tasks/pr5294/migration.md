@@ -1,45 +1,124 @@
-# Consolidated ARM PATCH body migration
+# Migration report: consolidated ARM PATCH body checks
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties` is assessed against Swagger linters [`PatchBodyParametersSchema`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/patch-body-parameters-schema.md), [`ConsistentPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/consistent-patch-properties.md), [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/un-supported-patch-properties.md), and [`PatchPropertiesCorrespondToPutProperties`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/patch-properties-correspond-to-put-properties.md). Original migration linter PR: [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`PatchBodyParametersSchema`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-body-parameters-schema.md), [`ConsistentPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/consistent-patch-properties.md), [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md), [`PatchPropertiesCorrespondToPutProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-properties-correspond-to-put-properties.md).
+- **TypeSpec rules:** [`no-unsafe-patch-body-properties`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/no-unsafe-patch-body-properties.ts).
+- **Implementation PR:** [Azure/typespec-azure#5294](https://github.com/Azure/typespec-azure/pull/5294)
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared production Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics in the table below cover the **3 production Swagger linters** (`721` `PatchBodyParametersSchema` + `154` `ConsistentPatchProperties` + `106` `UnSupportedPatchProperties` = `981`; `431` file-independent) versus `no-unsafe-patch-body-properties` (`1,422` configured + `0` suppressed = `1,422`; exhaustive pre-suppression capture across all 490 programs with `0` unmatched configured findings). The 4th `stagingOnly` Swagger linter (`PatchPropertiesCorrespondToPutProperties`) is evaluated separately on the immutable `487`-project staging supplement (`arm-staging-spectral-20261103`: `1,314` staging observations across `335` projects; `111` overlap; `1,132` `_.isEqual` whole-schema false positives) because `swagger-arm-20261117-6eeeaa99` has no staging supplement; keeping production and staging separate avoids double-counting overlapping observations.
+Members: [required/default](members/PatchBodyParametersSchema/migration.md),
+[layout](members/ConsistentPatchProperties/migration.md),
+[immutable input](members/UnSupportedPatchProperties/migration.md), and
+[historical staging comparison](members/PatchPropertiesCorrespondToPutProperties/migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            981 |           1,422 |
+## Coverage
 
-**Assessed coverage:** Across the 3 production rules on `490 / 490` projects, project overlap is **114 / 122 (93.4%)** (`8` Swagger-only projects; `20` TypeSpec-only projects; `392 / 490` equal): `ConsistentPatchProperties` **27 / 27 (100.0%)**, `PatchBodyParametersSchema` **94 / 97 (96.9%)**, and `UnSupportedPatchProperties` **39 / 44 (88.6%)**. Per-member assessments are preserved in [PatchBodyParametersSchema](members/PatchBodyParametersSchema/migration.md), [ConsistentPatchProperties](members/ConsistentPatchProperties/migration.md), [UnSupportedPatchProperties](members/UnSupportedPatchProperties/migration.md), and [PatchPropertiesCorrespondToPutProperties](members/PatchPropertiesCorrespondToPutProperties/migration.md). Exact cross-rule comparable-defect counts remain unassessed.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                        683-981 |                          0-1422 | Not assessed |                        134 |                4338 |
 
-**Analysis:** All `5` `UnSupportedPatchProperties` Swagger-only projects reflect TypeSpec's intentional `Read`/`Create`-only effective-input policy, while the TypeSpec linter catches falsy/array defaults, generic lifecycle immutability, leaf-level missing properties, and consolidated `#5481` body-shape/`incompatibleType` defects. Nested object fields inside `Record<object>` values remain intentionally bounded (closed as `not planned` in [Azure/typespec-azure#6445](https://github.com/Azure/typespec-azure/issues/6445)). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+This table is **production-only, 490 projects, three Swagger members**. Grouping
+must preserve `(member/check, project, PATCH route, property path)` before
+normalizing proven overlap. Read-only recovery of the retained Swagger/source
+baseline establishes 623 distinct required/default/visibility field groups and
+60 writable immutable-field groups independently. Another 46 immutable groups
+have reference-sibling exemption annotations requiring interpretation; they
+are not automatically valid or false positive. Other Swagger groups remain pending.
+The 431 file-independent JSON locations collapse different checks/fields and
+cannot bound this finer group count. The saved latest manifest has no per-check
+TypeSpec diagnostic ledger with its required producer/closure binding. Individual
+rows exist in local `run-7-presupp`, but its own source/core and complete loaded
+payload binding is missing. Historic 487-project attribution and an adjacent
+unfinished setup manifest cannot fill that gap.
 
-Both columns use the section 2 production 3-rule scope (`981` Swagger vs. `1,422` TypeSpec) and exhaustive pre-suppression policy. Grouped Swagger counts show **file-independent JSONPaths** (`raw / file-independent`).
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                                                                                      |
+| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 | Not assessed | Not assessed | 114 shared affected projects do not prove same-check or per-property correspondence. Historic shared callbacks are separately scoped.                                                                                                            |
+| Swagger False positives          |            0 |            - | Zero confirmed subtotal in the recovered predicate witnesses; 98 required/default raw occurrences still lack unambiguous exact fields, and layout checks remain pending.                                                                         |
+| TypeSpec False Positives         |            - | Not assessed | Current per-check targets are missing; source implementation and passing tests do not adjudicate every captured occurrence.                                                                                                                      |
+| Functional issues                | Not assessed | Not assessed | Effective-input, synthetic-field and property-layout decisions remain distinct; no current grouped affected-case count can be manufactured.                                                                                                      |
+| TypeSpec Improvements            |            - | Not assessed | Falsy defaults and generic immutability have historic evidence, not current independently grouped subtotals.                                                                                                                                     |
+| Grouped cases (all observations) | Not assessed | Not assessed | 431 JSON locations, 709 provisional safety-field keys and 106 immutable keys are known; 86 unresolved safety keys and layout grouping prevent a complete total. Potential individual TypeSpec rows lack admissible source/core/payload binding.  |
+| Raw diagnostics                  |          981 | Not assessed | Swagger total 721 + 154 + 106. TypeSpec unfiltered 1,422 includes extra body/type checks; its original-member subset is not established from admissibly bound rows. Potential local rows found, not imported. Zero captured suppressed recorded. |
 
-| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Swagger-higher projects (`8` Swagger-only + overlapping multi-file / `Read`-`Create` projects)](evidence-details.md) | 220 / 95 | 120 | Net `+100`: primarily Swagger flagging `Read`/`Create`-only effective-input properties excluded by TypeSpec's payload-visibility policy (explaining all `5` `UnSupportedPatchProperties` Swagger-only projects on `properties.provisioningState` and `ConfidentialLedger` `location`), plus multi-file Swagger duplication (`981` raw -> `431` file-independent) and `3` synthetic-discriminator/optionality edge cases. **Coverage status:** intentional TypeSpec input policy + multi-file duplication. **Proposed action:** retain current input policy. |
-| [TypeSpec-higher projects (`20` TypeSpec-only + overlapping stricter-check projects)](evidence-details.md) | 761 / 336 | 1,302 | Net `-541`: intentional TypeSpec strictness and leaf-level reporting — falsy/array defaults (`= false`, `= 0`, `= ""`), generic `@visibility` resource immutability beyond the reserved-field list, recursive references, leaf-level `missing` reporting vs. Swagger parent-level reporting, newly absorbed `#5481` checks (`incompatibleType`, `missingBody`, `nonObjectBody`, `emptyBody`), inherited `ResourceUpdateAsync` traversal, and unprojected client/version source scope. **Coverage status:** stricter TypeSpec checks / source scope. **Proposed action:** retain current checks. |
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
-**Raw-count reconciliation:** **`981 - 1,422 = (220 - 120) + (761 - 1,302) = +100 - 541 = -441`** (Swagger-higher excess `+100`; TypeSpec-higher excess `541`; `392 / 490` equal; `0` unresolved residual; staging-only `PatchPropertiesCorrespondToPutProperties` reconciled separately in [its member report](members/PatchPropertiesCorrespondToPutProperties/migration.md)).
+## One-sided cases
 
-## 4. Function-level coverage
+The recorded project sets have eight Swagger-only and 20 TypeSpec-only projects.
+Those are population guards, not known numbers of one-sided property/check groups.
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Required/default PATCH input (including falsy/array defaults & inherited `ResourceUpdateAsync`) | Covered | Verified across `490 / 490` projects and `138 / 138` unit tests ([PatchBodyParametersSchema](members/PatchBodyParametersSchema/migration.md)). |
-| `Read`/`Create`-only effective input exclusion & explicit `Lifecycle.Update` visibility | Reviewed policy difference | `propertiesOf()` excludes non-payload `Read`/`Create`-only properties before checking visibility (`0` `visibility` diagnostics; intentionally differs from Swagger `x-ms-mutability: ["create"]`; [UnSupportedPatchProperties](members/UnSupportedPatchProperties/migration.md)). |
-| Reserved root immutable fields & generic lifecycle immutability | Covered | Protects `id`, `name`, `type`, `location`, `systemData`, `provisioningState` plus non-`Update` resource properties. |
-| Missing properties, ARM-gated body shapes (`missingBody`, `nonObjectBody`, `emptyBody`), and `incompatibleType` | Covered | Leaf-level reporting with RFC 7396 `null` handling and partial plain-object recursion ([ConsistentPatchProperties](members/ConsistentPatchProperties/migration.md)). |
-| Nested object fields inside `Record<object>`, format/bounds constraints, synthesized discriminators | Deferred / bounded scope | Deliberately bounded in PR `#5294` to avoid false positives; nested `Record<object>` follow-up [Azure/typespec-azure#6445](https://github.com/Azure/typespec-azure/issues/6445) closed as `not planned` ([PatchPropertiesCorrespondToPutProperties](members/PatchPropertiesCorrespondToPutProperties/migration.md)). |
+| Disposition                                                                  |     Swagger-only |    TypeSpec-only |
+| ---------------------------------------------------------------------------- | ---------------: | ---------------: |
+| **Swagger False positives**                                                  |                0 |                0 |
+| **TypeSpec False Positives**                                                 |                0 |     Not assessed |
+| **Functional issues - Swagger**                                              |     Not assessed |     Not assessed |
+| **Functional issues - TypeSpec**                                             |     Not assessed |     Not assessed |
+| **TypeSpec Improvements**                                                    |                0 |     Not assessed |
+| **Needs investigation**                                                      |     Not assessed |     Not assessed |
+| &nbsp;&nbsp;Effective-input and synthetic discriminator ownership decisions  |     Not assessed |     Not assessed |
+| &nbsp;&nbsp;Leaf/parent correspondence and independent source validity       |     Not assessed |     Not assessed |
+| **Outside comparison scope**                                                 |     Not assessed |     Not assessed |
+| &nbsp;&nbsp;Client and removed-version declarations, unfiltered owner checks |     Not assessed |     Not assessed |
+| **Total (unique observed cases)**                                            | **Not assessed** | **Not assessed** |
 
-## NOTES
+The latest record identifies four Swagger observations in the three
+`PatchBodyParametersSchema`-only projects and eight in the five
+`UnSupportedPatchProperties`-only projects. These are **raw subtotals**, not 12
+confirmed functional cases. Read/Create-only fields are filtered by
+`metadata.isPayloadProperty` before the TypeSpec checks. Whether the original
+wire requirement must cover such fields remains an ARM/API-owner decision;
+implementation intent is not approval.
 
-- **Inputs:** Merged candidate `Azure/typespec-azure` `216ccf8e69` (byte-identical to PR `#5294` head `e8d3f5585b` and `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, production baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`), and immutable staging supplement `arm-staging-spectral-20261103` (`e0a2c22b857b`) for `PatchPropertiesCorrespondToPutProperties`.
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [PatchBodyParametersSchema](members/PatchBodyParametersSchema/migration.md), [ConsistentPatchProperties](members/ConsistentPatchProperties/migration.md), [UnSupportedPatchProperties](members/UnSupportedPatchProperties/migration.md), [PatchPropertiesCorrespondToPutProperties](members/PatchPropertiesCorrespondToPutProperties/migration.md), [`runs/wave1-20261216/manifest.json`](runs/wave1-20261216/manifest.json).
-- **Validation:** 490/490 production projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); `138 / 138` unit tests passing; rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Follow-ups:** [Azure/typespec-azure#6445](https://github.com/Azure/typespec-azure/issues/6445) closed as `not planned`.
+An additional source-backed uncertainty is **46 reserved-field keys with
+readOnly or non-Update mutability annotations adjacent to `$ref`**. Dropping those
+annotations during reference resolution would change the original predicate.
+The retained wire annotations are confirmed, but the applicable reference-sibling
+contract and resolution policy need an ARM/Swagger-owner decision. Keep these
+keys pending rather than count them as 46 missing TypeSpec checks or automatically
+subtract them as false positives. [The predicate ledger](predicate-recount.json)
+retains every group and both annotation-preserving and unresolved qualifications.
+
+The retained [historical exact-route examples](https://github.com/msyyc/typespec-azure/blob/50e67cd1d5e4a85064822d4977e0257767aee3fc/migration-evidence/tasks/pr5294/scoped-assessment.md)
+explain different mechanisms: source `= false`, `= 0`, `= ""` defaults are missed
+by Swagger truthiness; one missing parent can become several missing leaves;
+recursive references limit inspection; renamed/removed client inputs coexist in
+an unprojected program. For example, old Workbench source uses
+`@removed(Versions.v2026_09_01)` on `updateLegacy` with the full Workbench body,
+while the selected operation uses optional `WorkbenchUpdate`. This is a
+historical source/version exclusion, not a current linter false positive.
+
+The 487-project consolidated run records MachineLearningServices
+`identity.userAssignedIdentities` incompatibility, ProviderHub/Quota missing
+bodies, MachineLearningServices/OffAzure non-object bodies and NetApp empty body.
+Those checks have specific predicates and controls; none permits assigning all
+1,422 current owner warnings to each production member.
+
+## Function-level coverage
+
+| Swagger behavior                                                        | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Required/default PATCH properties                                       | **Supported source predicate and controls.** TypeSpec tests effective request optionality and any defined default, including falsy/array values. Read/Create-only payload exclusions need a policy decision, not blanket equivalence.                                                                                                                                                                                                                   |
+| Top-level identity exemption in PatchBodyParametersSchema               | **Scoped exemption.** Swagger skips the top-level identity subtree. TypeSpec disables required/default/visibility safety checks there while retaining separate layout/type checks; nested non-root identity fields are not a universal exemption.                                                                                                                                                                                                       |
+| PATCH properties correspond to resource/response layout                 | **Partial.** Uses associated resource, readable 200/201 response or same-route GET fallback; reports missing leaves. Parent/leaf normalization, encoded names and unsupported unions/collections require exact correspondence.                                                                                                                                                                                                                          |
+| Original id/name/type/location and writable provisioningState checks    | **Scoped source predicates.** `isImmutablePath` reserves only root id/name/type/location and `properties.provisioningState`. There is no dedicated systemData prohibition in this rule. Generic lifecycle immutability requires enabled safety traversal and an actual matched resource counterpart without Update visibility. Other reserved-property rules are not this measured member. [Exact production/staging predicates](predicate-scope.json). |
+| Body shape and type compatibility                                       | **Extra source checks, not three-member totals.** Missing/non-object/empty body warnings require a recognized associated ARM resource PATCH. RFC 7396 null/type handling is not a complete JSON Schema constraint solver.                                                                                                                                                                                                                               |
+| Staging whole-schema equality, format/bounds, Record object descendants | **Separately assessed/deferred.** Historical staging member retains 1,314 observations on 487 projects. [Azure/typespec-azure#6445](https://github.com/Azure/typespec-azure/issues/6445) is closed not planned; that status does not establish full original-rule equivalence.                                                                                                                                                                          |
+
+## Notes
+
+- **Count basis:** Saved-schema recovery confirms 623 safety-field plus 60 writable immutable-field groups. Another 46 immutable keys have reference-sibling exemptions requiring a decision; 98 safety occurrences (86 provisional keys) and layout findings remain pending. Exact route/check/field identity differs from 431 raw locations. Swagger bounds `683-981`; TypeSpec bounds `0-1422` because individual rows lack admissible producer/closure binding, not because no local rows exist. Zero is a lower bound, not zero observations. See [recount](report-recount.json).
+- **TypeSpec impact and files:** `114 + 20 = 134` impacted TypeSpec projects; `114 + 8 = 122` Swagger projects, on the 490-project production population. [4,338 unique production snapshot `.tsp` files](report-recount.json), including captured client/back-compat inputs, excluding installed libraries/outside-snapshot imports. Separate historical staging snapshot count is 4,251 on 487 projects. Neither is complete compiler-input closure or a diagnostic-file count.
+- **Percentage:** Not assessed. No complete cross-member normalization, current validity ledger or original-check TypeSpec raw slice.
+- **Difference:** Supported valid-group bound `683 - 1422 .. 981 - 0 = -739 .. +981`; not an exact defect gap.
+- **Raw difference:** Same-policy difference not assessed. The unfiltered bookkeeping difference is `981 - 1422 = -441 = +100 - 541`, with 392 equal project counts. Those opposing unfiltered excesses explain arithmetic only, not a complete semantic classification or original-check comparison.
+- **Population scope:** Production baseline `swagger-arm-20261117-6eeeaa99`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, 490 successful programs. The separate staging supplement is on specs `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`, 487 projects; do not sum populations, missing observations or diagnostic totals.
+- **Revisions and run policy:** Production candidate `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler `1.18.1`, `frozen-reference`, source, target-only with exhaustive suppression capture. Historical consolidation/source/core identities remain in its own summary; matching rule bytes alone does not equate closures.
+- **Measured predicate limit:** Both assessed production and staging sources have the same four reserved roots and `properties.provisioningState` path. A systemData-named property can be subject only to a separately satisfied generic lifecycle condition here; its name alone and another rule's policy supply no measured coverage. [Source-scope receipt](predicate-scope.json).
+- **Validation:** Source/tests inspected; historical 138 cases and prior controls/reviews retained, not rerun. The bounded [named-cache audit](named-cache-audit.json) found 490 successful potential `run-7-presupp` rows. Its own immutable source/core/complete-payload binding is absent; another folder's `run-8` setup manifest cannot certify these outputs. No cache diagnostics imported or new capture. Member attribution/decisions remain incomplete; [Azure/typespec-azure#5875](https://github.com/Azure/typespec-azure/issues/5875) remains relevant, with no fixes or approvals.
+- **Evidence:** [Latest manifest](https://github.com/msyyc/typespec-azure/blob/50e67cd1d5e4a85064822d4977e0257767aee3fc/migration-evidence/tasks/pr5294/runs/wave1-20261216/manifest.json), [historical scoped source/validity analysis](https://github.com/msyyc/typespec-azure/blob/50e67cd1d5e4a85064822d4977e0257767aee3fc/migration-evidence/tasks/pr5294/scoped-assessment.md), [487-project consolidation summary](https://github.com/msyyc/typespec-azure/blob/50e67cd1d5e4a85064822d4977e0257767aee3fc/migration-evidence/tasks/pr5294/runs/20261204-consolidated-4-rules/summary.json), and [canonical tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/test/rules/no-unsafe-patch-body-properties.test.ts). The older combined 2,289 Swagger figure mixes production/staging and is not a current production score.

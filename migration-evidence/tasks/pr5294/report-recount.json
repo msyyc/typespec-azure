@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "pr5294",
+  "sourceEvidenceSha": "50e67cd1d5e4a85064822d4977e0257767aee3fc",
+  "newCorpusUsed": false,
+  "productionOrRuntimeChanges": false,
+  "sourceFileInventory": {
+    "basis": "Unique project-owned .tsp files in retained project-source snapshots; not full compiler imports",
+    "included": "All captured project .tsp inputs, including client/back-compatible and any generated .tsp present in those snapshots",
+    "excluded": "Installed-library files, JSON/example assets and imports outside captured project snapshots",
+    "sharedImports": "No compiler-import closure or outside-snapshot shared-file count inferred",
+    "current": {
+      "specsSha": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "projects": 490,
+      "uniqueFiles": 4338,
+      "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+      "sortedFilePathsSha256": "7afa91351690723dae72a19b675558eeedf41b66ee19fc733bcbdfeddcbd0588",
+      "archiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/2c35e1f6a7139768b03234983ad201d8fefa4d0b/.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json"
+    },
+    "historical": {
+      "specsSha": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+      "projects": 487,
+      "uniqueFiles": 4251,
+      "sortedFilePathsSha256": "4f8ff0edb1cc347ab0964ab30fdda336a4601255c31f92374184a93e8483b303",
+      "archiveSha256": "0904cbd17e24ce076e7969837b85b1f5b3682e5ae25b8805b048fb506e77c1d0",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/317e703b3e380d3b64e0dacb3a2c6fc0651de253/.lintdiff-baselines/swagger-arm-20261026-2cd3c5dd/baseline.json"
+    }
+  },
+  "inputReceipts": [
+    {
+      "path": "runs/20261030-94b316787/manifest.json",
+      "sha256": "25d9b77d3121d35b4d054026ef0ddea097886cc0c3d8bedaee787033d9e4a18c"
+    },
+    {
+      "path": "runs/20261102-8a92389c9/manifest.json",
+      "sha256": "30174e1939c2109bf361651decc0fbf385a0494afa8a03af1e3d98176311a104"
+    },
+    {
+      "path": "runs/20261124-qualified/manifest.json",
+      "sha256": "6ec96796e67cc88ec47d1052f15d5eca8da8b2a6bcd1e2afaa23393b5ba894d2"
+    },
+    {
+      "path": "runs/wave1-20261216/manifest.json",
+      "sha256": "b736dde2b21ceacf16b99e43f54173dce70a15a0468a0260bde1e8080ce55189"
+    }
+  ],
+  "countingWarning": "Observed keys, independently valid groups and raw diagnostics remain separate; this receipt is not an equivalence decision.",
+  "historicalStagingSelectedFamilyRecount": {
+    "population": 487,
+    "swaggerRaw": 1314,
+    "typespecRawSelected": 370,
+    "typespecSourceMessageKeysSelected": 236,
+    "unfilteredOwnerRaw": 1429,
+    "excludedOwnerRaw": 1059,
+    "selectedRawDifference": 944,
+    "swaggerRawPartition": {
+      "overchecks": 1132,
+      "productionOverlap": 148,
+      "constraints": 29,
+      "structuralType": 5
+    }
+  },
+  "independentSwaggerPredicateRecovery": {
+    "PatchBodyParametersSchema": {
+      "summary": {
+        "raw": 721,
+        "predicateTrueOccurrences": 623,
+        "predicateFalseOccurrences": 0,
+        "unresolvedOccurrences": 98,
+        "checkPropertyGroups": 709,
+        "predicateTrueGroups": 623,
+        "predicateFalseOnlyGroups": 0,
+        "unresolvedOnlyGroups": 86
+      },
+      "examples": [
+        {
+          "project": "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts",
+          "path": [
+            "paths",
+            "/providers/Microsoft.Management/managementGroups/{managementGroupName}/providers/Microsoft.AlertsManagement/tenantActivityLogAlerts/{alertRuleName}",
+            "patch",
+            "parameters",
+            "3",
+            "schema",
+            "properties",
+            "properties"
+          ],
+          "message": "Properties of a PATCH request body must not have default value, property:enabled.",
+          "result": {
+            "property": "properties.enabled",
+            "check": "default",
+            "predicate": true,
+            "witnessDocument": "projects/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts/swagger/preview/2023-04-01-preview/TenantActivityLogAlerts.json"
+          },
+          "failedCandidateCount": 0
+        },
+        {
+          "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}",
+            "patch",
+            "parameters",
+            "4",
+            "schema",
+            "properties",
+            "properties"
+          ],
+          "message": "Properties of a PATCH request body must not have default value, property:legacyApi.",
+          "result": {
+            "property": "properties.configurationApi.legacyApi",
+            "check": "default",
+            "predicate": true,
+            "witnessDocument": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json"
+          },
+          "failedCandidateCount": 0
+        }
+      ]
+    },
+    "UnSupportedPatchProperties": {
+      "summary": {
+        "raw": 106,
+        "predicateTrueOccurrences": 60,
+        "predicateFalseOccurrences": 46,
+        "unresolvedOccurrences": 0,
+        "checkPropertyGroups": 106,
+        "predicateTrueGroups": 60,
+        "predicateFalseOnlyGroups": 46,
+        "unresolvedOnlyGroups": 0
+      },
+      "examples": [
+        {
+          "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}",
+            "patch",
+            "parameters",
+            "4"
+          ],
+          "message": "Mark the property \"properties.provisioningState\", specified in the patch operation body, as readOnly or immutable. You could also choose to remove it from the request payload of the Patch operation. This property is not patchable.",
+          "result": {
+            "property": "properties.provisioningState",
+            "check": "immutable",
+            "predicate": false,
+            "readOnly": true,
+            "mutability": null,
+            "referenceSiblingAnnotations": [
+              {
+                "$ref": "#/definitions/ContainerAppProperties"
+              },
+              {
+                "$ref": "#/definitions/ContainerAppProvisioningState",
+                "readOnly": true
+              }
+            ],
+            "witnessDocument": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json"
+          },
+          "failedCandidateCount": 0
+        },
+        {
+          "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/managedEnvironments/{environmentName}",
+            "patch",
+            "parameters",
+            "4"
+          ],
+          "message": "Mark the property \"properties.provisioningState\", specified in the patch operation body, as readOnly or immutable. You could also choose to remove it from the request payload of the Patch operation. This property is not patchable.",
+          "result": {
+            "property": "properties.provisioningState",
+            "check": "immutable",
+            "predicate": false,
+            "readOnly": true,
+            "mutability": null,
+            "referenceSiblingAnnotations": [
+              {
+                "$ref": "#/definitions/ManagedEnvironmentProperties"
+              },
+              {
+                "$ref": "#/definitions/EnvironmentProvisioningState",
+                "readOnly": true
+              }
+            ],
+            "witnessDocument": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json"
+          },
+          "failedCandidateCount": 0
+        }
+      ]
+    }
+  },
+  "manualValidityDisposition": {
+    "requiredDefaultVisibilityConfirmedGroups": 623,
+    "requiredDefaultRawUnresolved": 98,
+    "requiredDefaultProvisionalUnresolvedKeys": 86,
+    "immutableConfirmedGroups": 60,
+    "immutableReferenceAnnotationPendingGroups": 46,
+    "productionSwaggerValidGroupBounds": [
+      683,
+      981
+    ],
+    "qualification": "Exact source/schema predicates establish validity; current TypeSpec targets and cross-member correspondence remain unassessed"
+  },
+  "boundedNamedCacheRecovery": {
+    "path": "named-cache-audit.json",
+    "sha256": "2e806d042f84e42c93258ba194df27e6dffbbc5f9538d8d358dc7a1b2b72ff2d",
+    "individualDiagnosticsImported": false,
+    "missing": "Immutable source/core/worker/complete-loaded-payload binding to the individual output set under the recorded profile"
+  },
+  "completePredicateWitnessLedger": {
+    "path": "predicate-recount.json",
+    "sha256": "69268a4842496004e3e1ad57eca29f0aa696fcd61b4f70d1aef10afa0a7d5add"
+  }
+}
