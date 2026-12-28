@@ -3,6 +3,9 @@
   "projectsAssessed": 490,
   "swaggerRaw": 1187,
   "swaggerGroups": 766,
+  "swaggerConfirmedValidGroups": 751,
+  "swaggerFalsePositiveGroups": 15,
+  "swaggerValidRaw": 1172,
   "nativeUnfilteredConfigured": 145,
   "nativeUnfilteredSuppressed": 519,
   "nativeExcludedUnrelated": 329,
@@ -18,7 +21,7 @@
   "swaggerOnly": 514,
   "nativeOnly": 83,
   "swaggerCauses": {
-    "Legacy marker contract has no direct owner in the three rules": 15,
+    "Reviewer-selected non-LRO marker classification": 15,
     "Library-owned diagnostic target is filtered": 186,
     "Documented void-LRO policy differs from frozen Swagger": 169,
     "POST omitted by registered-resource traversal": 43,
@@ -32,8 +35,9 @@
     "SDK-only scoped customization absent from emitted Swagger": 1
   },
   "swaggerCategories": {
-    "Needs investigation": 184,
-    "Functional issues - TypeSpec": 330
+    "Swagger False positives": 15,
+    "Functional issues - TypeSpec": 330,
+    "Needs investigation": 169
   },
   "nativeCategories": {
     "Outside comparison scope": 20,
@@ -44,8 +48,10 @@
   "rawReconciliation": {
     "matchedComponentDifference": 197,
     "unmatchedSwaggerRaw": 738,
+    "unmatchedSwaggerFalsePositiveRaw": 15,
     "unmatchedNativeRaw": 83
   },
+  "swaggerValidKeyCounterpartPercentage": 33.56,
   "impactedProjectsIncludingSuppressed": 72,
   "perRule": {
     "@azure-tools/typespec-azure-resource-manager/no-empty-post-response": {

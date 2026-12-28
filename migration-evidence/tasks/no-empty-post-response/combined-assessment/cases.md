@@ -310,7 +310,7 @@ All counts refer to the fresh three-rule run, not the historical singleton. The 
 
 ## Legacy marker versus independent source response checks
 
-**Classification:** Needs investigation; 15 grouped Swagger checks / 15 raw observations; zero captured TypeSpec counterparts for these checks.
+**Classification:** Swagger False positives under the explicit 2026-12-28 review decision; 15 grouped Swagger checks / 15 retained raw observations. These keys are excluded from the valid Swagger total and are not credited as TypeSpec matches.
 
 **Exact example key:** `swagger-ec199cd7352f5b9da848`; API `2024-11-01`; `POST /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DomainRegistration/domains/{domainName}/renew`.
 
@@ -361,7 +361,9 @@ All counts refer to the fresh three-rule run, not the historical singleton. The 
 
 **Cause:** the original selector treats 202/legacy options as async and reports a missing literal marker before returning. None of the three assessed rules directly enforces that wire-marker representation. Actual source LRO recognition and a body/status warning are different facts.
 
-**Coverage/action:** no direct same-check counterpart; source-metadata/emitter or policy disposition remains required. Do not replace the marker finding with an unrelated warning at the same route.
+**Review decision:** for this assessment, the reviewer rejects inferring an LRO marker requirement from 202 alone when the captured source has no recognized LRO. The [decision and exact 15-key membership](adjudications.json) classify these findings as Swagger false positives, reducing the valid Swagger count from 766 to 751. This is the selected report policy, not newly verified deployed-API behavior. The original function still selects the async branch from 202/true-marker/options; it does not simply enter that branch whenever the synchronous set fails.
+
+**Coverage/action:** no new TypeSpec marker check is required for these false-positive findings under the review decision. Keep all original Swagger observations and the source/modeling limits. Independent valid body/status warnings on the same operation remain unchanged; do not turn them into marker matches or declare the whole response contract compliant.
 
 <a id="independent-response-checks"></a>
 

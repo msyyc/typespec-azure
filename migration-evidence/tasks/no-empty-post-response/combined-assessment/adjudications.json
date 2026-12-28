@@ -14,5 +14,39 @@
         "limit": "This specific SDK-only source operation is outside the emitted comparison, not a heuristic exclusion of client.tsp or all inherited operations. Its source-policy diagnostic remains in scoped source totals."
       }
     }
+  ],
+  "swaggerOverrides": [
+    {
+      "ids": [
+        "swagger-7a19cf640b79f03d31e1",
+        "swagger-527e619cefdd09ed1d4d",
+        "swagger-6d31643495520ec045b9",
+        "swagger-ec199cd7352f5b9da848",
+        "swagger-19dd1a7d6028eeea476c",
+        "swagger-dc52586e88650ae6c2d0",
+        "swagger-f385814d6e975723b2fe",
+        "swagger-f5bf4edf24c1b0299521",
+        "swagger-18310aa5892e3f2b41f3",
+        "swagger-556ab37611eed68cc6f4",
+        "swagger-5fecd93b0918fdc891fa",
+        "swagger-53c057d4a6238c1a829a",
+        "swagger-b56991f0182d079bc8f0",
+        "swagger-c95143b4860d252916f0",
+        "swagger-7b16ea0d4e0e2ea63676"
+      ],
+      "check": "async-marker",
+      "category": "Swagger False positives",
+      "cause": "Reviewer-selected non-LRO marker classification",
+      "sourceLroRecognized": false,
+      "evidence": {
+        "authority": "Explicit user/reviewer classification decision in this analysis",
+        "date": "2026-12-28",
+        "instruction": "Let us treat it as false-positives and update migration.md",
+        "decision": "For this report, a declared202withoutrecognizedsourceLROdoesnotjustifythelegacyrequired-markerdiagnosis. Classify the15explicitlistedmarkerkeysasSwaggerfalsepositives.",
+        "scope": "Only these15legacy-markerkeys;do not change169void-LROcontractcases,otherbody/statuswarnings,rawobservationsoractualcapturedexecution.",
+        "limitation": "This is an explicit report-adjudication policy,not newly verified deployed-service behavior or universal retirement of the Swagger202selector. The original implementation selects async from202/true-marker/options,not merely failure to match a synchronous set.",
+        "witness": "https://github.com/msyyc/typespec-azure/blob/321c9e0ccf3e1895140edd3729db73caf416070f/migration-evidence/tasks/no-empty-post-response/combined-assessment/cases.md#legacy-marker"
+      }
+    }
   ]
 }

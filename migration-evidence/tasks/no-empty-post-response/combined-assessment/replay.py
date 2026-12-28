@@ -218,6 +218,30 @@ for case in cases:
         row["category"], row["cause"] = category, cause
     swagger_rows.append(row)
 
+reviewed_ids = set()
+swagger_by_id = {row["id"]: row for row in swagger_rows}
+for decision in decisions.get("swaggerOverrides", []):
+    assert decision["check"] == "async-marker", "This review override is scoped to the legacy marker check."
+    assert decision["category"] == "Swagger False positives"
+    assert decision["sourceLroRecognized"] is False
+    assert isinstance(decision["evidence"], dict) and decision["evidence"].get("authority")
+    assert isinstance(decision["ids"], list) and decision["ids"]
+    for identifier in decision["ids"]:
+        assert identifier not in reviewed_ids, "Duplicate reviewer classification."
+        reviewed_ids.add(identifier)
+        row = swagger_by_id[identifier]
+        assert row["canonicalCheck"] == decision["check"] and not row["matches"]
+        source_ids = row["sourceOperations"]
+        assert source_ids and all(
+            states[row["project"]]["operations"][source_id]["lroRecognized"] is False
+            for source_id in source_ids
+        ), "The frozen source witness does not satisfy this decision's scope."
+        row["originalValidity"] = row["validity"]
+        row["validity"] = "reviewer-classified-false-positive"
+        row["category"] = decision["category"]
+        row["cause"] = decision["cause"]
+        row["classificationEvidence"] = decision["evidence"]
+
 document_cache = {}
 
 
@@ -318,6 +342,14 @@ summary = {
     "executionScope": execution["status"],
     "projectsAssessed": len(states),
     "swaggerRaw": swagger_raw, "swaggerGroups": len(swagger_rows),
+    "swaggerConfirmedValidGroups": sum(
+        row["validity"] != "reviewer-classified-false-positive" for row in swagger_rows
+    ),
+    "swaggerFalsePositiveGroups": len(reviewed_ids),
+    "swaggerValidRaw": sum(
+        len(row["rawOrdinals"]) for row in swagger_rows
+        if row["validity"] != "reviewer-classified-false-positive"
+    ),
     "nativeUnfilteredConfigured": raw_totals["configured"],
     "nativeUnfilteredSuppressed": raw_totals["suppressed"],
     "nativeExcludedUnrelated": len(excluded),
@@ -338,6 +370,10 @@ summary = {
     "rawReconciliation": {
         "matchedComponentDifference": paired_raw_difference,
         "unmatchedSwaggerRaw": sum(len(x["rawOrdinals"]) for x in unmatched_s),
+        "unmatchedSwaggerFalsePositiveRaw": sum(
+            len(row["rawOrdinals"]) for row in unmatched_s
+            if row["validity"] == "reviewer-classified-false-positive"
+        ),
         "unmatchedNativeRaw": sum(x["rawCount"] for x in unmatched_n),
     },
 }
@@ -345,6 +381,10 @@ result = {
     "summary": summary, "swagger": swagger_rows, "typeSpec": list(groups.values()),
     "edges": edges, "components": list(components.values()), "excludedNative": excluded,
 }
+summary["swaggerValidKeyCounterpartPercentage"] = (
+    round(summary["matchedSwaggerKeys"] / summary["swaggerConfirmedValidGroups"] * 100, 2)
+    if summary["swaggerConfirmedValidGroups"] else None
+)
 project_rows = []
 per_rule = collections.defaultdict(collections.Counter)
 projection_errors = []
@@ -366,6 +406,12 @@ for project, state in states.items():
     project_rows.append({
         "project": project, "swaggerRaw": sraw, "typeSpecScopedRaw": nraw,
         "swaggerGroups": len(source_rows), "typeSpecGroups": len(target_rows),
+        "swaggerValidGroups": sum(
+            row["validity"] != "reviewer-classified-false-positive" for row in source_rows
+        ),
+        "swaggerFalsePositiveGroups": sum(
+            row["validity"] == "reviewer-classified-false-positive" for row in source_rows
+        ),
         "configuredUnfiltered": len(state["result"]["rawDiagnostics"]),
         "suppressedUnfiltered": len(state["result"]["suppressedDiagnostics"]),
         "signedSwaggerMinusTypeSpec": sraw - nraw,

@@ -403,6 +403,20 @@
   "independentDataChecks": "independent-checks.json",
   "workflowIdentity": "workflow.json",
   "reviewedValidity": "validity-policy.json",
-  "versionedReplaySha256": "4c5a336a3da7d7011aba488d25a6cbed758a5ea4137f71c2706a7696597a189b",
-  "freshPublicCheckoutReplay": "public-replay.json"
+  "versionedReplaySha256": "52b8d3758be76bd20f37d210832d2d0c71fbcae7f05d4b4c8511aec443de7310",
+  "currentReviewerDecision": {
+    "date": "2026-12-28",
+    "swaggerFalsePositiveGroups": 15,
+    "validSwaggerGroups": 751,
+    "source": "adjudications.json",
+    "method": "Replay saved public observations only; no linter or compiler execution.",
+    "regressions": "Scoped marker override preserves observations; other checks and recognized-LRO witnesses cannot be reclassified; missing completed payloads still fail closed."
+  },
+  "historicalFreshPublicCheckoutReplayBeforeMarkerDecision": "public-replay.json",
+  "currentMarkerClassificationChecks": "marker-review-check.json",
+  "currentMarkerClassificationRegressionTests": {
+    "passed": 4,
+    "suite": "test_replay.py",
+    "scope": "Report replay only; no native rule or corpus rerun."
+  }
 }

@@ -73,7 +73,8 @@ python -X utf8 combined-assessment\replay.py `
 Both archive layouts must be supplied. The replay rejects missing/failed
 completed-run payloads and incomplete populations, retains every independent
 check, and compares the complete regenerated metrics with `summary.json`.
-Expected results include 490 projects, 766 Swagger keys, 335 scoped TypeSpec
+Expected results include 490 projects, 766 observed Swagger keys (751 valid and
+15 reviewer-classified false positives), 335 scoped TypeSpec
 groups (279 confirmed valid; 56 contract-pending), 252 exact pairs and raw difference 852. Do not pass
 `--allow-incomplete` for a publication/recovery pass.
 
@@ -82,11 +83,13 @@ also preserves its capture-time analysis draft; that earlier policy reading is
 not the current validity adjudication. This review changes no captured
 diagnostic, source target or correspondence edge.
 
-The adjudication file records one source-owner decision: the SDK-only C# scoped
-DeploymentStacks operation. It is not a heuristic exclusion of SDK files or
-copied diagnostic positions. The other classifications follow the declared
-check/contract criteria and captured semantic facts; they do not approve policy
-retirement or migration acceptance.
+The adjudication file records the SDK-only C# scoped DeploymentStacks
+source-owner decision and the explicit reviewer classification of 15 exact
+legacy-marker keys as Swagger false positives. Replay requires those marker
+keys to be unmatched and to have the recorded source-non-LRO witness; it cannot
+silently classify other checks. This is not a heuristic SDK/file exclusion,
+newly verified deployed-service behavior, or general policy retirement.
+The 252 matching edges and original raw diagnostic counts are unchanged.
 
 ## Optional fresh execution
 

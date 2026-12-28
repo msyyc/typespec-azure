@@ -1,5 +1,10 @@
 {
-  "revision": "reviewed-contract-validity-v2",
+  "revision": "reviewer-marker-validity-v3",
+  "observedSwaggerGroups": 766,
+  "validSwaggerGroups": 751,
+  "reviewerClassifiedSwaggerFalsePositiveGroups": 15,
+  "markerDecision": "The explicit 2026-12-28 reviewer request classifies the 15 exact source-non-LRO legacy-marker keys as Swagger false positives for this report. A 202 response alone is not sufficient for their required-marker diagnosis under the selected comparison policy.",
+  "markerDecisionScope": "adjudications.json contains exact member IDs, the instruction and required source witness. This is report adjudication, not newly verified deployed-service behavior, automatic future classification, or retirement of other original-rule checks.",
   "observedNativeGroups": 335,
   "confirmedNativeGroups": 279,
   "contractPendingGroups": 56,
@@ -7,7 +12,7 @@
   "pendingSourcePopulationGroups": 6,
   "predicate": "All pending groups have recognized source LRO metadata and202+204+default; actual predicate/report capture is established.",
   "conflict": "Frozen Swagger permits the combination; TypeSpec documentation/implementation reject204. The source compatibility suppression cites the opposing guideline. The historical2024void-LROcomment explains intent but does not establish current governing authority for all assessed APIs.",
-  "decision": "Keep validity pending until ARM/API requirement authority is confirmed; do not infer valid/false-positive status from code, a conflicting document, or a historical comment.",
   "unchanged": "No raw observation, source target, source/selected identity, captured/suppressed warning, correspondence edge or population count changed.",
-  "replay": "Use versioned replay.py and this expected summary, not the immutable capture-time analysis draft."
+  "replay": "Use versioned replay.py and this expected summary, not the immutable capture-time analysis draft.",
+  "nativeStatusDecision": "Keep validity pending until ARM/API requirement authority is confirmed; do not infer valid/false-positive status from code, a conflicting document, or a historical comment."
 }
