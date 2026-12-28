@@ -1,44 +1,75 @@
-# LroWithOriginalUriAsFinalState migration
+# Migration report: `LroWithOriginalUriAsFinalState`
 
-## 1. Scope
+## Scope
 
-The TypeSpec diagnostic `@azure-tools/typespec-azure-core/no-operation-at-original-uri` (alongside `@azure-tools/typespec-azure-core/invalid-final-state`) is assessed against Swagger linter [`LroWithOriginalUriAsFinalState`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/lro-with-original-uri-as-final-state.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [LroWithOriginalUriAsFinalState](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts), [sibling-GET function](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/lro-original-uri.ts).
+- **TypeSpec rules:** [no-operation-at-original-uri](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/lro-helpers.ts#L480-L497), [invalid-final-state](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/state/final-state.ts#L40-L48).
+- **Implementation PR:**
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`0` configured + `1` suppressed = `1`; `0` unmatched configured findings).
+## Coverage
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |              0 |               1 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
+|                              0 |                               1 | Not applicable |                          1 |               4,338 |
 
-**Assessed coverage:** All **490 / 490** projects were evaluated (`489 / 490` equal at `0`; `0` Swagger-only; `1` TypeSpec-only). Because Swagger has `0` positive corpus hits, recall and semantic boundaries are verified directly by source inspection (`packages/typespec-azure-core/src/lro-helpers.ts:478-491`, `state/final-state.ts:39-48`) and 4 executed synthetic controls in section 4.
+The one valid TypeSpec source-policy finding is an explicit **POST**, outside the original Swagger rule's PUT/PATCH/DELETE selector. Zero Swagger positives cannot measure recall or establish full semantic coverage.
 
-**Analysis:** Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` without a sibling `GET` is caught by `no-operation-at-original-uri` (`Control 2`), and `@useFinalStateVia("original-uri")` on `DELETE` is rejected upfront by `invalid-final-state` (`Control 3` — correcting the prior report's inaccurate `DELETE` attribution). Three real boundaries remain documented with no code change planned (`0` Swagger hits across 490 ARM specs): implicit/computed `original-uri` resource `PUT`s without `@useFinalStateVia` (`Control 4`), raw `@TypeSpec.OpenAPI.extension` overrides, and `--no-emit` invocations where no enabled `resource-manager` rule calls `getLroMetadata` on `PUT`/`PATCH`. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+Groups are project/operation/explicit-original-URI sibling-GET checks.
 
-Both columns use the section 2 source scope and exhaustive pre-suppression policy.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                              |
+| -------------------------------- | ------: | -------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       0 |        0 | The captured POST is outside the original selector; there is no observed comparable overlap. Zero is not a recall result.                                                                |
+| Swagger False positives          |       0 |        - | No captured original Swagger observations.                                                                                                                                               |
+| TypeSpec False Positives         |       - |        0 | The explicit POST has no sibling GET and violates the TypeSpec explicit-original-URI requirement; suppression does not make it invalid.                                                  |
+| Functional issues                |       0 |        0 | No captured original-rule finding exposes the documented implicit/raw-extension gaps. Source-proven missing branches remain in Function-level coverage, not invented corpus case counts. |
+| TypeSpec Improvements            |       - |        0 | No extra finding inside the original PUT/PATCH/DELETE comparison; the observed POST is classified outside scope.                                                                         |
+| Grouped cases (all observations) |       0 |        1 | Zero Swagger groups; one TypeSpec-only POST source-policy group.                                                                                                                         |
+| Raw diagnostics                  |       0 |        1 | TypeSpec 0 configured + 1 captured suppressed at AlertsAPI `routes.tsp:55`. This is not a configured-zero compliance result.                                                             |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Source-only / suppressed explicit `@useFinalStateVia("original-uri")` finding](evidence-details.md#detailed-causal-notes-and-witnesses) | 0 | 1 | `1` TypeSpec-only finding captured via pre-suppression (`0` Swagger hits in the frozen corpus). **Coverage status:** covered for explicit `@useFinalStateVia("original-uri")`. **Proposed action:** retain current check; accept documented implicit-`PUT` and `--no-emit` boundaries with no code change planned. |
+Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
 
-**Raw-count reconciliation:** **`0 - 1 = -1`** (`489 / 490` projects equal at `0`; Swagger-higher excess `0`; TypeSpec-higher excess `1`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
+## One-sided cases
 
-## 4. Function-level coverage
+There are **0 Swagger-only**, **1 TypeSpec-only** and **0 shared** observed groups.
 
-Verified against `packages/typespec-azure-core/src/lro-helpers.ts:478-491, 688, 730, 1074`, `state/final-state.ts:39-48`, and 4 executed synthetic controls on `@azure-tools/typespec-azure-core` (`216ccf8e69`):
+| Disposition                                                                                                                                                   | Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                                                                   |            0 |             0 |
+| **TypeSpec False Positives**                                                                                                                                  |            0 |             0 |
+| **Functional issues - Swagger**                                                                                                                               |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                                                              |            0 |             0 |
+| **TypeSpec Improvements**                                                                                                                                     |            0 |             0 |
+| **Needs investigation**                                                                                                                                       |            0 |             0 |
+| **Outside comparison scope**                                                                                                                                  |            0 |             1 |
+| &nbsp;&nbsp;Explicit POST original-URI override, outside PUT/PATCH/DELETE selector; [source witness](evidence-details.md#detailed-causal-notes-and-witnesses) |            0 |             1 |
+| **Total (unique observed cases)**                                                                                                                             |        **0** |         **1** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` with sibling `GET` at the same path | Compliant (`0` warnings) | Control 1 (`@put @pollingOperation(poll) @useFinalStateVia("original-uri")` with sibling `@get`) emits `0` diagnostics. |
-| Explicit `@useFinalStateVia("original-uri")` on `PUT`/`PATCH` without sibling `GET` | Covered (`no-operation-at-original-uri`) | Control 2 emits `@azure-tools/typespec-azure-core/no-operation-at-original-uri` (`lro-helpers.ts:482`). |
-| Explicit `@useFinalStateVia("original-uri")` on `DELETE` | Rejected upfront (`invalid-final-state`) | Control 3 emits `@azure-tools/typespec-azure-core/invalid-final-state` (`state/final-state.ts:39-48`: `original-uri` is restricted to `PUT`/`PATCH`/`POST`); `no-operation-at-original-uri` itself does not fire on `DELETE`. |
-| Implicit/computed `original-uri` on LRO resource `PUT` without `@useFinalStateVia` and without sibling `GET` | Missing Swagger scope (accepted boundary) | Control 4 (`@put @pollingOperation(poll)` without `@useFinalStateVia` and without sibling `@get`) emits `0` diagnostics because `lro-helpers.ts:482` checks `finalStateOverride` only, even though `typespec-autorest` (`openapi.ts:643-654`) can emit `final-state-via: original-uri` on resource PUTs; raw `@extension("x-ms-long-running-operation-options", ...)` is also uncovered, and no enabled `resource-manager` rule invokes `getLroMetadata` on `PUT`/`PATCH` under `--no-emit`. |
+Security AlertsAPI's `simulate` uses `@post @useFinalStateVia("original-uri")` at `routes.tsp:55`; its authored suppression is at line 50. The saved Swagger selector only visits PUT/PATCH/DELETE. The TypeSpec explicit-override branch requires a sibling GET and therefore produces the captured suppressed warning. Preserve the valid source-policy finding without calling it an original-rule match.
 
-## NOTES
+_Comparison limits (non-additive):_ implicit/computed original-uri PUTs, raw OpenAPI overrides and invocations that never resolve `getLroMetadata` remain missing execution/semantic branches. The old phrase “accepted boundary” had no policy-approval evidence and is not retained as approval.
 
-- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json), [`runs/batch-20261215/manifest.json`](runs/batch-20261215/manifest.json).
-- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); 4 synthetic `@azure-tools/typespec-azure-core` controls executed directly against built package.
+## Function-level coverage
+
+| Swagger behavior                                                       | TypeSpec outcome and limit                                                                                                                                                                                                                  |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Explicit original-uri on PUT/PATCH without sibling GET                 | **Predicate covered when metadata resolves** — source tests both final state and explicit override before querying the actual same-path GET. Recorded synthetic compliant/violating controls support this narrow branch, not corpus recall. |
+| Explicit original-uri with sibling GET                                 | **Compliant branch** — actual [protocol tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/test/lro-protocol.test.ts) test sibling presence/absence.                 |
+| Explicit original-uri DELETE                                           | **Rejected upstream by `invalid-final-state`** — actual source permits only PUT/PATCH/POST. Do not attribute DELETE to `no-operation-at-original-uri`.                                                                                      |
+| Implicit/computed original-uri PUT without an explicit override        | **Missing original check scope** — helper requires `finalStateOverride === originalUri`; emitted original-uri alone can be insufficient. No captured original positive measures this branch.                                                |
+| Raw OpenAPI options or `--no-emit` without a metadata-resolving caller | **Not covered by this invocation path** — neither raw extension parsing nor unconditional lint activation exists here. These remain gaps/limits, not approved retirement.                                                                   |
+
+## Notes
+
+- **Count basis:** zero valid original observations and one independently valid TypeSpec explicit-POST source finding; the comparable original scope has zero findings on both sides.
+- **TypeSpec impact and files:** one compiling project emits a captured suppressed diagnostic out of 490 assessed. The shared baseline `_meta.json` inventory supplies 4,338 unique project-source snapshot `.tsp` paths across all 490 inputs. Shared imports count only if present in snapshots; installed/generated libraries are excluded. This is not an exhaustive compiler-import closure.
+- **Percentage:** not applicable: the valid original Swagger denominator is zero. Four historically reported synthetic controls do not turn this into 100% corpus recall.
+- **Difference:** 0 − 1 = −1 valid grouped source-policy findings; in the original PUT/PATCH/DELETE scope it is 0 − 0 = 0.
+- **Raw difference:** 0 − 1 = −1 including the captured suppressed POST; Swagger-higher 0, TypeSpec-higher 1; 489/490 project raw counts equal. [Captured accounting](runs/batch-20261215/coverage.json).
+- **Population scope:** recorded 490/490 ARM projects, zero failures/exclusions; production baseline `swagger-arm-20261117-6eeeaa99`, not staging or whole data-plane coverage.
+- **Revisions and run policy:** assessed source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. [Manifest](runs/batch-20261215/manifest.json) retains source/target-only/frozen-reference/exhaustive suppression policy. No new corpus or control was run.
+- **Validation:** historical report records four synthetic controls; source/protocol tests were inspected at the assessed revision. The retained report does not include four standalone execution receipts, so this refresh does not upgrade them to independently rerun gates. Missing original branches require guideline/owner decisions and question-driven controls before any full equivalence claim.
+- **Evidence:** [provenance and exact POST witness](evidence-details.md), [deterministic refresh recount](report-refresh-counts.json). No implementation/enablement PR or policy approval is invented.

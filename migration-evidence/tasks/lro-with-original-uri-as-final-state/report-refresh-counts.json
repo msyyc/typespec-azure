@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Compact deterministic saved-data report recount; no new corpus, emission, linter/control execution or acceptance decision.",
+  "reportId": "lro-with-original-uri-as-final-state",
+  "sourceReportSha": "e8e9e601c48ef5a4e1ed15976a159139c5cd9f39",
+  "assessedSourceSha": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "countScope": "original PUT/PATCH/DELETE has zero observations; one valid explicit POST source-policy finding outside original selector",
+  "independentValidTotalsOrBounds": {
+    "swagger": 0,
+    "typespec": 1
+  },
+  "captureReference": "runs/batch-20261215",
+  "recoveredCounts": {
+    "swaggerRaw": 0,
+    "typespecConfigured": 0,
+    "typespecSuppressed": 1,
+    "rawDifference": -1
+  },
+  "limitations": [
+    "no positive Swagger denominator",
+    "POST source finding is outside original selector",
+    "implicit computed original-uri/raw extension/no-emit resolver boundaries remain missing/unapproved",
+    "historical four synthetic controls lack individual execution receipts in report tree"
+  ],
+  "inputInventory": {
+    "count": 4338,
+    "projects": 490,
+    "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "sortedPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "source": "dataset/_meta.json projects[].typespecFiles in the immutable shared baseline",
+    "scope": "Unique .tsp project-source snapshot paths across all 490 inputs, not installed/generated libraries or exhaustive compiler imports.",
+    "baselineArchiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archiveUrl": "https://github.com/msyyc/azure-rest-api-specs/releases/download/swagger-lint-baseline-20261117-6eeeaa99/swagger-arm-20261117-6eeeaa99.tar.gz"
+  }
+}
