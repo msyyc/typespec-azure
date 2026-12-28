@@ -1,37 +1,74 @@
-# CollectionObjectPropertiesNaming migration
+# Migration report: `CollectionObjectPropertiesNaming`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/list-response-envelope` (`valueArray`) is assessed against Swagger linter [`CollectionObjectPropertiesNaming`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/collection-object-properties-naming.md). Member of [list-response-envelope migration](../../migration.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`CollectionObjectPropertiesNaming`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/collection-object-properties-naming.md).
+- **TypeSpec rules:** [`list-response-envelope`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/list-response-envelope.ts), `valueArray` family.
+- **Implementation PR:** [Azure/typespec-azure#5582](https://github.com/Azure/typespec-azure/pull/5582)
 
-All **490 / 490** frozen ARM projects were assessed against baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture. The Swagger linter reports **3** findings across **2** projects (`MachineLearningServices`, `AppService`), and `list-response-envelope` (`valueArray`: *"Collection responses must declare a 'value' property of array type."*) directly matches all **3** alongside **4** broader `@list` findings (`AzureArcData` `2`, `Bulkactions` `2`) within the shared `612` total.
+Member of the [list envelope group](../../migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |              3 |               7 |
+## Coverage
 
-**Assessed coverage:** **2 / 2 (100.0%)** project overlap and **3 / 3 (100.0%)** exact defect-level match (`MachineLearningServices/models.tsp:4571` for `Compute_ListNodes`; `AppService/models.tsp:14838` × 2 for `WorkflowRunActions_ListExpressionTraces` and `WorkflowRunActionRepetitions_ListExpressionTraces`).
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                        Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | --------------------------------: | -------------------------: | ------------------: |
+|                              3 |                               7 | 100% (array-check context recall) |                          4 |                4338 |
 
-**Analysis:** `valueArray` catches 100% of Swagger observations and additionally catches `@list` operations whose `operationId` does not match Swagger's `/.+_List([^_]*)$/` regex. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+The common unit is `(project, operation, 200 value-array check)`, preserving two
+AppService operations even when they share a source property location.
 
-TypeSpec counts isolate the `valueArray` check (`7` across `4` projects) from unrelated `invalidEnvelope`/`missingList` messages in the shared rule.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                    |
+| -------------------------------- | ------: | -------: | -------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       3 |        3 | Compute_ListNodes and both AppService expression-trace operations have the same invalid array-value check.     |
+| Swagger False positives          |       0 |        - | No invalid baseline check identified.                                                                          |
+| TypeSpec False Positives         |       - |        0 | All seven documented operation/check contexts have invalid array value.                                        |
+| Functional issues                |       0 |        0 | No required baseline check missing in these contexts.                                                          |
+| TypeSpec Improvements            |       - |        4 | AzureArcData and Bulkactions each add two actual list-operation checks outside Swagger's operationId selector. |
+| Grouped cases (all observations) |       3 |        7 | Exact operation/check groups, not source-location deduplication.                                               |
+| Raw diagnostics                  |       3 |        7 | Same-family subset only; other 605 owner warnings are excluded.                                                |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Broader `@list` operations without `_List*` `operationId` (`AzureArcData`, `Bulkactions`)](../../migration.md#3-why-diagnostic-counts-differ) | 0 | 4 | `AzureArcData` (`models.tsp:4068, 4135`, `2`) and `Bulkactions` (`models.tsp:934`, `bulkCreate.tsp:198`, `2`) use `@list` without matching Swagger's `/.+_List([^_]*)$/` regex. **Coverage status:** stricter TypeSpec semantic check. **Proposed action:** retain current check. |
+Matching grouped totals do not imply parity beyond the proven operation/check scope.
 
-**Raw-count reconciliation:** **`3 - 7 = 0 - 4 = -4`** (`3` matched 1:1 in `MachineLearningServices` and `AppService`; `-4` broader TypeSpec `@list` catches; `0` unresolved residual).
+## One-sided cases
 
-## 4. Function-level coverage
+| Disposition                                                                     | Swagger-only |                           TypeSpec-only |
+| ------------------------------------------------------------------------------- | -----------: | --------------------------------------: |
+| **Swagger False positives**                                                     |            0 |                                       0 |
+| **TypeSpec False Positives**                                                    |            0 |                                       0 |
+| **Functional issues - Swagger**                                                 |            0 |                                       0 |
+| **Functional issues - TypeSpec**                                                |            0 |                                       0 |
+| **TypeSpec Improvements**                                                       |            0 |                                       4 |
+| &nbsp;&nbsp;Source @list operations do not match the Swagger operationId suffix |            0 | [4](../../migration.md#one-sided-cases) |
+| **Needs investigation**                                                         |            0 |                                       0 |
+| **Outside comparison scope**                                                    |            0 |                                       0 |
+| **Total (unique observed cases)**                                               |        **0** |                                   **4** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Pageable GET/POST `200` schema declares an array `value` property | Covered | Direct `3 / 3` defect-level match (`MachineLearningServices/models.tsp:4571`, `AppService/models.tsp:14838` × 2) plus `4` broader `@list` findings. |
+MachineLearningServices `models.tsp:4571` supplies Compute_ListNodes. AppService
+`models.tsp:14838` is used by WorkflowRunActions_ListExpressionTraces and
+WorkflowRunActionRepetitions_ListExpressionTraces. They are three checks, not two
+locations. AzureArcData `models.tsp:4068,4135` and Bulkactions
+`models.tsp:934`/`bulkCreate.tsp:198` supply the four broader checks.
 
-## NOTES
+## Function-level coverage
 
-- **Inputs:** Shared 490/490 pre-suppression assessment on `216ccf8e69` / `6eeeaa99` — see [umbrella NOTES](../../migration.md#notes).
+| Swagger behavior                        | TypeSpec outcome and limit                                                                                                                                       |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pageable GET/POST 200 value is an array | **Covered in the documented contexts.** Source `valueArray` requires a model array at the JSON `value` field; canonical violating/compliant list controls exist. |
+| OperationId ending in _List suffix      | **Broader TypeSpec selector.** Actual `@list` supplies semantic list identity, so four valid additional checks do not satisfy the original name regex.           |
+| Missing/non-model bodies and variants   | **Source controls exist.** Not added as extra corpus cases without observed evidence.                                                                            |
+
+## Notes
+
+- **Count basis:** Three valid baseline and seven valid source operation/check groups; no location-only collapse.
+- **TypeSpec impact and files:** Four impacted family projects; [4,338 snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Proposed array-check recall `3 / (3 + 0) = 100%`, not whole three-member group recall. With fewer than five baseline cases, canonical violating/compliant controls remain necessary.
+- **Difference:** Valid groups `3 - 7 = -4`.
+- **Raw difference:** `3 - 7 = -4`; all four additions are independently documented.
+- **Population scope:** Same 490 successful ARM programs and selected-version/source limits as the group.
+- **Revisions and run policy:** Same frozen candidate/core/specs; seven configured plus zero suppressed valueArray warnings.
+- **Validation:** Source/tests and published exact contexts inspected, not rerun. The [named-cache check](../../named-cache-audit.json) does not add source-current or better-attested raw evidence; potential local rows lack complete producer binding and were not imported. The published three/seven check subtotal remains unchanged, with no blanket acceptance.
+- **Evidence:** [Group receipts/source/family ledger](../../migration.md#notes); separate [Azure/typespec-azure#6044](https://github.com/Azure/typespec-azure/pull/6044) is not included.

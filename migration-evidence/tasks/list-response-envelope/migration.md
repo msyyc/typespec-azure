@@ -1,45 +1,109 @@
-# List response envelope migration
+# Migration report: list response envelopes
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/list-response-envelope` is assessed against Swagger linters [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/get-collection-only-has-value-and-next-link.md), [`XmsPageableForListCalls`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/xms-pageable-for-list-calls.md), and [`CollectionObjectPropertiesNaming`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/collection-object-properties-naming.md). Original migration linter PRs: [Azure/typespec-azure#5358](https://github.com/Azure/typespec-azure/pull/5358), [Azure/typespec-azure#5379](https://github.com/Azure/typespec-azure/pull/5379), and [Azure/typespec-azure#5582](https://github.com/Azure/typespec-azure/pull/5582).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/get-collection-only-has-value-and-next-link.md), [`XmsPageableForListCalls`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/xms-pageable-for-list-calls.md), [`CollectionObjectPropertiesNaming`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/collection-object-properties-naming.md).
+- **TypeSpec rules:** [`list-response-envelope`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/list-response-envelope.ts).
+- **Implementation PR:** [Azure/typespec-azure#5358](https://github.com/Azure/typespec-azure/pull/5358)
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are combined individual occurrences across the three mapped Swagger linters (`436` `GetCollectionOnlyHasValueAndNextLink` + `461` `XmsPageableForListCalls` + `3` `CollectionObjectPropertiesNaming` = `900`) versus `list-response-envelope` (`612` configured + `0` suppressed = `612`; exhaustive pre-suppression capture across all 490 programs with `0` unmatched configured findings).
+Members: [envelope](members/GetCollectionOnlyHasValueAndNextLink/migration.md),
+[pageability](members/XmsPageableForListCalls/migration.md), [value array](members/CollectionObjectPropertiesNaming/migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            900 |             612 |
+## Coverage
 
-**Assessed coverage:** **79 / 82 (96.3%)** raw Swagger project overlap (`3` Swagger-only projects; `3` TypeSpec-only projects; `473 / 490` equal). Source inspection confirms all `32` findings across the `3` Swagger-only projects are Swagger linter false positives or external-file references, giving **79 / 79 (100.0%)** project overlap on genuine ARM violations and **3 / 3 (100.0%)** exact defect-level match on `CollectionObjectPropertiesNaming`. Per-member assessments are recorded in [GetCollectionOnlyHasValueAndNextLink](members/GetCollectionOnlyHasValueAndNextLink/migration.md), [XmsPageableForListCalls](members/XmsPageableForListCalls/migration.md), and [CollectionObjectPropertiesNaming](members/CollectionObjectPropertiesNaming/migration.md). Exact cross-member comparable-defect normalization remains unassessed.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                        283-562 |                           7-612 | Not assessed |                         82 |                4338 |
 
-**Analysis:** Multi-file Swagger duplication in `Network` (`+308`) and verified Swagger false positives (`+32`) explain the entire Swagger-higher excess (`+340`), while TypeSpec checks broader `@list` and client-scope operations (`-52`). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+Original member JSON-path keys and source warnings require check-specific
+normalization. Envelope shape, missing `@list`, array `value`, and paging metadata
+are distinct predicates, even at one location. Retained-schema recovery independently
+confirms 283 valid envelope member keys, 276 pageability member keys and three
+array checks. Complete cross-member group normalization remains bounded, not
+inferred from shared projects. TypeSpec has seven confirmed array checks.
 
-Both columns use the section 2 combined three-member scope and exhaustive pre-suppression policy. Grouped Swagger counts show **file-independent JSONPaths** (`raw / file-independent`).
+| Comparison                       | Swagger |     TypeSpec | Explanation                                                                                                                                                                                                                                                   |
+| -------------------------------- | ------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       3 |            3 | Proven array-check subtotal: Compute_ListNodes and two AppService expression-trace operations. Other member correspondence is not inferred from 79 shared projects.                                                                                           |
+| Swagger False positives          |      28 |            - | Confirmed inherited-envelope false positives only. Two sibling-document member keys are genuine violations; their comparison applicability is pending, not a validity exclusion.                                                                              |
+| TypeSpec False Positives         |       - |            0 | Zero confirmed subtotal, not complete validity of all 612 warnings.                                                                                                                                                                                           |
+| Functional issues                |       0 |            0 | No confirmed affected-group subtotal. The two valid Pricings_List member keys still need source/comparison-scope attribution; they are not false positives or confirmed TypeSpec functional gaps. `/operations` and default-suffix boundaries remain limited. |
+| TypeSpec Improvements            |       - |            4 | Four confirmed array checks on broader `@list` operations in AzureArcData/Bulkactions. Additional source/pageability groups are pending, not added as 52 improvements.                                                                                        |
+| Grouped cases (all observations) |     590 | Not assessed | 311 envelope + 276 pageability + three array member keys. Overlapping members need normalization; 509 TypeSpec locations cannot collapse distinct checks. Potential local individual rows lack the recorded producer/complete-payload binding.                |
+| Raw diagnostics                  |     900 |          612 | 436 + 461 + 3 Swagger occurrences; TypeSpec 612 configured plus zero captured suppressed.                                                                                                                                                                     |
 
-| Difference (with evidence) | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [`Network` multi-file Swagger duplication](evidence-details.md) | 340 / 32 | 32 | Pure multi-file duplication across `Network` Swagger files (`+308` raw excess); file-independent counts match `32` vs. `32`. **Coverage status:** covered. **Proposed action:** no code change recommended. |
-| [`DataProtection` (`15`) & `RecoveryServicesBackup` (`13`) Swagger `allOf` inheritance FPs](members/GetCollectionOnlyHasValueAndNextLink/migration.md) | 28 / 28 | 0 | `BackupVaultResourceList extends DppResourceList` (`DataProtection/models.tsp:595, 1075`) and `BackupEngineBaseResourceList extends ResourceList` (`RecoveryServicesBackup/models.tsp:2854, 1913`) inherit `@nextLink nextLink?: string`; the Swagger linter ignores `allOf` base properties while the TypeSpec linter flattens inheritance. **Coverage status:** confirmed Swagger linter false positive. **Proposed action:** no code change recommended. |
-| [`BatchPricingsAPI` external `@useRef` file FP](members/XmsPageableForListCalls/migration.md) | 4 / 4 | 0 | `BatchPricingsAPI/models.tsp:11` uses `@useRef("./pricings.json#/definitions/PricingProperties")`; Swagger ran on external sibling `pricings.json` (`2` `GetCollectionOnlyHasValueAndNextLink` + `2` `XmsPageableForListCalls`). **Coverage status:** external-file Swagger false positive. **Proposed action:** no code change recommended. |
-| [TypeSpec-only & TypeSpec-higher projects (`PolicyInsightsApi`, `AzureArcData`, `Bulkactions`, `Search`)](evidence-details.md) | 528 / 526 | 580 | Net `-52`: `PolicyInsightsApi` (`1` vs. `18` across `4` unique locations: `main.tsp:60`, `models.tsp:17, 437`), `AzureArcData` (`0` vs. `4`: `models.tsp:4068, 4135`), `Bulkactions` (`0` vs. `4`: `models.tsp:934`, `bulkCreate.tsp:198`), and `Search` (`0` vs. `5`: `client.tsp:167, 404, 534, 595` + `SearchService.tsp:16`). **Coverage status:** broader TypeSpec `@list` / source scope. **Proposed action:** retain current checks. |
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
-**Raw-count reconciliation:** **`900 - 612 = (340 - 32) + (28 - 0) + (4 - 0) + (528 - 580) = +308 + 28 + 4 - 52 = +288`** (Swagger-higher excess `+340`; TypeSpec-higher excess `52`; `473 / 490` equal; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
+## One-sided cases
 
-## 4. Function-level coverage
+Project presence is 79 shared, three Swagger-only and three TypeSpec-only, not
+the exact case overlap. Known one-sided subtotals below do not form a complete
+partition of the unpaired check groups.
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Collection GET `200` response contains only `value` and `nextLink` (`GetCollectionOnlyHasValueAndNextLink`) | Covered | `invalidEnvelope` flattens inherited properties (avoiding `28` Swagger `allOf` FPs; [member note](members/GetCollectionOnlyHasValueAndNextLink/migration.md)). Minor path-suffix boundary: `isCollectionPath` checks `endsWith("/default")` and does not exclude `/operations`. |
-| Collection GET operations declare `@list` / `x-ms-pageable` (`XmsPageableForListCalls`) | Covered | `missingList` + `pagingMetadata` verify both `@list` presence and `@pageItems`/`@nextLink` metadata ([member note](members/XmsPageableForListCalls/migration.md)). |
-| Pageable GET/POST `value` property is an array (`CollectionObjectPropertiesNaming`) | Covered | `valueArray` matches `3 / 3` Swagger observations (`MachineLearningServices/models.tsp:4571` and `AppService/models.tsp:14838` × 2; [member note](members/CollectionObjectPropertiesNaming/migration.md)). |
+| Disposition                                                                                  |                                                                    Swagger-only |                                                              TypeSpec-only |
+| -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------: | -------------------------------------------------------------------------: |
+| **Swagger False positives**                                                                  |                                                                              28 |                                                                          0 |
+| &nbsp;&nbsp;Inherited nextLink hidden by Swagger allOf inspection                            | [28](members/GetCollectionOnlyHasValueAndNextLink/migration.md#one-sided-cases) |                                                                          0 |
+| **TypeSpec False Positives**                                                                 |                                                                               0 |                                                                          0 |
+| **Functional issues - Swagger**                                                              |                                                                               0 |                                                                          0 |
+| **Functional issues - TypeSpec**                                                             |                                                                               0 |                                                                          0 |
+| **TypeSpec Improvements**                                                                    |                                                                               0 |                                                                          4 |
+| &nbsp;&nbsp;List metadata identifies operations outside the operationId suffix selector      |                                                                               0 | [4](members/CollectionObjectPropertiesNaming/migration.md#one-sided-cases) |
+| **Needs investigation**                                                                      |                                                                    Not assessed |                                                               Not assessed |
+| &nbsp;&nbsp;Two valid sibling Pricings_List checks need comparison-applicability attribution |                                                      [2](sibling-validity.json) |                                                                          0 |
+| &nbsp;&nbsp;Unpaired envelope/pageability/source checks and boundary ownership               |                                                                    Not assessed |                                                               Not assessed |
+| **Outside comparison scope**                                                                 |                                                                               0 |                                                                          0 |
+| **Total (unique observed cases)**                                                            |                                                                **Not assessed** |                                                           **Not assessed** |
 
-## NOTES
+DataProtection's `BackupVaultResourceList extends DppResourceList` and
+RecoveryServicesBackup's `BackupEngineBaseResourceList extends ResourceList`
+inherit `@nextLink nextLink?: string`. Their emitted `allOf` bases contain the
+required property, but the Swagger linter checks local properties. TypeSpec
+flattens inherited payload fields: 15 plus 13 false-positive groups, not missing
+TypeSpec checks.
 
-- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Counting evidence:** [GetCollectionOnlyHasValueAndNextLink](members/GetCollectionOnlyHasValueAndNextLink/migration.md), [XmsPageableForListCalls](members/XmsPageableForListCalls/migration.md), [CollectionObjectPropertiesNaming](members/CollectionObjectPropertiesNaming/migration.md), [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
-- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); rule enabled in ARM `all` and currently disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Follow-ups:** PR [Azure/typespec-azure#6044](https://github.com/Azure/typespec-azure/pull/6044) consolidated a 4th Swagger check (`XmsPageableMustHaveCorrespondingResponse`), tracked separately.
+BatchPricingsAPI's `@useRef("./pricings.json#/definitions/PricingProperties")`
+brings in a sibling document that is present in the retained Swagger inventory.
+At `/{scopeId}/providers/Microsoft.Security/pricings`, its `Pricings_List`
+operation lacks `x-ms-pageable` and its `PricingList` model has only `value`,
+without `nextLink`. Both are genuine violations: two raw occurrences per member,
+four total, at two member keys. Source/selected-operation correspondence and the
+applicable external-reference comparison policy remain pending. The document's
+location does not invalidate the findings. [Exact schema and inventory witness](sibling-validity.json).
+
+AzureArcData and Bulkactions supply two non-array `value` checks each. They are
+marked `@list`, but their operation IDs do not satisfy Swagger's
+`/.+_List([^_]*)$/`. These four actual same-family warnings are valid additional
+scope, not four inferred Swagger bugs.
+
+Network contributes `340 / 32` raw counts from multi-file repetition; this explains
+308 raw excess but does not prove 32 equivalent valid check groups. PolicyInsights,
+ApiManagement, Search and the other [17 differing projects](https://github.com/msyyc/typespec-azure/blob/3c062ffc30d7f45dd3197354bdd4608e63bb079f/migration-evidence/tasks/list-response-envelope/evidence-details.md#top-differing-projects)
+retain separate source, message and version limits. The aggregate 52 opposing
+raw excess includes overlapping check families, not 52 unique new defects.
+
+## Function-level coverage
+
+| Swagger behavior                                    | TypeSpec outcome and limit                                                                                                                                                                                                                              |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Collection GET 200 contains only value and nextLink | **Predicate covered; exact grouped assessment partial.** `invalidEnvelope` flattens inherited Read-payload properties and rejects missing/extra fields or indexers. `/operations` and terminal-default selector differences remain explicit.            |
+| Collection GET has x-ms-pageable                    | **Related but not identical representation.** `missingList` checks source `@list`; `pagingMetadata` checks `@pageItems`, `@nextLink`, names and missing metadata. Their observed family counts are 280 and three, not automatic per-member equivalents. |
+| Pageable GET/POST has array value                   | **Covered in three exact baseline cases.** `valueArray` has seven observed checks, including four broader list contexts; the member keeps operation identity despite shared model locations.                                                            |
+| Response/source boundaries                          | **Scoped controls.** Inherited/encoded names, explicit/implicit bodies, visibility, variants, non-200 and template/library target handling have canonical controls. Source-only client operations remain different from selected Swagger.               |
+
+## Notes
+
+- **Count basis:** Retained-schema recovery confirms 283 envelope, 276 pageability and three array member keys, including both genuine sibling-document checks. Unique grouped bounds are `283 .. 283 + 276 + 3 = 562`; normalization remains unestablished, not an automatic sum. Only 28 inherited-envelope keys are confirmed false positives. TypeSpec has seven confirmed array groups and at most 612 groups; 509 locations are not check identities. [Recount](report-recount.json) and [sibling validity](sibling-validity.json).
+- **TypeSpec impact and files:** 82 impacted projects out of 490, not 85 union projects. [4,338 unique project-source snapshot `.tsp` inputs](report-recount.json) recovered from the pinned archive; include captured client/back-compat files, exclude installed libraries and outside-snapshot imports. The 509 diagnostic-location summaries are not input files; snapshot count is not exhaustive compiler-input closure.
+- **Percentage:** Not assessed; exact full-member correspondence and validity are incomplete. The three array matches do not turn 79/79 project overlap into group recall.
+- **Difference:** Bounds `283 - 612 .. 562 - 7 = -329 .. +555`, not a complete exact defect difference.
+- **Raw difference:** `900 - 612 = +288`; independently summed per-project counts retain 473 equal projects, Swagger-higher excess 340 and TypeSpec-higher excess 52. Both directions remain; the net does not cancel gaps.
+- **Population scope:** 490 successful ARM projects, selected-version Swagger versus source-program TypeSpec; no staging members included.
+- **Revisions and run policy:** Candidate `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, baseline `swagger-arm-20261117-6eeeaa99`, `frozen-reference`, target-only with exhaustive suppression capture. ARM `all` enables; recommended `resource-manager` disables.
+- **Validation:** Source/tests and saved counts checked; no rerun. The [named-cache audit](named-cache-audit.json) found 490 primary/pre-suppression pairs in `all9-presupp`. Its runner records source/target-only, but an immutable producer source/core/loaded-worker/complete-payload binding is absent. Entrypoint hashes and matching totals do not establish rule/helper identity; no individual cache diagnostics imported. Original member work also includes [Azure/typespec-azure#5379](https://github.com/Azure/typespec-azure/pull/5379) and [Azure/typespec-azure#5582](https://github.com/Azure/typespec-azure/pull/5582). Validity, normalization and matching remain limited.
+- **Evidence:** Current [sibling validity and pending scope](sibling-validity.json), [predicate ledger](predicate-recount.json) and [recount](report-recount.json). The pinned [historical summary](https://github.com/msyyc/typespec-azure/blob/3c062ffc30d7f45dd3197354bdd4608e63bb079f/migration-evidence/tasks/list-response-envelope/evidence-details.md) retains old external-file classifications, which are not this report's validity conclusion. [Raw coverage](https://github.com/msyyc/typespec-azure/blob/3c062ffc30d7f45dd3197354bdd4608e63bb079f/migration-evidence/tasks/list-response-envelope/runs/run-1/coverage.json), [manifest](https://github.com/msyyc/typespec-azure/blob/3c062ffc30d7f45dd3197354bdd4608e63bb079f/migration-evidence/tasks/list-response-envelope/runs/run-1/manifest.json), and [canonical tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/test/rules/list-response-envelope.test.ts) remain unchanged. [Azure/typespec-azure#6044](https://github.com/Azure/typespec-azure/pull/6044) is separately tracked.

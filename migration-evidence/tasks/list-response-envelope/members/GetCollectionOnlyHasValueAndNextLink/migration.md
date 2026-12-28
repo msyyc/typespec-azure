@@ -1,40 +1,79 @@
-# GetCollectionOnlyHasValueAndNextLink migration
+# Migration report: `GetCollectionOnlyHasValueAndNextLink`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/list-response-envelope` (`invalidEnvelope`) is assessed against Swagger linter [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/get-collection-only-has-value-and-next-link.md). Member of [list-response-envelope migration](../../migration.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/get-collection-only-has-value-and-next-link.md).
+- **TypeSpec rules:** [`list-response-envelope`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/list-response-envelope.ts), `invalidEnvelope` family.
+- **Implementation PR:** [Azure/typespec-azure#5358](https://github.com/Azure/typespec-azure/pull/5358)
 
-All **490 / 490** frozen ARM projects were assessed against baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`612` combined `list-response-envelope` diagnostics across all 3 mapped members; per-member TypeSpec total is not separated from shared envelope diagnostics).
+Member of the [list envelope group](../../migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            436 |             612 |
+## Coverage
 
-**Assessed coverage:** **62 / 65 (95.4%)** raw project overlap (`3` Swagger-only projects). All `30` observations across the `3` Swagger-only projects are verified Swagger linter false positives (`28` `allOf` inheritance + `2` external sibling file), yielding **62 / 62 (100.0%)** project overlap on genuine ARM violations.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                            283 |                           0-322 | Not assessed |               Not assessed |                4338 |
 
-**Analysis:** `invalidEnvelope` avoids Swagger's `allOf` false positives by flattening inherited TypeSpec model properties. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+This member's file-independent JSON paths and `invalidEnvelope` source targets
+are separate domains. Known false positives remain excluded from valid bounds.
 
-Swagger counts reflect `GetCollectionOnlyHasValueAndNextLink` alone (`436`); the TypeSpec column shows the shared `list-response-envelope` total (`612`) because member-isolated counts are unassessed.
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                          |
+| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 | Not assessed | Not assessed | Shared affected projects do not prove exact envelope/check correspondence.                                                           |
+| Swagger False positives          |           28 |            - | Inherited-nextLink keys only; the sibling PricingList really lacks nextLink and remains valid. Comparison applicability is separate. |
+| TypeSpec False Positives         |            - |            0 | Confirmed subtotal only; complete source-target validity not adjudicated.                                                            |
+| Functional issues                |            0 |            0 | Zero confirmed affected-group subtotal; selector boundaries still need decisions.                                                    |
+| TypeSpec Improvements            |            - |            0 | No independently grouped added-envelope subtotal.                                                                                    |
+| Grouped cases (all observations) |          311 | Not assessed | Member file-independent keys; 322 TypeSpec envelope occurrences are not proven unique groups.                                        |
+| Raw diagnostics                  |          436 |          322 | Actual family count, not the shared rule's 612 warnings.                                                                             |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [`DataProtection` (`15`) & `RecoveryServicesBackup` (`13`) `allOf` inheritance FPs](../../migration.md#3-why-diagnostic-counts-differ) | 28 | 0 | `BackupVaultResourceList extends DppResourceList` (`models.tsp:595, 1075`) and `BackupEngineBaseResourceList extends ResourceList` (`models.tsp:2854, 1913`) inherit `@nextLink nextLink?: string`. **Coverage status:** confirmed Swagger linter false positive. **Proposed action:** no code change recommended. |
-| [`BatchPricingsAPI` external `pricings.json` FP](../../migration.md#3-why-diagnostic-counts-differ) | 2 | 0 | Referenced external sibling file via `@useRef("./pricings.json#/definitions/PricingProperties")` (`models.tsp:11`). **Coverage status:** external-file false positive. **Proposed action:** no code change recommended. |
-| [Shared-rule & multi-file differences (`Network` + shared member diagnostics)](../../evidence-details.md) | 406 | 612 | Includes `Network` multi-file expansion and shared `list-response-envelope` diagnostics across all 3 mapped checks. **Coverage status:** covered (group-level attribution in umbrella report). **Proposed action:** no code change recommended. |
+Matching grouped totals do not imply individual diagnostics pair or project-overlap recall.
 
-**Raw-count reconciliation:** **`436 - 612 = (28 - 0) + (2 - 0) + (406 - 612) = +28 + 2 - 206 = -176`** (see combined 3-member reconciliation in [umbrella report](../../migration.md#3-why-diagnostic-counts-differ)).
+## One-sided cases
 
-## 4. Function-level coverage
+| Disposition                                                                            |                             Swagger-only |    TypeSpec-only |
+| -------------------------------------------------------------------------------------- | ---------------------------------------: | ---------------: |
+| **Swagger False positives**                                                            |                                       28 |                0 |
+| &nbsp;&nbsp;Required nextLink inherited through allOf                                  | [28](../../migration.md#one-sided-cases) |                0 |
+| **TypeSpec False Positives**                                                           |                                        0 |                0 |
+| **Functional issues - Swagger**                                                        |                                        0 |                0 |
+| **Functional issues - TypeSpec**                                                       |                                        0 |                0 |
+| **TypeSpec Improvements**                                                              |                                        0 |                0 |
+| **Needs investigation**                                                                |                             Not assessed |     Not assessed |
+| &nbsp;&nbsp;Valid PricingList sibling check needs comparison-applicability attribution |         [1](../../sibling-validity.json) |                0 |
+| &nbsp;&nbsp;Exact member pairing, source grouping and selector boundaries              |                             Not assessed |     Not assessed |
+| **Outside comparison scope**                                                           |                                        0 |                0 |
+| **Total (unique observed cases)**                                                      |                         **Not assessed** | **Not assessed** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Collection GET `200` schema contains only `value` and `nextLink` | Covered | Flattens TypeSpec model inheritance cleanly (`62 / 62` genuine violating ARM projects covered). |
-| Path-suffix exemptions (`/operations` vs. `/default`) | Minor boundary difference | `isCollectionPath` checks `endsWith("/default")` rather than `endsWith("default")` and does not exclude `/operations`. |
+DataProtection's `BackupVaultResourceList` and RecoveryServicesBackup's
+`BackupEngineBaseResourceList` inherit a valid `nextLink` through their list bases.
+TypeSpec flattens inherited payload fields; local-only Swagger property inspection
+produces the 28 invalid keys. The retained sibling `pricings.json` has
+`Pricings_List` returning `PricingList`, whose only property is `value`.
+Its missing `nextLink` is a genuine violation: two raw occurrences at one member
+key. Whether it belongs to the same TypeSpec operation/comparison scope remains
+pending; it is not a false positive because the file is a sibling.
 
-## NOTES
+## Function-level coverage
 
-- **Inputs:** Shared 490/490 pre-suppression assessment on `216ccf8e69` / `6eeeaa99` — see [umbrella NOTES](../../migration.md#notes).
+| Swagger behavior                                         | TypeSpec outcome and limit                                                                                                                            |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Collection GET 200 has exactly value and nextLink        | **Predicate covered; grouped validity partial.** `invalidEnvelope` checks inherited Read payload, absent fields, extras and indexers.                 |
+| Collection path exemptions                               | **Different boundary.** `/operations` and terminal-default tests do not use identical selectors. Retain the decision rather than approve equivalence. |
+| Inherited, encoded, explicit/implicit and variant bodies | **Canonical controls exist.** Source inspection confirms these paths; complete 490-project pairing is not supplied by test counts.                    |
+
+## Notes
+
+- **Count basis:** [Saved-schema recovery](../../report-recount.json) confirms 283 valid envelope member groups and 28 inherited-envelope false positives. The genuine sibling PricingList group stays valid; only its comparison applicability is pending. TypeSpec bounds remain `0-322`, not inferred from code. [Sibling witness](../../sibling-validity.json).
+- **TypeSpec impact and files:** Family-specific project union unavailable from the aggregate; shared rule impacts 82. [4,338 snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Not assessed; 62/65 observed project overlap is not recall.
+- **Difference:** Valid bounds `283 - 322 .. 283 - 0 = -39 .. +283`.
+- **Raw difference:** Same-family `436 - 322 = +114`; old `436 - 612` subtracts unrelated owner checks.
+- **Population scope:** Same 490 successful ARM projects and selected-version/source policy as the group.
+- **Revisions and run policy:** Same frozen candidate/core/specs and exhaustive suppression capture; 322 configured envelope warnings, zero captured suppressed.
+- **Validation:** Source/tests and retained summaries inspected, no rerun. The [bounded named-cache audit](../../named-cache-audit.json) found individual `all9-presupp` pairs but no immutable producer source/core/complete-payload binding to this report; no rows imported. Exact operation/check grouping remains pending for that precise reason, not physical absence.
+- **Evidence:** [Group source, family counts, cases and signed raw ledger](../../migration.md#notes).

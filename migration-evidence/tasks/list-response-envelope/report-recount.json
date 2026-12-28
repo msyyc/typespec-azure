@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "list-response-envelope",
+  "sourceEvidenceSha": "3c062ffc30d7f45dd3197354bdd4608e63bb079f",
+  "newCorpusUsed": false,
+  "productionOrRuntimeChanges": false,
+  "sourceFileInventory": {
+    "basis": "Unique project-owned .tsp files in retained project-source snapshots; not full compiler imports",
+    "included": "All captured project .tsp inputs, including client/back-compatible and any generated .tsp present in those snapshots",
+    "excluded": "Installed-library files, JSON/example assets and imports outside captured project snapshots",
+    "sharedImports": "No compiler-import closure or outside-snapshot shared-file count inferred",
+    "current": {
+      "specsSha": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "projects": 490,
+      "uniqueFiles": 4338,
+      "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+      "sortedFilePathsSha256": "7afa91351690723dae72a19b675558eeedf41b66ee19fc733bcbdfeddcbd0588",
+      "archiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/2c35e1f6a7139768b03234983ad201d8fefa4d0b/.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json"
+    },
+    "historical": {
+      "specsSha": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+      "projects": 487,
+      "uniqueFiles": 4251,
+      "sortedFilePathsSha256": "4f8ff0edb1cc347ab0964ab30fdda336a4601255c31f92374184a93e8483b303",
+      "archiveSha256": "0904cbd17e24ce076e7969837b85b1f5b3682e5ae25b8805b048fb506e77c1d0",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/317e703b3e380d3b64e0dacb3a2c6fc0651de253/.lintdiff-baselines/swagger-arm-20261026-2cd3c5dd/baseline.json"
+    }
+  },
+  "inputReceipts": [
+    {
+      "path": "coverage.json",
+      "sha256": "46ae483acee51e6bdc4a4466c53d97b715f1e7044103128806a8c7f9491897a3"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "d7b30be7c706e8ff170f343e1e10255e53e7138cae6c0a22ec72c6cac3fce36c"
+    }
+  ],
+  "countingWarning": "Observed keys, independently valid groups and raw diagnostics remain separate; this receipt is not an equivalence decision.",
+  "independentRawRecount": {
+    "swagger": 900,
+    "typespec": 612,
+    "swaggerFileIndependentMemberKeys": 590,
+    "typespecLocationSummariesNotCheckGroups": 509,
+    "swaggerHigherExcess": 340,
+    "typespecHigherExcess": 52
+  },
+  "independentSwaggerPredicateRecovery": {
+    "GetCollectionOnlyHasValueAndNextLink": {
+      "summary": {
+        "raw": 436,
+        "predicateTrueOccurrences": 408,
+        "predicateFalseOccurrences": 28,
+        "unresolvedOccurrences": 0,
+        "checkPropertyGroups": 311,
+        "predicateTrueGroups": 283,
+        "predicateFalseOnlyGroups": 28,
+        "unresolvedOnlyGroups": 0
+      },
+      "examples": [
+        {
+          "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+            "get",
+            "responses",
+            "200",
+            "schema",
+            "properties"
+          ],
+          "message": "Get endpoints for collections of resources must only have the `value` and `nextLink` properties in their model.",
+          "result": {
+            "check": "envelope",
+            "flattenedKeys": [
+              "value"
+            ],
+            "predicate": true,
+            "witnessDocument": "projects/specification/advisor/resource-manager/Microsoft.Advisor/Advisor/swagger/stable/2026-10-01/openapi.json"
+          },
+          "failedCandidateCount": 0
+        },
+        {
+          "project": "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement",
+          "path": [
+            "paths",
+            "/{scope}/providers/Microsoft.AlertsManagement/alerts/{alertId}/history",
+            "get",
+            "responses",
+            "200",
+            "schema",
+            "properties"
+          ],
+          "message": "Get endpoints for collections of resources must only have the `value` and `nextLink` properties in their model.",
+          "result": {
+            "check": "envelope",
+            "flattenedKeys": [
+              "id",
+              "name",
+              "properties",
+              "type"
+            ],
+            "predicate": true,
+            "witnessDocument": "projects/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement/swagger/preview/2025-05-25-preview/AlertsManagement.json"
+          },
+          "failedCandidateCount": 0
+        }
+      ]
+    },
+    "XmsPageableForListCalls": {
+      "summary": {
+        "raw": 461,
+        "predicateTrueOccurrences": 461,
+        "predicateFalseOccurrences": 0,
+        "unresolvedOccurrences": 0,
+        "checkPropertyGroups": 276,
+        "predicateTrueGroups": 276,
+        "predicateFalseOnlyGroups": 0,
+        "unresolvedOnlyGroups": 0
+      },
+      "examples": [
+        {
+          "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+          "path": [
+            "paths",
+            "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+            "get"
+          ],
+          "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+          "result": {
+            "check": "missingList",
+            "predicate": true,
+            "witnessDocument": "projects/specification/advisor/resource-manager/Microsoft.Advisor/Advisor/swagger/stable/2026-10-01/openapi.json"
+          },
+          "failedCandidateCount": 0
+        },
+        {
+          "project": "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement",
+          "path": [
+            "paths",
+            "/{scope}/providers/Microsoft.AlertsManagement/alerts/{alertId}/history",
+            "get"
+          ],
+          "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+          "result": {
+            "check": "missingList",
+            "predicate": true,
+            "witnessDocument": "projects/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement/swagger/preview/2025-05-25-preview/AlertsManagement.json"
+          },
+          "failedCandidateCount": 0
+        }
+      ]
+    }
+  },
+  "manualValidityDisposition": {
+    "envelopeValidMemberKeys": 283,
+    "pageabilityValidMemberKeys": 276,
+    "arrayValidMemberKeys": 3,
+    "inheritedEnvelopeFalsePositiveKeys": 28,
+    "externalSiblingFalsePositiveMemberKeys": 0,
+    "genuineSiblingMemberKeys": 2,
+    "siblingComparisonApplicabilityPending": 2,
+    "uniqueValidGroupBounds": [
+      283,
+      562
+    ],
+    "qualification": "Sibling-document violations stay independently valid; comparison applicability and cross-member normalization remain separate"
+  },
+  "boundedNamedCacheRecovery": {
+    "path": "named-cache-audit.json",
+    "sha256": "d28b2f87becefae1486acfa0b540657d64e6ba53e0861fe8d9ad207d5214b774",
+    "individualDiagnosticsImported": false,
+    "missing": "Immutable source/core/worker/complete-loaded-payload binding to the individual output set under the recorded profile"
+  },
+  "completePredicateWitnessLedger": {
+    "path": "predicate-recount.json",
+    "sha256": "c684b40c52c03cdfde96812f1a7a51700c2320c7d286c2982b63bf7277ee1d40"
+  }
+}

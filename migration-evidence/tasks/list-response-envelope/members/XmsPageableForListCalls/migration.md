@@ -1,38 +1,78 @@
-# XmsPageableForListCalls migration
+# Migration report: `XmsPageableForListCalls`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/list-response-envelope` (`missingList`, `pagingMetadata`) is assessed against Swagger linter [`XmsPageableForListCalls`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/xms-pageable-for-list-calls.md). Member of [list-response-envelope migration](../../migration.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`XmsPageableForListCalls`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/xms-pageable-for-list-calls.md).
+- **TypeSpec rules:** [`list-response-envelope`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/list-response-envelope.ts), `missingList` and relevant `pagingMetadata` checks.
+- **Implementation PR:** [Azure/typespec-azure#5379](https://github.com/Azure/typespec-azure/pull/5379)
 
-All **490 / 490** frozen ARM projects were assessed against baseline `swagger-arm-20261117-6eeeaa99` with exhaustive pre-suppression capture (`612` combined `list-response-envelope` diagnostics across all 3 mapped members).
+Member of the [list envelope group](../../migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |            461 |             612 |
+## Coverage
 
-**Assessed coverage:** **76 / 77 (98.7%)** raw project overlap (`1` Swagger-only project: `BatchPricingsAPI`, `2` external-file hits), yielding **76 / 76 (100.0%)** project overlap on genuine ARM violations.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                            276 |                           0-283 | Not assessed |               Not assessed |                4338 |
 
-**Analysis:** `missingList` and `pagingMetadata` cover all real `XmsPageableForListCalls` projects and additionally catch client-scope collection GETs missing `@list`. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+An absent wire `x-ms-pageable` and source decorator/metadata naming checks require
+exact operation/check attribution, not a common rule ID.
 
-Swagger counts reflect `XmsPageableForListCalls` alone (`461`); the TypeSpec column shows the shared `list-response-envelope` total (`612`).
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                 |
+| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | 76 shared affected projects do not prove every pageability check pairs.                                                                     |
+| Swagger False positives          |            0 |            - | The sibling Pricings_List really lacks x-ms-pageable; file attribution does not make it invalid.                                            |
+| TypeSpec False Positives         |            - |            0 | Zero confirmed subtotal; metadata validity still needs target witnesses.                                                                    |
+| Functional issues                |            0 |            0 | No confirmed affected-group subtotal.                                                                                                       |
+| TypeSpec Improvements            |            - |            0 | Source/client additions remain ungrouped; do not credit every higher count.                                                                 |
+| Grouped cases (all observations) |          276 | Not assessed | Known member JSON-path keys; TypeSpec family grouping not recovered.                                                                        |
+| Raw diagnostics                  |          461 | Not assessed | 280 missingList plus three pagingMetadata occurrences are known; the latter need check-specific inclusion for this original wire predicate. |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [`BatchPricingsAPI` external `pricings.json` FP](../../migration.md#3-why-diagnostic-counts-differ) | 2 | 0 | External sibling file referenced via `@useRef("./pricings.json#/definitions/PricingProperties")` (`models.tsp:11`). **Coverage status:** external-file false positive. **Proposed action:** no code change recommended. |
-| [Shared-rule & multi-file differences (`Network` + client-scope GETs + other members)](../../evidence-details.md) | 459 | 612 | Includes `Network` multi-file expansion, client-scope GETs (`Search/client.tsp:167, 404, 534, 595`), and shared diagnostics across the 3 mapped checks. **Coverage status:** covered (group-level attribution in umbrella report). **Proposed action:** no code change recommended. |
+Matching grouped totals do not imply individual diagnostics pair or project-overlap recall.
 
-**Raw-count reconciliation:** **`461 - 612 = (2 - 0) + (459 - 612) = +2 - 153 = -151`** (see combined 3-member reconciliation in [umbrella report](../../migration.md#3-why-diagnostic-counts-differ)).
+## One-sided cases
 
-## 4. Function-level coverage
+| Disposition                                                                        |                     Swagger-only |    TypeSpec-only |
+| ---------------------------------------------------------------------------------- | -------------------------------: | ---------------: |
+| **Swagger False positives**                                                        |                                0 |                0 |
+| **TypeSpec False Positives**                                                       |                                0 |                0 |
+| **Functional issues - Swagger**                                                    |                                0 |                0 |
+| **Functional issues - TypeSpec**                                                   |                                0 |                0 |
+| **TypeSpec Improvements**                                                          |                                0 |                0 |
+| **Needs investigation**                                                            |                     Not assessed |     Not assessed |
+| &nbsp;&nbsp;Valid sibling Pricings_List needs comparison-applicability attribution | [1](../../sibling-validity.json) |                0 |
+| &nbsp;&nbsp;Source metadata predicates and selected Swagger operation matching     |                     Not assessed |     Not assessed |
+| **Outside comparison scope**                                                       |                                0 |                0 |
+| **Total (unique observed cases)**                                                  |                 **Not assessed** | **Not assessed** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Collection GET operations declare `@list` / `x-ms-pageable` and paging metadata | Covered | Matches `76 / 76` genuine violating ARM projects; catches unemitted client-scope collection GETs as well. |
+BatchPricingsAPI references inventory-retained `pricings.json`; its selected
+`Pricings_List` at `/{scopeId}/providers/Microsoft.Security/pricings` lacks
+`x-ms-pageable`. Two raw reports form one genuine valid member key. Matching it
+to the TypeSpec operation graph/external-reference comparison policy remains
+pending, not a false-positive disposition. Search's client overrides at
+`client.tsp:167,404,534,595` show why source-visible collection operations do not
+automatically correspond to emitted service operations; their exact family
+contributions remain separate from the shared owner total.
 
-## NOTES
+## Function-level coverage
 
-- **Inputs:** Shared 490/490 pre-suppression assessment on `216ccf8e69` / `6eeeaa99` — see [umbrella NOTES](../../migration.md#notes).
+| Swagger behavior                           | TypeSpec outcome and limit                                                                                                                                                                       |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Collection GET declares pageability        | **Related source check.** `missingList` rejects unmarked collection GETs, while actual `@list` operations drive paging checks. No literal wire-extension equivalence is implied.                 |
+| Page items/next link metadata and names    | **Additional/check-specific scope.** Source checks require `@pageItems`/`@nextLink` and canonical naming; three observed metadata warnings must be attributed before member totals are complete. |
+| Client, version, inheritance and templates | **Bounded.** Canonical tests cover these source forms; source-only diagnostics do not establish selected-version wire recall.                                                                    |
+
+## Notes
+
+- **Count basis:** [Retained operation recovery](../../report-recount.json) confirms 276 valid member groups with absent x-ms-pageable, including the genuine sibling group. Its comparison applicability is pending, not a validity exclusion. TypeSpec bounds `0-283` retain known families without asserting correspondence. [Sibling witness](../../sibling-validity.json).
+- **TypeSpec impact and files:** Family-specific impacted project union not recoverable from aggregate; shared rule impact 82. [4,338 snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Not assessed; 76/77 project overlap is not recall.
+- **Difference:** Bounds `276 - 283 .. 276 - 0 = -7 .. +276`; no exact grouped difference.
+- **Raw difference:** Not assessed for the original predicate. Known family envelope is `461 - 283 = +178`, only if all three metadata occurrences are included; `461 - 280 = +181` for missingList alone. Neither subtracts the unrelated total 612.
+- **Population scope:** Same 490 successful ARM projects and source/selected-version limits as the group.
+- **Revisions and run policy:** Same frozen candidate/core/specs and suppression capture; zero suppressed occurrences.
+- **Validation:** Source/tests and saved summaries inspected, no new execution. The [named-cache audit](../../named-cache-audit.json) found potential individual metadata warnings in `all9-presupp` but no immutable source/core/complete-payload binding. Their presence does not settle this member's original-check attribution; no rows imported.
+- **Evidence:** [Group original reports, source, metadata counts and cases](../../migration.md#notes).

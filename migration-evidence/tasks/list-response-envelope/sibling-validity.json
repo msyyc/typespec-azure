@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "review": "d7f76038-9bf3-459f-81b7-56b2bcd8fcff",
+  "validEnvelopeGroups": 283,
+  "validPageabilityGroups": 276,
+  "validArrayGroups": 3,
+  "uniqueGroupBounds": [
+    283,
+    562
+  ],
+  "confirmedFalsePositiveEnvelopeGroups": 28,
+  "siblingValidity": "Confirmed independently; comparison applicability remains separate and pending",
+  "members": {
+    "GetCollectionOnlyHasValueAndNextLink": {
+      "raw": 2,
+      "groups": 1,
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "path": "/{scopeId}/providers/Microsoft.Security/pricings",
+      "method": "get",
+      "document": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/pricings.json",
+      "documentSha256": "148418b10edb6ad09bf0ac8cfdc481cdfe757f09acd324c924bc82874aaa9cbe",
+      "apiVersion": "2026-07-01",
+      "operationId": "Pricings_List",
+      "pageablePresent": false,
+      "pricingList": {
+        "type": "object",
+        "description": "List of pricing configurations response.",
+        "properties": {
+          "value": {
+            "type": "array",
+            "description": "List of pricing configurations",
+            "items": {
+              "$ref": "#/definitions/Pricing"
+            }
+          }
+        },
+        "required": [
+          "value"
+        ]
+      },
+      "validity": "Confirmed original-predicate violation",
+      "comparisonScope": "Pending exact source/selected/emitted operation attribution and external-reference selection policy"
+    },
+    "XmsPageableForListCalls": {
+      "raw": 2,
+      "groups": 1,
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "path": "/{scopeId}/providers/Microsoft.Security/pricings",
+      "method": "get",
+      "document": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/pricings.json",
+      "documentSha256": "148418b10edb6ad09bf0ac8cfdc481cdfe757f09acd324c924bc82874aaa9cbe",
+      "apiVersion": "2026-07-01",
+      "operationId": "Pricings_List",
+      "pageablePresent": false,
+      "pricingList": {
+        "type": "object",
+        "description": "List of pricing configurations response.",
+        "properties": {
+          "value": {
+            "type": "array",
+            "description": "List of pricing configurations",
+            "items": {
+              "$ref": "#/definitions/Pricing"
+            }
+          }
+        },
+        "required": [
+          "value"
+        ]
+      },
+      "validity": "Confirmed original-predicate violation",
+      "comparisonScope": "Pending exact source/selected/emitted operation attribution and external-reference selection policy"
+    }
+  }
+}
