@@ -12,6 +12,14 @@ The candidate uses Node v26.5.0, compiler 1.17.0, Azure Core 0.73.0 and AutoRest
 
 Both Swagger validators map to the single official `@azure-tools/typespec-azure-core/documentation-required` rule. `uninformative` belongs to DescriptionMustNotBeNodeName; `empty` belongs to DescriptiveDescriptionRequired. Existing `default` missing-doc diagnostics are audit-only exclusions. Different message families are disjoint diagnostics, not deduplicated actionable defects.
 
+That is the retained original two-member quality scope. The current
+three-member report recovers the archive's default exclusion shard for
+ParameterDescriptionRequired: 2,788 ModelProperty occurrences at 2,636 source
+groups, including 1,027 confirmed direct non-template parameter groups.
+See [same-run source/owner recovery](../../default-events-recovery.json).
+Original archive hashes, quality totals, compiler closure and execution remain
+unchanged; unresolved model/template ownership is not a missing raw shard.
+
 The full native run assessed 490/490 projects with no failures. [Summary](scoped-summary.json): 88,500 Swagger versus 8,387 native quality diagnostics, including 535 actually captured suppressed findings. [Project differences](per-project-counts.json), [failure inventory](failed-projects.json), [diagnostics](native-quality.jsonl), and [source witnesses](investigation.json) retain the evidence. Exact defect correspondence remains undetermined.
 
 ## Suppression observation

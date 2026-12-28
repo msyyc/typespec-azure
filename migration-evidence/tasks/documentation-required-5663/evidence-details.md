@@ -1,5 +1,16 @@
 # Documentation quality evidence details
 
+**Current scope note:** the original November analysis below assessed the two
+quality members and excluded all default messages from its 8,387 quality total.
+The current three-member report recovers the same hash-bound archive's
+`analysis/excluded-missing-docs.jsonl`: 11,260 captured defaults, 2,788
+ModelProperty occurrences and 2,636 source groups. Actual direct non-template
+source declarations confirm 1,027 parameter groups; 1,609 other default groups
+retain semantic-owner uncertainty. See [current main report](migration.md) and
+[verified default/source recovery](default-events-recovery.json). This reuses
+the exact November source/core/suppression closure; no archived bytes, hashes
+or original quality counts are rewritten or relabeled as a fresh execution.
+
 ## Frozen identities
 
 | Role                                          | Identity                                                                                                                                                                               |
@@ -27,6 +38,10 @@ Candidate compiler 1.17.0 differs from baseline producer compiler 1.18.0. The co
 | Name quality (`uninformative`)                       |             7,852 |                        503 |           8,355 |     88,500 |
 | Blank quality (`empty`)                              |                 0 |                         32 |              32 |          0 |
 | Existing missing documentation (`default`, excluded) |                 0 |                     11,260 |    Not credited | Not mapped |
+
+The last row is an original quality-only exclusion, not missing raw evidence.
+The current ParameterDescriptionRequired member credits only the confirmed
+1,027 direct parameter subset and retains bounded unresolved owner groups.
 
 The unfiltered pre-suppression rule result is **19,647 = 8,387 quality + 11,260 missing-doc findings**. Standard analyzer receipts retain 7,852 configured findings and deliberately do not invent suppressed diagnostics. The additional sidecars capture the mapped linter's result before compiler suppression on the same program; they reconcile every configured finding by multiset identity. All 490 successful worker receipts have successful observation sidecars. No second compilation or production package modification is used.
 
