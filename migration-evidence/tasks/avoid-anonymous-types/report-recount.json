@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "avoid-anonymous-types",
+  "sourceEvidenceSha": "c344e9e8f1ba740b243b3e3b0f13295682588969",
+  "newCorpusUsed": false,
+  "productionOrRuntimeChanges": false,
+  "sourceFileInventory": {
+    "basis": "Unique project-owned .tsp files in retained project-source snapshots; not full compiler imports",
+    "included": "All captured project .tsp inputs, including client/back-compatible and any generated .tsp present in those snapshots",
+    "excluded": "Installed-library files, JSON/example assets and imports outside captured project snapshots",
+    "sharedImports": "No compiler-import closure or outside-snapshot shared-file count inferred",
+    "current": {
+      "specsSha": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "projects": 490,
+      "uniqueFiles": 4338,
+      "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+      "sortedFilePathsSha256": "7afa91351690723dae72a19b675558eeedf41b66ee19fc733bcbdfeddcbd0588",
+      "archiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/2c35e1f6a7139768b03234983ad201d8fefa4d0b/.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json"
+    },
+    "historical": {
+      "specsSha": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+      "projects": 487,
+      "uniqueFiles": 4251,
+      "sortedFilePathsSha256": "4f8ff0edb1cc347ab0964ab30fdda336a4601255c31f92374184a93e8483b303",
+      "archiveSha256": "0904cbd17e24ce076e7969837b85b1f5b3682e5ae25b8805b048fb506e77c1d0",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/317e703b3e380d3b64e0dacb3a2c6fc0651de253/.lintdiff-baselines/swagger-arm-20261026-2cd3c5dd/baseline.json"
+    }
+  },
+  "inputReceipts": [
+    {
+      "path": "runs/20261117-a00f22c75/coverage.json",
+      "sha256": "d4af5a05153dd56c1721d9265dfc24706dd95e51d510a20fcdc695232b1093da"
+    },
+    {
+      "path": "runs/20261117-a00f22c75/manifest.json",
+      "sha256": "e74241f172d0fbf89fe64c97dad9ac800a41cb22e46b25b4039e535610a91b4e"
+    },
+    {
+      "path": "runs/20261118-standard-models-af1c08da26/coverage.json",
+      "sha256": "0071d8536b3c552cc1eeaf437948b60556aa56d3d4009fda8ce15108a47de98a"
+    },
+    {
+      "path": "runs/20261118-standard-models-af1c08da26/manifest.json",
+      "sha256": "95b53594cbf955a7d543f8b700eca0f8d6da95bb53028a9cd383c74dfa7c577b"
+    },
+    {
+      "path": "runs/batch-20261215/coverage.json",
+      "sha256": "ef046c63ad35c015138754fcdb1684f4e9047a2d6f27865efef58f4239d94e38"
+    },
+    {
+      "path": "runs/batch-20261215/manifest.json",
+      "sha256": "375d1fb6ddbdad847d86ed818359e81a46b6ecd6e2d04b39a3ebe1f399a0c888"
+    }
+  ],
+  "countingWarning": "Observed keys, independently valid groups and raw diagnostics remain separate; this receipt is not an equivalence decision.",
+  "independentRawRecount": {
+    "swaggerMembers": {
+      "AvoidAnonymousParameter": 5,
+      "AvoidAnonymousTypes": 32
+    },
+    "swaggerFileIndependent": 19,
+    "typespecConfigured": 6,
+    "typespecSuppressed": 40,
+    "typespecInclusive": 46,
+    "typespecImpactedProjects": 18
+  }
+}

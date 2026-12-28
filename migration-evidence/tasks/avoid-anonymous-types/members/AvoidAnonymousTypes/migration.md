@@ -1,40 +1,75 @@
-# AvoidAnonymousTypes member assessment
+# Migration report: `AvoidAnonymousTypes`
 
-## 1. Scope
+## Scope
 
-Member rule [AvoidAnonymousTypes](https://github.com/Azure/azure-openapi-validator/blob/main/docs/avoid-anonymous-types.md) mapped to `@azure-tools/typespec-azure-core/no-unnamed-types` (shared M:1 group with [AvoidAnonymousParameter](../AvoidAnonymousParameter/migration.md); see [main report](../../migration.md)). Original migration linter PR: [Azure/typespec-azure#5551](https://github.com/Azure/typespec-azure/pull/5551).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`AvoidAnonymousTypes`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/avoid-anonymous-schema.ts).
+- **TypeSpec rules:** [`no-unnamed-types`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-unnamed-types.ts).
+- **Implementation PR:** [Azure/typespec-azure#5551](https://github.com/Azure/typespec-azure/pull/5551)
 
-Assessed across **490 / 490 frozen ARM projects** (`0` failures) against shared Swagger baseline `swagger-arm-20261117-6eeeaa99` on canonical `main` (`216ccf8e69`).
+Member of the [anonymous group](../../migration.md).
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |             32 |              46 |
+## Coverage
 
-TypeSpec comprises **6 configured** (`5` ARM dictionary responses + `1` SDK-only `CustomLocations/client.tsp` anonymous model) + **40 captured suppressed** (`32` anonymous models + `8` anonymous unions across 13 ARM projects).
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                             14 |                            6-46 | Not assessed |                         18 |                4338 |
 
-**Assessed coverage:** All 5 dictionary response contexts (`ApiManagement`, `DeveloperHub`, `HDInsight`, `Network` x2 — `23` raw Swagger occurrences including Network's `20` multi-file duplicates) are directly warned by `no-unnamed-types`; the remaining `9` Swagger dictionary-property occurrences are covered and suppressed under `arm-no-record`. See [main report](../../migration.md) and [policy evidence](../../policy-evidence.md).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+Groups retain the selected response/property predicate. Source anonymous models,
+unions and concrete generic response checks are not interchangeable emitted keys.
 
-| Difference (with evidence)                                                                                     | Swagger diagnostics (raw / grouped) | TypeSpec diagnostics for the same check | analysis                                                                                                                                                   |
-| -------------------------------------------------------------------------------------------------------------- | ----------------------------------: | --------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Network dictionary responses (multi-file repetition)](../../policy-evidence.md#network-response-observations) |                              20 / 2 |                                       2 | Two original schemas repeated across nine validator inputs (`+18`).                                                                                        |
-| [9 dictionary-valued model properties](../../policy-evidence.md#nested-dictionary-valued-properties)           |                               9 / 9 |                                       0 | Covered and explicitly suppressed under `arm-no-record` (`+9`).                                                                                            |
-| [3 ordinary dictionary responses](../../policy-evidence.md#network-response-observations)                      |                               3 / 3 |                                       3 | Exact 1:1 match (`0`).                                                                                                                                     |
-| [41 TypeSpec-only inline anonymous models (`33`) & unions (`8`)](../../runs/batch-20261215/coverage.json)      |                               0 / 0 |                                      41 | 40 suppressed inline TypeSpec models/unions (which AutoRest hoists into named definitions) + 1 `client.tsp` model outside ARM Swagger (`-41`).             |
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                      |
+| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 | Not assessed | Not assessed | Five historical response-context matches are retained separately; latest batch lacks a complete source/selected-version pairing ledger.          |
+| Swagger False positives          |            0 |            - | Source dictionary naming does not invalidate the original inline-schema predicate.                                                               |
+| TypeSpec False Positives         |            - |            0 | Zero confirmed subtotal; 40 suppressed occurrences need complete check/group adjudication.                                                       |
+| Functional issues                |            9 |            0 | Nine named dictionary-property contexts lack the selected Core check; related ARM suppressions do not prove exact observed owner correspondence. |
+| TypeSpec Improvements            |            - |            1 | Confirmed CustomLocations SDK-only anonymous response; suppressed source additions remain ungrouped.                                             |
+| Grouped cases (all observations) |           14 | Not assessed | Five response plus nine property keys; TypeSpec grouped cardinality is bounded by 46 occurrences.                                                |
+| Raw diagnostics                  |           32 |           46 | Network's 20 raw reports represent two documented response schemas; Core is six configured plus 40 suppressed.                                   |
 
-**Raw-count reconciliation:** **`32 - 46 = +18 + 9 + 0 - 41 = -14`**. **Zero unexplained residual.**
+Matching grouped totals do not imply individual diagnostics pair or establish a many-to-many dictionary assessment.
 
-## 4. Function-level coverage
+## One-sided cases
 
-| Behavior                                                      | Result                                      | analysis                                                                                                              |
-| ------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Unnamed `Record<T>` / project-generic responses               | Covered (`no-unnamed-types` `response`)     | 5/5 corpus response contexts warned ([policy evidence](../../policy-evidence.md#assessed-implementation-and-contract)). |
-| Inline anonymous property models/unions/enums/scalars         | Covered (`no-unnamed-types` `default`)      | 40 suppressed + 1 `client.tsp` configured findings captured across 14 projects.                                       |
-| Dictionary-valued properties inside models                    | Owned by `arm-no-record` (suppressed)       | All 9 corpus declarations suppress `arm-no-record`.                                                                   |
+| Disposition                                                              |                                    Swagger-only |                           TypeSpec-only |
+| ------------------------------------------------------------------------ | ----------------------------------------------: | --------------------------------------: |
+| **Swagger False positives**                                              |                                               0 |                                       0 |
+| **TypeSpec False Positives**                                             |                                               0 |                                       0 |
+| **Functional issues - Swagger**                                          |                                               0 |                                       0 |
+| **Functional issues - TypeSpec**                                         |                                               9 |                                       0 |
+| &nbsp;&nbsp;Dictionary properties are named Record source types          | [9](../../migration.md#function-level-coverage) |                                       0 |
+| **TypeSpec Improvements**                                                |                                               0 |                                       1 |
+| &nbsp;&nbsp;SDK-only implicit anonymous HTTP response                    |                                               0 | [1](../../migration.md#one-sided-cases) |
+| **Needs investigation**                                                  |                                    Not assessed |                            Not assessed |
+| &nbsp;&nbsp;Latest response matches and suppressed target/check grouping |                                    Not assessed |                            Not assessed |
+| **Outside comparison scope**                                             |                                               0 |                                       0 |
+| **Total (unique observed cases)**                                        |                                **Not assessed** |                        **Not assessed** |
 
-## NOTES
+The DeveloperHub dictionary response and CustomLocations implicit SDK response
+in the group illustrate different causes. Network retains two original response
+schemas across nine inputs and extra emissions; source ownership does not
+explain every internal repeated emission. All raw reports remain unchanged.
 
-- **Inputs:** Shared batch run at canonical `main` `216ccf8e69`, core `c2b1bf6297`, specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`). See [main report](../../migration.md).
+## Function-level coverage
+
+| Swagger behavior                                             | TypeSpec outcome and limit                                                                                                                                                                                              |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Anonymous response dictionary/object                         | **Source naming controls cover supported forms.** Concrete declarations and nonempty friendly names pass; unnamed project generic instances warn; trusted-package exceptions require actual compiler location metadata. |
+| Definition `additionalProperties` and inline `allOf` objects | **Partial.** Core does not reject named dictionary properties; ARM Record checks are related only. Emitted inline composition branches need their own supported controls, not inferred naming equivalence.              |
+| Anonymous source unions/models/enums/scalars                 | **Additional source scope.** Nullable and return-envelope unions, HTTP metadata and template instances have distinct exemptions. Forty suppressed occurrences are known raw evidence, not 40 unique verified defects.   |
+
+## Notes
+
+- **Count basis:** Fourteen valid Swagger member/schema keys; six confirmed TypeSpec source targets and an upper bound of 46 groups.
+- **TypeSpec impact and files:** 18 suppression-inclusive impacted projects; [4,338 snapshot `.tsp` inputs](../../report-recount.json) across the 490-project population, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Not assessed; historical five response matches do not validate the whole latest group or data-plane scope.
+- **Difference:** `14 - [6,46] = [-32,+8]` across the declared key domains.
+- **Raw difference:** `32 - 46 = -14`; retain `20 -> 2` Network repetition and all suppressed source findings without inventing delegated counts.
+- **Population scope:** Same 490-project batch as the group; the 487-project response-only assessment and later public CI remain distinct.
+- **Revisions and run policy:** Same frozen source/core/specs and exhaustive batch suppression capture as the group.
+- **Validation:** Source/tests inspected; historical executed controls and failed External Integration retained, not relabeled or rerun.
+- **Evidence:** [Group policy/receipts](../../migration.md#notes), existing [Azure/typespec-azure#6441](https://github.com/Azure/typespec-azure/issues/6441), and draft [Azure/azure-rest-api-specs#48088](https://github.com/Azure/azure-rest-api-specs/pull/48088). No rollout acceptance or broadened many-to-many totals.

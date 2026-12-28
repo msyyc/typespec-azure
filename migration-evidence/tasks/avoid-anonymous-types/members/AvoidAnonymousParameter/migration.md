@@ -1,38 +1,73 @@
-# AvoidAnonymousParameter member assessment
+# Migration report: `AvoidAnonymousParameter`
 
-## 1. Scope
+## Scope
 
-Member rule [AvoidAnonymousParameter](https://github.com/Azure/azure-openapi-validator/blob/main/docs/anonymous-body-parameter.md) mapped to `@azure-tools/typespec-azure-core/no-unnamed-types` (shared M:1 group with [AvoidAnonymousTypes](../AvoidAnonymousTypes/migration.md); see [main report](../../migration.md)). Original migration linter PR: [Azure/typespec-azure#5522](https://github.com/Azure/typespec-azure/pull/5522).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`AvoidAnonymousParameter`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/anonymous-body-parameter.md).
+- **TypeSpec rules:** [`no-unnamed-types`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-unnamed-types.ts), request-body subset.
+- **Implementation PR:** [Azure/typespec-azure#5522](https://github.com/Azure/typespec-azure/pull/5522)
 
-Assessed across **490 / 490 frozen ARM projects** (`0` failures) against shared Swagger baseline `swagger-arm-20261117-6eeeaa99` on canonical `main` (`216ccf8e69`).
+Member of the [anonymous group](../../migration.md); ARM Record ownership is supporting analysis, not a new measured group member.
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |              5 |               0 |
+## Coverage
 
-`TypeSpec linter` above counts `no-unnamed-types` diagnostics on request-body parameters (`0` in the 490-project corpus); the other `46` `no-unnamed-types` findings (`5` dictionary responses + `33` model-property anonymous models + `8` anonymous unions) belong to response/property contexts rather than `AvoidAnonymousParameter`.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
+|                              5 |                               0 | 0% (selected Core parameter-key recall) |                          0 |                4338 |
 
-**Assessed coverage:** All 490/490 projects were evaluated. All **5** Swagger `AvoidAnonymousParameter` findings occur in 5 projects (`DataFactory`, `DeveloperHub`, `HDInsight`, `MachineLearningServices`, `OffAzure`), and **all 5 are `Record<unknown>` / `Record<string>` request body parameters** (`{"type": "object", "additionalProperties": ...}`), not inline `{ ... }` anonymous models.
+## Why diagnostic counts differ
 
-**Analysis:** `no-unnamed-types` covers inline `{ ... }` anonymous request-body parameters (verified by canonical tests in `no-unnamed-types.test.ts` and PR #5522) while intentionally delegating `Record<T>` parameters to `@azure-tools/typespec-azure-resource-manager/arm-no-record` — which actively flags (and is suppressed on) all 5 affected projects (`60`, `4`, `10`, `37`, and `23` suppressed `arm-no-record` findings respectively). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+Groups are `(project, request-body parameter/schema)`, not all warnings in the shared Core rule.
 
-## 3. Why diagnostic counts differ
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                |
+| -------------------------------- | ------: | -------: | -------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       0 |        0 | None of the five actual dictionary parameters is rejected by the selected Core check.                                      |
+| Swagger False positives          |       0 |        - | Inline Swagger dictionaries satisfy the original anonymous-parameter predicate.                                            |
+| TypeSpec False Positives         |       - |        0 | No captured selected parameter finding.                                                                                    |
+| Functional issues                |       5 |        0 | Five valid original keys lack this Core predicate; broader ARM owner coverage is not measured at the same parameter/check. |
+| TypeSpec Improvements            |       - |        0 | No additional parameter findings in this slice.                                                                            |
+| Grouped cases (all observations) |       5 |        0 | Five distinct projects/parameter contexts.                                                                                 |
+| Raw diagnostics                  |       5 |        0 | Other 46 Core findings belong to response/property/union checks and are excluded.                                          |
 
-| Difference (with evidence)                                                                                                  | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis                                                                                                                                                                                                              |
-| --------------------------------------------------------------------------------------------------------------------------- | ------------------: | --------------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [5 `Record<T>` request body parameters (`DataFactory`, `DeveloperHub`, `HDInsight`, `MachineLearningServices`, `OffAzure`)](../../runs/batch-20261215/coverage.json) |                   5 |                                       0 | All 5 emitted schemas are `{"type":"object","additionalProperties":...}` from `Record<unknown>` or `Record<string>` body parameters. Covered by `arm-no-record` (explicitly suppressed in all 5 projects) rather than duplicated in `no-unnamed-types`. |
+Matching grouped totals do not imply individual diagnostics pair or establish coverage by another owner.
 
-**Raw-count reconciliation:** **`5 - 0 = +5`** (100% explained by `Record<T>` ownership in `arm-no-record`). **Zero unexplained residual.**
+## One-sided cases
 
-## 4. Function-level coverage
+| Disposition                                                              |                            Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------ | --------------------------------------: | ------------: |
+| **Swagger False positives**                                              |                                       0 |             0 |
+| **TypeSpec False Positives**                                             |                                       0 |             0 |
+| **Functional issues - Swagger**                                          |                                       0 |             0 |
+| **Functional issues - TypeSpec**                                         |                                       5 |             0 |
+| &nbsp;&nbsp;Named Record body parameters are not anonymous source models | [5](../../migration.md#one-sided-cases) |             0 |
+| **TypeSpec Improvements**                                                |                                       0 |             0 |
+| **Needs investigation**                                                  |                                       0 |             0 |
+| **Outside comparison scope**                                             |                                       0 |             0 |
+| **Total (unique observed cases)**                                        |                                   **5** |         **0** |
 
-| Behavior                                                                         | Result                                                    | analysis                                                                                                                                                                                             |
-| -------------------------------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Inline anonymous `{ ... }` request-body parameter (`@body` / `@bodyRoot` / template arg) | Covered (`no-unnamed-types` `operation` + `modelProperty`) | Verified by canonical tests in `packages/typespec-azure-core/test/rules/no-unnamed-types.test.ts` (PR #5522).                                                                                        |
-| `Record<T>` request-body parameter (`additionalProperties`)                      | Owned by `arm-no-record` (explicitly suppressed)          | All 5 corpus hits are `Record<T>` body parameters; `arm-no-record` rejects `Record<T>` on operation parameters without duplicating warnings in `no-unnamed-types`.                                   |
+DataFactory, DeveloperHub, HDInsight, MachineLearningServices and OffAzure use
+`Record<unknown>` or `Record<string>` bodies emitting inline `additionalProperties`
+schemas. Core tests anonymous source expressions, so the named dictionary does
+not satisfy its `name === ""` predicate. This is a selected-owner gap, not proof
+that no ARM linter can warn.
 
-## NOTES
+## Function-level coverage
 
-- **Inputs:** Shared batch run at canonical `main` `216ccf8e69`, core `c2b1bf6297`, specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`). See [main report](../../migration.md).
+| Swagger behavior                                                   | TypeSpec outcome and limit                                                                                                                                                                                        |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Anonymous `{...}` body, `@bodyRoot`, or concrete template argument | **Covered by Core canonical controls.** Supported unnamed model expressions warn; named models pass.                                                                                                              |
+| Named dictionary emitted inline                                    | **Missing in the selected Core check.** Related `arm-no-record` tests direct Record parameter/property types. Whole-project suppressed totals do not prove exact five-parameter warning capture.                  |
+| Data-plane dictionary body and wrapped/spread/array shapes         | **Missing or partial owner scope.** ARM-only activation and assessed shape limits remain; retain [Azure/typespec-azure#6441](https://github.com/Azure/typespec-azure/issues/6441). No blanket delegated coverage. |
+
+## Notes
+
+- **Count basis:** Five independently valid request dictionary keys; zero selected Core parameter keys.
+- **TypeSpec impact and files:** Zero selected-slice impacted projects; shared rule impacts 18. [4,338 snapshot `.tsp` inputs](../../report-recount.json) across the 490-project population, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **Percentage:** Selected Core parameter-key recall `0 / (0 + 5) = 0%`; not whole-library recall.
+- **Difference:** `5 - 0 = +5` selected-owner valid groups.
+- **Raw difference:** `5 - 0 = +5`; ARM-related totals remain unallocated.
+- **Population scope:** Same 490 successful ARM programs and selected-version policy as the group; no data-plane corpus measurement.
+- **Revisions and run policy:** Same frozen batch source/core/specs and exhaustive suppression capture as the group; no second owner totals added.
+- **Validation:** Assessed Core/ARM source and canonical controls inspected, not rerun. Captured same-check delegated diagnostics remain unmeasured.
+- **Evidence:** [Group source, policy, compatibility and receipts](../../migration.md#notes); existing shape follow-up retained without fixes or approval.
