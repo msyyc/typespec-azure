@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Compact deterministic saved-data report recount; no new corpus, emission, linter/control execution or acceptance decision.",
+  "reportId": "no-query-in-post",
+  "sourceReportSha": "2300b170ba6cc3a55d375217a2d1420f91d37c78",
+  "assessedSourceSha": "620c969016b6b053e399266f6ccdb6d8b31e674d",
+  "countScope": "all captured valid POST/query declaration contexts, suppression inclusive",
+  "independentValidTotalsOrBounds": {
+    "swagger": 474,
+    "typespec": 474
+  },
+  "captureReference": "runs/cycle-0-before; runs/cycle-0-fixed; analysis/query-correspondence.json",
+  "recoveredCounts": {
+    "groupedContexts": 474,
+    "swaggerRaw": 726,
+    "typespecRaw": 474,
+    "impactedProjects": 34,
+    "diagnosticSourceProjectFilePairs": 63,
+    "retainedTypeSpecFiles": 38,
+    "accountingSha256": "359d88b1dc05b74b94c2f556eac242ff35bed72145b3e0a27d2dc8b334d508aa",
+    "sameCheckInspection": "Original function and actual query declarations/HTTP metadata, independent validity and exact source-bound placeholder renames; full per-context proof retained."
+  },
+  "limitations": [
+    "0 configured +474 suppressed, not compliance zero",
+    "source/latest-version and two exact path-label bindings",
+    "publication/A-B/current CI/recovery remain pending at recorded source",
+    "private diagnostics not authorized"
+  ],
+  "inputInventory": {
+    "count": 4338,
+    "projects": 490,
+    "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+    "sortedPathsSha256": "d5c568d2dfcc6d232526c58c84d1cd01894dd289075bde3db741ed2fddf9bd45",
+    "source": "dataset/_meta.json projects[].typespecFiles in the immutable shared baseline",
+    "scope": "Unique .tsp project-source snapshot paths across all 490 inputs, not installed/generated libraries or exhaustive compiler imports.",
+    "baselineArchiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+    "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+    "archiveUrl": "https://github.com/msyyc/azure-rest-api-specs/releases/download/swagger-lint-baseline-20261117-6eeeaa99/swagger-arm-20261117-6eeeaa99.tar.gz"
+  }
+}
