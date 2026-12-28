@@ -1,43 +1,79 @@
-# APIVersionPattern migration
+# Migration report: `APIVersionPattern`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/arm-resource-invalid-version-format` is assessed against Swagger linter [`APIVersionPattern`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/api-version-pattern.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`APIVersionPattern`](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/api-version-pattern.md).
+- **TypeSpec rules:** [`arm-resource-invalid-version-format`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/arm-resource-invalid-version-format.ts).
+- **Implementation PR:**
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`0` configured + `0` suppressed TypeSpec diagnostics; `0` unmatched configured findings).
+## Coverage
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |              3 |               0 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
+|                              0 |                               0 | Not applicable |                          0 |                4338 |
 
-**Assessed coverage:** All **490 / 490** projects were evaluated (`487 / 490` equal at `0`; `3` Swagger-only projects; `0` TypeSpec-only projects). All 3 Swagger linter hits are external shared-file false positives (`common.json`, `info.version: "1.0"`), leaving `0` real ARM service violations in the frozen corpus. Because corpus recall on genuine violations is unassessed in the frozen baseline, recall and regex boundaries are verified directly through 8 executed synthetic controls in section 4.
+## Why diagnostic counts differ
 
-**Analysis:** `@azure-tools/typespec-azure-resource-manager/arm-resource-invalid-version-format` rejects malformed version strings (`"1.0"`, `"v1"`) while intentionally allowing versioned suffixes (e.g., `-alpha.1`) and using a broader date regex than the Swagger linter (accepting out-of-range calendar dates and non-`20xx` years). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+The observed key is `(project, info.version JSON path)`. Validity is assessed
+against the service's API version, not the version of an external common-types
+document. No valid common overlap exists in this corpus.
 
-## 3. Why diagnostic counts differ
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                      |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 |       0 |        0 | Both valid sets are empty; this is not evidence of recall.                                                                                       |
+| Swagger False positives          |       3 |        - | All three observed keys concern external `common.json` with `info.version: "1.0"`, not the service API version.                                  |
+| TypeSpec False Positives         |       - |        0 | No configured or captured suppressed findings.                                                                                                   |
+| Functional issues                |       0 |        0 | No corpus finding establishes a missing check. Calendar/year and suffix differences remain semantic boundaries below, not three service defects. |
+| TypeSpec Improvements            |       - |        0 | No additional corpus findings.                                                                                                                   |
+| Grouped cases (all observations) |       3 |        0 | Three separate project/path keys, before validity filtering.                                                                                     |
+| Raw diagnostics                  |       3 |        0 | One Swagger occurrence per affected project; TypeSpec is `0` configured plus `0` captured suppressed.                                            |
 
-Both columns use the section 2 source scope and exhaustive pre-suppression policy. No grouping is needed because all 3 Swagger findings are distinct per-project observations.
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [External `common.json` (`info.version: "1.0"`) false positives](evidence-details.md#detailed-causal-notes-and-witnesses) | 3 | 0 | All 3 Swagger linter findings (`Microsoft.Authorization/policy`, `Microsoft.Compute/Compute/Compute`, `Microsoft.SecurityInsights/SecurityInsights`) come from referenced external `common.json` files (`info.version: "1.0"`), not the services' own API versions. **Coverage status:** confirmed Swagger linter false positive. **Proposed action:** no TypeSpec linter change recommended. |
+## One-sided cases
 
-**Raw-count reconciliation:** **`3 - 0 = +3`** (`487 / 490` projects equal at `0`; Swagger-higher excess `+3`; TypeSpec-higher excess `0`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
+There are three Swagger-only observed keys and no TypeSpec-only keys.
 
-## 4. Function-level coverage
+| Disposition                                                                       |                                                                                                                                                                                    Swagger-only | TypeSpec-only |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | ------------: |
+| **Swagger False positives**                                                       |                                                                                                                                                                                               3 |             0 |
+| &nbsp;&nbsp;Referenced common-types document version, rather than service version | [3](https://github.com/msyyc/typespec-azure/blob/34ead6d15afc99261249e195c979148f5aa88cc5/migration-evidence/tasks/api-version-pattern/evidence-details.md#detailed-causal-notes-and-witnesses) |             0 |
+| **TypeSpec False Positives**                                                      |                                                                                                                                                                                               0 |             0 |
+| **Functional issues - Swagger**                                                   |                                                                                                                                                                                               0 |             0 |
+| **Functional issues - TypeSpec**                                                  |                                                                                                                                                                                               0 |             0 |
+| **TypeSpec Improvements**                                                         |                                                                                                                                                                                               0 |             0 |
+| **Needs investigation**                                                           |                                                                                                                                                                                               0 |             0 |
+| **Outside comparison scope**                                                      |                                                                                                                                                                                               0 |             0 |
+| **Total (unique observed cases)**                                                 |                                                                                                                                                                                           **3** |         **0** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Valid `YYYY-MM-DD` and `YYYY-MM-DD-preview` versions | Compliant | Executed synthetic controls (`2026-01-01`, `2026-01-01-preview`) emit `0` warnings on `@azure-tools/typespec-azure-resource-manager` (`216ccf8e69`). |
-| Malformed version strings (`"1.0"`, `"v1"`, non-date) | Covered | Executed synthetic controls (`"1.0"`, `"v1"`) emit `arm-resource-invalid-version-format`. |
-| Calendar date bounds (`01-12` month, `01-31` day) and `20xx` year | Narrower check in TypeSpec linter | Rule regex `/^[\d]{4}-[\d]{2}-[\d]{2}(-[\w]+(\.\d+)?)?$/` accepts controls `2026-13-45` and `1842-07-04` (`0` warnings), whereas Swagger linter regex rejects them; no code change recommended without reviewer direction. |
-| Non-`-preview` suffixes (e.g., `-publicpreview`, `-alpha.1`) | Reviewed policy difference | Control `2026-01-01-publicpreview` emits `0` warnings; the TypeSpec linter explicitly allows versioned suffixes such as `-alpha.1`. |
-| Unversioned ARM namespaces | Delegated to `require-versioned` | Control without `@versioned(...)` emits `0` warnings from this rule because it checks `getVersion(program, namespace)`; `@versioned` enforcement is owned by `@azure-tools/typespec-azure-core/require-versioned`. |
+The actual affected projects are **Compute**, **ComputeDisk**, and
+**ComputeGallery**. The old main report's Authorization/SecurityInsights project
+list contradicts its committed detailed evidence and raw member observations.
+The retained documents have service versions `2026-04-01`, `2026-03-02`, and
+`2026-03-03`; each diagnostic's range instead points to `"1.0"` in the referenced
+common-types file. This cause maps to Swagger False positives, not a TypeSpec
+missing-format check.
 
-## NOTES
+## Function-level coverage
 
-- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (rule identical on `origin/main` `38067df8fc`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json), [`runs/batch-20261215/manifest.json`](runs/batch-20261215/manifest.json).
-- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); rule enabled in `@azure-tools/typespec-azure-rulesets/resource-manager`; 8 synthetic controls executed directly against built package.
+| Swagger behavior                               | TypeSpec outcome and limit                                                                                                                                                                                                                                                                    |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Date-shaped API versions and malformed strings | **Covered in controls.** The assessed rule checks every declared version enum value; canonical tests accept date/suffix values and reject malformed strings and numeric values.                                                                                                               |
+| Calendar month/day bounds and a `20xx` year    | **Different.** The TypeSpec regex is `^[\d]{4}-[\d]{2}-[\d]{2}(-[\w]+(\.\d+)?)?$`; it accepts `2026-13-45` and `1842-07-04`. The recorded synthetic controls expose this boundary. A required stricter policy needs an ARM guideline-owner decision; this report does not approve retirement. |
+| Suffix restricted to preview                   | **Different.** TypeSpec accepts word suffixes and optional numeric suffix versions, including `-alpha.1` and `-publicpreview`. Do not infer Swagger equivalence from zero service hits.                                                                                                       |
+| No version metadata                            | **Outside this rule's predicate.** `getVersion` returning no map produces no warning. `require-versioned` is related ownership, not measured coverage in this selected-rule run.                                                                                                              |
+
+## Notes
+
+- **Count basis:** Independently valid groups are `0 / 0`; observed keys are `3 / 0`. All three false positives are excluded only from valid totals.
+- **Difference:** Valid groups `0 - 0 = 0`.
+- **Raw difference:** `3 - 0 = +3`.
+- **Percentage:** Not applicable: zero genuine Swagger violations. The recorded eight synthetic controls test behavior, not corpus recall.
+- **TypeSpec impact and files:** Zero impacted projects out of 490; [4,338 unique project-source snapshot files](report-recount.json) recovered from the hash-verified pinned baseline archive. Count all captured project-owned `.tsp` inputs, including client/back-compat inputs; exclude installed libraries and imports outside the snapshots. This is not a complete compiler-input closure or a count of diagnostic-source files.
+- **Population scope:** All 490 ARM projects assessed, zero failures; source-program TypeSpec versus selected-version Swagger, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`.
+- **Revisions and run policy:** Candidate `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler `1.18.1`, Azure packages `0.74.0`; baseline `swagger-arm-20261117-6eeeaa99`, `frozen-reference`.
+- **Validation:** Historical capture reports exhaustive suppression reconciliation with zero unmatched configured findings. The assessed [source and canonical tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/test/rules/arm-resource-invalid-version-format.test.ts) were inspected for this report-only refresh; no tests or corpus were rerun. The recorded eight-control execution has no separate control receipt in this evidence branch.
+- **Evidence:** [Detailed witnesses](https://github.com/msyyc/typespec-azure/blob/34ead6d15afc99261249e195c979148f5aa88cc5/migration-evidence/tasks/api-version-pattern/evidence-details.md), [raw member observations](https://github.com/msyyc/typespec-azure/blob/34ead6d15afc99261249e195c979148f5aa88cc5/migration-evidence/tasks/api-version-pattern/runs/batch-20261215/coverage.json), and [manifest](https://github.com/msyyc/typespec-azure/blob/34ead6d15afc99261249e195c979148f5aa88cc5/migration-evidence/tasks/api-version-pattern/runs/batch-20261215/manifest.json). The newer explanatory Swagger source link does not replace the frozen producer.
