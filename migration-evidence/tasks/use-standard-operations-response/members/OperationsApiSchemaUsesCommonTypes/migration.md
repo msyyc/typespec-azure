@@ -1,39 +1,74 @@
-# OperationsApiSchemaUsesCommonTypes migration
+# Migration report: `OperationsApiSchemaUsesCommonTypes`
 
-## 1. Scope
+## Scope
 
-- **TypeSpec linter:** `@azure-tools/typespec-azure-resource-manager/use-standard-operations-response`
-- **Original Swagger linter:** [`OperationsApiSchemaUsesCommonTypes`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/docs/operations-api-schema-uses-common-types.md) ([implementation](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L1071-L1085))
-- **Group report:** [Group migration report](../../migration.md)
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`OperationsApiSchemaUsesCommonTypes`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L1071-L1085).
+- **TypeSpec rules:** [`use-standard-operations-response`](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts).
+- **Implementation PR:**
 
-Assessed across all **490 / 490** ARM TypeSpec projects in the frozen shared Swagger baseline (`swagger-arm-20261117-6eeeaa99`; `0` failed or unassessed projects; `0` diagnostics under default project configuration).
+Member of the [group assessment](../../migration.md).
 
-| Count | Swagger linter | TypeSpec linter |
-| --- | ---: | ---: |
-| Reported diagnostics | 88 | 86 |
+## Coverage
 
-**Analysis:** **Assessed coverage:** Every in-scope tenant `GET /providers/{provider}/operations` violation reported by `OperationsApiSchemaUsesCommonTypes` (**86 / 86**, 100.0% across 86 projects) is caught by `@azure-tools/typespec-azure-resource-manager/use-standard-operations-response`, with **0** TypeSpec-only false positives across all 490 ARM projects. The 2 remaining Swagger diagnostics are confirmed non-tenant false positives from Swagger's unanchored path regex; see [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
+|                             86 |                    Not assessed | Not assessed |               Not assessed |                4338 |
 
-## 3. Why diagnostic counts differ
+## Why diagnostic counts differ
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | Analysis |
-| --- | ---: | ---: | --- |
-| Non-tenant scoped paths matched by Swagger's unanchored regex ([details](../../evidence-details.md#3-non-tenant-swagger-false-positives-confirmed)) | 2 | 0 | Confirmed Swagger false positives on `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations` (`SiteRecovery`) and `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/operations` (`KubernetesConfiguration`). **Coverage status:** intentionally excluded. **Proposed action:** do not port non-tenant paths. |
+Swagger has 86 tenant identity groups and two scoped groups. Shared TypeSpec
+output also totals 86, but that numerical equality does not identify the actual
+paths, 200 bodies, selected versions or corresponding member checks.
 
-**Signed reconciliation (`Swagger - TypeSpec`):** `88 - 86 = +2` (`+2` confirmed non-tenant Swagger false positives; `0` unresolved).
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                           |
+| -------------------------------- | -----------: | -----------: | ----------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | No admissibly bound individual corpus ledger; equal totals and controls cannot certify 86/86 pairing. |
+| Swagger False positives          |            2 |            - | Scoped suffix endpoints outside the tenant provider requirement.                                      |
+| TypeSpec False Positives         |            - | Not assessed | Actual corpus bodies/targets unretained.                                                              |
+| Functional issues                | Not assessed | Not assessed | Matching required identity checks is not adjudicated.                                                 |
+| TypeSpec Improvements            |            - | Not assessed | Missing/empty bodies and identity-only contributions not attributed.                                  |
+| Grouped cases (all observations) |           88 | Not assessed | Swagger 86 tenant plus two scoped groups; no TypeSpec endpoint inventory.                             |
+| Raw diagnostics                  |           88 | Not assessed | Shared owner output 86 is known, not established as this member's corresponding count.                |
 
-## 4. Function-level coverage
+Matching grouped totals do not imply individual diagnostics pair or establish recall.
 
-| Behavior | Result | Analysis |
-| --- | --- | --- |
-| Reject non-common-types `OperationListResult` on `GET /providers/{provider}/operations` (including shape-compatible custom models, copies, spreads, and same-named user models) | Covered | Verified on 86/86 real ARM projects (including 50 projects whose custom models passed `OperationsApiResponseSchema`) and [unit tests](../../evidence-details.md#4-discriminating-unit-tests-packagestypespec-azure-resource-managertestrulesuse-standard-operations-responsetestts). |
-| Accept canonical `Azure.ResourceManager.CommonTypes.OperationListResult` (via `Azure.ResourceManager.Operations`, `Legacy.Operations`, aliases, explicit `@body` wrappers, or direct returns) | Covered | Verified across 404 compliant ARM projects (`0` TypeSpec false positives) and unit tests. |
-| Reject missing `200` response, empty `200` body, mixed `200` unions, and `HttpStatusCodeRange` containing `200` with custom body | Covered | Verified via discriminating unit tests using `containsStatusCode(response.statusCodes, 200)`. |
-| Ignore non-GET verbs and non-tenant scoped paths ending in `/providers/{provider}/operations` | Intentionally excluded | Anchoring to `^/providers/[^/]+/operations$` avoids the 2 confirmed Swagger false positives on resource-group/extension paths. |
+## One-sided cases
 
-## NOTES
+| Disposition                                                          |                                   Swagger-only |    TypeSpec-only |
+| -------------------------------------------------------------------- | ---------------------------------------------: | ---------------: |
+| **Swagger False positives**                                          |                                              2 |                0 |
+| &nbsp;&nbsp;Scoped operations suffix admitted by unanchored regex    | [2](../../assessment.md#scoped-swagger-groups) |                0 |
+| **TypeSpec False Positives**                                         |                                              0 |     Not assessed |
+| **Functional issues - Swagger**                                      |                                   Not assessed |     Not assessed |
+| **Functional issues - TypeSpec**                                     |                                   Not assessed |     Not assessed |
+| **TypeSpec Improvements**                                            |                                              0 |     Not assessed |
+| **Needs investigation**                                              |                                   Not assessed |     Not assessed |
+| &nbsp;&nbsp;Same-run canonical-body/operation/version correspondence |                                   Not assessed |     Not assessed |
+| **Outside comparison scope**                                         |                                              0 |                0 |
+| **Total (unique observed cases)**                                    |                               **Not assessed** | **Not assessed** |
 
-- **Assessed revision & baseline:** `migrate/use-standard-operations-response` @ `d38fce3a4eba573615eaa2e78bb739c588a8f1f7`, frozen baseline `swagger-arm-20261117-6eeeaa99` (`6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`), `--baseline-policy frozen-reference`.
-- **Supporting artifacts:** [Group report](../../migration.md), [evidence-details.md](../../evidence-details.md), [coverage.md](../../runs/run-2/coverage.md).
+The source controls reject a shape-valid custom result as well as a shape-invalid
+one. In the Swagger inventory, 50 tenant endpoints are reported only by this
+member and 36 by both originals. These are not 50/36 attributed TypeSpec cases.
+
+## Function-level coverage
+
+| Swagger behavior                        | TypeSpec outcome and limit                                                                                                                                                                                                       |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Common-types operations result identity | **Implemented source predicate.** Actual canonical model identity is required; aliases/canonical returns are source controls, while copies/spreads/user namespace models are rejected. Corpus correspondence remains unassessed. |
+| 200 response/body selection             | **Source/test behavior.** Missing/empty 200 responses, mixed unions and status ranges are additional branches, not measured original-member attribution.                                                                         |
+| GET and tenant scope                    | **Source boundaries.** Anchored case-insensitive tenant path excludes the two scoped Swagger examples; no general emitted-reference-string parity is asserted.                                                                   |
+
+## Notes
+
+- **Count basis:** 86 valid Swagger tenant groups; member-attributed TypeSpec validity/count not assessed. Shared owner raw output 86 and impacted projects 86 are preserved separately.
+- **TypeSpec impact and files:** Member project union not attributed; [4,338 project-snapshot inputs](../../report-recount.json) across all 490 programs, not full compiler inputs.
+- **Percentage:** Not assessed; no exact 86/86 corpus pairing.
+- **Difference:** Not assessed without valid attributed TypeSpec groups.
+- **Raw difference:** Not assessed; `88 - 86` would silently assume shared owner attribution.
+- **Population scope:** Same run2 source/selected-version population as the group.
+- **Revisions and run policy:** Same assessed d38 candidate/core/package hashes; no other cache/head substituted and no exhaustive suppression-inclusive total.
+- **Validation:** Source/tests and bounded own-run recovery inspected; individual correspondence ledger not recovered, no new execution.
+- **Evidence:** [Current assessment](../../assessment.md), [same-run recovery](../../same-run-recovery.json), raw receipts in [group Notes](../../migration.md#notes), and existing [Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207). No migration acceptance.

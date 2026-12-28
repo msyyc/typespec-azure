@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "use-standard-operations-response",
+  "sourceEvidenceSha": "c21206b0e34c82aed48e622cde4786f263d0fd82",
+  "newCorpusUsed": false,
+  "productionOrRuntimeChanges": false,
+  "sourceFileInventory": {
+    "basis": "Unique project-owned .tsp files in retained project-source snapshots; not full compiler imports",
+    "included": "All captured project .tsp inputs, including client/back-compatible and any generated .tsp present in those snapshots",
+    "excluded": "Installed-library files, JSON/example assets and imports outside captured project snapshots",
+    "sharedImports": "No compiler-import closure or outside-snapshot shared-file count inferred",
+    "current": {
+      "specsSha": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "projects": 490,
+      "uniqueFiles": 4338,
+      "metadataSha256": "a148f7958f9f4917eada68bc6116e01b35cc31bf8b3c983cbae66af97321a44b",
+      "sortedFilePathsSha256": "7afa91351690723dae72a19b675558eeedf41b66ee19fc733bcbdfeddcbd0588",
+      "archiveSha256": "0331b41caeb28ef10ff3a2d023c96eed14561b357e4179b4fb537969469af20c",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/2c35e1f6a7139768b03234983ad201d8fefa4d0b/.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json"
+    },
+    "historical": {
+      "specsSha": "2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9",
+      "projects": 487,
+      "uniqueFiles": 4251,
+      "sortedFilePathsSha256": "4f8ff0edb1cc347ab0964ab30fdda336a4601255c31f92374184a93e8483b303",
+      "archiveSha256": "0904cbd17e24ce076e7969837b85b1f5b3682e5ae25b8805b048fb506e77c1d0",
+      "descriptor": "https://github.com/msyyc/azure-rest-api-specs/blob/317e703b3e380d3b64e0dacb3a2c6fc0651de253/.lintdiff-baselines/swagger-arm-20261026-2cd3c5dd/baseline.json"
+    }
+  },
+  "inputReceipts": [
+    {
+      "path": "coverage.json",
+      "sha256": "3ae76dbfb4681ba1392904942519191df8eb3179a325f138053a47733b663cf3"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "d47d78fd713c60beb3720b5dcf8ffb48b8a7779f90fa82a3626c74381d821c0c"
+    }
+  ],
+  "countingWarning": "Observed keys, independently valid groups and raw diagnostics remain separate; this receipt is not an equivalence decision.",
+  "independentRawRecount": {
+    "swagger": 126,
+    "typespec": 86,
+    "difference": 40,
+    "swaggerTenantEndpointGroups": 86,
+    "swaggerCoReportedMemberEndpointGroups": 36,
+    "scopedSwaggerFalsePositiveGroups": 2,
+    "nativeOperationLedgerAvailable": false,
+    "correspondence": "Not assessed; aggregate equality and controls do not attribute native endpoints or 36/50 member counts"
+  },
+  "boundedSameRunRecovery": {
+    "path": "same-run-recovery.json",
+    "sha256": "c4f41a5672a95850e989b830b66d4524e909214de3891e59ce5a53d0c6796c35",
+    "admissibleLedgerRecovered": false
+  }
+}
