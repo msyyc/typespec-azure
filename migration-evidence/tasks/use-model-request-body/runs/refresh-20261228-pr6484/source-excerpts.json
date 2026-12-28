@@ -1,0 +1,27 @@
+{
+  "basis": "Exact retained project-source snapshot excerpts, not invented examples or asserted raw Git-blob bytes",
+  "unknown": {
+    "snapshotFile": "projects/specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/typespec/ImportSite.tsp",
+    "sha256": "9b06027773e33f182e03aa26e86d529ec12b504bff46f450eab71dd92a5a7a83",
+    "startLine": 68,
+    "text": "  @tag(\"ImportSitesController\")\n  deleteImportedMachines is ArmResourceActionSync<\n    ImportSite,\n    unknown,\n    ArmResponse<SasUriResponse>\n  >;\n"
+  },
+  "indexer": {
+    "snapshotFile": "projects/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/typespec/VersionedTemplate.tsp",
+    "sha256": "91b87a9d545337cc33dadf6c8e9781a74b88a6e54c5bd7ecf8f0a78cc3ef3bde",
+    "startLine": 57,
+    "text": "  @tag(\"VersionedTemplate\")\n  generate is ArmResourceActionSync<\n    VersionedTemplate,\n    Record<string>,\n    ArmResponse<GenerateVersionedTemplateResponse>,\n    BaseParameters = Azure.ResourceManager.Foundations.SubscriptionBaseParameters\n  >;\n}\n"
+  },
+  "sdkOverride": {
+    "snapshotFile": "projects/specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/typespec/client.tsp",
+    "sha256": "c25f4c61d29bace3273ddd4e7e6f407306da8409975ec985c7cfc8c6a730ecf4",
+    "startLine": 18,
+    "text": "#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop AppliancesUpdateCustomized(\n  ...Azure.ResourceManager.CommonTypes.ApiVersionParameter,\n  ...Azure.ResourceManager.CommonTypes.SubscriptionIdParameter,\n  ...Azure.ResourceManager.CommonTypes.ResourceGroupNameParameter,\n  ...Azure.ResourceManager.ProviderNamespace<Appliance>,\n\n  @path\n  @maxLength(63)\n  @minLength(1)\n  @doc(\"Appliances name.\")\n  @segment(\"appliances\")\n  @pattern(\"^[a-zA-Z0-9]$|^[a-zA-Z0-9][-_a-zA-Z0-9]{0,61}[a-zA-Z0-9]$\")\n  resourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-no-record\" \"override\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing AppliancesUpdateCustomized.tags retains its request-body shape; preserve wire compatibility.\"\n  @doc(\"Resource tags\")\n  @body\n  tags?: Record<string>,\n): Appliance;\n@@override(Appliances.update, AppliancesUpdateCustomized, \"javascript,python\");\n"
+  },
+  "automation": {
+    "snapshotFile": "projects/specification/automation/resource-manager/Microsoft.Automation/Automation/typespec/Runbook.tsp",
+    "sha256": "440f573787bf1e6475ac7e0ba22fcdd1adba016efb644cdaa654f14780650a43",
+    "startLine": 128,
+    "text": "  @action(\"draft/content\")\n  replaceContent is ArmResourceActionAsyncCustom<\n    Runbook,\n    {\n      /**\n       * The content type of the runbook draft content.\n       */\n      @header(\"Content-Type\")\n      contentType: \"text/plain\";\n\n      #suppress \"@azure-tools/typespec-azure-resource-manager/use-model-request-body\" \"Back compat: Existing replaceContent.runbookContent retains its request-body shape; preserve wire compatibility.\"\n      @doc(\"The runbook draft content.\")\n      @bodyRoot\n      runbookContent: string;\n    },\n    ArmAcceptedLroResponse<LroHeaders = ArmAsyncOperationHeader<FinalResult = void> &\n      Azure.Core.Foundations.RetryAfterHeader & {\n        @header(\"Location\")\n        location: string;\n      }>,\n    BaseParameters = Foundations.DefaultBaseParameters<Runbook>\n  >;"
+  }
+}
