@@ -1,42 +1,75 @@
-# SubscriptionsAndResourceGroupCasing migration
+# Migration report: SubscriptionsAndResourceGroupCasing
 
-## 1. Scope
+## Scope
 
-The TypeSpec linter `@azure-tools/typespec-azure-resource-manager/scope-path-segment-casing` is assessed against Swagger linter [`SubscriptionsAndResourceGroupCasing`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/subscriptions-and-resource-group-casing.md). Original migration linter PR: [Azure/typespec-azure#5681](https://github.com/Azure/typespec-azure/pull/5681).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [SubscriptionsAndResourceGroupCasing](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/subscriptions-and-resource-group-casing.md), implemented by [path-segment-casing.ts](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/functions/path-segment-casing.ts).
+- **TypeSpec rules:** [@azure-tools/typespec-azure-resource-manager/scope-path-segment-casing](https://github.com/Azure/typespec-azure/blob/79f0139ffafa5d11fc05bccc72fb114acd914b5f/packages/typespec-azure-resource-manager/src/rules/scope-path-segment-casing.ts).
+- **Implementation PR:** [Azure/typespec-azure#6487](https://github.com/Azure/typespec-azure/pull/6487)
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`49` configured + `0` suppressed = `49`; `0` unmatched configured findings).
+## Coverage
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |             34 |              49 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                          Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------: | -------------------------: | ------------------: |
+|                             34 |                              49 | 100% (Swagger baseline path recall) |                          7 |                4342 |
 
-**Assessed coverage:** **7 / 7 (100.0%)** exact project overlap (`0` Swagger-only; `0` TypeSpec-only; `483 / 490` equal at `0`). Every violating path (`34` unique paths) is flagged by TypeSpec, with `15` additional per-operation diagnostics on multi-verb paths.
+Swagger groups are project + selected API version + exact wire path + canonical scope-segment check. TypeSpec groups are actual semantic operation + project + the checked segment occurrence; the corpus has one captured mismatch per operation and 49 distinct source keys. The common display unit is the 34 proven path/check relation groups, not equal engine endpoint totals. The 4,342 files are actual spec-owned compiler inputs, not the separate 4,338 frozen project snapshots.
 
-**Analysis:** `scope-path-segment-casing` fixes two bugs in Swagger's `path-segment-casing.ts` (avoiding prefix false positives like `/SubscriptionsHistory` and checking repeated segments beyond the first occurrence). One template-traversal bug (`scope-path-segment-casing.ts` lacks `isTemplateDeclarationOrInstance`, causing duplicate warnings on concrete aliases and false warnings when an alias overrides a bad template route) is tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+Independent validity uses actual retained Swagger path dictionaries and the captured operation path/format/target metadata. Matching additionally verifies selected-version runtime node/interface identity, path and HTTP verb. Two explicit captured Legacy.renamePathParameter annotations explain the Resources source/wire spellings; no generic placeholder or name-only normalization is used.
 
-Both columns use the section 2 source scope and exhaustive pre-suppression policy.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                                                                       |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |      34 |       34 | One common path/check count on both sides. All 34 valid baseline path checks have valid TypeSpec operation counterparts, preserving all 49 operation/check endpoints and actual edges. [Relations](runs/refresh-20261228-pr6487/comparison.json). |
+| Swagger False positives          |       0 |        - | Every retained path has the actual wrong literal scope segment; no corpus prefix/parameter false positive.                                                                                                                                        |
+| TypeSpec False Positives         |       - |        0 | All 49 retained project-owned targets have actual matching path/format predicates and selected-version counterparts. Templates excluded by current source are not fabricated endpoints.                                                           |
+| Functional issues                |       0 |        0 | No confirmed required-check mismatch in this corpus. Historical template/prefix/repeated-segment bugs have separate source/tests, not zero inferred behavior gaps from old equal totals.                                                          |
+| TypeSpec Improvements            |       - |        0 | No unmatched additional corpus check; improved template traversal and exact/repeated segment handling are retained tested behavior, not extra corpus cases.                                                                                       |
+| Grouped cases (all observations) |      34 |       49 | Every engine group is independently valid. There are 34 common path/check relations, zero unmatched groups and 15 additional operation endpoints within those relations.                                                                          |
+| Raw diagnostics                  |      34 |       49 | Swagger emits per path/check; TypeSpec emits per operation/mismatch. 49 configured + zero suppressed, with zero unmatched configured callbacks across 490 projects.                                                                               |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Per-path (Swagger) vs. per-operation (TypeSpec) reporting on multi-verb paths (`4` projects)](evidence-details.md#1-per-path-vs-per-operation-multiplicity) | 22 | 37 | Across `resources` (`7` paths -> `15` ops, `-8`), `deploymentScripts` (`4` -> `7`, `-3`), `deployments` (`8` -> `11`, `-3`), and `SerialConsole` (`3` -> `4`, `-1`), Swagger reports once per `$.paths` key while TypeSpec reports once per HTTP operation sharing that path. The other `3` violating projects (`Maintenance` `7`, `PolicyInsightsApi` `3`, `AlertRulesIncidentsApi` `2`) match 1:1 (`12` vs. `12`). **Coverage status:** covered (granularity difference). **Proposed action:** no code change for granularity; track template-guard fix in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
 
-**Raw-count reconciliation:** **`34 - 49 = (22 - 37) + (12 - 12) = -15`** (`486 / 490` equal counts; Swagger-higher excess `0`; TypeSpec-higher excess `15`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
+## One-sided cases
 
-## 4. Function-level coverage
+There are zero Swagger-only, zero TypeSpec-only and 34 common path/check relation groups. All 49 TypeSpec operation/check endpoints participate; a path shared by several verbs is not several missing Swagger path checks.
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Enforce exact lower-camel-case `subscriptions` and `resourceGroups` path segments | Covered | Splits `httpOperation.path` on `/` and checks exact segments case-insensitively (`scope-path-segment-casing.ts:29-42`), matching `7 / 7` violating ARM projects. |
-| Avoid prefix-segment FPs (`/SubscriptionsHistory`), check repeated segments, and ignore path parameter identifiers (`/{Subscriptions}`) | Improved over Swagger | Verified by `scope-path-segment-casing.test.ts` (fixes Swagger `indexOf` substring and first-match bugs). |
-| Project-defined operation templates & overridden alias routes | Open issue ([Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438)) | `scope-path-segment-casing.ts` lacks `isTemplateDeclarationOrInstance(operation)` (warns twice on template aliases and still warns on overridden source routes). |
+| Disposition                       | Swagger-only | TypeSpec-only |
+| --------------------------------- | -----------: | ------------: |
+| **Swagger False positives**       |            0 |             0 |
+| **TypeSpec False Positives**      |            0 |             0 |
+| **Functional issues - Swagger**   |            0 |             0 |
+| **Functional issues - TypeSpec**  |            0 |             0 |
+| **TypeSpec Improvements**         |            0 |             0 |
+| **Needs investigation**           |            0 |             0 |
+| **Outside comparison scope**      |            0 |             0 |
+| **Total (unique observed cases)** |            0 |             0 |
 
-## NOTES
+_Comparison limit (overlapping, not additional cases):_ source operations are captured unprojected, then joined to actual selected-version HTTP metadata. API versions equal the frozen baseline's per-project versions. For Resources.moveResources and validateMoveResources, source `{resourceGroupName}` becomes selected/emitted `{sourceResourceGroupName}` through the exact captured annotation; both wrong `resourcegroups` literals remain the same check. No other spelling bridge is applied.
 
-- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/run-1/coverage.json`](runs/run-1/coverage.json), [`runs/run-1/coverage.md`](runs/run-1/coverage.md), [`runs/run-1/manifest.json`](runs/run-1/manifest.json).
-- **Validation:** 490/490 projects assessed; rule enabled in ARM `all` and disabled (`false`) in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Follow-ups:** [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438); refresh this report after the linked issue is resolved.
+The four count-difference projects are Resources **7/15**, deployments **8/11**, deploymentScripts **4/7**, and SerialConsole **3/4** (Swagger/TypeSpec). Their `22/37` contributes all `-15`; Maintenance **7/7**, PolicyInsightsApi **3/3**, and AlertRulesIncidentsApi **2/2** contribute `12/12`. The [complete compact relation ledger](runs/refresh-20261228-pr6487/comparison.json) retains every path, verb, source position, selected version and exact bridge.
+
+## Function-level coverage
+
+| Swagger behavior                                                                   | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Canonical subscriptions/resourceGroups path casing                                 | **Covered in the measured path/check scope.** [Current source](https://github.com/Azure/typespec-azure/blob/79f0139ffafa5d11fc05bccc72fb114acd914b5f/packages/typespec-azure-resource-manager/src/rules/scope-path-segment-casing.ts) splits actual HTTP paths into exact segments; captured format values are independently checked against those paths. Every baseline path/method dictionary and selected-version counterpart is verified, not inferred from operation names.                                                                                            |
+| Prefix names, repeated segments and parameter identifiers                          | **Different tested behavior.** Swagger uses indexOf and only the first occurrence per canonical name, so it can match SubscriptionsHistory and miss a later wrong repetition. Current TypeSpec source checks exact literal segments and every occurrence, not `{Subscriptions}` identifiers. [Owning tests](https://github.com/Azure/typespec-azure/blob/79f0139ffafa5d11fc05bccc72fb114acd914b5f/packages/typespec-azure-resource-manager/test/rules/scope-path-segment-casing.test.ts) retain violating and compliant cases; these are not additional corpus diagnostics. |
+| Template declarations, corrected concrete aliases and inherited concrete endpoints | **Current-source fix tested.** The rule skips template declaration/instance and unfilled-interface cases while retaining concrete endpoint diagnostics. Tests cover corrected aliases, one warning on an uncorrected alias, generic-interface inheritance and independent inherited endpoints. This addresses [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438); no issue closure or merge status is assumed.                                                                                                                                |
+| Suppression and instrumented metadata collection                                   | **Captured and controlled.** Three positive/compliant/suppressed fixtures each ran canonical/instrumented workers (six compilations in the frozen packet). Diagnostic multisets and source/HTTP invariants matched; all 490 corpus metadata receipts reconcile exact events. [Controls](runs/refresh-20261228-pr6487/controls.json).                                                                                                                                                                                                                                        |
+| All ARM compilation and default activation                                         | **Source capture complete; defaults separate.** All 490 programs and metadata receipts succeeded at this original PR head. Target-only capture does not assess normal project default enablement, data-plane behavior or whole-PR CI.                                                                                                                                                                                                                                                                                                                                       |
+
+## Notes
+
+- **Count basis:** 34 valid Swagger path/check groups; 49 valid semantic operation/check groups. The common equivalent unit is 34 explicit relations, not 34/49 forced endpoint equality. No distinct raw warnings are deleted.
+- **TypeSpec impact and files:** seven diagnostic-bearing compiling/source-owning projects; all 49 event targets are project-owned and source positions are distinct in this corpus. The measured input union is 4,342 actual spec-owned `.tsp` compiler files, excluding node_modules/escaping inputs. Frozen project snapshots separately contain 4,338 files. [Input basis and hashes](runs/refresh-20261228-pr6487/input-summary.json).
+- **Percentage:** proposed Swagger baseline path recall `34/(34+0) = 100%`, based on independently valid baseline path checks and exact source/selected-version/wire relations. It is not code equivalence, raw-diagnostic ratio or project-overlap recall.
+- **Difference:** grouped bookkeeping `34 - 49 = -15`; the engine units differ. There are zero unmatched required path/check relations, not fifteen extra defects.
+- **Raw difference:** `34 - 49 = -15`; Swagger-higher excess zero, TypeSpec-higher excess fifteen. Four projects differ; 486 have equal raw counts (483 zero and three positive equal-count projects).
+- **Population scope:** 490/490 frozen ARM projects, zero failures/partial selected metadata. Source and selected-version observations are separately retained and joined by actual runtime node/interface identity plus path/verb; no fuzzy AST-name matching.
+- **Revisions and run policy:** candidate `79f0139ffafa5d11fc05bccc72fb114acd914b5f`, core `b2a2faf41ffed43c2cb790c14691709c2b090c2a`, compiler 1.19.0, ARM package 0.75.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. Baseline `swagger-arm-20261117-6eeeaa99` is reused without generation. This fresh original-head capture is not relabeled old `216ccf8...` data; unchanged old 34/49 totals do not prove source equivalence or control redundancy.
+- **Validation:** packet reports 14 owning tests, six canonical/instrumented control compilations, exact 490-project diagnostic/metadata reconciliation, and 15 archive payloads verified before/after execution. Capture elapsed 2,043.12 seconds under 3,600. Baseline integrity after pair 2 verifies all 99,960 indexed files unchanged. Author work only verifies/recounts frozen receipts; no new compilation or corpus. [Validation receipt](runs/refresh-20261228-pr6487/validation.json).
+- **Publication limits:** compact relative receipts are retained here; the packet manifest also inventories large coordinator-owned metadata/source assets. Downloadable public replay is pending, normal defaults unassessed, and no green CI or migration acceptance is claimed.
+- **Evidence:** [packet manifest](runs/refresh-20261228-pr6487/manifest.json), [exact relations](runs/refresh-20261228-pr6487/comparison.json), [controls](runs/refresh-20261228-pr6487/controls.json), [installed payload proof](runs/refresh-20261228-pr6487/installed-payloads.json), [historical scope/mechanisms](evidence-details.md). Original migration [Azure/typespec-azure#5681](https://github.com/Azure/typespec-azure/pull/5681) and tracking [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438) are preserved. Frozen source report SHA remains `3417aa2386b508e0b0e768d1ab028b0a16484310`.

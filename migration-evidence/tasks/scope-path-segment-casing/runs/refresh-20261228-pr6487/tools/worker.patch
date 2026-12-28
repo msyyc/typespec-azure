@@ -1,0 +1,21 @@
+--- canonical.mjs
++++ with-metadata.mjs
+@@ -452,6 +452,18 @@
+     ...(Object.keys(libraryDiagnosticProvenance).length > 0 ? { libraryDiagnosticProvenance } : {}),
+     ...(targetOnly ? { defaultActivation: "not-assessed" } : {}),
+   };
++  if (input.semanticCaptureModule !== undefined) {
++    if (scope !== "source" || !captureSuppressed || !targetOnly) {
++      throw new Error("Metadata capture requires source/target-only/suppression profile.");
++    }
++    const { capture } = await import(pathToFileURL(input.semanticCaptureModule).href);
++    const metadata = await capture({
++      program, compiler, load, project, projectDir, specsRepo,
++      targetRules: tspRules, targetOptions, rawDiagnostics,
++      suppressedDiagnostics, location,
++    });
++    fs.writeFileSync(input.semanticOutput, `${JSON.stringify(metadata)}\n`);
++  }
+   if (scope === "source") {
+     return {
+       project: project.sourcePath,

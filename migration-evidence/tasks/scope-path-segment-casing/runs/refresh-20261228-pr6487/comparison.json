@@ -1,0 +1,1275 @@
+{
+  "candidate": "79f0139ffafa5d11fc05bccc72fb114acd914b5f",
+  "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+  "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+  "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+  "swaggerValidPathGroups": 34,
+  "typespecValidOperationCheckGroups": 49,
+  "commonEquivalentPathCheckGroups": 34,
+  "swaggerUnmatched": 0,
+  "typespecUnmatched": 0,
+  "swaggerRaw": 34,
+  "typespecConfiguredRaw": 49,
+  "typespecSuppressedRaw": 0,
+  "rawDifference": -15,
+  "groupedBookkeepingDifference": -15,
+  "impactedProjects": 7,
+  "actualSpecOwnedCompilerInputs": 4342,
+  "snapshotSpecOwnedFiles": 4338,
+  "scope": "Independent actual path/format/operation target validity; source-to-selected-version runtime node/interface identity plus exact HTTP path/verb; only two explicit captured Legacy.renamePathParameter bridges. Groups preserve 49 distinct operation/check warnings, not raw deduplication by source location or inferred AST names.",
+  "projects": [
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "swaggerRawAndPathGroups": 7,
+      "typespecRawAndOperationGroups": 15,
+      "differenceSwaggerMinusTypeSpec": -8
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "swaggerRawAndPathGroups": 8,
+      "typespecRawAndOperationGroups": 11,
+      "differenceSwaggerMinusTypeSpec": -3
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "swaggerRawAndPathGroups": 4,
+      "typespecRawAndOperationGroups": 7,
+      "differenceSwaggerMinusTypeSpec": -3
+    },
+    {
+      "project": "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "swaggerRawAndPathGroups": 3,
+      "typespecRawAndOperationGroups": 4,
+      "differenceSwaggerMinusTypeSpec": -1
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "swaggerRawAndPathGroups": 7,
+      "typespecRawAndOperationGroups": 7,
+      "differenceSwaggerMinusTypeSpec": 0
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi",
+      "swaggerRawAndPathGroups": 2,
+      "typespecRawAndOperationGroups": 2,
+      "differenceSwaggerMinusTypeSpec": 0
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "swaggerRawAndPathGroups": 3,
+      "typespecRawAndOperationGroups": 3,
+      "differenceSwaggerMinusTypeSpec": 0
+    }
+  ],
+  "commonGroups": [
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 1,
+          "operation": "Microsoft.Maintenance.ScheduledEventOperationGroup.acknowledgeList",
+          "sourceFile": "routes.tsp",
+          "line": 62,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            30
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents/{scheduledEventId}/acknowledge",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "Microsoft.Maintenance.ScheduledEventOperationGroup.acknowledge",
+          "sourceFile": "routes.tsp",
+          "line": 28,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents/{scheduledEventId}/acknowledge",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Compute/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/scheduledevents/{scheduledEventId}/acknowledge",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            29
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 2,
+          "operation": "Microsoft.Maintenance.ApplyUpdatesOperationGroup.createOrUpdateParent",
+          "sourceFile": "routes.tsp",
+          "line": 98,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            31
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 5,
+          "operation": "Microsoft.Maintenance.UpdatesOperationGroup.listParent",
+          "sourceFile": "routes.tsp",
+          "line": 239,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceParentType}/{resourceParentName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            35
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 3,
+          "operation": "Microsoft.Maintenance.ApplyUpdatesOperationGroup.createOrUpdate",
+          "sourceFile": "routes.tsp",
+          "line": 143,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/applyUpdates/default",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            32
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 4,
+          "operation": "Microsoft.Maintenance.ConfigurationAssignmentForResourceGroupOperationGroup.list",
+          "sourceFile": "routes.tsp",
+          "line": 202,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/configurationAssignments",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            34
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 6,
+          "operation": "Microsoft.Maintenance.UpdatesOperationGroup.list",
+          "sourceFile": "routes.tsp",
+          "line": 282,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{providerName}/{resourceType}/{resourceName}/providers/Microsoft.Maintenance/updates",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-10-01-preview",
+          "selectedMatches": [
+            36
+          ],
+          "sourceRangeSha256": "08d72a030a3938dcdbc598c1e39177a3e40a559d2d814deac49db08c896b041e"
+        }
+      ]
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 1,
+          "operation": "AlertRulesIncidentsApi.AlertRuleIncidentsOperationGroup.listByAlertRule",
+          "sourceFile": "routes.tsp",
+          "line": 55,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2016-03-01",
+          "selectedMatches": [
+            1
+          ],
+          "sourceRangeSha256": "1b2633e0831be822b45466d8cd17cd0a539498807cc45565ddfdb5f0f69ea4f2"
+        }
+      ]
+    },
+    {
+      "project": "specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents/{incidentName}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "AlertRulesIncidentsApi.AlertRuleIncidentsOperationGroup.get",
+          "sourceFile": "routes.tsp",
+          "line": 28,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents/{incidentName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/microsoft.insights/alertrules/{ruleName}/incidents/{incidentName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2016-03-01",
+          "selectedMatches": [
+            0
+          ],
+          "sourceRangeSha256": "1b2633e0831be822b45466d8cd17cd0a539498807cc45565ddfdb5f0f69ea4f2"
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyEvents/{policyEventsResource}/queryResults",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "PolicyInsightsApi.PolicyEventsOperationGroup.listQueryResultsForResourceGroupLevelPolicyAssignment",
+          "sourceFile": "routes.tsp",
+          "line": 732,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyEvents/{policyEventsResource}/queryResults",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyEvents/{policyEventsResource}/queryResults",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-10-01",
+          "selectedMatches": [
+            45
+          ],
+          "sourceRangeSha256": "b1b64320f89c52157b9fc9502a7c873465de906e78de9f65b8e30656bd35d20e"
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesResource}/queryResults",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 1,
+          "operation": "PolicyInsightsApi.PolicyStatesOperationGroup.listQueryResultsForResourceGroupLevelPolicyAssignment",
+          "sourceFile": "routes.tsp",
+          "line": 1950,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesResource}/queryResults",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesResource}/queryResults",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-10-01",
+          "selectedMatches": [
+            62
+          ],
+          "sourceRangeSha256": "b1b64320f89c52157b9fc9502a7c873465de906e78de9f65b8e30656bd35d20e"
+        }
+      ]
+    },
+    {
+      "project": "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesSummaryResource}/summarize",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 2,
+          "operation": "PolicyInsightsApi.PolicyStatesOperationGroup.summarizeForResourceGroupLevelPolicyAssignment",
+          "sourceFile": "routes.tsp",
+          "line": 2049,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesSummaryResource}/summarize",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{authorizationNamespace}/policyAssignments/{policyAssignmentName}/providers/Microsoft.PolicyInsights/policyStates/{policyStatesSummaryResource}/summarize",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-10-01",
+          "selectedMatches": [
+            63
+          ],
+          "sourceRangeSha256": "b1b64320f89c52157b9fc9502a7c873465de906e78de9f65b8e30656bd35d20e"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 4,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.listByResourceGroup",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 112,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            4
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.create",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 75,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            0
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        },
+        {
+          "operationId": 1,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.update",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 86,
+          "column": 3,
+          "verb": "patch",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            1
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        },
+        {
+          "operationId": 2,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.get",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 96,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            2
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        },
+        {
+          "operationId": 3,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.delete",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 104,
+          "column": 3,
+          "verb": "delete",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            3
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 5,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.getLogs",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 131,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            6
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs/default",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 6,
+          "operation": "DeploymentScriptsClient.DeploymentScripts.getLogsDefault",
+          "sourceFile": "DeploymentScript.tsp",
+          "line": 141,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs/default",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deploymentScripts/{scriptName}/logs/default",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2023-08-01",
+          "selectedMatches": [
+            7
+          ],
+          "sourceRangeSha256": "bf203422daf9b22c528e63628457f55ea729f515e6c87a738b64b91b10b048ca"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 10,
+          "operation": "Microsoft.Resources.DeploymentOperationsOperationGroup.list",
+          "sourceFile": "routes.tsp",
+          "line": 71,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            54
+          ],
+          "sourceRangeSha256": "c0e97bd69fef0098e27a7311f602fdc8efaa39664b9b415a33394cac6cc86591"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations/{operationId}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 9,
+          "operation": "Microsoft.Resources.DeploymentOperationsOperationGroup.get",
+          "sourceFile": "routes.tsp",
+          "line": 42,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations/{operationId}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/deployments/{deploymentName}/operations/{operationId}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            53
+          ],
+          "sourceRangeSha256": "c0e97bd69fef0098e27a7311f602fdc8efaa39664b9b415a33394cac6cc86591"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 4,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.listByResourceGroup",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 864,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            47
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.get",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 833,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            43
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        },
+        {
+          "operationId": 1,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.checkExistence",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 839,
+          "column": 3,
+          "verb": "head",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            44
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        },
+        {
+          "operationId": 2,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.createOrUpdate",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 846,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            45
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        },
+        {
+          "operationId": 3,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.delete",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 858,
+          "column": 3,
+          "verb": "delete",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            46
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/cancel",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 5,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.cancel",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 887,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/cancel",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/cancel",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            48
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 8,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.exportTemplate",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 928,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/exportTemplate",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            51
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 6,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.validate",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 897,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/validate",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            49
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/whatIf",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 7,
+          "operation": "Microsoft.Resources.DeploymentExtendedOperationGroup.whatIf",
+          "sourceFile": "DeploymentExtended.tsp",
+          "line": 918,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/whatIf",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/Microsoft.Resources/deployments/{deploymentName}/whatIf",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2026-06-01",
+          "selectedMatches": [
+            50
+          ],
+          "sourceRangeSha256": "bf21125530f600b9bebaf19ccd67c9e246988325421fa6a4d0450dbf7748a481"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 5,
+          "operation": "Microsoft.Resources.ResourceGroups.list",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 99,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            6
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "Microsoft.Resources.ResourceGroups.get",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 39,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            1
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        },
+        {
+          "operationId": 1,
+          "operation": "Microsoft.Resources.ResourceGroups.checkExistence",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 45,
+          "column": 3,
+          "verb": "head",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            2
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        },
+        {
+          "operationId": 2,
+          "operation": "Microsoft.Resources.ResourceGroups.createOrUpdate",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 55,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            3
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        },
+        {
+          "operationId": 3,
+          "operation": "Microsoft.Resources.ResourceGroups.update",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 67,
+          "column": 3,
+          "verb": "patch",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            4
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        },
+        {
+          "operationId": 4,
+          "operation": "Microsoft.Resources.ResourceGroups.delete",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 80,
+          "column": 3,
+          "verb": "delete",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            5
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/exportTemplate",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 9,
+          "operation": "Microsoft.Resources.ResourceGroups.exportTemplate",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 196,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/exportTemplate",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/exportTemplate",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            10
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 10,
+          "operation": "Microsoft.Resources.SpecificResources.checkExistence",
+          "sourceFile": "GenericResource.tsp",
+          "line": 186,
+          "column": 3,
+          "verb": "head",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            20
+          ],
+          "sourceRangeSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e"
+        },
+        {
+          "operationId": 11,
+          "operation": "Microsoft.Resources.SpecificResources.get",
+          "sourceFile": "GenericResource.tsp",
+          "line": 193,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            21
+          ],
+          "sourceRangeSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e"
+        },
+        {
+          "operationId": 12,
+          "operation": "Microsoft.Resources.SpecificResources.createOrUpdate",
+          "sourceFile": "GenericResource.tsp",
+          "line": 201,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            22
+          ],
+          "sourceRangeSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e"
+        },
+        {
+          "operationId": 13,
+          "operation": "Microsoft.Resources.SpecificResources.update",
+          "sourceFile": "GenericResource.tsp",
+          "line": 218,
+          "column": 3,
+          "verb": "patch",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            23
+          ],
+          "sourceRangeSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e"
+        },
+        {
+          "operationId": 14,
+          "operation": "Microsoft.Resources.SpecificResources.delete",
+          "sourceFile": "GenericResource.tsp",
+          "line": 228,
+          "column": 3,
+          "verb": "delete",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            24
+          ],
+          "sourceRangeSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/resources",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 6,
+          "operation": "Microsoft.Resources.ResourceGroups.listByResourceGroup",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 125,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/resources",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/resources",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            7
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4"
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/moveResources",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 7,
+          "operation": "Microsoft.Resources.ResourceGroups.moveResources",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 163,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/moveResources",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/moveResources",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            8
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4",
+          "explicitLegacyRenames": [
+            [
+              "resourceGroupName",
+              "sourceResourceGroupName"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/validateMoveResources",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 8,
+          "operation": "Microsoft.Resources.ResourceGroups.validateMoveResources",
+          "sourceFile": "ResourceGroup.tsp",
+          "line": 183,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/validateMoveResources",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/validateMoveResources",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2025-04-01",
+          "selectedMatches": [
+            9
+          ],
+          "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4",
+          "explicitLegacyRenames": [
+            [
+              "resourceGroupName",
+              "sourceResourceGroupName"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "project": "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 2,
+          "operation": "Microsoft.SerialConsole.SerialPorts.list",
+          "sourceFile": "SerialPort.tsp",
+          "line": 84,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-07-01",
+          "selectedMatches": [
+            4
+          ],
+          "sourceRangeSha256": "300be26f25b1072b07656ab8c0391a94e294ec29248eab9bca6ae6ecf0f720ad"
+        }
+      ]
+    },
+    {
+      "project": "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 0,
+          "operation": "Microsoft.SerialConsole.SerialPorts.get",
+          "sourceFile": "SerialPort.tsp",
+          "line": 64,
+          "column": 3,
+          "verb": "get",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-07-01",
+          "selectedMatches": [
+            2
+          ],
+          "sourceRangeSha256": "300be26f25b1072b07656ab8c0391a94e294ec29248eab9bca6ae6ecf0f720ad"
+        },
+        {
+          "operationId": 1,
+          "operation": "Microsoft.SerialConsole.SerialPorts.create",
+          "sourceFile": "SerialPort.tsp",
+          "line": 74,
+          "column": 3,
+          "verb": "put",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-07-01",
+          "selectedMatches": [
+            3
+          ],
+          "sourceRangeSha256": "300be26f25b1072b07656ab8c0391a94e294ec29248eab9bca6ae6ecf0f720ad"
+        }
+      ]
+    },
+    {
+      "project": "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}/connect",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "swaggerOccurrences": 1,
+      "typespecOperations": [
+        {
+          "operationId": 3,
+          "operation": "Microsoft.SerialConsole.SerialPorts.connect",
+          "sourceFile": "SerialPort.tsp",
+          "line": 103,
+          "column": 3,
+          "verb": "post",
+          "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}/connect",
+          "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourceType}/{parentResource}/providers/Microsoft.SerialConsole/serialPorts/{serialPort}/connect",
+          "actual": "resourcegroups",
+          "expected": "resourceGroups",
+          "selectedApiVersion": "2024-07-01",
+          "selectedMatches": [
+            6
+          ],
+          "sourceRangeSha256": "300be26f25b1072b07656ab8c0391a94e294ec29248eab9bca6ae6ecf0f720ad"
+        }
+      ]
+    }
+  ],
+  "explicitBridges": [
+    {
+      "operationId": 7,
+      "operation": "Microsoft.Resources.ResourceGroups.moveResources",
+      "sourceFile": "ResourceGroup.tsp",
+      "line": 163,
+      "column": 3,
+      "verb": "post",
+      "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/moveResources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/moveResources",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "selectedApiVersion": "2025-04-01",
+      "selectedMatches": [
+        8
+      ],
+      "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4",
+      "explicitLegacyRenames": [
+        [
+          "resourceGroupName",
+          "sourceResourceGroupName"
+        ]
+      ],
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources"
+    },
+    {
+      "operationId": 8,
+      "operation": "Microsoft.Resources.ResourceGroups.validateMoveResources",
+      "sourceFile": "ResourceGroup.tsp",
+      "line": 183,
+      "column": 3,
+      "verb": "post",
+      "sourcePath": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/validateMoveResources",
+      "wirePath": "/subscriptions/{subscriptionId}/resourcegroups/{sourceResourceGroupName}/validateMoveResources",
+      "actual": "resourcegroups",
+      "expected": "resourceGroups",
+      "selectedApiVersion": "2025-04-01",
+      "selectedMatches": [
+        9
+      ],
+      "sourceRangeSha256": "6a176b0bc32ebec5beb2c43edabc41d08449fdd9272654d19bb77c944b6b25c4",
+      "explicitLegacyRenames": [
+        [
+          "resourceGroupName",
+          "sourceResourceGroupName"
+        ]
+      ],
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources"
+    }
+  ],
+  "captureReceipt": {
+    "projects": 490,
+    "successful": 490,
+    "failed": 0,
+    "elapsedSeconds": 2043.1150512695312,
+    "budgetSeconds": 3600
+  },
+  "acceptanceLimits": "No blanket source equivalence, default activation, green CI or public downloadable replay claimed. Packet manifest inventories include large coordinator-owned assets not all committed in this compact report layout."
+}
