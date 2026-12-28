@@ -1,45 +1,99 @@
-# ApiVersionParameterRequired migration
+# Migration report: `ApiVersionParameterRequired`
 
-## 1. Scope
+## Scope
 
-The TypeSpec linters `@azure-tools/typespec-azure-core/operation-missing-api-version` and `@azure-tools/typespec-azure-resource-manager/use-api-version` are assessed against Swagger linter [`ApiVersionParameterRequired`](https://github.com/Azure/azure-openapi-validator/blob/main/docs/api-version-parameter-required.md).
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-## 2. Coverage
+- **Swagger rules:** [`ApiVersionParameterRequired`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/api-version-parameter-required.md).
+- **TypeSpec rules:** Primary [`use-api-version`](https://github.com/Azure/typespec-azure/blob/bbc1bf77bfaf1c7eddd390b981c31b6c48620b84/packages/typespec-azure-resource-manager/src/rules/use-api-version.ts); separately assessed [`operation-missing-api-version`](https://github.com/Azure/typespec-azure/blob/3d9ae7c2415615c9e7bf568088bc3d9bec42d906/packages/typespec-azure-core/src/rules/operation-missing-api-version.ts).
+- **Implementation PR:** [Azure/typespec-azure#6488](https://github.com/Azure/typespec-azure/pull/6488)
 
-All **490 / 490** frozen ARM projects were assessed with zero compilation failures or exclusions against pinned shared Swagger baseline `swagger-arm-20261117-6eeeaa99`. Reported diagnostics are individual occurrences within the unprojected source comparison scope, with exhaustive pre-suppression capture across all 490 programs (`0` configured + `32` suppressed = `32`: `31` from `use-api-version` and `1` from `operation-missing-api-version`; `0` unmatched configured findings).
+Coverage and comparison cells use **only the ARM owner at original PR6488 head**.
+[Core PR6486](core-assessment.md) is an independent head/slice, not a second fix
+tested in the ARM candidate. Both packets captured both owners: each has 31 ARM
+plus one Core diagnostic, not a combined 64-warning candidate.
 
-| Count                | Swagger linter | TypeSpec linter |
-| -------------------- | -------------: | --------------: |
-| Reported diagnostics |              0 |              32 |
+## Coverage
 
-**Assessed coverage:** All **490 / 490** projects were evaluated (`484 / 490` equal at `0`; `0` Swagger-only; `6` TypeSpec-only projects: `resources`, `KeyVault`, `SignalRService`, `policy`, `CostManagement`, `Storage`). Because the Swagger linter has `0` positive corpus hits, true-positive recall and boundaries are established directly by 6 executed synthetic controls in section 4.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
+|                              0 |        14 confirmed; 17 pending | Not applicable |                          6 |                4342 |
 
-**Analysis:** Both rules catch missing `api-version` parameters on standard versioned ARM operations, while `32` TypeSpec-only suppressed findings reflect stricter `ApiVersionParameter` enforcement and unemitted `client.tsp`/`back-compatible.tsp` operations. Open implementation issue [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438) tracks missing template guards in `operation-missing-api-version`; `use-api-version`'s `isTemplateInstance` skip (Phase 2) is deferred to avoid CI churn on an enabled rule with zero real corpus gap. See [Why diagnostic counts differ](#3-why-diagnostic-counts-differ).
+## Why diagnostic counts differ
 
-## 3. Why diagnostic counts differ
+The primary TypeSpec group is `(project, actual source operation, exact path,
+method, common-parameter check)`. Fourteen ARM events have an actual retained API
+operation and matching API-version parameter metadata; all those APIs already
+have a required string query named `api-version`. They violate the stricter
+documented common-origin requirement, not the original missing-query predicate.
+Seventeen other source groups have no retained API operation and need
+applicability/selection review. Four of those appear in selected HTTP metadata,
+which alone does not prove Swagger emission.
 
-Both columns use the section 2 source scope and exhaustive pre-suppression policy.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                            |
+| -------------------------------- | ------: | -------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       0 |        0 | No observed Swagger violations; no positive corpus recall denominator. Controls do not turn this into 100% recall.                                                                     |
+| Swagger False positives          |       0 |        - | No captured original-rule findings.                                                                                                                                                    |
+| TypeSpec False Positives         |       - |        0 | Zero confirmed subtotal among the 14 API common-origin findings. The 17 source-only applicability decisions remain pending, not accepted as valid or false positive.                   |
+| Functional issues                |       0 |        0 | No confirmed missing required query on a retained API. Header/query and Core authored-name/type boundaries remain explicit below.                                                      |
+| TypeSpec Improvements            |       - |       14 | Actual APIs use non-common-origin parameters despite a compliant required query. This is stronger source-model enforcement, not Swagger baseline recall.                               |
+| Grouped cases (all observations) |       0 |       31 | Primary ARM owner only: 14 confirmed API groups plus 17 source-only pending groups. The Core companion warning shares one of these operation groups and is not added again.            |
+| Raw diagnostics                  |       0 |       14 | Comparable retained-API ARM slice: zero configured plus 14 suppressed. Preserve all 31 ARM suppressed source events and the separate one Core companion in the packet's unfiltered 32. |
 
-| Difference (with evidence) | Swagger diagnostics | TypeSpec diagnostics for the same check | analysis |
-| --- | ---: | ---: | --- |
-| [Client/back-compat and custom operations missing `ApiVersionParameter` (`6` TypeSpec-only projects)](evidence-details.md#detailed-causal-notes-and-witnesses) | 0 | 32 | `use-api-version` emits `31` suppressed warnings across `6` projects (primarily `client.tsp`/`back-compatible.tsp` helper operations or custom operations declaring a plain parameter instead of `CommonTypes.ApiVersionParameter`), and `operation-missing-api-version` emits `1` suppressed warning. **Coverage status:** stricter TypeSpec policy / source scope. **Proposed action:** retain checks; track template-guard cleanup in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). |
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
-**Raw-count reconciliation:** **`0 - 32 = -32`** (`484 / 490` projects equal at `0`; Swagger-higher excess `0`; TypeSpec-higher excess `32`; `0` unresolved residual; [evidence-details.md](evidence-details.md)).
+## One-sided cases
 
-## 4. Function-level coverage
+There are zero Swagger-only and 31 primary ARM source-only observed groups.
+The classification separates confirmed additional API enforcement from source
+operations outside the retained comparison. Pending validity is not a new
+functional defect count.
 
-Verified against `operation-missing-api-version.ts`, `use-api-version.ts`, and 6 executed synthetic controls (`216ccf8e69`):
+| Disposition                                                                                                 | Swagger-only |                                    TypeSpec-only |
+| ----------------------------------------------------------------------------------------------------------- | -----------: | -----------------------------------------------: |
+| **Swagger False positives**                                                                                 |            0 |                                                0 |
+| **TypeSpec False Positives**                                                                                |            0 |                                                0 |
+| **Functional issues - Swagger**                                                                             |            0 |                                                0 |
+| **Functional issues - TypeSpec**                                                                            |            0 |                                                0 |
+| **TypeSpec Improvements**                                                                                   |            0 |                                               14 |
+| &nbsp;&nbsp;Required query present, but standard CommonTypes.ApiVersionParameter origin absent              |            0 | [14](cases.md#retained-api-common-origin-checks) |
+| **Needs investigation**                                                                                     |            0 |                                                0 |
+| **Outside comparison scope**                                                                                |            0 |                                               17 |
+| &nbsp;&nbsp;Client/back-compatible source routes without retained emitted operations; applicability pending |            0 |            [17](cases.md#source-only-operations) |
+| **Total (unique observed cases)**                                                                           |        **0** |                                           **31** |
 
-| Behavior | Result | analysis |
-| --- | --- | --- |
-| Missing `api-version` parameter on a versioned ARM operation | Covered | Both `use-api-version` and `operation-missing-api-version` fire on executed missing-parameter controls; spreading `...ApiVersionParameter` passes cleanly (`0` warnings). |
-| Non-query `api-version` placement (e.g., `@header("api-version") apiVersion: string`) | Covered by `use-api-version`; partial in `operation-missing-api-version` | Control `@header("api-version") apiVersion: string` fires `use-api-version` (`1` warning) but passes `operation-missing-api-version` (`0` warnings, checks authored `prop.name === "apiVersion"` + `string` without checking `@query` or wire name). |
-| Unversioned namespace operations | Bypassed in `operation-missing-api-version` | Executed unversioned control emits `0` warnings because `getVersions(program, op)[1] === undefined`; relies on `@azure-tools/typespec-azure-core/require-versioned`. |
-| Template traversal (`operation-missing-api-version` duplicates; `use-api-version` `isTemplateInstance` skip) | Open issue (`#6438`) | `operation-missing-api-version` lacks `isTemplateDeclarationOrInstance` (tracked in [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438)); `use-api-version.ts:19` skips `isTemplateInstance(operation)` (Phase 2 deferred). |
+The source capture has an `api-version` query in 30 of 31 ARM groups. Storage's
+customized source helper has none, but has no retained API counterpart either.
+It must not be reported as a confirmed missed Swagger API query check.
 
-## NOTES
+The KeyVault subscription resource LIST has an explicit
+`@query("api-version")` parameter named `` `api-version` `` with literal type
+`"2015-11-01"`, `@apiVersion(false)` and `x-ms-api-version: false`. ARM reports
+its non-common origin; Core reports its authored-name/Scalar-name mismatch.
+These are different predicates on one operation, not two missing API queries.
+The fixed foreign-version exception and Core's desired contract remain owner
+decisions in the [separate Core assessment](core-assessment.md).
 
-- **Inputs:** Candidate `Azure/typespec-azure` `216ccf8e69` (identical on `origin/main` `c626402264`; core `c2b1bf6297`, compiler `1.18.1`), frozen specs `6eeeaa99a3a7`, baseline `swagger-arm-20261117-6eeeaa99` (`frozen-reference`).
-- **Counting evidence:** [evidence-details.md](evidence-details.md), [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json), [`runs/batch-20261215/manifest.json`](runs/batch-20261215/manifest.json).
-- **Validation:** 490/490 projects assessed with exhaustive pre-suppression reconciliation (`0` unmatched); 6 synthetic controls executed; rules enabled in `@azure-tools/typespec-azure-rulesets/resource-manager`.
-- **Follow-ups:** [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438); refresh this report after the linked issue is resolved.
+## Function-level coverage
+
+| Swagger behavior                               | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                     |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Required `api-version` query on API operations | **No positive corpus recall measurement.** All 14 retained APIs in the primary warning slice have that required string query; the warning measures stricter origin. ARM source has no independent query-kind/wire-name/requiredness predicate.                                                                 |
+| Standard ARM common parameter                  | **Implemented stricter source policy.** Exactly one scalar property must trace through source-property ancestry to model `ApiVersionParameter` in `Azure.ResourceManager.CommonTypes`. It does not separately check builtin-string identity, query ordering or the serialized name.                            |
+| Header-only parameters                         | **Plain header rejected in executed ARM control.** It has no common origin. That does not prove every authorable common-origin/header mutation is independently checked; no broader header equivalence/exemption is approved.                                                                                  |
+| Core apiVersion name/string/namespace behavior | **Separate narrower owner.** PR6486 checks versioned operations, authored name `apiVersion`, Scalar kind and type name `string`; it does not check query/wire name or requiredness. A string-derived scalar with another name differs from this literal-name test; builtin namespace identity is not enforced. |
+| Unversioned and template declarations          | **Different scoped owners.** Core bypasses unversioned operations. Each PR adds its own declaration/instance and generic-interface guard, with concrete alias/inherited controls. The ARM head does not contain the Core guard repair and vice versa.                                                          |
+| SDK/source-only and API-version selection      | **Pending applicability.** Actual selected HTTP/source associations are candidate evidence only. Seventeen primary source groups have no retained emitted path/method, including four policy-by-ID operations present in selected HTTP metadata.                                                               |
+
+## Notes
+
+- **Count basis:** Primary ARM owner at PR6488: 31 distinct source operation groups, 14 confirmed applicable API common-origin violations and 17 applicability-pending source-only groups. The packet's one Core warning overlaps one ARM operation and is not added to primary groups. [Primary ledger](runs/refresh-20261228-pr6488/analysis.json).
+- **TypeSpec impact and files:** Six primary observed impacted projects out of 490; only Resources and KeyVault contain the 14 retained API groups. Count **4,342 actual spec-owned `.tsp` compiler inputs**, including shared imports; installed libraries/escaping inputs excluded. The **4,338 project snapshots** use another basis, not four simple extra inputs. [Primary input inventory](runs/refresh-20261228-pr6488/input-files.json).
+- **Percentage:** Not applicable: zero observed valid Swagger baseline findings. Executed positive/compliant controls establish bounded source behavior, not corpus recall.
+- **Difference:** Valid primary grouped bounds `0 - 31 .. 0 - 14 = -31 .. -14`; not 32 combined source defects or an API missing-query count.
+- **Raw difference:** Comparable API ARM slice `0 - 14 = -14`; unfiltered ARM source `0 - 31 = -31`. The primary packet's 32 diagnostics are 31 ARM plus one separate Core warning. The independent Core-head packet also has 32; these totals are never summed. [Head slices](head-slices.json).
+- **Population scope:** Both independent captures assessed 490/490 frozen ARM projects with zero metadata/version/HTTP errors. Specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; retained baseline identity `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`. No Swagger generation.
+- **Revisions and run policy:** Primary candidate `bbc1bf77bfaf1c7eddd390b981c31b6c48620b84` / PR6488; separate Core candidate `3d9ae7c2415615c9e7bf568088bc3d9bec42d906` / PR6486. Each uses core `b2a2faf41ffed43c2cb790c14691709c2b090c2a`, compiler `1.19.0`, ARM `0.75.1`, source/target-only/frozen-reference with suppression capture. Runtime 2,162.00 seconds and 2,043.15 seconds respectively, each under 3,600; normal default activation not assessed.
+- **Validation:** Nine focused ARM tests at PR6488 and eight focused Core tests at PR6486 passed. Each head has six canonical/instrumented positive/compliant/suppressed compilations, exact event reconciliation and source/HTTP/AST invariants; its own 15 installed payloads and full baseline-before/after checks passed. No new capture/compilation by this author. Public download/replay, PR-wide CI and acceptance remain pending/not assessed.
+- **Evidence:** [Primary manifest](runs/refresh-20261228-pr6488/manifest.json), [primary validation](runs/refresh-20261228-pr6488/validation.json), [Core manifest](runs/refresh-20261228-pr6486/manifest.json), [Core validation](runs/refresh-20261228-pr6486/validation.json), [cases and decisions](cases.md), [separate Core analysis](core-assessment.md) and existing [Azure/typespec-azure#6438](https://github.com/Azure/typespec-azure/issues/6438). Frozen historical 32-count reports are not relabeled as either new head or a candidate containing both fixes.

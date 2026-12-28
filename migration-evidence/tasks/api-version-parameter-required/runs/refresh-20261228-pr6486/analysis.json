@@ -1,0 +1,1979 @@
+{
+  "schemaVersion": 1,
+  "packet": "pr6486",
+  "candidate": "3d9ae7c2415615c9e7bf568088bc3d9bec42d906",
+  "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+  "manifestSha256": "552384a2fc82c9ff2f2f18ae8e618f49a44c98c0afe9bf827046ac1f126ec494",
+  "newCorpusUsed": true,
+  "executedByAuthor": false,
+  "swaggerValidGroups": 0,
+  "configured": 0,
+  "ownerRawCounts": {
+    "@azure-tools/typespec-azure-resource-manager/use-api-version": 31,
+    "@azure-tools/typespec-azure-core/operation-missing-api-version": 1
+  },
+  "capturedSuppressedTotal": 32,
+  "armSourceGroups": 31,
+  "allOwnerSourceGroups": 31,
+  "sharedOwnerOperationGroups": 1,
+  "armConfirmedSelectedApiGroups": 14,
+  "armSourceOnlyPendingGroups": 17,
+  "armSelectedHttpCandidates": 18,
+  "armSelectedHttpWithoutRetainedWire": 4,
+  "armQueryPresentGroups": 30,
+  "armQueryAbsentSourceOnlyGroups": 1,
+  "armSelectedApiQueryPresentRequiredStringGroups": 14,
+  "coreFindingGroups": 1,
+  "coreValidityPendingGroups": 1,
+  "sourceImpactedProjects": 6,
+  "selectedApiImpactedProjects": 2,
+  "armSourceOnlyProjects": [
+    "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+    "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+    "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+    "specification/storage/resource-manager/Microsoft.Storage/Storage"
+  ],
+  "actualCompilerInputFiles": 4342,
+  "baselineRecall": "Not applicable; zero observed valid Swagger violations",
+  "separation": "This head captured both owners but contains only its own selected repair. Do not sum either head's 32 diagnostics or claim a combined candidate.",
+  "events": [
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+      "apiVersion": "2026-06-01",
+      "sourceOperationId": 0,
+      "operation": "GetGenerateDetailedCostReportOperationResultCustomized",
+      "namespace": "",
+      "path": "/{extensionProvider}/{operationId}/{scope}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 101,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "GetGenerateDetailedCostReportOperationResultCustomized",
+        "sourceFile": "client.tsp",
+        "line": 94,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 94,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 2506,
+        "end": 3637,
+        "textSha256": "6be4fb1449c171ff2f01242a9b36cdaf28bfbfe5a76838f3a2b0cab0adc60817",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop GetGenerateDetailedCostReportOperationResultCustomized(\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  extensionProvider: \"Microsoft.CostManagement\",\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path(\"operationId\")\n  operationId: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path(#{ allowReserved: true })\n  scope: string,\n): GenerateDetailedCostReportOperationResult;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+      "apiVersion": "2026-06-01",
+      "sourceOperationId": 1,
+      "operation": "GetGenerateDetailedCostReportOperationStatusCustomized",
+      "namespace": "",
+      "path": "/{extensionProvider}/{operationId}/{scope}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 124,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "GetGenerateDetailedCostReportOperationStatusCustomized",
+        "sourceFile": "client.tsp",
+        "line": 117,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 117,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 3639,
+        "end": 4770,
+        "textSha256": "6be4fb1449c171ff2f01242a9b36cdaf28bfbfe5a76838f3a2b0cab0adc60817",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop GetGenerateDetailedCostReportOperationStatusCustomized(\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  extensionProvider: \"Microsoft.CostManagement\",\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path(\"operationId\")\n  operationId: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path(#{ allowReserved: true })\n  scope: string,\n): GenerateDetailedCostReportOperationStatus;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-core/operation-missing-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 0,
+      "operation": "Microsoft.KeyVault.VaultsOperationGroup.list",
+      "namespace": "Microsoft.KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resources",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "api-version",
+            "sourceFile": "routes.tsp",
+            "line": 63,
+            "column": 5
+          },
+          "propertyType": "\"2015-11-01\"",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "list",
+        "sourceFile": "routes.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/operation-missing-api-version",
+        "message": "Operation is missing an api version parameter.",
+        "sourceFile": "routes.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.KeyVault.VaultsOperationGroup.list",
+      "wire": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "version": "2026-10-01-preview",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string",
+              "enum": [
+                "2015-11-01"
+              ],
+              "x-ms-api-version": false
+            }
+          ],
+          "documentSha256": "f629cde003f7730ad54d9e6b871bf7adffd670b1e10f4464a9a74f00e5ca5f46"
+        }
+      ],
+      "sourceRange": {
+        "pos": 977,
+        "end": 2508,
+        "textSha256": "1374b9f61c8f9fd42310ad0e6efd37f4851f98457380e4e50bc07278ce6d134c",
+        "excerpt": "/**\n   * The List operation gets information about the vaults associated with the subscription.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @route(\"/subscriptions/{subscriptionId}/resources\")\n  @get\n  @list\n  list(\n    /**\n     * The filter to apply on the operation.\n     */\n    @query(\"$filter\")\n    $filter: \"resourceType eq 'Microsoft.KeyVault/vaults'\",\n\n    /**\n     * Maximum number of results to return.\n     */\n    @query(\"$top\")\n    $top?: int32,\n\n    /**\n     * Azure Resource Manager Api Version.\n     */\n    #suppress \"@azure-tools/typespec-azure-core/casing-style\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n    #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n    @apiVersion(false)\n    @query(\"api-version\")\n    @OpenAPI.extension(\"x-ms-api-version\", false)\n    `api-version`: \"2015-11-01\",\n\n    ...SubscriptionIdParameter,\n  ): ArmResponse<VaultListResult> | CloudError",
+        "excerptComplete": true
+      },
+      "validity": "Authored-name/Scalar-name mismatch confirmed; fixed foreign API-version policy pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 1,
+      "operation": "VaultsGetDeletedCustomized",
+      "namespace": "",
+      "path": "/{provider}/{subscriptionId}/{vaultName}/{location}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "back-compatible.tsp",
+            "line": 222,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "VaultsGetDeletedCustomized",
+        "sourceFile": "back-compatible.tsp",
+        "line": 217,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "back-compatible.tsp",
+        "line": 217,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 7435,
+        "end": 8504,
+        "textSha256": "ab7e7210c19b34c59bb78c4cc4dfe36287346ab826bf04d9a3837189a31f860a",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop VaultsGetDeletedCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<DeletedVault>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path subscriptionId: uuid,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path vaultName: string,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path location: azureLocation,\n): DeletedVault;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 2,
+      "operation": "VaultsPurgeDeletedCustomized",
+      "namespace": "",
+      "path": "/{provider}/{subscriptionId}/{vaultName}/{location}",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "back-compatible.tsp",
+            "line": 242,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "VaultsPurgeDeletedCustomized",
+        "sourceFile": "back-compatible.tsp",
+        "line": 237,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "back-compatible.tsp",
+        "line": 237,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 8506,
+        "end": 9670,
+        "textSha256": "ab7e7210c19b34c59bb78c4cc4dfe36287346ab826bf04d9a3837189a31f860a",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop VaultsPurgeDeletedCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<DeletedVault>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path subscriptionId: uuid,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path vaultName: string,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path location: azureLocation,\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @body body: void,\n): void;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 3,
+      "operation": "ManagedHsmsGetDeletedCustomized",
+      "namespace": "",
+      "path": "/{provider}/{subscriptionId}/{name}/{location}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "back-compatible.tsp",
+            "line": 264,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "ManagedHsmsGetDeletedCustomized",
+        "sourceFile": "back-compatible.tsp",
+        "line": 259,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "back-compatible.tsp",
+        "line": 259,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 9672,
+        "end": 10759,
+        "textSha256": "ab7e7210c19b34c59bb78c4cc4dfe36287346ab826bf04d9a3837189a31f860a",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop ManagedHsmsGetDeletedCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<DeletedManagedHsm>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  name: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  location: azureLocation,\n): DeletedManagedHsm;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 4,
+      "operation": "ManagedHsmsPurgeDeletedCustomized",
+      "namespace": "",
+      "path": "/{provider}/{subscriptionId}/{name}/{location}",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "back-compatible.tsp",
+            "line": 289,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "ManagedHsmsPurgeDeletedCustomized",
+        "sourceFile": "back-compatible.tsp",
+        "line": 284,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "back-compatible.tsp",
+        "line": 284,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 10761,
+        "end": 11941,
+        "textSha256": "ab7e7210c19b34c59bb78c4cc4dfe36287346ab826bf04d9a3837189a31f860a",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop ManagedHsmsPurgeDeletedCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<DeletedManagedHsm>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  name: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  location: azureLocation,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @body\n  body: void,\n): void;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 5,
+      "operation": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.getConfiguration",
+      "namespace": "Microsoft.KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/networkSecurityPerimeterConfigurations/{networkSecurityPerimeterConfigurationName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "getConfiguration",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 69,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.getConfiguration",
+      "wire": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "version": "2026-10-01-preview",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "f629cde003f7730ad54d9e6b871bf7adffd670b1e10f4464a9a74f00e5ca5f46"
+        }
+      ],
+      "sourceRange": {
+        "pos": 2250,
+        "end": 2604,
+        "textSha256": "73b6f928776705db380381b5b873c9df1ff9e7e884b533a5be0a9b24a9866cda",
+        "excerpt": "/** Gets the specified network security perimeter configuration for a key vault. */\n  @added(Versions.v2026_10_01_preview)\n  getConfiguration is ArmResourceRead<\n    NetworkSecurityPerimeterConfiguration,\n    BaseParameters = NetworkSecurityPerimeterParameters,\n    Response = CommonTypes.NetworkSecurityPerimeterConfiguration,\n    Error = CloudError\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 6,
+      "operation": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.listConfigurations",
+      "namespace": "Microsoft.KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/networkSecurityPerimeterConfigurations",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "listConfigurations",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 78,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 78,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.listConfigurations",
+      "wire": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "version": "2026-10-01-preview",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "f629cde003f7730ad54d9e6b871bf7adffd670b1e10f4464a9a74f00e5ca5f46"
+        }
+      ],
+      "sourceRange": {
+        "pos": 2609,
+        "end": 2987,
+        "textSha256": "73b6f928776705db380381b5b873c9df1ff9e7e884b533a5be0a9b24a9866cda",
+        "excerpt": "/** Lists the network security perimeter configurations associated with a key vault. */\n  @added(Versions.v2026_10_01_preview)\n  listConfigurations is ArmResourceListByParent<\n    NetworkSecurityPerimeterConfiguration,\n    BaseParameters = NetworkSecurityPerimeterParameters,\n    Response = CommonTypes.NetworkSecurityPerimeterConfigurationListResult,\n    Error = CloudError\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 7,
+      "operation": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.reconcileConfiguration",
+      "namespace": "Microsoft.KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/networkSecurityPerimeterConfigurations/{networkSecurityPerimeterConfigurationName}/reconcile",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "NetworkSecurityPerimeter.tsp",
+            "line": 18,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "reconcileConfiguration",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "NetworkSecurityPerimeter.tsp",
+        "line": 88,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.KeyVault.NetworkSecurityPerimeterConfigurations.reconcileConfiguration",
+      "wire": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "version": "2026-10-01-preview",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "f629cde003f7730ad54d9e6b871bf7adffd670b1e10f4464a9a74f00e5ca5f46"
+        }
+      ],
+      "sourceRange": {
+        "pos": 2992,
+        "end": 3340,
+        "textSha256": "73b6f928776705db380381b5b873c9df1ff9e7e884b533a5be0a9b24a9866cda",
+        "excerpt": "/** Reconciles the specified network security perimeter configuration for a key vault. */\n  @added(Versions.v2026_10_01_preview)\n  @action(\"reconcile\")\n  reconcileConfiguration is ArmResourceActionNoContentSync<\n    NetworkSecurityPerimeterConfiguration,\n    void,\n    BaseParameters = NetworkSecurityPerimeterParameters,\n    Error = CloudError\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "apiVersion": "2026-10-01-preview",
+      "sourceOperationId": 0,
+      "operation": "Microsoft.KeyVault.VaultsOperationGroup.list",
+      "namespace": "Microsoft.KeyVault",
+      "path": "/subscriptions/{subscriptionId}/resources",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "api-version",
+            "sourceFile": "routes.tsp",
+            "line": 63,
+            "column": 5
+          },
+          "propertyType": "\"2015-11-01\"",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "list",
+        "sourceFile": "routes.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "routes.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.KeyVault.VaultsOperationGroup.list",
+      "wire": [
+        {
+          "document": "projects/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/swagger/preview/2026-10-01-preview/openapi.json",
+          "version": "2026-10-01-preview",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string",
+              "enum": [
+                "2015-11-01"
+              ],
+              "x-ms-api-version": false
+            }
+          ],
+          "documentSha256": "f629cde003f7730ad54d9e6b871bf7adffd670b1e10f4464a9a74f00e5ca5f46"
+        }
+      ],
+      "sourceRange": {
+        "pos": 977,
+        "end": 2508,
+        "textSha256": "1374b9f61c8f9fd42310ad0e6efd37f4851f98457380e4e50bc07278ce6d134c",
+        "excerpt": "/**\n   * The List operation gets information about the vaults associated with the subscription.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  #suppress \"@azure-tools/typespec-azure-core/operation-missing-api-version\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @route(\"/subscriptions/{subscriptionId}/resources\")\n  @get\n  @list\n  list(\n    /**\n     * The filter to apply on the operation.\n     */\n    @query(\"$filter\")\n    $filter: \"resourceType eq 'Microsoft.KeyVault/vaults'\",\n\n    /**\n     * Maximum number of results to return.\n     */\n    @query(\"$top\")\n    $top?: int32,\n\n    /**\n     * Azure Resource Manager Api Version.\n     */\n    #suppress \"@azure-tools/typespec-azure-core/casing-style\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n    #suppress \"@azure-tools/typespec-azure-core/no-openapi\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n    @apiVersion(false)\n    @query(\"api-version\")\n    @OpenAPI.extension(\"x-ms-api-version\", false)\n    `api-version`: \"2015-11-01\",\n\n    ...SubscriptionIdParameter,\n  ): ArmResponse<VaultListResult> | CloudError",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "sourceOperationId": 0,
+      "operation": "Microsoft.Authorization.getById",
+      "namespace": "Microsoft.Authorization",
+      "path": "/{policyAssignmentId}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "getById",
+        "sourceFile": "client.tsp",
+        "line": 32,
+        "column": 6
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 32,
+        "column": 6
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Authorization.getById",
+      "wire": [],
+      "sourceRange": {
+        "pos": 710,
+        "end": 2032,
+        "textSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+        "excerpt": "/**\n   * The operation retrieves the policy assignment with the given ID. Policy assignment IDs have this format: '{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}'. Valid scopes are: management group (format: '/providers/Microsoft.Management/managementGroups/{managementGroup}'), subscription (format: '/subscriptions/{subscriptionId}'), resource group (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}', or resource (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/[{parentResourcePath}/]{resourceType}/{resourceName}'.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"For client\"\n  @summary(\"Retrieves the policy assignment with the given ID.\")\n  @scope(\"java,csharp,go,python\")\n  @clientLocation(PolicyAssignments)\n  @get\n  @route(\"/{+policyAssignmentId}\")\n  op getById(\n    ...PolicyAssignmentIdParameter,\n    ...Azure.Core.Foundations.ApiVersionParameter,\n  ): PolicyAssignment | ErrorResponse;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "sourceOperationId": 1,
+      "operation": "Microsoft.Authorization.createById",
+      "namespace": "Microsoft.Authorization",
+      "path": "/{policyAssignmentId}",
+      "method": "put",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "createById",
+        "sourceFile": "client.tsp",
+        "line": 48,
+        "column": 6
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 48,
+        "column": 6
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Authorization.createById",
+      "wire": [],
+      "sourceRange": {
+        "pos": 2036,
+        "end": 3687,
+        "textSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+        "excerpt": "/**\n   * This operation creates or updates the policy assignment with the given ID. Policy assignments made on a scope apply to all resources contained in that scope. For example, when you assign a policy to a resource group that policy applies to all resources in the group. Policy assignment IDs have this format: '{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}'. Valid scopes are: management group (format: '/providers/Microsoft.Management/managementGroups/{managementGroup}'), subscription (format: '/subscriptions/{subscriptionId}'), resource group (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}', or resource (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/[{parentResourcePath}/]{resourceType}/{resourceName}'.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"For client\"\n  @summary(\"Creates or updates a policy assignment.\")\n  @scope(\"java,csharp,go,python\")\n  @clientLocation(PolicyAssignments)\n  @put\n  @route(\"/{+policyAssignmentId}\")\n  op createById(\n    ...PolicyAssignmentIdParameter,\n\n    /**\n     * Parameters for policy assignment.\n     */\n    @bodyRoot parameters: PolicyAssignment,\n\n    ...Azure.Core.Foundations.ApiVersionParameter,\n  ): ArmResourceCreatedSyncResponse<PolicyAssignment> | ErrorResponse;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "sourceOperationId": 2,
+      "operation": "Microsoft.Authorization.updateById",
+      "namespace": "Microsoft.Authorization",
+      "path": "/{policyAssignmentId}",
+      "method": "patch",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "updateById",
+        "sourceFile": "client.tsp",
+        "line": 71,
+        "column": 6
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 71,
+        "column": 6
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Authorization.updateById",
+      "wire": [],
+      "sourceRange": {
+        "pos": 3691,
+        "end": 5376,
+        "textSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+        "excerpt": "/**\n   * This operation updates the policy assignment with the given ID. Policy assignments made on a scope apply to all resources contained in that scope. For example, when you assign a policy to a resource group that policy applies to all resources in the group. Policy assignment IDs have this format: '{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}'. Valid scopes are: management group (format: '/providers/Microsoft.Management/managementGroups/{managementGroup}'), subscription (format: '/subscriptions/{subscriptionId}'), resource group (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}', or resource (format: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/[{parentResourcePath}/]{resourceType}/{resourceName}'.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"For client\"\n  #suppress \"@typespec/http/patch-implicit-optional\" \"For client\"\n  @summary(\"Updates a policy assignment.\")\n  @scope(\"java,csharp,go,python\")\n  @clientLocation(PolicyAssignments)\n  @patch\n  @route(\"/{+policyAssignmentId}\")\n  op updateById(\n    ...PolicyAssignmentIdParameter,\n\n    /**\n     * Parameters for policy assignment patch request.\n     */\n    @bodyRoot parameters: PolicyAssignmentUpdate,\n\n    ...Azure.Core.Foundations.ApiVersionParameter,\n  ): PolicyAssignment | ErrorResponse;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "apiVersion": "2026-07-01",
+      "sourceOperationId": 3,
+      "operation": "Microsoft.Authorization.deleteById",
+      "namespace": "Microsoft.Authorization",
+      "path": "/{policyAssignmentId}",
+      "method": "delete",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_ab32060e71489b94908853e349dab3c7/node_modules/@azure-tools/typespec-azure-core/lib/foundations.tsp",
+            "line": 141,
+            "column": 3
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "deleteById",
+        "sourceFile": "client.tsp",
+        "line": 94,
+        "column": 6
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 94,
+        "column": 6
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Authorization.deleteById",
+      "wire": [],
+      "sourceRange": {
+        "pos": 5380,
+        "end": 6839,
+        "textSha256": "38402d492ad47e803a77fc74636b33b9dc3f057c168c1a5d50e2299a26f85b84",
+        "excerpt": "/**\n   * This operation deletes the policy with the given ID. Policy assignment IDs have this format: '{scope}/providers/Microsoft.Authorization/policyAssignments/{policyAssignmentName}'. Valid formats for {scope} are: '/providers/Microsoft.Management/managementGroups/{managementGroup}' (management group), '/subscriptions/{subscriptionId}' (subscription), '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' (resource group), or '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/[{parentResourcePath}/]{resourceType}/{resourceName}' (resource).\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"For client\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/no-response-body\" \"Existing DELETE 200 response body is retained for backward compatibility.\"\n  @summary(\"Deletes a policy assignment.\")\n  @scope(\"java,csharp,go,python\")\n  @clientLocation(PolicyAssignments)\n  @delete\n  @route(\"/{+policyAssignmentId}\")\n  op deleteById(\n    ...PolicyAssignmentIdParameter,\n    ...Azure.Core.Foundations.ApiVersionParameter,\n  ): PolicyAssignment | ArmDeletedNoContentResponse | ErrorResponse;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 0,
+      "operation": "Microsoft.Resources.Resources.checkExistenceById",
+      "namespace": "Microsoft.Resources",
+      "path": "/{resourceId}",
+      "method": "head",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "checkExistenceById",
+        "sourceFile": "GenericResource.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 96,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.Resources.checkExistenceById",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 2792,
+        "end": 3271,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Checks by ID whether a resource exists. This API currently works only for a limited set of Resource providers. In the event that a Resource provider does not implement this API, ARM will respond with a 405. The alternative then is to use the GET API to check for the existence of the resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  checkExistenceById is genericOps.CheckExistence<GenericResource>",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 1,
+      "operation": "Microsoft.Resources.Resources.getById",
+      "namespace": "Microsoft.Resources",
+      "path": "/{resourceId}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "getById",
+        "sourceFile": "GenericResource.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 102,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.Resources.getById",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 3276,
+        "end": 3463,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Gets a resource by ID.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  getById is genericOps.Read<GenericResource>",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 2,
+      "operation": "Microsoft.Resources.Resources.createOrUpdateById",
+      "namespace": "Microsoft.Resources",
+      "path": "/{resourceId}",
+      "method": "put",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "createOrUpdateById",
+        "sourceFile": "GenericResource.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 109,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.Resources.createOrUpdateById",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 3468,
+        "end": 4084,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Create a resource by ID.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/lro-location-header\" \"For backward compatibility\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  createOrUpdateById is genericOps.CreateOrUpdateAsync<\n    GenericResource,\n    Response =\n      | ArmResourceUpdatedResponse<GenericResource>\n      | ArmResourceCreatedResponse<\n          GenericResource,\n          ArmLroLocationHeader<FinalResult = GenericResource> &\n            Azure.Core.Foundations.RetryAfterHeader\n        >\n      | ArmAcceptedResponse\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 3,
+      "operation": "Microsoft.Resources.Resources.updateById",
+      "namespace": "Microsoft.Resources",
+      "path": "/{resourceId}",
+      "method": "patch",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "updateById",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 125,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.Resources.updateById",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 4089,
+        "end": 4310,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Update a resource by ID.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  updateById is genericOps.CustomPatchAsync<GenericResource, GenericResource>",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 4,
+      "operation": "Microsoft.Resources.Resources.deleteById",
+      "namespace": "Microsoft.Resources",
+      "path": "/{resourceId}",
+      "method": "delete",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 85,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "deleteById",
+        "sourceFile": "GenericResource.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 131,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.Resources.deleteById",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 4315,
+        "end": 4648,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Deletes a resource by ID.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  deleteById is genericOps.DeleteWithoutOkAsync<\n    GenericResource,\n    Response =\n      | ArmDeletedResponse\n      | ArmDeleteAcceptedLroResponse\n      | ArmDeletedNoContentResponse\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 5,
+      "operation": "Microsoft.Resources.SpecificResources.checkExistence",
+      "namespace": "Microsoft.Resources",
+      "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "method": "head",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "checkExistence",
+        "sourceFile": "GenericResource.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 186,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.SpecificResources.checkExistence",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 5709,
+        "end": 5946,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/** Checks whether a resource exists. */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  @tag(\"Resources\")\n  checkExistence is specificResourcesOps.CheckExistence<GenericResource>",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 6,
+      "operation": "Microsoft.Resources.SpecificResources.get",
+      "namespace": "Microsoft.Resources",
+      "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "get",
+        "sourceFile": "GenericResource.tsp",
+        "line": 193,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 193,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.SpecificResources.get",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 5951,
+        "end": 6158,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Gets a resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  @tag(\"Resources\")\n  get is specificResourcesOps.Read<GenericResource>",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 7,
+      "operation": "Microsoft.Resources.SpecificResources.createOrUpdate",
+      "namespace": "Microsoft.Resources",
+      "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "method": "put",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "createOrUpdate",
+        "sourceFile": "GenericResource.tsp",
+        "line": 201,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 201,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.SpecificResources.createOrUpdate",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 6163,
+        "end": 6800,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Creates a resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  #suppress \"@azure-tools/typespec-azure-resource-manager/lro-location-header\" \"For backward compatibility\"\n  @tag(\"Resources\")\n  createOrUpdate is specificResourcesOps.CreateOrUpdateAsync<\n    GenericResource,\n    Response =\n      | ArmResourceUpdatedResponse<GenericResource>\n      | ArmResourceCreatedResponse<\n          GenericResource,\n          ArmLroLocationHeader<FinalResult = GenericResource> &\n            Azure.Core.Foundations.RetryAfterHeader\n        >\n      | ArmAcceptedResponse\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 8,
+      "operation": "Microsoft.Resources.SpecificResources.update",
+      "namespace": "Microsoft.Resources",
+      "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "method": "patch",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "update",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 218,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.SpecificResources.update",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 6805,
+        "end": 7059,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Updates a resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  @tag(\"Resources\")\n  update is specificResourcesOps.CustomPatchAsync<\n    GenericResource,\n    GenericResource\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "apiVersion": "2025-04-01",
+      "sourceOperationId": 9,
+      "operation": "Microsoft.Resources.SpecificResources.delete",
+      "namespace": "Microsoft.Resources",
+      "path": "/subscriptions/{subscriptionId}/resourcegroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{parentResourcePath}/{resourceType}/{resourceName}",
+      "method": "delete",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          },
+          "propertyType": "string",
+          "sourceProperty": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "GenericResource.tsp",
+            "line": 176,
+            "column": 5
+          }
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "delete",
+        "sourceFile": "GenericResource.tsp",
+        "line": 228,
+        "column": 3
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "GenericResource.tsp",
+        "line": 228,
+        "column": 3
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": "Microsoft.Resources.SpecificResources.delete",
+      "wire": [
+        {
+          "document": "projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json",
+          "version": "2025-04-01",
+          "apiQuery": [
+            {
+              "in": "query",
+              "name": "api-version",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "documentSha256": "b74251c04e8cbdad1057a21c73dd9aac0d7042f81c4a297733b0c920889a05b9"
+        }
+      ],
+      "sourceRange": {
+        "pos": 7064,
+        "end": 7417,
+        "textSha256": "b2d153297c02b2016b94052f52bc7cec09ec515ec5147e849cb849d77a4a9a8e",
+        "excerpt": "/**\n   * Deletes a resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"For backward compatibility\"\n  @tag(\"Resources\")\n  delete is specificResourcesOps.DeleteWithoutOkAsync<\n    GenericResource,\n    Response =\n      | ArmDeletedResponse\n      | ArmDeleteAcceptedLroResponse\n      | ArmDeletedNoContentResponse\n  >",
+        "excerptComplete": true
+      },
+      "validity": "Confirmed common-origin source-policy mismatch on an actual selected API"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 0,
+      "operation": "Customization.SignalRPrivateEndpointConnectionsGetCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{privateEndpointConnectionName}/{resourceGroupName}/{resourceName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 39,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRPrivateEndpointConnectionsGetCustomized",
+        "sourceFile": "client.tsp",
+        "line": 34,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 34,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 1031,
+        "end": 2290,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRPrivateEndpointConnectionsGetCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<PrivateEndpointConnection>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  privateEndpointConnectionName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n): PrivateEndpointConnection;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 1,
+      "operation": "Customization.SignalRPrivateEndpointConnectionsUpdateCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{privateEndpointConnectionName}/{resourceGroupName}/{resourceName}",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 68,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRPrivateEndpointConnectionsUpdateCustomized",
+        "sourceFile": "client.tsp",
+        "line": 63,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 63,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 2292,
+        "end": 3685,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRPrivateEndpointConnectionsUpdateCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<PrivateEndpointConnection>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  privateEndpointConnectionName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @body\n  parameters: PrivateEndpointConnection,\n): PrivateEndpointConnection;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 2,
+      "operation": "Customization.SignalRPrivateEndpointConnectionsDeleteCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{privateEndpointConnectionName}/{resourceGroupName}/{resourceName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 101,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRPrivateEndpointConnectionsDeleteCustomized",
+        "sourceFile": "client.tsp",
+        "line": 96,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 96,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 3687,
+        "end": 4928,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRPrivateEndpointConnectionsDeleteCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<PrivateEndpointConnection>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  privateEndpointConnectionName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n): void;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 3,
+      "operation": "Customization.SignalRSharedPrivateLinkResourcesGetCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{sharedPrivateLinkResourceName}/{resourceGroupName}/{resourceName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 179,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRSharedPrivateLinkResourcesGetCustomized",
+        "sourceFile": "client.tsp",
+        "line": 174,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 174,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 6733,
+        "end": 7992,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRSharedPrivateLinkResourcesGetCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<SharedPrivateLinkResource>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  sharedPrivateLinkResourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n): SharedPrivateLinkResource;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 4,
+      "operation": "Customization.SignalRSharedPrivateLinkResourcesCreateOrUpdateCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{sharedPrivateLinkResourceName}/{resourceGroupName}/{resourceName}",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 146,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRSharedPrivateLinkResourcesCreateOrUpdateCustomized",
+        "sourceFile": "client.tsp",
+        "line": 141,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 141,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 5330,
+        "end": 6731,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRSharedPrivateLinkResourcesCreateOrUpdateCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<SharedPrivateLinkResource>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  sharedPrivateLinkResourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @body\n  parameters: SharedPrivateLinkResource,\n): SharedPrivateLinkResource;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "apiVersion": "2025-01-01-preview",
+      "sourceOperationId": 5,
+      "operation": "Customization.SignalRSharedPrivateLinkResourcesDeleteCustomized",
+      "namespace": "Customization",
+      "path": "/{provider}/{subscriptionId}/{sharedPrivateLinkResourceName}/{resourceGroupName}/{resourceName}",
+      "method": "get",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "kind": "ModelProperty",
+            "name": "apiVersion",
+            "sourceFile": "client.tsp",
+            "line": 208,
+            "column": 3
+          },
+          "propertyType": "string",
+          "sourceProperty": null
+        }
+      ],
+      "target": {
+        "kind": "Operation",
+        "name": "SignalRSharedPrivateLinkResourcesDeleteCustomized",
+        "sourceFile": "client.tsp",
+        "line": 203,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 203,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 7994,
+        "end": 9235,
+        "textSha256": "6a14d74704a2f5372e9126ac4662fc1575e6388dbf5e915a65d744180b8f1f07",
+        "excerpt": "#suppress \"@azure-tools/typespec-azure-core/casing-style\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop SignalRSharedPrivateLinkResourcesDeleteCustomized(\n  ...Azure.ResourceManager.ProviderNamespace<SharedPrivateLinkResource>,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @query(\"api-version\")\n  apiVersion: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  subscriptionId: uuid,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  sharedPrivateLinkResourceName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceGroupName: string,\n\n  #suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\n  @path\n  resourceName: string,\n): void;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    },
+    {
+      "owner": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+      "project": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "apiVersion": "2026-09-01",
+      "sourceOperationId": 0,
+      "operation": "getDeletedAccountCustomized",
+      "namespace": "",
+      "path": "/{deletedAccountName}/{location}/{provider}/{subscriptionId}",
+      "method": "post",
+      "isTemplateDeclarationOrInstance": false,
+      "apiParameters": [],
+      "target": {
+        "kind": "Operation",
+        "name": "getDeletedAccountCustomized",
+        "sourceFile": "client.tsp",
+        "line": 484,
+        "column": 4
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/use-api-version",
+        "message": "All Resource operations must use an api-version parameter. Please include Azure.ResourceManager.ApiVersionParameter in the operation parameter list using the spread (...ApiVersionParameter) operator, or using one of the common resource parameter models.",
+        "sourceFile": "client.tsp",
+        "line": 484,
+        "column": 4
+      },
+      "suppressed": true,
+      "selectedExactParameterCandidate": null,
+      "wire": [],
+      "sourceRange": {
+        "pos": 18391,
+        "end": 19258,
+        "textSha256": "65a2c6a32c40af495264099f7d8639c76c61d90a62ea8e499547d6ab443b3949",
+        "excerpt": "/**\n * Get properties of specified deleted account resource.\n */\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-operation-decorator\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-api-version\" \"FIXME: review suppression and update justification\"\n#suppress \"@azure-tools/typespec-azure-resource-manager/use-interface\" \"customization\"\n#suppress \"@azure-tools/typespec-azure-core/documentation-required\" \"override\"\nop getDeletedAccountCustomized(\n  apiVersion: string,\n\n  @path\n  deletedAccountName: string,\n\n  @path\n  location: Azure.Core.azureLocation,\n\n  ...Azure.ResourceManager.ProviderNamespace<Microsoft.Storage.DeletedAccount>,\n\n  @path\n  subscriptionId: Azure.Core.uuid,\n):\n  | Azure.ResourceManager.ArmResponse<Microsoft.Storage.DeletedAccount>\n  | Microsoft.Storage.ErrorResponse;",
+        "excerptComplete": true
+      },
+      "validity": "Source predicate confirmed; source-only applicability pending"
+    }
+  ]
+}

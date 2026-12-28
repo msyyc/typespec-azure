@@ -1,0 +1,88 @@
+{
+  "primaryAssessment": "pr6488 ARM use-api-version only",
+  "separateCoreAssessment": "pr6486 operation-missing-api-version only",
+  "headSlices": {
+    "pr6486": {
+      "schemaVersion": 1,
+      "packet": "pr6486",
+      "candidate": "3d9ae7c2415615c9e7bf568088bc3d9bec42d906",
+      "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+      "manifestSha256": "552384a2fc82c9ff2f2f18ae8e618f49a44c98c0afe9bf827046ac1f126ec494",
+      "newCorpusUsed": true,
+      "executedByAuthor": false,
+      "swaggerValidGroups": 0,
+      "configured": 0,
+      "ownerRawCounts": {
+        "@azure-tools/typespec-azure-resource-manager/use-api-version": 31,
+        "@azure-tools/typespec-azure-core/operation-missing-api-version": 1
+      },
+      "capturedSuppressedTotal": 32,
+      "armSourceGroups": 31,
+      "allOwnerSourceGroups": 31,
+      "sharedOwnerOperationGroups": 1,
+      "armConfirmedSelectedApiGroups": 14,
+      "armSourceOnlyPendingGroups": 17,
+      "armSelectedHttpCandidates": 18,
+      "armSelectedHttpWithoutRetainedWire": 4,
+      "armQueryPresentGroups": 30,
+      "armQueryAbsentSourceOnlyGroups": 1,
+      "armSelectedApiQueryPresentRequiredStringGroups": 14,
+      "coreFindingGroups": 1,
+      "coreValidityPendingGroups": 1,
+      "sourceImpactedProjects": 6,
+      "selectedApiImpactedProjects": 2,
+      "armSourceOnlyProjects": [
+        "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+        "specification/storage/resource-manager/Microsoft.Storage/Storage"
+      ],
+      "actualCompilerInputFiles": 4342,
+      "baselineRecall": "Not applicable; zero observed valid Swagger violations",
+      "separation": "This head captured both owners but contains only its own selected repair. Do not sum either head's 32 diagnostics or claim a combined candidate."
+    },
+    "pr6488": {
+      "schemaVersion": 1,
+      "packet": "pr6488",
+      "candidate": "bbc1bf77bfaf1c7eddd390b981c31b6c48620b84",
+      "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+      "manifestSha256": "9162b6489d3f53dbf70d3ac2784ea7ca32dfc60c4459f58a7974da7247960c20",
+      "newCorpusUsed": true,
+      "executedByAuthor": false,
+      "swaggerValidGroups": 0,
+      "configured": 0,
+      "ownerRawCounts": {
+        "@azure-tools/typespec-azure-resource-manager/use-api-version": 31,
+        "@azure-tools/typespec-azure-core/operation-missing-api-version": 1
+      },
+      "capturedSuppressedTotal": 32,
+      "armSourceGroups": 31,
+      "allOwnerSourceGroups": 31,
+      "sharedOwnerOperationGroups": 1,
+      "armConfirmedSelectedApiGroups": 14,
+      "armSourceOnlyPendingGroups": 17,
+      "armSelectedHttpCandidates": 18,
+      "armSelectedHttpWithoutRetainedWire": 4,
+      "armQueryPresentGroups": 30,
+      "armQueryAbsentSourceOnlyGroups": 1,
+      "armSelectedApiQueryPresentRequiredStringGroups": 14,
+      "coreFindingGroups": 1,
+      "coreValidityPendingGroups": 1,
+      "sourceImpactedProjects": 6,
+      "selectedApiImpactedProjects": 2,
+      "armSourceOnlyProjects": [
+        "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+        "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+        "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+        "specification/storage/resource-manager/Microsoft.Storage/Storage"
+      ],
+      "actualCompilerInputFiles": 4342,
+      "baselineRecall": "Not applicable; zero observed valid Swagger violations",
+      "separation": "This head captured both owners but contains only its own selected repair. Do not sum either head's 32 diagnostics or claim a combined candidate."
+    }
+  },
+  "combinedCandidateClaimed": false,
+  "crossHeadDiagnosticTotalsAdded": false,
+  "coreCaptureIncludesUnmodifiedArmCompanion": true,
+  "armCaptureIncludesUnmodifiedCoreCompanion": true
+}
