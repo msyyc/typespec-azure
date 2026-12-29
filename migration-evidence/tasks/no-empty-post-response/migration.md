@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/0f33f4dfef94737d1dff010c3039a4222ce967ea/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`PostResponseCodes / RPC-Async-V1-11, RPC-Async-V1-14, RPC-POST-V1-02, RPC-POST-V1-03`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/post-response-codes.ts).
 - **TypeSpec rules:** [`no-empty-post-response`](https://github.com/Azure/typespec-azure/blob/71355a5d465defdb0685720b26e732f427cf20f4/packages/typespec-azure-resource-manager/src/rules/no-empty-post-response.ts), [`arm-post-operation-response-codes`](https://github.com/Azure/typespec-azure/blob/71355a5d465defdb0685720b26e732f427cf20f4/packages/typespec-azure-resource-manager/src/rules/arm-post-response-codes.ts), and [`no-response-body`](https://github.com/Azure/typespec-azure/blob/71355a5d465defdb0685720b26e732f427cf20f4/packages/typespec-azure-resource-manager/src/rules/no-response-body.ts), in `@azure-tools/typespec-azure-resource-manager`.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
-|                            751 |       279 confirmed; 56 pending | 33.56% (Swagger valid-key counterpart coverage) |                         72 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ---------------------------: |
+|                            751 |       279 confirmed; 56 pending | 33.56% (Swagger valid-key counterpart coverage) |                         72 |                          154 |
 
 The retained comparison covers **490 successful source programs**, all three rules,
 and captured authored suppressions. The shared overlap is **252 exact check
@@ -108,7 +108,8 @@ is relevant context, not a claim that the gaps are fixed.
 ## Notes
 
 - **Count basis:** Swagger has 766 observed keys, of which 15 are reviewer-classified false positives and 751 remain valid for this assessment. The 335 observed TypeSpec source groups contain 279 confirmed valid and 56 contract-pending groups; 20 observations are outside the selected emitted population, including 6 pending status groups. Validity and pairing are separate. [Definitions and matrix](combined-assessment/README.md).
-- **TypeSpec impact and files:** 72 of 490 compiled project identities have scoped configured or captured suppressed findings. The union is not `42 + 39 + 18` per-rule project counts. The 4,338 files are unique frozen project-snapshot `.tsp` inputs; installed libraries and generator-excluded output are not a full compiler-import inventory. [Inventory](report-authoring/input-files.json.gz).
+- **TypeSpec impact and files:** 72 compiling projects have scoped observed configured or captured suppressed diagnostics; 154 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** `252 / 751 = 33.56%` measures valid Swagger keys with captured same-check counterparts after the 15 false-positive exclusions. The 252 matches did not change. It is not raw-count similarity, project coverage, defect recall, or acceptance of the three-rule mapping.
 - **Difference:** The valid grouped TypeSpec total is bounded by `279-335`; valid Swagger minus TypeSpec is therefore `416-472`. The all-observation group difference remains exactly `766 - 335 = 431`. Neither is a count of TypeSpec bugs.
 - **Raw difference:** Original observations remain `1,187 - 335 = 852 = 197 + 723 + 15 - 83`: matched-input multiplicity, other unmatched Swagger occurrences, the 15 false-positive occurrences, and unmatched TypeSpec occurrences. Across projects, opposing raw excesses remain `+891 - 39`, absolute `930`; 388 projects have equal raw counts. [All project rows](combined-assessment/project-counts.json).
