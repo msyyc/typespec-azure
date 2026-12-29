@@ -47,7 +47,7 @@ The saved member has **9 Swagger-only context groups** and **29 TypeSpec-only wa
 | &nbsp;&nbsp;Marked bodyless errors have no reference for Swagger to select; [examples](report-refresh-assessment.md#bodyless-errors)            |            0 |             2 |
 | **Needs investigation**                                                                                                                         |            0 |             0 |
 | **Outside comparison scope**                                                                                                                    |            0 |            27 |
-| &nbsp;&nbsp;Unavailable latest-version declarations                                                                                             |            0 |            19 |
+| &nbsp;&nbsp;Source declarations absent from the selected API version                                                                            |            0 |            19 |
 | &nbsp;&nbsp;SDK-only declarations                                                                                                               |            0 |             4 |
 | &nbsp;&nbsp;Source LRO metadata without a true emitted LRO flag                                                                                 |            0 |             4 |
 | **Total (unique observed cases)**                                                                                                               |        **9** |        **29** |
