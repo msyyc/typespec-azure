@@ -1,0 +1,1885 @@
+{
+  "schemaVersion": 1,
+  "metric": "TypeSpec impacted spec files",
+  "reportPath": "migration-evidence/tasks/use-model-request-body/migration.md",
+  "frozenReportHead": "c060f96191346daabfa7df6c5d2a2134d6637f2a",
+  "frozenReportSha256": "a5f82347fa032675243c4a19deeef422b63d1f5fccb3d0a5c593211de5b73131",
+  "canonicalIdentity": "Frozen specs-root-relative physical authored file path, normalized before deduplication",
+  "observedScope": "Include every observed configured plus captured-suppressed selected diagnostic, including false positives and source-only/pending checks where the report impact includes them. Exclude installed libraries, generated output, escaping inputs and other selected-rule checks only where explicitly scoped out.",
+  "count": 26,
+  "files": [
+    "specification/automation/resource-manager/Microsoft.Automation/Automation/Runbook.tsp",
+    "specification/billing/resource-manager/Microsoft.Billing/Billing/BillingAccount.tsp",
+    "specification/billing/resource-manager/Microsoft.Billing/Billing/routes.tsp",
+    "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/RaiBlocklist.tsp",
+    "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/ChangeDataCaptureResource.tsp",
+    "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/Factory.tsp",
+    "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/PipelineResource.tsp",
+    "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/VersionedTemplate.tsp",
+    "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+    "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/ComputeResource.tsp",
+    "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/InferenceEndpoint.tsp",
+    "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/RaiBlocklistPropertiesBasicResource.tsp",
+    "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/routes.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/HypervSite.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ImportSite.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ServerSiteResource.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/SqlSite.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/TomcatWebApplications.tsp",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/VmwareSite.tsp",
+    "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAccessRule.tsp",
+    "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAssociation.tsp",
+    "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability/NewRelicMonitorResource.tsp",
+    "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/client.tsp",
+    "specification/resources/resource-manager/Microsoft.Resources/deployments/routes.tsp",
+    "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/Cache.tsp",
+    "specification/vmware/resource-manager/Microsoft.AVS/AVS/scriptExecutions.tsp"
+  ],
+  "compilingProjectCount": 15,
+  "compilingProjects": [
+    "specification/automation/resource-manager/Microsoft.Automation/Automation",
+    "specification/billing/resource-manager/Microsoft.Billing/Billing",
+    "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+    "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+    "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+    "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+    "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+    "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+    "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+    "specification/network/resource-manager/Microsoft.Network/Network/Network",
+    "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+    "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+    "specification/resources/resource-manager/Microsoft.Resources/deployments",
+    "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+    "specification/vmware/resource-manager/Microsoft.AVS/AVS"
+  ],
+  "historicalInputInventoryFigure": "4342",
+  "sourceEvidence": {
+    "schemaVersion": 1,
+    "reportId": "use-model-request-body",
+    "reportPath": "migration-evidence/tasks/use-model-request-body/migration.md",
+    "frozenReportHead": "c060f96191346daabfa7df6c5d2a2134d6637f2a",
+    "frozenReportSha256": "a5f82347fa032675243c4a19deeef422b63d1f5fccb3d0a5c593211de5b73131",
+    "status": "evidenced",
+    "canonicalDiagnosticFiles": [
+      "specification/automation/resource-manager/Microsoft.Automation/Automation/Runbook.tsp",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing/BillingAccount.tsp",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing/routes.tsp",
+      "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/RaiBlocklist.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/ChangeDataCaptureResource.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/Factory.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/PipelineResource.tsp",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/VersionedTemplate.tsp",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/ComputeResource.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/InferenceEndpoint.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/RaiBlocklistPropertiesBasicResource.tsp",
+      "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/routes.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/HypervSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ImportSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ServerSiteResource.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/SqlSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/TomcatWebApplications.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/VmwareSite.tsp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAccessRule.tsp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAssociation.tsp",
+      "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability/NewRelicMonitorResource.tsp",
+      "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/client.tsp",
+      "specification/resources/resource-manager/Microsoft.Resources/deployments/routes.tsp",
+      "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/Cache.tsp",
+      "specification/vmware/resource-manager/Microsoft.AVS/AVS/scriptExecutions.tsp"
+    ],
+    "canonicalDiagnosticFileCount": 26,
+    "locatedCanonicalFileCount": 26,
+    "selectedProjectIds": [
+      "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "specification/agricultureplatform/AgriculturePlatform.Management",
+      "specification/aiinfraoptimization/resource-manager/Microsoft.AIInfraOptimization/AIInfraOptimization",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups",
+      "specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts",
+      "specification/anyscale/resource-manager/Anyscale.Platform/platform",
+      "specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter",
+      "specification/apimanagement/resource-manager/Microsoft.ApiManagement/AIGateway",
+      "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+      "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "specification/app/resource-manager/Microsoft.App/SreAgent",
+      "specification/appcomplianceautomation/resource-manager/Microsoft.AppComplianceAutomation/AppComplianceAutomation",
+      "specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestLocation",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkBookOperations",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi",
+      "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi",
+      "specification/applink/AppLink.Management",
+      "specification/attestation/resource-manager/Microsoft.Attestation/Attestation",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/PrivilegedAccess",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ProviderOperations",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions",
+      "specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts",
+      "specification/automation/resource-manager/Microsoft.Automation/Automation",
+      "specification/awsconnector/AccessAnalyzerAnalyzer.Management",
+      "specification/awsconnector/AcmCertificateSummary.Management",
+      "specification/awsconnector/ApiGatewayRestApi.Management",
+      "specification/awsconnector/ApiGatewayStage.Management",
+      "specification/awsconnector/AppSyncGraphqlApi.Management",
+      "specification/awsconnector/AutoScalingAutoScalingGroup.Management",
+      "specification/awsconnector/Awsconnector.Management",
+      "specification/awsconnector/CloudFormationStack.Management",
+      "specification/awsconnector/CloudFormationStackSet.Management",
+      "specification/awsconnector/CloudFrontDistribution.Management",
+      "specification/awsconnector/CloudTrailTrail.Management",
+      "specification/awsconnector/CloudWatchAlarm.Management",
+      "specification/awsconnector/CodeBuildProject.Management",
+      "specification/awsconnector/CodeBuildSourceCredentialsInfo.Management",
+      "specification/awsconnector/ConfigServiceConfigurationRecorder.Management",
+      "specification/awsconnector/ConfigServiceConfigurationRecorderStatus.Management",
+      "specification/awsconnector/ConfigServiceDeliveryChannel.Management",
+      "specification/awsconnector/DatabaseMigrationServiceReplicationInstance.Management",
+      "specification/awsconnector/DaxCluster.Management",
+      "specification/awsconnector/DynamoDBContinuousBackupsDescription.Management",
+      "specification/awsconnector/DynamoDBTable.Management",
+      "specification/awsconnector/Ec2AccountAttribute.Management",
+      "specification/awsconnector/Ec2Address.Management",
+      "specification/awsconnector/Ec2FlowLog.Management",
+      "specification/awsconnector/Ec2Image.Management",
+      "specification/awsconnector/Ec2Instance.Management",
+      "specification/awsconnector/Ec2InstanceStatus.Management",
+      "specification/awsconnector/Ec2Ipam.Management",
+      "specification/awsconnector/Ec2KeyPair.Management",
+      "specification/awsconnector/Ec2NetworkAcl.Management",
+      "specification/awsconnector/Ec2NetworkInterface.Management",
+      "specification/awsconnector/Ec2RouteTable.Management",
+      "specification/awsconnector/Ec2SecurityGroup.Management",
+      "specification/awsconnector/Ec2Snapshot.Management",
+      "specification/awsconnector/Ec2Subnet.Management",
+      "specification/awsconnector/Ec2VPCEndpoint.Management",
+      "specification/awsconnector/Ec2VPCPeeringConnection.Management",
+      "specification/awsconnector/Ec2Volume.Management",
+      "specification/awsconnector/Ec2Vpc.Management",
+      "specification/awsconnector/EcrImageDetail.Management",
+      "specification/awsconnector/EcrRepository.Management",
+      "specification/awsconnector/EcsCluster.Management",
+      "specification/awsconnector/EcsService.Management",
+      "specification/awsconnector/EcsTaskDefinition.Management",
+      "specification/awsconnector/EfsFileSystem.Management",
+      "specification/awsconnector/EfsMountTarget.Management",
+      "specification/awsconnector/EksCluster.Management",
+      "specification/awsconnector/EksNodegroup.Management",
+      "specification/awsconnector/ElasticBeanstalkApplication.Management",
+      "specification/awsconnector/ElasticBeanstalkConfigurationTemplate.Management",
+      "specification/awsconnector/ElasticBeanstalkEnvironment.Management",
+      "specification/awsconnector/ElasticLoadBalancingV2Listener.Management",
+      "specification/awsconnector/ElasticLoadBalancingV2LoadBalancer.Management",
+      "specification/awsconnector/ElasticLoadBalancingV2TargetGroup.Management",
+      "specification/awsconnector/ElasticLoadBalancingv2TargetHealthDescription.Management",
+      "specification/awsconnector/EmrCluster.Management",
+      "specification/awsconnector/GuardDutyDetector.Management",
+      "specification/awsconnector/IamAccessKeyLastUsed.Management",
+      "specification/awsconnector/IamAccessKeyMetadata.Management",
+      "specification/awsconnector/IamGroup.Management",
+      "specification/awsconnector/IamInstanceProfile.Management",
+      "specification/awsconnector/IamMFADevice.Management",
+      "specification/awsconnector/IamPasswordPolicy.Management",
+      "specification/awsconnector/IamPolicyVersion.Management",
+      "specification/awsconnector/IamRole.Management",
+      "specification/awsconnector/IamServerCertificate.Management",
+      "specification/awsconnector/IamVirtualMFADevice.Management",
+      "specification/awsconnector/KmsAlias.Management",
+      "specification/awsconnector/KmsKey.Management",
+      "specification/awsconnector/LambdaFunction.Management",
+      "specification/awsconnector/LambdaFunctionCodeLocation.Management",
+      "specification/awsconnector/LightsailBucket.Management",
+      "specification/awsconnector/LightsailInstance.Management",
+      "specification/awsconnector/LogsLogGroup.Management",
+      "specification/awsconnector/LogsLogStream.Management",
+      "specification/awsconnector/LogsMetricFilter.Management",
+      "specification/awsconnector/LogsSubscriptionFilter.Management",
+      "specification/awsconnector/Macie2JobSummary.Management",
+      "specification/awsconnector/MacieAllowList.Management",
+      "specification/awsconnector/NetworkFirewallFirewall.Management",
+      "specification/awsconnector/NetworkFirewallFirewallPolicy.Management",
+      "specification/awsconnector/NetworkFirewallRuleGroup.Management",
+      "specification/awsconnector/OpenSearchDomainStatus.Management",
+      "specification/awsconnector/OrganizationsAccount.Management",
+      "specification/awsconnector/OrganizationsOrganization.Management",
+      "specification/awsconnector/RdsDBCluster.Management",
+      "specification/awsconnector/RdsDBInstance.Management",
+      "specification/awsconnector/RdsDBSnapshot.Management",
+      "specification/awsconnector/RdsDBSnapshotAttributesResult.Management",
+      "specification/awsconnector/RdsEventSubscription.Management",
+      "specification/awsconnector/RdsExportTask.Management",
+      "specification/awsconnector/RedshiftCluster.Management",
+      "specification/awsconnector/RedshiftClusterParameterGroup.Management",
+      "specification/awsconnector/Route53DomainsDomainSummary.Management",
+      "specification/awsconnector/Route53HostedZone.Management",
+      "specification/awsconnector/Route53ResourceRecordSet.Management",
+      "specification/awsconnector/S3AccessControlPolicy.Management",
+      "specification/awsconnector/S3AccessPoint.Management",
+      "specification/awsconnector/S3Bucket.Management",
+      "specification/awsconnector/S3BucketPolicy.Management",
+      "specification/awsconnector/S3ControlMultiRegionAccessPointPolicyDocument.Management",
+      "specification/awsconnector/SageMakerApp.Management",
+      "specification/awsconnector/SageMakerNotebookInstanceSummary.Management",
+      "specification/awsconnector/SecretsManagerResourcePolicy.Management",
+      "specification/awsconnector/SecretsManagerSecret.Management",
+      "specification/awsconnector/SnsSubscription.Management",
+      "specification/awsconnector/SnsTopic.Management",
+      "specification/awsconnector/SqsQueue.Management",
+      "specification/awsconnector/SsmInstanceInformation.Management",
+      "specification/awsconnector/SsmParameter.Management",
+      "specification/awsconnector/SsmResourceComplianceSummaryItem.Management",
+      "specification/awsconnector/WafWebACLSummary.Management",
+      "specification/awsconnector/Wafv2LoggingConfiguration.Management",
+      "specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto",
+      "specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform",
+      "specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData",
+      "specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer",
+      "specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap",
+      "specification/azurefleet/resource-manager/Microsoft.AzureFleet/AzureFleet",
+      "specification/azurelargeinstance/resource-manager/Microsoft.AzureLargeInstance/AzureLargeInstance",
+      "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement",
+      "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI",
+      "specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM",
+      "specification/batch/resource-manager/Microsoft.Batch/Batch",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits",
+      "specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust",
+      "specification/botservice/resource-manager/Microsoft.BotService/BotService",
+      "specification/carbon/resource-manager/Microsoft.Carbon/Carbon",
+      "specification/cdn/resource-manager/Microsoft.Cdn/Cdn",
+      "specification/cdn/resource-manager/Microsoft.Cdn/EdgeActions",
+      "specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration",
+      "specification/chaos/resource-manager/Microsoft.Chaos/Chaos",
+      "specification/cloudhealth/resource-manager/Microsoft.CloudHealth/CloudHealth",
+      "specification/codesigning/resource-manager/Microsoft.CodeSigning/CodeSigning",
+      "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "specification/commerce/resource-manager/Microsoft.Commerce/Commerce",
+      "specification/communication/resource-manager/Microsoft.Communication/Communication",
+      "specification/communitytraining/resource-manager/Microsoft.Community/Community",
+      "specification/compute/resource-manager/Microsoft.Compute/Bulkactions",
+      "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+      "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk",
+      "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery",
+      "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeSku",
+      "specification/compute/resource-manager/Microsoft.Compute/Recommender",
+      "specification/compute/resource-manager/Microsoft.Compute/WorkloadManager",
+      "specification/computebulkactions/ComputeBulkActions.Management",
+      "specification/computelimit/resource-manager/Microsoft.ComputeLimit/ComputeLimit",
+      "specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule",
+      "specification/confidentialledger/resource-manager/Microsoft.ConfidentialLedger/ConfidentialLedger",
+      "specification/confluent/resource-manager/Microsoft.Confluent/Confluent",
+      "specification/connectedcache/resource-manager/Microsoft.ConnectedCache/ConnectedCache",
+      "specification/consumption/resource-manager/Microsoft.Consumption/Consumption",
+      "specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance",
+      "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry",
+      "specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/aimanager",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/deploymentsafeguards",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/nodecustomization",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/preparedimagespecification",
+      "specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage",
+      "specification/contosowidgetmanager/Contoso.Management",
+      "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+      "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+      "specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard",
+      "specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager",
+      "specification/databasewatcher/resource-manager/Microsoft.DatabaseWatcher/DatabaseWatcher",
+      "specification/databox/resource-manager/Microsoft.DataBox/DataBox",
+      "specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge",
+      "specification/databricks/resource-manager/Microsoft.Databricks/Databricks",
+      "specification/datadog/resource-manager/Microsoft.Datadog/Datadog",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
+      "specification/dell/resource-manager/Dell.Storage/DellStorage",
+      "specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization",
+      "specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry",
+      "specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry",
+      "specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure",
+      "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+      "specification/discovery/Discovery.Management",
+      "specification/dns/resource-manager/Microsoft.Network/Dns",
+      "specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver",
+      "specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration",
+      "specification/domainservices/resource-manager/Microsoft.AAD/DomainServices",
+      "specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask",
+      "specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "specification/edge/resource-manager/Microsoft.Edge/configurations",
+      "specification/edge/resource-manager/Microsoft.Edge/disconnectedOperations",
+      "specification/edge/resource-manager/Microsoft.Edge/edge",
+      "specification/edge/resource-manager/Microsoft.Edge/sites",
+      "specification/edgemarketplace/resource-manager/Microsoft.EdgeMarketplace/EdgeMarketplace",
+      "specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/ObservabilityConfiguration",
+      "specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemConfiguration",
+      "specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemReadiness",
+      "specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder",
+      "specification/edgezones/resource-manager/Microsoft.EdgeZones/EdgeZones",
+      "specification/education/resource-manager/Microsoft.Education/Education",
+      "specification/elastic/resource-manager/Microsoft.Elastic/Elastic",
+      "specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan",
+      "specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid",
+      "specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub",
+      "specification/ews/resource-manager/Microsoft.SecretSyncController/SecretSyncController",
+      "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
+      "specification/fabric/resource-manager/Microsoft.Fabric/Fabric",
+      "specification/fileshares/resource-manager/Microsoft.FileShares/FileShares",
+      "specification/fist/resource-manager/Microsoft.IoTFirmwareDefense/IoTFirmwareDefense",
+      "specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/BigQueryDataset",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/CloudFunction",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ComputeInstance",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/GcpConnector",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+      "specification/github-network/resource-manager/GitHub.Network/GitHubNetwork",
+      "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+      "specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure",
+      "specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "specification/healthbot/resource-manager/Microsoft.HealthBot/HealthBot",
+      "specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis",
+      "specification/healthdataaiservices/resource-manager/Microsoft.HealthDataAIServices/HealthDataAIServices",
+      "specification/help/resource-manager/Microsoft.Help/Help",
+      "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+      "specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService",
+      "specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute",
+      "specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity",
+      "specification/hybridkubernetes/resource-manager/Microsoft.Kubernetes/HybridKubernetes",
+      "specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder",
+      "specification/impact/resource-manager/Microsoft.Impact/Impact",
+      "specification/informatica/resource-manager/Informatica.DataManagement/Informatica",
+      "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+      "specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations",
+      "specification/iotoperationsdataprocessor/resource-manager/Microsoft.IoTOperationsDataProcessor/IoTOperationsDataProcessor",
+      "specification/iotoperationsmq/resource-manager/Microsoft.IoTOperationsMQ/IoTOperationsMQ",
+      "specification/iotoperationsorchestrator/resource-manager/Microsoft.IoTOperationsOrchestrator/IoTOperationsOrchestrator",
+      "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/kubernetesResources",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes",
+      "specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/upgradeAssessments",
+      "specification/kubernetesruntime/resource-manager/Microsoft.KubernetesRuntime/KubernetesRuntime",
+      "specification/liftrarize/resource-manager/ArizeAi.ObservabilityEval/ObservabilityEval",
+      "specification/liftrcommvault/Commvault.ContentStore.Management",
+      "specification/liftrhyperexecute/resource-manager/LambdaTest.HyperExecute/HyperExecute",
+      "specification/liftrmongodb/resource-manager/MongoDB.Atlas/MongoDBAtlas",
+      "specification/liftrpinecone/resource-manager/Pinecone.VectorDb/PineconeVectorDb",
+      "specification/liftrqumulo/resource-manager/Qumulo.Storage/QumuloStorage",
+      "specification/liftrweightsandbiases/resource-manager/Microsoft.WeightsAndBiases/WeightsAndBiases",
+      "specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting",
+      "specification/loadtestservice/resource-manager/Microsoft.LoadTestService/playwright",
+      "specification/logic/resource-manager/Microsoft.Logic/Logic",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+      "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+      "specification/managednetworkfabric/resource-manager/Microsoft.ManagedNetworkFabric/ManagedNetworkFabric",
+      "specification/managedoperations/ManagedOps.Management",
+      "specification/management/resource-manager/Microsoft.Management/ManagementGroups",
+      "specification/management/resource-manager/Microsoft.Management/ServiceGroups",
+      "specification/manufacturingplatform/Manufacturingplatform.Management",
+      "specification/maps/resource-manager/Microsoft.Maps/Maps",
+      "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+      "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products",
+      "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Reviews",
+      "specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus",
+      "specification/migrate/resource-manager/Microsoft.Migrate/AKSAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects",
+      "specification/migrate/resource-manager/Microsoft.Migrate/AvsAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/BusinessCases",
+      "specification/migrate/resource-manager/Microsoft.Migrate/Collectors",
+      "specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/HeterogenousAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/MachineAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/SqlAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/Waves",
+      "specification/migrate/resource-manager/Microsoft.Migrate/WebAppAssessments",
+      "specification/migrate/resource-manager/Microsoft.Migrate/WebAppCompoundAssessments",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+      "specification/mission/resource-manager/Microsoft.Mission/Mission",
+      "specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster",
+      "specification/monitor/resource-manager/Microsoft.Insights/DataCollectionRuleConfigurationMetadata",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups",
+      "specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding",
+      "specification/monitoringservice/resource-manager/Microsoft.Monitor/Accounts",
+      "specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents",
+      "specification/monitoringservice/resource-manager/Microsoft.Monitor/PipelineGroups",
+      "specification/monitoringservice/resource-manager/Microsoft.Monitor/Slis",
+      "specification/msi/resource-manager/Microsoft.ManagedIdentity/ManagedIdentity",
+      "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+      "specification/napster/Napster.CompanionAPI.Management",
+      "specification/netapp/resource-manager/Microsoft.NetApp/NetApp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "specification/network/resource-manager/Microsoft.Network/Network/Vmss",
+      "specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud",
+      "specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector",
+      "specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield",
+      "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+      "specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus",
+      "specification/notificationhubs/resource-manager/Microsoft.NotificationHubs/NotificationHubs",
+      "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation",
+      "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+      "specification/oracle/resource-manager/Oracle.Database/OracleDatabase",
+      "specification/orbitalplanetarycomputer/Orbital.Management",
+      "specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw",
+      "specification/peering/resource-manager/Microsoft.Peering/Peering",
+      "specification/platformvalidation/resource-manager/Microsoft.PlatformValidation/PlatformValidation",
+      "specification/playwrighttesting/PlaywrightTesting.Management",
+      "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi",
+      "specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi",
+      "specification/portal/resource-manager/Microsoft.Portal/Portal",
+      "specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings",
+      "specification/portalservices/resource-manager/Microsoft.PortalServices/extensions",
+      "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+      "specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc",
+      "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+      "specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform",
+      "specification/privatedns/resource-manager/Microsoft.Network/PrivateDns",
+      "specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment",
+      "specification/programmableconnectivity/ProgrammableConnectivity.Management",
+      "specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub",
+      "specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock",
+      "specification/purview/resource-manager/Microsoft.Purview/Purview",
+      "specification/purviewpolicy/resource-manager/Microsoft.Purview/PurviewPolicy",
+      "specification/quantum/resource-manager/Microsoft.Quantum/Quantum",
+      "specification/quota/resource-manager/Microsoft.Quota/Quota",
+      "specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices",
+      "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+      "specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication",
+      "specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery",
+      "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters",
+      "specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters",
+      "specification/redis/resource-manager/Microsoft.Cache/Redis",
+      "specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise",
+      "specification/relationships/resource-manager/Microsoft.Relationships/Relationships",
+      "specification/relay/resource-manager/Microsoft.Relay/Relay",
+      "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota",
+      "specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations",
+      "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi",
+      "specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/OnboardingApi",
+      "specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges",
+      "specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi",
+      "specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory",
+      "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth",
+      "specification/resources/resource-manager/Microsoft.Authorization/policy",
+      "specification/resources/resource-manager/Microsoft.Resources/bicep",
+      "specification/resources/resource-manager/Microsoft.Resources/databoundaries",
+      "specification/resources/resource-manager/Microsoft.Resources/deploymentScripts",
+      "specification/resources/resource-manager/Microsoft.Resources/deploymentStacks",
+      "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "specification/resources/resource-manager/Microsoft.Resources/resourceValidator",
+      "specification/resources/resource-manager/Microsoft.Resources/resources",
+      "specification/resources/resource-manager/Microsoft.Resources/subscriptions",
+      "specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm",
+      "specification/search/resource-manager/Microsoft.Search/Search",
+      "specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementSettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI",
+      "specification/security/resource-manager/Microsoft.Security/Security/TasksAPI",
+      "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+      "specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole",
+      "specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus",
+      "specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric",
+      "specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters",
+      "specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker",
+      "specification/servicenetworking/resource-manager/Microsoft.ServiceNetworking/ServiceNetworking",
+      "specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService",
+      "specification/solutions/resource-manager/Microsoft.Solutions/Solutions",
+      "specification/sovereign/resource-manager/Microsoft.Sovereign/Sovereign",
+      "specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere",
+      "specification/splitio/SplitIO.Experimentation.Management",
+      "specification/sql/resource-manager/Microsoft.Sql/SQL",
+      "specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine",
+      "specification/standbypool/resource-manager/Microsoft.StandbyPool/StandbyPool",
+      "specification/storage/resource-manager/Microsoft.Storage/Storage",
+      "specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions",
+      "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+      "specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery",
+      "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover",
+      "specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync",
+      "specification/subscription/resource-manager/Microsoft.Subscription/Subscription",
+      "specification/support/resource-manager/Microsoft.Support/Support",
+      "specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform",
+      "specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager",
+      "specification/verifiedid/resource-manager/Microsoft.VerifiedId/VerifiedId",
+      "specification/vmware/resource-manager/Microsoft.AVS/AVS",
+      "specification/web/resource-manager/Microsoft.Web/AppService",
+      "specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService",
+      "specification/widget/resource-manager/Microsoft.Widget/Widget",
+      "specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites",
+      "specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance",
+      "specification/workloads/resource-manager/Microsoft.Workloads/monitors"
+    ],
+    "selectedProjectCount": 490,
+    "observedCompilingProjectIds": [
+      "specification/automation/resource-manager/Microsoft.Automation/Automation",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+      "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+      "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+      "specification/vmware/resource-manager/Microsoft.AVS/AVS"
+    ],
+    "observedCompilingProjectCount": 15,
+    "originalReportProjectMetric": "15",
+    "projectMetricMatches": true,
+    "diagnosticProjectFilePairCount": 26,
+    "sourceOwningProjectIds": [
+      "specification/automation/resource-manager/Microsoft.Automation/Automation",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing",
+      "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+      "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+      "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+      "specification/resources/resource-manager/Microsoft.Resources/deployments",
+      "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+      "specification/vmware/resource-manager/Microsoft.AVS/AVS"
+    ],
+    "sourceOwningFileIdentity": "frozen specs repository + commit + normalized repository-relative physical file path; never project/file pairs",
+    "source": {
+      "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6",
+      "core": "b2a2faf41ffed43c2cb790c14691709c2b090c2a",
+      "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+      "specsRepo": "${WORKTREES_ROOT}\\specs-template-traversal-6438",
+      "baselineIdentity": "7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8",
+      "method": "Prepared-runtime full source capture with a post-diagnostic metadata hook; not a top-level analyzer seal.",
+      "profile": null,
+      "captureRoot": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full",
+      "selectedRuleIds": ["@azure-tools/typespec-azure-resource-manager/use-model-request-body"],
+      "preparedSha256": "9957f44f32e1834d59d5eed78de765b581b3ab935c3eeac5c84d6832e34bf94f"
+    },
+    "ruleIds": ["@azure-tools/typespec-azure-resource-manager/use-model-request-body"],
+    "inclusionPolicy": "Include every observed configured plus captured-suppressed selected diagnostic, including false positives and source-only/pending checks where the report impact includes them. Exclude installed libraries, generated output, escaping inputs and other selected-rule checks only where explicitly scoped out.",
+    "channelOccurrenceCounts": {
+      "suppressed": 42
+    },
+    "selectedObservationCount": 42,
+    "missingLocationCount": 0,
+    "missingLocationObservations": [],
+    "exclusionCounts": {},
+    "conflictingSourceHashCount": 0,
+    "conflictingSourceHashFiles": [],
+    "filesWithoutRetainedSourceHash": [
+      "specification/automation/resource-manager/Microsoft.Automation/Automation/Runbook.tsp",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing/BillingAccount.tsp",
+      "specification/billing/resource-manager/Microsoft.Billing/Billing/routes.tsp",
+      "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/RaiBlocklist.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/ChangeDataCaptureResource.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/Factory.tsp",
+      "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/PipelineResource.tsp",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/VersionedTemplate.tsp",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/ComputeResource.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/InferenceEndpoint.tsp",
+      "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/RaiBlocklistPropertiesBasicResource.tsp",
+      "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/routes.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/HypervSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ImportSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ServerSiteResource.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/SqlSite.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/TomcatWebApplications.tsp",
+      "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/VmwareSite.tsp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAccessRule.tsp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAssociation.tsp",
+      "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability/NewRelicMonitorResource.tsp",
+      "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/client.tsp",
+      "specification/resources/resource-manager/Microsoft.Resources/deployments/routes.tsp",
+      "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/Cache.tsp",
+      "specification/vmware/resource-manager/Microsoft.AVS/AVS/scriptExecutions.tsp"
+    ],
+    "blockers": [],
+    "perFileEvidence": [
+      {
+        "canonicalPath": "specification/automation/resource-manager/Microsoft.Automation/Automation/Runbook.tsp",
+        "compilingProjectIds": [
+          "specification/automation/resource-manager/Microsoft.Automation/Automation"
+        ],
+        "observations": [
+          {
+            "project": "specification/automation/resource-manager/Microsoft.Automation/Automation",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "Runbook.tsp",
+            "line": 141,
+            "column": 7,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\41.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/automation/resource-manager/Microsoft.Automation/Automation"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "440f573787bf1e6475ac7e0ba22fcdd1adba016efb644cdaa654f14780650a43"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/billing/resource-manager/Microsoft.Billing/Billing/BillingAccount.tsp",
+        "compilingProjectIds": ["specification/billing/resource-manager/Microsoft.Billing/Billing"],
+        "observations": [
+          {
+            "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "BillingAccount.tsp",
+            "line": 81,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "BillingAccount.tsp",
+            "line": 95,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "BillingAccount.tsp",
+            "line": 149,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "BillingAccount.tsp",
+            "line": 327,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/billing/resource-manager/Microsoft.Billing/Billing"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "dee7954fa677ef3adf6e291cbafd3bc68efda48ec60c154637bf48518372caa0"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/billing/resource-manager/Microsoft.Billing/Billing/routes.tsp",
+        "compilingProjectIds": ["specification/billing/resource-manager/Microsoft.Billing/Billing"],
+        "observations": [
+          {
+            "project": "specification/billing/resource-manager/Microsoft.Billing/Billing",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 73,
+            "column": 5,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/billing/resource-manager/Microsoft.Billing/Billing"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "155fb5e204e6de34d17091d8c420b095681539616d1f63f461087f90fd188e62"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/RaiBlocklist.tsp",
+        "compilingProjectIds": [
+          "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices"
+        ],
+        "observations": [
+          {
+            "project": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "RaiBlocklist.tsp",
+            "line": 70,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\177.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "RaiBlocklist.tsp",
+            "line": 81,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\177.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "89b378bc80688fa85735b66c3b56a8558e881402fbcb5599688bd471b542eb3a"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/ChangeDataCaptureResource.tsp",
+        "compilingProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "observations": [
+          {
+            "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ChangeDataCaptureResource.tsp",
+            "line": 58,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "c078bbe1c091b37c64e1c8e2d7fbc62dcb015d4f0d844ff3ddb42a2517aa2cf1"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/Factory.tsp",
+        "compilingProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "observations": [
+          {
+            "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "Factory.tsp",
+            "line": 92,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "Factory.tsp",
+            "line": 321,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "0c04c582921475483acdd5928506fc7f0445d668230b1949b07a8bf6b915953c"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/PipelineResource.tsp",
+        "compilingProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "observations": [
+          {
+            "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "PipelineResource.tsp",
+            "line": 56,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "PipelineResource.tsp",
+            "line": 91,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "74f8dc3b8fd03d1da87c787b18e898244524881e4eee86fe8870e7ce13bd67b9"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/VersionedTemplate.tsp",
+        "compilingProjectIds": [
+          "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub"
+        ],
+        "observations": [
+          {
+            "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "VersionedTemplate.tsp",
+            "line": 58,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\221.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "91b87a9d545337cc33dadf6c8e9781a74b88a6e54c5bd7ecf8f0a78cc3ef3bde"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+        "compilingProjectIds": [
+          "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight"
+        ],
+        "observations": [
+          {
+            "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 117,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\267.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 488,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\267.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "e8f4227394d5decae3e9b63ab138148aaa6bbc758f426ee7d017454c76911e52"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/ComputeResource.tsp",
+        "compilingProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "observations": [
+          {
+            "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ComputeResource.tsp",
+            "line": 136,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ComputeResource.tsp",
+            "line": 178,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "0eb3810b11e9f69b29a737c412a7414a193190a69493750b0c81a7dcf16843ff"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/InferenceEndpoint.tsp",
+        "compilingProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "observations": [
+          {
+            "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "InferenceEndpoint.tsp",
+            "line": 147,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "5ff46eed76f03f97d19c541295a6d83df8cbdd7a0d60884292b500e771546299"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/RaiBlocklistPropertiesBasicResource.tsp",
+        "compilingProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "observations": [
+          {
+            "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "RaiBlocklistPropertiesBasicResource.tsp",
+            "line": 116,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "RaiBlocklistPropertiesBasicResource.tsp",
+            "line": 145,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "4dfc8f88f67f862825820d5c8798c78426078bd9876023774ca624dc0a79821a"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/routes.tsp",
+        "compilingProjectIds": [
+          "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace"
+        ],
+        "observations": [
+          {
+            "project": "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 44,
+            "column": 5,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\312.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 81,
+            "column": 5,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\312.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "c33fca951b162781f88584c5dd0da2fece73dd2a7f15790bc870dc070f7204cd"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/HypervSite.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "HypervSite.tsp",
+            "line": 96,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "HypervSite.tsp",
+            "line": 107,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "HypervSite.tsp",
+            "line": 119,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "9bf9925d836d9fd0a460c17082a86f3ef32b802da309051e334c414eb52f0b3e"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ImportSite.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ImportSite.tsp",
+            "line": 69,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "9b06027773e33f182e03aa26e86d529ec12b504bff46f450eab71dd92a5a7a83"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/ServerSiteResource.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ServerSiteResource.tsp",
+            "line": 102,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ServerSiteResource.tsp",
+            "line": 113,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "ServerSiteResource.tsp",
+            "line": 125,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "9e9206f0e82bce810b534a21e53ce6b854b2211dec1c585cc6a96c201ae905f1"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/SqlSite.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "SqlSite.tsp",
+            "line": 117,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "7bfd6717244cc03c23eb812c620922d7281d9ed44f19783dc5a46c5e6cedcd0f"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/TomcatWebApplications.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "TomcatWebApplications.tsp",
+            "line": 41,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "44986986c1d86c27076160cb0704dd187342166061520d6022e098041af48f9a"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/VmwareSite.tsp",
+        "compilingProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "observations": [
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "VmwareSite.tsp",
+            "line": 97,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "VmwareSite.tsp",
+            "line": 108,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          },
+          {
+            "project": "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "VmwareSite.tsp",
+            "line": 120,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "4157d37587574fa69262c4bf01d9359b7b170b4bcae9d7d970f07507e49eb62a"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAccessRule.tsp",
+        "compilingProjectIds": [
+          "specification/network/resource-manager/Microsoft.Network/Network/Network"
+        ],
+        "observations": [
+          {
+            "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "NspAccessRule.tsp",
+            "line": 99,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\357.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/network/resource-manager/Microsoft.Network/Network/Network"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "350b8174a2343f71620b08e7a2f30d8c384ab30fbb49b1087c7cf20f8e7b7c64"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/network/resource-manager/Microsoft.Network/Network/Network/NspAssociation.tsp",
+        "compilingProjectIds": [
+          "specification/network/resource-manager/Microsoft.Network/Network/Network"
+        ],
+        "observations": [
+          {
+            "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "NspAssociation.tsp",
+            "line": 121,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\357.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/network/resource-manager/Microsoft.Network/Network/Network"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "7d5f0101687635a670eda16b1340ff24fc88c47340d980190cbee15d4241d3c6"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability/NewRelicMonitorResource.tsp",
+        "compilingProjectIds": [
+          "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability"
+        ],
+        "observations": [
+          {
+            "project": "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "NewRelicMonitorResource.tsp",
+            "line": 224,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\362.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "7778de1e7e5356c0f6576b495e28fc229094b023d0c773a3ea86b4588fa8e3e2"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector/client.tsp",
+        "compilingProjectIds": [
+          "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector"
+        ],
+        "observations": [
+          {
+            "project": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "client.tsp",
+            "line": 37,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\403.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "c25f4c61d29bace3273ddd4e7e6f407306da8409975ec985c7cfc8c6a730ecf4"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/resources/resource-manager/Microsoft.Resources/deployments/routes.tsp",
+        "compilingProjectIds": [
+          "specification/resources/resource-manager/Microsoft.Resources/deployments"
+        ],
+        "observations": [
+          {
+            "project": "specification/resources/resource-manager/Microsoft.Resources/deployments",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "routes.tsp",
+            "line": 24,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\413.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/resources/resource-manager/Microsoft.Resources/deployments"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "c0e97bd69fef0098e27a7311f602fdc8efaa39664b9b415a33394cac6cc86591"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/Cache.tsp",
+        "compilingProjectIds": [
+          "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache"
+        ],
+        "observations": [
+          {
+            "project": "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "Cache.tsp",
+            "line": 254,
+            "column": 3,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\474.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": [
+          "specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache"
+        ],
+        "frozenReferenceSnapshotSha256": [
+          "9d8ae54733651455f258d158bd788aaa2d6a9ac329cdf7ca86c78083617884cd"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      },
+      {
+        "canonicalPath": "specification/vmware/resource-manager/Microsoft.AVS/AVS/scriptExecutions.tsp",
+        "compilingProjectIds": ["specification/vmware/resource-manager/Microsoft.AVS/AVS"],
+        "observations": [
+          {
+            "project": "specification/vmware/resource-manager/Microsoft.AVS/AVS",
+            "rule": "@azure-tools/typespec-azure-resource-manager/use-model-request-body",
+            "message": "Request bodies must use plain models. Replace this body type with a model without an indexer.",
+            "sourceFileAsCaptured": "scriptExecutions.tsp",
+            "line": 39,
+            "column": 5,
+            "channel": "suppressed",
+            "artifact": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\483.json",
+            "check": "default",
+            "rawOccurrences": 1,
+            "candidate": "6d1dd37b8c3ed16cb3605a280b231693809cf7b6"
+          }
+        ],
+        "inputSha256": [],
+        "sourceOwningProjectIds": ["specification/vmware/resource-manager/Microsoft.AVS/AVS"],
+        "frozenReferenceSnapshotSha256": [
+          "22ea48c249a0195c290488c2267d97eea33e30824c082f34398f78a93b2deba2"
+        ],
+        "referenceSourceHashReceipt": {
+          "reportHead": "fda83b21c7563161203e354f6bdeb8b78dc46868",
+          "artifactPath": "migration-evidence/tasks/avoid-additional-properties/report-authoring/assessment-20261222/input-files.json.gz",
+          "specsCommit": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "scope": "Separate frozen baseline snapshot hashes only; not substituted for the original native runtime's captured input hashes. Never a new diagnostic or file-count input."
+        },
+        "referenceSnapshotMatchesCapturedSourceHash": null
+      }
+    ],
+    "originalCoverage": "## Coverage\n\n| Swagger valid grouped findings | TypeSpec valid grouped findings |                                   Percentage | TypeSpec impacted projects | TypeSpec spec files |\n| -----------------------------: | ------------------------------: | -------------------------------------------: | -------------------------: | ------------------: |\n|                             18 |         41 confirmed; 1 pending | 100% (selected non-object-body check recall) |                         15 |                4342 |\n\n",
+    "originalNotes": "## Notes\n\n- **Count basis:** 18 independently valid wire body-type groups; 41 independently valid selected-API source groups and one SDK-only applicability-pending source group. All 42 source warnings have captured event/operation provenance; the pending case is not counted as automatically valid. [Analysis ledger](runs/refresh-20261228-pr6484/analysis.json).\n- **TypeSpec impact and files:** 15 projects have observed suppression-inclusive diagnostics, including the SDK-only project; 14 remain in the selected-API comparison, versus 9 Swagger-affected projects. The measured file count is **4,342 actual spec-owned `.tsp` compiler inputs**, including shared imports, excluding installed libraries/escaping inputs. The project-snapshot catalog is separately **4,338** files. Their intersection is 4,285, with 57 actual-input-only and 53 snapshot-only files; the net four is not four extra shared files. [Actual input inventory](runs/refresh-20261228-pr6484/input-files.json).\n- **Percentage:** Proposed selected-version **non-object-body check recall** is `18 / (18 + 0) = 100%`, based on independent validity and exact operation/body matching. The 23 additional source findings and SDK-only pending case do not enter this fraction. It is not whole-library, naming/reference-policy or migration acceptance.\n- **Difference:** Valid grouped difference is `18 - [41,42] = [-24,-23]`, under the explicitly different source/selected group domains. It is not a count of missing Swagger checks.\n- **Raw difference:** Comparable selected-API `18 - 41 = -23`; zero Swagger-higher excess, TypeSpec-higher excess 23, 483 equal projects. Unfiltered source capture `18 - 42 = -24`, TypeSpec-higher excess 24, 482 equal projects. The packet's configured-only equality/excess fields use zero configured diagnostics and must not replace this suppression-inclusive recount.\n- **Population scope:** All 490 frozen ARM projects succeeded, with zero metadata/version/HTTP errors. Swagger is the retained selected-version baseline; TypeSpec is an unprojected source program with actual selected-version HTTP metadata. One SDK-only source operation is outside API comparison. No Swagger generation.\n- **Revisions and run policy:** Candidate `6d1dd37b8c3ed16cb3605a280b231693809cf7b6`, core `b2a2faf41ffed43c2cb790c14691709c2b090c2a`, compiler `1.19.0`, ARM `0.75.1`; specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, baseline identity `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`, frozen-reference/source/target-only with suppression capture. Runtime 1,882.11 seconds within 3,600 seconds. Normal default activation is **not assessed** by this capture.\n- **Validation:** 14 focused owning tests and six canonical/instrumented positive/compliant/suppressed compilations passed. Controls preserve diagnostic multisets and source/HTTP/AST invariants; all 15 installed package payloads were checked. The shared baseline's 99,960 indexed files passed before/after-first-pair integrity checks. Report recount and presentation validation are separate. **Public download/replay and PR-wide CI remain pending/not assessed**; no green rollout or migration acceptance claim. [Local validation receipt](runs/refresh-20261228-pr6484/validation.json).\n- **Evidence:** [Sealed manifest](runs/refresh-20261228-pr6484/manifest.json), [coverage](runs/refresh-20261228-pr6484/coverage.json), [controls](runs/refresh-20261228-pr6484/controls.json), [source-backed cases and decisions](cases.md), and [assessed tests](https://github.com/Azure/typespec-azure/blob/6d1dd37b8c3ed16cb3605a280b231693809cf7b6/packages/typespec-azure-resource-manager/test/rules/use-model-request-body.test.ts). The [historical report](https://github.com/msyyc/typespec-azure/blob/fe78e759d908d5a472b903cf5c6063f1b181bf03/migration-evidence/tasks/use-model-request-body/migration.md) has 43 suppressed warnings; only Automation's aggregate changes from two to one. The source guard/tests support the repair, but the old compiler/library/worker closure differs and no admissible old individual trace proves the full causal delta. Full compressed observations and source archive belong to the coordinator's pending durable asset publication, not invented download links.\n",
+    "artifact": "${SESSION_FILES}\\numeric-coverage-resolution\\authors\\impacted-api-path\\use-model-request-body.json",
+    "referenceSnapshotMismatchFiles": [],
+    "referenceSnapshotMismatchCount": 0,
+    "diagnosticArtifactReceipts": {
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\166.json",
+        "sha256": "8f53207385bff1977bceb06b0291a8ae2dbbd3e1825f868ee8c68a276e1a824e",
+        "bytes": 6167
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\177.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\177.json",
+        "sha256": "f6033aeef56396896601490408fa1b22f5a5bc03612b7e9cd4efd943182a1b5a",
+        "bytes": 5329
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\215.json",
+        "sha256": "daa60d883ca2933000a639ae0c4b7ce27448c3484e6061cc83a35e5da7e31e7c",
+        "bytes": 6187
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\221.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\221.json",
+        "sha256": "0231a449933c31d45601d0768e66f5612fd209d6f5830c410cbd9d066962cb06",
+        "bytes": 5025
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\267.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\267.json",
+        "sha256": "491aa5134b202faf59e23a2c86e201e31f0b9d4f794663f9f4851fc0b3c9a201",
+        "bytes": 5295
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\304.json",
+        "sha256": "c0bb433f4d9737addd72873fd1e1329ad17c72063bf641407116f934321eb823",
+        "bytes": 6273
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\312.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\312.json",
+        "sha256": "34b5b0ca6d1032f8083963cc515b6700d2a02925b5b05a9ecdc436f2226786eb",
+        "bytes": 5299
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\328.json",
+        "sha256": "39f1f4c7fa601b732e41cd6f09a5a08ef3d17b64073f7750072610d40003d0de",
+        "bytes": 8199
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\357.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\357.json",
+        "sha256": "8e371b2accae527ed9bad663898c7c83d79492d6df28f13c655c14a96b1dc643",
+        "bytes": 5311
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\362.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\362.json",
+        "sha256": "d748cfb8045b338d0411511dd746d4240dc12e19738c6f9b338ff75bb7378a0f",
+        "bytes": 5043
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\403.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\403.json",
+        "sha256": "6bbb194fb23058de41b36d6bc551a15bda7531ebf10fb2de79510618ae082878",
+        "bytes": 5035
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\41.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\41.json",
+        "sha256": "83f605f8888d819572d0698b7702ddaa8945abb65ed8806506699b46c864075c",
+        "bytes": 5016
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\413.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\413.json",
+        "sha256": "f5c5bc6e726c3c14f93fd916f091288f807c4e61246f77e13d52fa3a6153668c",
+        "bytes": 5013
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\474.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\474.json",
+        "sha256": "0f18ff61d71ba04ac17029f75d7f3ceedb99aac2f04301a5405373cefa7e81e8",
+        "bytes": 5020
+      },
+      "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\483.json": {
+        "path": "${SESSION_FILES}\\migration-refresh-captures\\pr6484\\full\\results\\483.json",
+        "sha256": "b68e6b3bb8b64e8506bb65296423c02b6b296526ac125cd208b826481f3038ce",
+        "bytes": 5006
+      }
+    },
+    "evidenceLimitations": [
+      "Some canonical diagnostic files lack retained exact source hashes; their locations and selected original diagnostics remain evidenced. No live shared checkout files were substituted."
+    ],
+    "selectedRuleIds": ["@azure-tools/typespec-azure-resource-manager/use-model-request-body"],
+    "selectedCheck": "use-model-request-body"
+  },
+  "summaryRawSha256": "db0ea74ea51d24952eb09344054a1258c14cf07b8b9b1e802b6bc660dc1e88a3",
+  "noNewCompilation": true,
+  "noSwaggerGeneration": true,
+  "publicationAliases": {
+    "SESSION_FILES": "caller-selected retained source/capture artifact root",
+    "WORKTREES_ROOT": "caller-selected verified source/runtime checkout boundary"
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`ParametersSchemaAsTypeObject`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/az-arm.ts#L808-L824).
 - **TypeSpec rules:** [`use-model-request-body`](https://github.com/Azure/typespec-azure/blob/6d1dd37b8c3ed16cb3605a280b231693809cf7b6/packages/typespec-azure-resource-manager/src/rules/use-model-request-body.ts).
@@ -14,9 +14,9 @@ or a relabeled December 16 run. The original rule came from
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------------------------------------: | -------------------------: | ------------------: |
-|                             18 |         41 confirmed; 1 pending | 100% (selected non-object-body check recall) |                         15 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                   Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------------------------------------: | -------------------------: | ---------------------------: |
+|                             18 |         41 confirmed; 1 pending | 100% (selected non-object-body check recall) |                         15 |                           26 |
 
 ## Why diagnostic counts differ
 
@@ -96,7 +96,8 @@ observation with pending validity, not an additional baseline match.
 ## Notes
 
 - **Count basis:** 18 independently valid wire body-type groups; 41 independently valid selected-API source groups and one SDK-only applicability-pending source group. All 42 source warnings have captured event/operation provenance; the pending case is not counted as automatically valid. [Analysis ledger](runs/refresh-20261228-pr6484/analysis.json).
-- **TypeSpec impact and files:** 15 projects have observed suppression-inclusive diagnostics, including the SDK-only project; 14 remain in the selected-API comparison, versus 9 Swagger-affected projects. The measured file count is **4,342 actual spec-owned `.tsp` compiler inputs**, including shared imports, excluding installed libraries/escaping inputs. The project-snapshot catalog is separately **4,338** files. Their intersection is 4,285, with 57 actual-input-only and 53 snapshot-only files; the net four is not four extra shared files. [Actual input inventory](runs/refresh-20261228-pr6484/input-files.json).
+- **TypeSpec impact and files:** 15 compiling projects have scoped observed configured or captured suppressed diagnostics; 26 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Proposed selected-version **non-object-body check recall** is `18 / (18 + 0) = 100%`, based on independent validity and exact operation/body matching. The 23 additional source findings and SDK-only pending case do not enter this fraction. It is not whole-library, naming/reference-policy or migration acceptance.
 - **Difference:** Valid grouped difference is `18 - [41,42] = [-24,-23]`, under the explicitly different source/selected group domains. It is not a count of missing Swagger checks.
 - **Raw difference:** Comparable selected-API `18 - 41 = -23`; zero Swagger-higher excess, TypeSpec-higher excess 23, 483 equal projects. Unfiltered source capture `18 - 42 = -24`, TypeSpec-higher excess 24, 482 equal projects. The packet's configured-only equality/excess fields use zero configured diagnostics and must not replace this suppression-inclusive recount.
