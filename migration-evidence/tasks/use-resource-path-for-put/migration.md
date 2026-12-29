@@ -10,79 +10,68 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                             87 |                              93 | Not assessed |                         27 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
+|                             87 |                              93 | 100.00% (Swagger valid-key counterpart coverage) |                         27 |               4,342 |
 
 ## Why diagnostic counts differ
 
-Swagger groups use `(project, full PUT path)` after removing file multiplicity.
-TypeSpec groups use its 93 source-location/message keys. Each assessed diagnostic
-is produced by rejection of the documented resource-pair regex; this establishes
-validity separately from cross-linter matching. The domains are different.
+Grouped findings use actual original member/check and TypeSpec semantic-operation/check
+identities. Equivalent cases count proven same-check relation components once on each
+side; their original and warning endpoint counts are retained separately. Raw occurrences
+and conservative source-location summaries are not substituted for these groups.
 
-| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                                                                                |
-| -------------------------------- | ------: | -------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |       1 |        1 | Proven common subtotal: Network's exact `sharedkey` PUT path below. The committed table does not reconstruct the other 86 pairs. Potential local rows lack an exact producer/closure/profile binding; the historical 87-match claim is not used as recall. |
-| Swagger False positives          |       0 |        - | The eight repeated Network emissions are multiplicity, not invalid paths.                                                                                                                                                                                  |
-| TypeSpec False Positives         |       - |        0 | Six source-only operations still violate the source policy; their absence from selected Swagger is not invalidity.                                                                                                                                         |
-| Functional issues                |       0 |        0 | No confirmed required-predicate gap in the retained cases.                                                                                                                                                                                                 |
-| TypeSpec Improvements            |       - |        0 | The six additions are outside selected-version comparison, not demonstrated new wire-policy coverage.                                                                                                                                                      |
-| Grouped cases (all observations) |      87 |       93 | Swagger file-independent keys versus TypeSpec source/message keys; these must not be equated by project counts.                                                                                                                                            |
-| Raw diagnostics                  |      95 |       93 | Network repeats one path in nine files. TypeSpec is 93 configured plus zero captured suppressed.                                                                                                                                                           |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                            |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 |      87 |       87 | 87 original check keys reach 87 distinct warnings; actual type IDs, selected-source mapping and exact check witnesses establish the relations. [Ledger](full-case-assessment.md#same-check-relations). |
+| Swagger False positives          |       0 |        - | Every counted original key has an independent retained-document predicate witness; input/file repetitions remain raw observations.                                                                     |
+| TypeSpec False Positives         |       - |        0 | All scoped source checks have actual target and documented predicate witnesses; source-only checks are not automatically invalid.                                                                      |
+| Functional issues                |       0 |        0 | Confirmed affected original cases with missing current owning warnings; status-policy decisions remain separate. [Causes](full-case-assessment.md#one-sided-causes).                                   |
+| TypeSpec Improvements            |       - |        0 | Additional valid original-scope enforcement; this row can overlap shared groups and does not inflate the counterpart fraction. [Causes](full-case-assessment.md#one-sided-causes).                     |
+| Grouped cases (all observations) |      87 |       93 | Original keys are 87 matched plus 0 unpaired; TypeSpec checks are 87 matched plus 6 unpaired.                                                                                                          |
+| Raw diagnostics                  |      95 |       93 | TypeSpec qualified-rule total 93; 0 unrelated checks excluded with the full ledger retained. No raw occurrence is deleted for sharing a location.                                                      |
 
 Matching grouped totals do not imply individual diagnostics pair, and shared keys
 do not establish operation-level, path-level, or API-version-level parity.
 
 ## One-sided cases
 
-Six TypeSpec observations are proven absent from the selected Swagger. The
-remaining per-path correspondence is not established by admissibly bound
-individual evidence. Named local caches contain potential rows but lack the
-exact producer/closure/profile binding; this does not create additional confirmed
-one-sided findings.
+The complete typed ledger has **0 Swagger-only** and
+**6 TypeSpec-only** observed check keys. Parent rows are
+additive; children explain those rows. Observation side does not determine responsibility.
 
-| Disposition                                                                     |     Swagger-only |                                                                                                                                                                            TypeSpec-only |
-| ------------------------------------------------------------------------------- | ---------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Swagger False positives**                                                     |                0 |                                                                                                                                                                                        0 |
-| **TypeSpec False Positives**                                                    |                0 |                                                                                                                                                                                        0 |
-| **Functional issues - Swagger**                                                 |                0 |                                                                                                                                                                                        0 |
-| **Functional issues - TypeSpec**                                                |                0 |                                                                                                                                                                                        0 |
-| **TypeSpec Improvements**                                                       |                0 |                                                                                                                                                                                        0 |
-| **Needs investigation**                                                         |     Not assessed |                                                                                                                                                                             Not assessed |
-| &nbsp;&nbsp;Exact operation/source pairing beyond Network                       |     Not assessed |                                                                                                                                                                             Not assessed |
-| **Outside comparison scope**                                                    |                0 |                                                                                                                                                                                        6 |
-| &nbsp;&nbsp;Client overrides, back-compatibility, and removed source operations |                0 | [6](https://github.com/msyyc/typespec-azure/blob/82dacef06663888f724cbe7c2c0b7639681bfb00/migration-evidence/tasks/use-resource-path-for-put/evidence-details.md#2-native-only-projects) |
-| **Total (unique observed cases)**                                               | **Not assessed** |                                                                                                                                                                         **Not assessed** |
+| Disposition                                                                                                                                                 | Swagger-only | TypeSpec-only |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                                                                 |            0 |             0 |
+| **TypeSpec False Positives**                                                                                                                                |            0 |             0 |
+| **Functional issues - Swagger**                                                                                                                             |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                                                            |            0 |             0 |
+| **TypeSpec Improvements**                                                                                                                                   |            0 |             0 |
+| **Needs investigation**                                                                                                                                     |            0 |             0 |
+| **Outside comparison scope**                                                                                                                                |            0 |             6 |
+| &nbsp;&nbsp;Source/selected response or operation scope, removed declarations and SDK-only owners; [exact causes](full-case-assessment.md#one-sided-causes) |            0 |             6 |
+| **Total (unique observed cases)**                                                                                                                           |        **0** |         **6** |
 
-Network's path ends
-`/connections/{virtualNetworkGatewayConnectionName}/sharedkey`. After the provider,
-`sharedkey` lacks a name segment. Both linters diagnose that same PUT path; nine
-Swagger files give nine occurrences for one valid group. This is a count-only
-cause, not a Swagger false positive.
-
-The six source-only findings are Search `client.tsp:192,459,652`, policy
-`client.tsp:46-48` (`/{policyAssignmentId}`), ManagementGroups
-`back-compatible.tsp:162` (`/{extensionProvider}/{groupId}/{subscriptionId}`), and
-PostgreSql's removed operation (`routes.tsp:166,184`, model `@removed` at
-`models.tsp:4286-4287`). They map to Outside comparison scope, not Improvements.
+_Comparison limits (overlapping, not additional cases):_ source-program versus
+selected emitted-version linting, actual SDK-only ownership and policy alignment remain
+explicit. No M:M combined score or migration acceptance is inferred.
 
 ## Function-level coverage
 
-| Swagger behavior                                                           | TypeSpec outcome and limit                                                                                                                                                                                                                                                                             |
-| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ARM PUT ends in provider namespace followed by resource type/name pairs    | **Related regex predicates, not identical.** TypeSpec requires a literal dot in the provider namespace. The pinned Swagger pattern string uses an unescaped dot (`\\w+.\\w+`), which can accept a different separator. Resource type/name alternation is shared; this is not a general ARM URI parser. |
-| Singleton `default`, nested resources and extension-provider continuations | **Covered by canonical controls.** Tests include compliant singleton/nested paths and violating provider-root, collection, odd-suffix and final extension-provider collection paths.                                                                                                                   |
-| Method, templates and source ownership                                     | **Scoped.** The assessed rule checks only PUT, skips template instances, templated interface operations and non-project operations. It evaluates an unprojected program, so removed and client-only declarations remain visible.                                                                       |
+| Swagger behavior                                            | TypeSpec outcome and limit                                                                                                                                                                                                                       |
+| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Resource-type/name pairs after an ARM provider              | **Observed keys covered** —87 original path keys have actual typed counterparts; the provider separator predicates still differ (Swagger wildcard dot versus TypeSpec literal dot). [Evidence](full-case-assessment.md).                         |
+| Shared routes and singleton/nested resources                | **Source/tests and emission evidence retained** —Solutions' synthetic `_overload=createOrUpdateById` suffix is traced to AutoRest's shared-route branch, not removed by a general query/path normalization. [Evidence](full-case-assessment.md). |
+| Source ownership, templates and removed/client declarations | **Scoped** —93 valid source checks include six declarations outside selected emitted ownership. They are not false positives or additional selected-version recall. [Evidence](full-case-assessment.md).                                         |
 
 ## Notes
 
-- **Count basis:** 87 file-independent Swagger path groups and 93 TypeSpec source/message groups, independently valid under their stated regex policies. Source comparison corrects the historical "identical regex" claim: the Swagger provider separator is unescaped.
-- **Difference:** Valid bookkeeping difference `87 - 93 = -6`, across different key domains; not six missing Swagger checks.
-- **Raw difference:** `95 - 93 = +2 = +8 - 6`. Independent per-project sums agree; 485 of 490 raw counts are equal, Swagger-higher excess 8 and TypeSpec-higher excess 6.
-- **Percentage:** Not assessed. The 23 shared affected projects do not establish operation-level recall; the saved evidence proves one common path explicitly, not all 87 pairings.
-- **TypeSpec impact and files:** 27 impacted projects out of 490; [4,338 unique project-source snapshot `.tsp` inputs](report-recount.json) across the full assessed population, not diagnostic-source files. Include captured client/back-compat inputs; installed libraries and imports outside snapshots are excluded. Not an exhaustive compiler-input closure.
-- **Population scope:** 490 successful ARM projects; specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, selected-version Swagger versus source-program TypeSpec.
-- **Revisions and run policy:** Candidate `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler `1.18.1`; baseline `swagger-arm-20261117-6eeeaa99`, `frozen-reference`, target-only with exhaustive suppression capture. ARM `all` enables this rule; recommended `resource-manager` disables it. No enablement PR is established here.
-- **Validation:** Source/tests and project counts checked. The bounded [named-cache audit](named-cache-audit.json) found 490 successful `all9-native` rows, but no output-set source/core/payload binding and another configured/no-suppression profile. `run-7-presupp` lacks its own immutable producer binding; `run-8` variants retain no individual output directory. No cache diagnostics imported or new execution claimed. The provider-separator boundary still needs a discriminating control.
-- **Evidence:** [Assessed tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/test/rules/use-resource-path-for-put.test.ts), [actual Swagger selector](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/az-arm.ts#L618-L633), [coverage.json](https://github.com/msyyc/typespec-azure/blob/82dacef06663888f724cbe7c2c0b7639681bfb00/migration-evidence/tasks/use-resource-path-for-put/runs/run-1/coverage.json), [detailed cases](https://github.com/msyyc/typespec-azure/blob/82dacef06663888f724cbe7c2c0b7639681bfb00/migration-evidence/tasks/use-resource-path-for-put/evidence-details.md), and [manifest](https://github.com/msyyc/typespec-azure/blob/82dacef06663888f724cbe7c2c0b7639681bfb00/migration-evidence/tasks/use-resource-path-for-put/runs/run-1/manifest.json) retain the capture.
+- **Count basis:** 87 independently valid original keys and 93 independently valid source semantic-check groups. The 93 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.
+- **TypeSpec impact and files:** 27 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.
+- **Percentage:** 87 / 87 = 100.00% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.
+- **Difference:** 87 - 93 = -6 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.
+- **Raw difference:** 95 - 93 = 2; per-project opposing excesses +8 - 6, absolute14, 485 equal-count projects. [Complete signed ledger](full-case-assessment.md#signed-accounting).
+- **Population scope:**490/490 source-program and metadata executions succeeded, with zero metadata failures. All original baseline99960 files were verified before and after; no Swagger regeneration occurred.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; source/target-only/frozen-reference/capture-suppressed. Actual canonical configured and suppressed arrays are preserved. Current receipts replace unsupported historical target attribution, not older evidence identities.
+- **Validation:** all-file/package/source/channel audit passed; combined ARM328/10-files and TCGC45/2-files controls retain their joint scopes. The66 selected compiled controls and41 applicable portable controls passed; six future-rule fixtures remain not applicable. Public saved-file audit and representative downloaded shared controls passed, not full regeneration. [Source packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip) / [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native).
+- **Evidence:** [Complete rule/member case ledger and source-backed examples](full-case-assessment.md). Production code, default activation, enablement, CI approval, general policy retirement and migration acceptance remain separate decisions.
