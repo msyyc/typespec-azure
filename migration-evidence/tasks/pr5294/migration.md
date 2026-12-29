@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/c0f0bda8eb3b864f6c43753b55a6b805b03bb31d/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`ConsistentPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/consistent-patch-properties.md) ([code](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/consistent-patch-properties.ts)), [`PatchBodyParametersSchema`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-body-parameters-schema.md) ([code](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/patch-body-parameters.ts)), [`PatchPropertiesCorrespondToPutProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/patch-properties-correspond-to-put-properties.md) ([code](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/patch-properties-correspond-to-put-properties.ts)), [`UnSupportedPatchProperties`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/un-supported-patch-properties.md) ([code](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/validate-patch-body-param-properties.ts)).
 - **TypeSpec rules:** [`no-unsafe-patch-body-properties`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/no-unsafe-patch-body-properties.ts).
@@ -14,9 +14,9 @@ Members: [`ConsistentPatchProperties`](members/ConsistentPatchProperties/migrati
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                           Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------------------------------------------------: | -------------------------: | ------------------: |
-|                            919 |                            1337 | 90.53% (confirmed-valid reported-check-group recall) |                        130 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                           Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------------------------------------------------: | -------------------------: | ---------------------------: |
+|                            919 |                            1337 | 90.53% (confirmed-valid reported-check-group recall) |                        130 |                          179 |
 
 ## Why diagnostic counts differ
 
@@ -86,7 +86,8 @@ field pairing is relabeled as zero, and no original required gap leaves the deno
 ## Notes
 
 - **Count basis:** 919 independently valid original groups and 1337 independently valid source groups; 0 pending source decisions, counted from persisted case validity. 109 valid source-only groups are outside the selected emitted comparison, including SDK-only roots. Every production reported parent/pointer remains distinct. Only true within-parent reporting ambiguity is existential. Exact field-level or raw-callback bijection is not the claimed metric.
-- **TypeSpec impact and files:** 130 diagnostic-bearing compiling projects. 4342 is the frozen unique compiler-input inventory, not impacted files. The later queued column change uses 179 normalized, distinct project-qualified diagnostic-bearing spec paths in [the file inventory](impacted-source-files.json); shared physical imports are counted once.
+- **TypeSpec impact and files:** 130 compiling projects have scoped observed configured or captured suppressed diagnostics; 179 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** 832/919 = 90.53%, confirmed-valid reported-check-group recall. Only proved same-check edges enter the numerator; extra source findings do not inflate it.
 - **Difference:** 919 - 1337 = -418; same Coverage operands, with explicitly different grouped domains. This bookkeeping difference is not an individual-defect gap.
 - **Raw difference:** 981 - 1337 = -356; every project, member, direction, repeated input and source-only contribution is in [signed reconciliation](signed-reconciliation.json).
