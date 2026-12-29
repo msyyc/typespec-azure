@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [LroErrorContent](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts).
 - **TypeSpec rules:** [use-standard-error](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/src/rules/use-standard-error.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
-|                            999 |                           1,020 | 99.1% (proposed Swagger baseline context recall) |                         59 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ---------------------------: |
+|                            999 |                           1,020 | 99.1% (proposed Swagger baseline context recall) |                         59 |                          323 |
 
 This report reuses and **re-scopes the already captured repaired-source LRO member**, not the older all-operation `5,119` total. Source/response predicate facts support independent validity; exact context matching is a separate step. The shared `5,161` owner warnings are never attributed wholesale to LRO checks.
 
@@ -71,7 +71,8 @@ _Comparison limits (non-additive):_ HEAD/unmarked responses, any-version TypeSpe
 ## Notes
 
 - **Count basis:** 999 valid original response contexts and 1,020 independently valid LRO-profile operation/owner warning targets. Missing correspondence would not erase validity; actual captured predicate and context facts support both independently here.
-- **TypeSpec impact and files:** 59 projects emit scoped observations out of 490 assessed; 57/58 Swagger-bearing projects overlap. The shared baseline `_meta.json` inventory supplies 4,338 unique project-source snapshot `.tsp` paths across all 490 inputs. Shared imports count only if present in snapshots; installed/generated library inputs are excluded. This is not a complete compiler-import closure.
+- **TypeSpec impact and files:** 59 compiling projects have scoped observed configured or captured suppressed diagnostics; 323 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline context recall = 990 / (990 + 9) × 100 = 99.1%, only for captured LRO-reference contexts. It does not prove full predicates, v2+ enforcement or migration acceptance.
 - **Difference:** 999 − 1,020 = −21 valid grouped keys across different engine domains; not an independent-defect gap.
 - **Raw difference:** 4,178 − 1,020 = (4,169 − 991) + 9 − 19 − 4 − 2 − 4 = +3,158. Swagger-higher excess 3,184, TypeSpec-higher 26, absolute difference 3,210; 477 projects have equal counts. [Recount and shared source receipt](report-refresh-counts.json).
