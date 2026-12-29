@@ -14,26 +14,25 @@ Member of the [list envelope group](../../migration.md).
 
 | Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
 | -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                            283 |                           0-322 | Not assessed |               Not assessed |                4338 |
+|                            283 |                             322 | Not assessed |                         67 |                4342 |
 
 ## Why diagnostic counts differ
 
-This member's file-independent JSON paths and `invalidEnvelope` source targets
-are separate domains. Known false positives remain excluded from valid bounds.
+All322 source invalidEnvelope checks are valid; inherited nextLink Swagger false positives and two sibling-document applicability questions remain separate.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                          |
-| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Equivalent cases                 | Not assessed | Not assessed | Shared affected projects do not prove exact envelope/check correspondence.                                                           |
-| Swagger False positives          |           28 |            - | Inherited-nextLink keys only; the sibling PricingList really lacks nextLink and remains valid. Comparison applicability is separate. |
-| TypeSpec False Positives         |            - |            0 | Confirmed subtotal only; complete source-target validity not adjudicated.                                                            |
-| Functional issues                |            0 |            0 | Zero confirmed affected-group subtotal; selector boundaries still need decisions.                                                    |
-| TypeSpec Improvements            |            - |            0 | No independently grouped added-envelope subtotal.                                                                                    |
-| Grouped cases (all observations) |          311 | Not assessed | Member file-independent keys; 322 TypeSpec envelope occurrences are not proven unique groups.                                        |
-| Raw diagnostics                  |          436 |          322 | Actual family count, not the shared rule's 612 warnings.                                                                             |
-
-Matching grouped totals do not imply individual diagnostics pair or project-overlap recall.
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                            |
+| -------------------------------- | -----------: | -----------: | ---------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Swagger False positives          |           28 |            - | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec False Positives         |            - |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Functional issues                |            0 |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec Improvements            |            - |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Grouped cases (all observations) |          311 |          322 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Raw diagnostics                  |          436 |          322 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
 
 ## One-sided cases
+
+All322 source invalidEnvelope checks are valid; inherited nextLink Swagger false positives and two sibling-document applicability questions remain separate. Original member predicates, controls, exemptions and representative cases remain in the directly linked [shared evidence](../../complete-assessment.md) and [retained differences](../../evidence-details.md). Exact unmatched counts remain Not assessed; independently valid source totals do not depend on that matching.
 
 | Disposition                                                                            |                             Swagger-only |    TypeSpec-only |
 | -------------------------------------------------------------------------------------- | ---------------------------------------: | ---------------: |
@@ -49,15 +48,6 @@ Matching grouped totals do not imply individual diagnostics pair or project-over
 | **Outside comparison scope**                                                           |                                        0 |                0 |
 | **Total (unique observed cases)**                                                      |                         **Not assessed** | **Not assessed** |
 
-DataProtection's `BackupVaultResourceList` and RecoveryServicesBackup's
-`BackupEngineBaseResourceList` inherit a valid `nextLink` through their list bases.
-TypeSpec flattens inherited payload fields; local-only Swagger property inspection
-produces the 28 invalid keys. The retained sibling `pricings.json` has
-`Pricings_List` returning `PricingList`, whose only property is `value`.
-Its missing `nextLink` is a genuine violation: two raw occurrences at one member
-key. Whether it belongs to the same TypeSpec operation/comparison scope remains
-pending; it is not a false positive because the file is a sibling.
-
 ## Function-level coverage
 
 | Swagger behavior                                         | TypeSpec outcome and limit                                                                                                                            |
@@ -68,12 +58,18 @@ pending; it is not a false positive because the file is a sibling.
 
 ## Notes
 
-- **Count basis:** [Saved-schema recovery](../../report-recount.json) confirms 283 valid envelope member groups and 28 inherited-envelope false positives. The genuine sibling PricingList group stays valid; only its comparison applicability is pending. TypeSpec bounds remain `0-322`, not inferred from code. [Sibling witness](../../sibling-validity.json).
-- **TypeSpec impact and files:** Family-specific project union unavailable from the aggregate; shared rule impacts 82. [4,338 snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
-- **Percentage:** Not assessed; 62/65 observed project overlap is not recall.
-- **Difference:** Valid bounds `283 - 322 .. 283 - 0 = -39 .. +283`.
-- **Raw difference:** Same-family `436 - 322 = +114`; old `436 - 612` subtracts unrelated owner checks.
-- **Population scope:** Same 490 successful ARM projects and selected-version/source policy as the group.
-- **Revisions and run policy:** Same frozen candidate/core/specs and exhaustive suppression capture; 322 configured envelope warnings, zero captured suppressed.
-- **Validation:** Source/tests and retained summaries inspected, no rerun. The [bounded named-cache audit](../../named-cache-audit.json) found individual `all9-presupp` pairs but no immutable producer source/core/complete-payload binding to this report; no rows imported. Exact operation/check grouping remains pending for that precise reason, not physical absence.
-- **Evidence:** [Group source, family counts, cases and signed raw ledger](../../migration.md#notes).
+- **Count basis:** Shared group context, not per-member attribution: actual semantic check targets and callback/source owner contexts; valid TypeSpec group bounds [612, 612]. Retain same-location distinct semantic instances and all original raw member occurrences.
+- **TypeSpec impact and files:** Shared group context, not per-member attribution: 82 original-check diagnostic projects; 4,342 actual unique compiler input paths. Member-specific impacted projects are stated in Coverage.
+- **Percentage:** Not assessed where exact retained source-to-selected-wire matching or an original-policy decision is unsupported. Independent source validity is not held unknown for this reason.
+- **Difference:** Coverage bookkeeping: `283 - 322 = -39`. Different linter grouping domains require this arithmetic to remain bookkeeping, not exact matched defects or recall.
+- **Raw difference:** Shared group context, not per-member attribution: `900 - 612 = 288 = 340 - 52`; 473 equal-count projects. Preserve both directions and excluded mixed-owner checks.
+- **Population scope:** 490/490 source programs and metadata packets succeeded, with zero partial projects. Source-program and selected-version Swagger scopes remain distinct; this is not inferred projection parity.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; frozen original Swagger baseline; configured plus captured suppressed checks. Exact installed package/control/audit closure is retained in the public packet.
+- **Evidence:** complete case ledger and source/semantic graph; exact source/property/HTTP witnesses, remaining policy/instance limits and original representative source/schema cases are linked below. No production code change or policy acceptance is inferred.
+
+- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
+- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-program capture is not a projected same-version proof.
+- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file TypeSpec linter audit passed; 66 compatible controls passed.
+- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-program asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
+- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
+- **Detailed evidence:** [complete whole-population assessment](../../complete-assessment.md), [case/signed-count ledger](../../complete-cases.json) and retained original [evidence details](../../evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
