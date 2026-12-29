@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [DeleteResponseBodyEmpty / RPC-Delete-V1-04](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L287-L297).
 - **TypeSpec rules:** [no-response-body](https://github.com/Azure/typespec-azure/blob/4782bf32fc101ca7a4e961fba1180af3a9af1430/packages/typespec-azure-resource-manager/src/rules/no-response-body.ts), scoped to actual DELETE 200/204 forbidden-body checks.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
-|                             45 |                              47 | 100% (proposed Swagger baseline context recall) |                         21 |               4,342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ---------------------------: |
+|                             45 |                              47 | 100% (proposed Swagger baseline context recall) |                         21 |                           30 |
 
 The grouping unit retains project/operation/DELETE/status: 200 and 204 on one operation are different checks. All 47 TypeSpec findings are captured suppressed events; zero configured warnings is not compliance. The same PR6489 packet supplies the separate PUT-body report, but its full 379 warnings are not attributed to either member wholesale.
 
@@ -68,7 +68,8 @@ _Comparison limits (non-additive):_ source program versus selected service/Swagg
 ## Notes
 
 - **Count basis:** 45 independently valid original DELETE/status groups and 47 valid actual operation/status targets; 45 same-check pairs and two source-only findings. All 47 scoped events are suppressed; distinct checks sharing a location are not deduplicated.
-- **TypeSpec impact and files:** 21 diagnostic-bearing compiling projects out of 490; all 21 original-bearing projects overlap, with no one-sided projects. Actual spec-owned compiler-input union is 4,342; historical frozen project snapshots are 4,338, a different basis. [Input inventory](runs/refresh-20261228-pr6489/input-files.json).
+- **TypeSpec impact and files:** 21 compiling projects have scoped observed configured or captured suppressed diagnostics; 30 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed baseline context recall = 45/(45+0) × 100. It is not a raw ratio, full-owner equivalence or migration acceptance.
 - **Difference:** 45 − 47 = −2 valid grouped source/context findings; the two SDK-only targets are not missing Swagger defects.
 - **Raw difference:** 45 − 47 = −2; Swagger-higher excess 0, TypeSpec-higher 2; 488/490 projects have equal scoped raw counts. [Project ledger](runs/refresh-20261228-pr6489/project-accounting.csv).
