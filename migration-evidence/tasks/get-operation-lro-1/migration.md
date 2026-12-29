@@ -10,84 +10,67 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                              4 |                             0-4 | Not assessed |                          2 |               4,338 |
-
-This is the frozen report's **490-project TCGC Legacy-marker capture**, not the older 487-project ARM declared-LRO capture also stored in this evidence tree. The four Swagger true flags and corresponding authored GET declarations are independently recoverable. The current capture retains only its manifest, not per-target TypeSpec events; do not borrow a different source/specs/owner's exact pairing.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
+|                              4 |                               4 | 100.00% (Swagger valid-key counterpart coverage) |                          2 |               4,342 |
 
 ## Why diagnostic counts differ
 
-Groups retain project/selected-version/GET-path/original flag-or-options check. The source rule checks accepted SDK markers, not arbitrary raw OpenAPI extensions.
+Grouped findings use actual original member/check and TypeSpec semantic-operation/check
+identities. Equivalent cases count proven same-check relation components once on each
+side; their original and warning endpoint counts are retained separately. Raw occurrences
+and conservative source-location summaries are not substituted for these groups.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                                            |
-| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Equivalent cases                 | Not assessed | Not assessed | Four original GET true-flag checks and four TypeSpec warnings are recorded, but exact current-source warning targets are not retained. Older ARM-owner pairs use different specs, source and compiler. |
-| Swagger False positives          |            0 |            - | All four actual selected GET operations have a true saved flag and authored Legacy-marked source witness.                                                                                              |
-| TypeSpec False Positives         |            - | Not assessed | The current SDK-marker predicate is source-backed; complete captured target validity cannot be reconstructed from aggregate counts alone.                                                              |
-| Functional issues                | Not assessed | Not assessed | Current per-case required coverage needs the missing target ledger. Raw-extension source gaps remain explicit but have no captured case count.                                                         |
-| TypeSpec Improvements            |            - | Not assessed | Current unmatched/valid TypeSpec target groups are not recoverable from the aggregate alone.                                                                                                           |
-| Grouped cases (all observations) |            4 | Not assessed | Four complete original check keys; TypeSpec operation-group identities unavailable in the current manifest.                                                                                            |
-| Raw diagnostics                  |            4 |            4 | Current manifest: four configured + zero suppressed, 490 equal-count projects and two shared projects. Equality is not exact correspondence.                                                           |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                          |
+| -------------------------------- | ------: | -------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       4 |        4 | 4 original check keys reach 4 distinct warnings; actual type IDs, selected-source mapping and exact check witnesses establish the relations. [Ledger](full-case-assessment.md#same-check-relations). |
+| Swagger False positives          |       0 |        - | Every counted original key has an independent retained-document predicate witness; input/file repetitions remain raw observations.                                                                   |
+| TypeSpec False Positives         |       - |        0 | All scoped source checks have actual target and documented predicate witnesses; source-only checks are not automatically invalid.                                                                    |
+| Functional issues                |       0 |        0 | Confirmed affected original cases with missing current owning warnings; status-policy decisions remain separate. [Causes](full-case-assessment.md#one-sided-causes).                                 |
+| TypeSpec Improvements            |       - |        0 | Additional valid original-scope enforcement; this row can overlap shared groups and does not inflate the counterpart fraction. [Causes](full-case-assessment.md#one-sided-causes).                   |
+| Grouped cases (all observations) |       4 |        4 | Original keys are 4 matched plus 0 unpaired; TypeSpec checks are 4 matched plus 0 unpaired.                                                                                                          |
+| Raw diagnostics                  |       4 |        4 | TypeSpec qualified-rule total 4; 0 unrelated checks excluded with the full ledger retained. No raw occurrence is deleted for sharing a location.                                                     |
 
-Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
 ## One-sided cases
 
-The recorded current **project** sets have two shared and zero one-sided projects. Exact current **case** one-sided/shared sets are not assessed because the TypeSpec events are missing.
+The complete typed ledger has **0 Swagger-only** and
+**0 TypeSpec-only** observed check keys. Parent rows are
+additive; children explain those rows. Observation side does not determine responsibility.
 
-| Disposition                                                                                                              |     Swagger-only |    TypeSpec-only |
-| ------------------------------------------------------------------------------------------------------------------------ | ---------------: | ---------------: |
-| **Swagger False positives**                                                                                              |                0 |                0 |
-| **TypeSpec False Positives**                                                                                             |                0 |     Not assessed |
-| **Functional issues - Swagger**                                                                                          |                0 |                0 |
-| **Functional issues - TypeSpec**                                                                                         |                0 |                0 |
-| **TypeSpec Improvements**                                                                                                |                0 |                0 |
-| **Needs investigation**                                                                                                  |     Not assessed |     Not assessed |
-| &nbsp;&nbsp;Current 490-project per-operation warning events are not retained; older pairs use a different owner/closure |     Not assessed |     Not assessed |
-| **Outside comparison scope**                                                                                             |                0 |     Not assessed |
-| **Total (unique observed cases)**                                                                                        | **Not assessed** | **Not assessed** |
+| Disposition                       | Swagger-only | TypeSpec-only |
+| --------------------------------- | -----------: | ------------: |
+| **Swagger False positives**       |            0 |             0 |
+| **TypeSpec False Positives**      |            0 |             0 |
+| **Functional issues - Swagger**   |            0 |             0 |
+| **Functional issues - TypeSpec**  |            0 |             0 |
+| **TypeSpec Improvements**         |            0 |             0 |
+| **Needs investigation**           |            0 |             0 |
+| **Outside comparison scope**      |            0 |             0 |
+| **Total (unique observed cases)** |        **0** |         **0** |
 
-**Representative original witness:** CostManagement `GenerateDetailedCostReportOperationResults.get` is the GET at `/{scope}/providers/Microsoft.CostManagement/operationResults/{operationId}` in `2026-06-01`. The saved flag is true; the authored source is `GenerateDetailedCostReportOperationResult.tsp:34`. The other CostManagement result GET is at `routes.tsp:1187`. AppService has two Legacy-marked CsmDeploymentStatus GETs at lines 70 and 133, in selected `2026-09-01` Swagger. All four original checks are retained; the current TypeSpec target identities are not inferred.
-
-The actual CostManagement source includes:
-
-```typespec
-@Azure.ClientGenerator.Core.Legacy.markAsLro
-get is Extension.Read<
-  Extension.ScopeParameter,
-  GenerateDetailedCostReportOperationResult,
-  Response =
-    | ArmResponse<GenerateDetailedCostReportOperationResult>
-    | ArmAcceptedResponse,
-  Error = ErrorResponse
->;
-```
-
-The selected operation has `"x-ms-long-running-operation": true`. These source/wire witnesses establish the original violation, not the current SDK accepted-state map. The other CostManagement GET also suppresses `mark-as-lro-ineffective`; a directive alone proves neither accepted state nor retained warning.
-
-**Historical evidence, separate scope:** the [487-project audit](proof/full487-audit.json) and [exact four pairs](proof/gap-correspondence.json) use ARM `no-get-lro`, source `03238b8a39e7cc85f8e493667c848d544ba46678`, specs `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`, core `cefb035e7721a6fdcb6de605b5f469b93055a880` and compiler 1.17.0. Those four valid pairs and 19 explained rejected historical locations remain useful **only there**: 11 SDK helpers outside the HTTP graph and eight polling GET locations, including four removed-version pollers. Their raw-extension precedence and activation controls do not certify the 490-project TCGC rule.
-
-_Comparison limits (non-additive):_ any accepted SDK scope versus selected AutoRest wire flags; raw-only OpenAPI flags/options; source/latest-version projection; helper/service boundaries. Source-marker correctness and old exact pairs do not establish a current per-target join.
+_Comparison limits (overlapping, not additional cases):_ source-program versus
+selected emitted-version linting, actual SDK-only ownership and policy alignment remain
+explicit. No M:M combined score or migration acceptance is inferred.
 
 ## Function-level coverage
 
-| Swagger behavior                                                        | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                                                    |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GET with true LRO flag or truthy options                                | **Legacy-marker subset implemented; observed pairing pending** — actual [source](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-client-generator-core/src/rules/no-get-lro.ts#L21-L38) reads accepted `markAsLroKey` scope state and HTTP GET; four original source/Swagger witnesses are recovered. |
-| Raw-only OpenAPI flag/options without Legacy SDK state                  | **Missing original check branch** — source never reads these extensions. No corpus hit or policy retirement is invented. A future owning-rule change needs violating raw-only flag/options and compliant unmarked GET controls, plus the existing SDK-scope controls.                                                                                         |
-| Polling GET metadata without an accepted Legacy mark                    | **Not a warning under this source policy** — actual tests preserve TypeSpec-only polling GETs and rejected/ineffective markers; that is not broad emitted-marker equivalence.                                                                                                                                                                                 |
-| Accepted scopes, concrete template endpoints, helpers and HTTP services | **Source/tests verified** — [actual 17-case suite](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-client-generator-core/test/rules/no-get-lro.test.ts) covers scopes, non-GET verbs, unmarked GET, rejected targets, concrete aliases, global fallback and helper exclusions. None is rerun here.    |
-| Default activation and authored suppression                             | **Separate controls/rollout boundary** — current rule is TCGC-owned and disabled by the client-sdk preset; absent from resource-manager. Older ARM activation controls are not reused.                                                                                                                                                                        |
+| Swagger behavior                                        | TypeSpec outcome and limit                                                                                                                                                                                                                                         |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| GET with true LRO flag or truthy options                | **Observed Legacy-marker subset covered** —four valid selected GET flag cases have four exact accepted-SDK-marker counterparts. [Evidence](full-case-assessment.md).                                                                                               |
+| Raw-only flags/options without accepted Legacy state    | **Missing material source branch** —the rule reads accepted SDK state, not arbitrary raw extensions. The focused raw-only extension control has no selected warning; no zero-hit corpus run or policy retirement is inferred. [Evidence](full-case-assessment.md). |
+| SDK scopes, services, concrete aliases and suppressions | **Measured source controls** —accepted string/symbol scopes, rejected/ineffective markers and helpers remain separate from wire flag identity; target-forced corpus linting does not prove default enablement. [Evidence](full-case-assessment.md).                |
 
 ## Notes
 
-- **Count basis:** four independently valid original GET true-flag keys. Current TypeSpec valid operation groups are bounded 0–4; four raw events cap groups, but the current target/validity ledger is missing. The older four exact ARM pairs retain their own scope.
-- **TypeSpec impact and files:** current manifest reports two diagnostic-bearing compiling projects out of 490. Shared baseline metadata supplies 4,338 unique project-source `.tsp` paths across all 490 inputs; installed/generated libraries are excluded. This is not a transitive compiler closure and is not the old 487-project inventory.
-- **Percentage:** not assessed. Four equal raw totals and old-closure correspondence do not prove a current same-check numerator.
-- **Difference:** current valid grouped difference bounded 4 − 4 through 4 − 0 = 0 to +4.
-- **Raw difference:** current manifest 4 − 4 = 0; 490/490 equal raw counts, Swagger-higher 0 and TypeSpec-higher 0. Exact case attribution remains separate.
-- **Population scope:** current recorded 490/490 ARM projects succeeded with zero failures/exclusions; production shared baseline `swagger-arm-20261117-6eeeaa99`. Older 487/specs2cd3 evidence is not added or relabeled.
-- **Revisions and run policy:** current source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; [current manifest](runs/wave1-20261216/manifest.json). The evidence branch retains only its current manifest. Bounded named-cache inspection found candidate raw files, but available preparation manifests say configured/running and do not bind the completed driver/worker options and full source/package payload to this declared target-only capture. Unknown-profile events are not imported; raw-file absence is no longer the only limit. No new capture/control was run.
-- **Validation:** current source/tests were inspected; the source report records 17 unit cases and 50 controls, but individual current execution receipts are not retained here. Old [reviews](proof/review-summary.json), [cold recovery](proof/cold-recovery.json) and [source/build binding](proof/source-build-provenance.json) apply only to source032/487. Do not call them current-source gates.
-- **Evidence:** [current manifest](runs/wave1-20261216/manifest.json), [deterministic source/Swagger recount](report-refresh-counts.json), [historical scope and analysis](evidence-details.md), [older exact pairs](proof/gap-correspondence.json). Full equivalence, raw-extension retirement and migration acceptance remain unestablished.
+- **Count basis:** 4 independently valid original keys and 4 independently valid source semantic-check groups. The 4 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.
+- **TypeSpec impact and files:** 2 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.
+- **Percentage:** 4 / 4 = 100.00% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.
+- **Difference:** 4 - 4 = 0 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.
+- **Raw difference:** 4 - 4 = 0; per-project opposing excesses +0 - 0, absolute0, 490 equal-count projects. [Complete signed ledger](full-case-assessment.md#signed-accounting).
+- **Population scope:**490/490 source-program and metadata executions succeeded, with zero metadata failures. All original baseline99960 files were verified before and after; no Swagger regeneration occurred.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; source/target-only/frozen-reference/capture-suppressed. Actual canonical configured and suppressed arrays are preserved. Current receipts replace unsupported historical target attribution, not older evidence identities.
+- **Validation:** all-file/package/source/channel audit passed; combined ARM328/10-files and TCGC45/2-files controls retain their joint scopes. The66 selected compiled controls and41 applicable portable controls passed; six future-rule fixtures remain not applicable. Public saved-file audit and representative downloaded shared controls passed, not full regeneration. [Source packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip) / [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native).
+- **Evidence:** [Complete rule/member case ledger and source-backed examples](full-case-assessment.md). Production code, default activation, enablement, CI approval, general policy retirement and migration acceptance remain separate decisions.
