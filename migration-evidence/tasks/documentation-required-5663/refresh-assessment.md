@@ -1,165 +1,63 @@
 # Documentation refresh assessment
 
-This is bounded saved-evidence analysis. It does not execute either linter,
-change production rules, approve policy retirement or refresh companion CI.
-The November capture and December compact receipt retain separate candidate
-and compiler/helper closure identities.
+## All-project bounded causes
 
-## Owner and control matrix
+[The complete 156-project cause account](documentation-causes.md) and [exact target ledger](documentation-cause-ledger.json) reconcile all main and differing member raw slices. Each project separates independently valid uninformative source events, exact default parameter owners and known/pending blank dispositions. Its remaining signed name/emission component is explicitly unassessed; actual source links and exact retained Swagger path/document keys are preserved. This is bounded cause accounting, not semantic approval or fabricated correspondence.
 
-| Original member                | Actual TypeSpec owner/check                                                                            | Captured contribution and limit                                                                                                                                                                                                                                                                                  | Retained violating/compliant controls                                                                                                                                                                                                                                                                         |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ParameterDescriptionRequired   | `documentation-required/default` on operation parameter properties; `empty` on supplied parameter docs | Verified November defaults: 2,788 ModelProperty events at 2,636 source groups; 1,027 direct non-template parameter groups confirmed, 1,609 owner groups pending. Four of ten blank groups are known non-parameter targets; six remain potential parameter groups. Never call 11,260 or 11,292 a parameter total. | [Actual default/source recovery](default-events-recovery.json), PreviewAlertRule resourceId/parameters regressions; retained canonical/injected controls.                                                                                                                                                     |
-| DescriptionMustNotBeNodeName   | `documentation-required/uninformative` through quality callbacks                                       | 8,355 raw / 8,351 source/check keys; no per-member duplication of the shared warning. Exact emitted correspondence remains partial.                                                                                                                                                                              | [Authored/serialized and HTTP controls](https://github.com/Azure/typespec-azure/blob/2c6596126f281d78ca06fb23afc9ef8ab37684b8/packages/typespec-azure-core/test/rules/require-docs.test.ts#L188-L352); injected wire-name compliance/authored-name violation.                                                 |
-| DescriptiveDescriptionRequired | `documentation-required/empty` on explicit docs before missing-doc exemptions                          | 32 raw / ten source/check keys. Four emitted blank cases traced, one ResourceHealth source-only group, five Network groups with unresolved emitted instance mapping.                                                                                                                                             | [Canonical blank/missing/meaningful controls](https://github.com/Azure/typespec-azure/blob/2c6596126f281d78ca06fb23afc9ef8ab37684b8/packages/typespec-azure-core/test/rules/require-docs.test.ts#L98-L187); [injected direct/ancestor suppressions](runs/native-20261118/documentation-control-results.json). |
+## Current count and member matrix
 
-Source verification at the assessed rule revision confirms normalization
-(`trim`, remove `.`, lowercase), placeholder handling, ordinary authored
-property names, operation/HTTP parameter/multipart names, status-name exclusion
-and the independent blank branch. The missing-doc operation loop and broader
-model/enum/union traversal have their own exclusions; they are not all parameter
-coverage. The discriminator model loop returns before later siblings, preserving
-the unresolved broader limit linked to Azure/typespec-azure#6440.
+| Member/check                               | Swagger valid groups | TypeSpec valid source/check-location groups | TypeSpec raw | Distinct impact |
+| ------------------------------------------ | -------------------- | ------------------------------------------- | ------------ | --------------- |
+| DescriptionMustNotBeNodeName               | 7841                 | 8351                                        | 8355         | 149 projects    |
+| DescriptiveDescriptionRequired             | 0                    | 10                                          | 32           | 4 projects      |
+| ParameterDescriptionRequired default+empty | 0                    | 1290                                        | 1427         | 47 projects     |
+| Combined union                             | 7841                 | 9648                                        | 9792         | 171 projects    |
 
-The source/test blobs at `2c6596126f281d78ca06fb23afc9ef8ab37684b8` and
-`216ccf8e69c96faa956791399edc4fe648bd70d9` are equal. This supports semantic source
-applicability, not relabeling old observations as a newly executed closure.
+Three empty parameter groups/22events belong to both parameter and blank members. Main counts are8361 qualitygroups+1287 defaultparametergroups, not8361+1290; raw8387+1405, not8387+1427. Complete unfiltered contextual totals remain19647 raw/19452 source-checklocationgroups/224 projects. Distinct receiving/template semantic instances are not collapsed in the raw ledger; grouped cells are conservative source/check-location summaries, not actionable-defect identities.
 
 ## SQL name-check witness
 
-The frozen source at
-[models.tsp:189-200](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/sql/resource-manager/Microsoft.Sql/SQL/models.tsp#L189-L200)
-contains:
+Current full-3 retains actual SQL `ColumnDataType.image` atmodels.tsp:195 with same-name description. The retained baseline schema witness establishes one confirmed common subtotal. The other33similarlynamedColumnDataTypemembers and849SQLJSON-pathgroups are not manufactured matches. SQL65199 raw/849keys andNetwork17221 raw/912keys retain emission/reference multiplicity. Source613/936nameevents remain separate.
 
-```typespec
-union ColumnDataType {
-  string,
+## Owner and control matrix
 
-  /**
-   * image
-   */
-  image: "image",
-}
-```
+Current detailed events reconcile exactly with canonical configured+suppressed diagnostics. Actual receivingModel, sourceProperty chain, template ancestry and operation.parameters ownership identify1287 defaultparametergroups and3 emptyparametergroups. Eight uninformative parameter events belong solely to name quality. Independent validity checks use actual source doc/name/family and exact semantic owner membership, not production message modifications.
 
-The retained source event is the exact `models.tsp:195:3`, configured
-`uninformative` diagnostic, with `Node name:'image' Description:'image'`.
-The [original direct emitted investigation](evidence-details.md#current-count-investigation)
-records `definitions.ColumnDataType.x-ms-enum.values[0].description = "image"`
-in `common.json`, agreeing with that member. This named source/schema relation
-and same normalized-description predicate supply the one confirmed common
-group used in both Equivalent cases columns. It is not chosen from equal totals.
+Pinned actual rule behavior and retained canonical positive/compliant/suppression controls cover missing docs, informative docs, normalized placeholder/name descriptions, blanks, HTTP-named parameters, authored/encoded ordinary property names, multipart names, status-code exceptions, template instances, namespaces and discriminator siblings. The complete public packet includes applicable actual controls;20downloadedrepresentativecommoncontrols passed after fresh recovery. This does not claim every retained original fixture was recompiled during public recovery.
 
-The wider retained inventory has 34 member paths, 34 captured TypeSpec
-declarations and 3,774 Swagger occurrences (34 reported-document, 3,740 fallback).
-This refresh does not credit all 34 as individually replayed same-check pairs
-or restore fallback callback source attribution. Every raw occurrence remains
-retained; a shared source location/check group is not one semantic instance.
+## Current blank witnesses
+
+| Project                                                                                                 | Exact source target                                     | Raw instances | Parameter instances | Disposition                           |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ------------- | ------------------- | ------------------------------------- |
+| specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection                   | BackupInstanceResource.tsp:291:3                        | 1             | 0                   | Swagger selector false negative       |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                | ApplicationGatewayWafDynamicManifestResult.tsp:50:3     | 1             | 0                   | Instance-to-emission matching pending |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                | SwapResource.tsp:38:3                                   | 1             | 0                   | Instance-to-emission matching pending |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                | SignaturesOverrides.tsp:43:3                            | 10            | 9                   | Instance-to-emission matching pending |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                | ApplicationGatewayAvailableSslOptions.tsp:34:3          | 6             | 5                   | Instance-to-emission matching pending |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                | FirewallPolicyDraft.tsp:35:3                            | 9             | 8                   | Instance-to-emission matching pending |
+| specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup | BackupResourceEncryptionConfigExtendedResource.tsp:17:7 | 1             | 0                   | Swagger selector false negative       |
+| specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup | BackupResourceEncryptionConfigExtendedResource.tsp:42:7 | 1             | 0                   | Swagger selector false negative       |
+| specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup | ResourceGuardProxyBaseResource.tsp:15:7                 | 1             | 0                   | Swagger selector false negative       |
+| specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth                   | models.tsp:1489:3                                       | 1             | 0                   | Source-only augmentation              |
+
+The ten blank groups comprise four traced emitted empty descriptions, one source-only ResourceHealth augmentation and five Network location groups/27instances. Three Network groups have22actualparameterinstances; their all-instance total25includes3nonparameterinstances. Keep the raw instance/channel/owner ledger.
 
 ## Gap analysis and decision
 
 ### Name-quality multiplicity and source policy
 
-- **Coverage status:** the 8,351 quality source/check groups independently satisfy
-  the captured name/placeholder predicate. Actual retained Swagger schema values
-  independently confirm all 7,841 location groups. One source/schema check is
-  explicitly paired; universal correspondence remains pending.
-- **Cause and evidence:** SQL/Network raw/reference/input contexts multiply
-  emitted occurrences; common/client declarations, versions, qualified names and
-  constant parameter lowering add non-identical source/emission targets.
-  [Outliers and witnesses](evidence-details.md#current-count-investigation) retain
-  exact project/source examples. Similar names and common project membership
-  are not a replacement for the missing relations.
-- **Analysis and proposed action:** retain the current source-quality check and
-  the existing authored-name decision. The shared baseline shard and cached
-  actual schema/name/description inspection establish complete Swagger group
-  validity, not complete pairing. Recover TypeSpec semantic-owner/source-to-wire
-  relations before recall; do not add an emitter reconstruction or artificial
-  Swagger identity to production messages.
+**Coverage status:** independently valid7841Swaggergroups and8351TypeSpecsource/check-locationgroups; one exact common subtotal. **Cause/evidence:** source author names versus encoded JSON names, source/imported/version-only declarations, generic/visibility/flattened definition identities and repeated referenced schemas. Current semantic owners and detailed events are present. **Analysis/action:** full emitted definition/property/enum-value same-check identity is not certified. Keep recall and remaining exact correspondence unassessed. Do not fuzzy-match names, docs, locations or usage flags, and do not request another corpus merely because attribution is incomplete.
 
 ### Empty emitted descriptions
 
-- **Coverage status:** ten valid TypeSpec source/check groups; four have
-  exact emitted-empty witnesses, one is source-only, and five Network groups
-  have unresolved instance-to-wire attribution.
-- **Cause and evidence:** the upstream selector requires truthy `description`,
-  so `""` is skipped before the string-trim function. The retained
-  [field/source inventory](runs/native-20261118/investigation.json) lists the
-  DataProtection operation, three RecoveryServicesBackup models, ResourceHealth
-  augmentation and Network's `1 + 1 + 10 + 6 + 9 = 27` raw instances.
-- **Analysis and proposed action:** retain the TypeSpec blank check; do not
-  reproduce the Swagger false-negative selector. Network's two emitted-empty
-  parameters do not prove 27 exact matches. No new capture or code change is
-  authorized here.
+**Coverage status:**10source/check-locationgroups; four trace the original truthy-selector false negatives; one source-only; five current instance-to-emission relationships remain pending. **Cause/evidence:** empty string is skipped before the Swagger blank function; actual current source events and retained emitted witnesses are separate. **Analysis/action:** no new TypeSpec blank check is needed. Do not label the four observed TypeSpec-side findings as TypeSpec bugs; preserve the five Network limits.
 
-### Parameter attribution and discriminator traversal
+### Parameter ownership and source traversal
 
-- **Coverage status:** the recovered exact November default shard confirms
-  1,027 direct non-template undocumented parameter source groups. Another 1,609
-  default source groups and six potentially parameter-owned blank groups retain
-  semantic-owner uncertainty. Broader missing model-property traversal has the
-  known discriminator limit.
-- **Cause and evidence:** the hash-bound archive actually retains all 11,260
-  suppressed defaults; 8,472 non-property events remain outside parameter scope.
-  The 2,788 ModelProperty events group to 2,636 source locations. Captured names,
-  coordinates and actual direct source declarations establish the 1,027 subset,
-  including PreviewAlertRule/routes.tsp:26 and :28. Model spreads, templates and
-  sourceProperty ancestry prevent attribution of the remaining 1,609 groups.
-  The original global selector still passes objects to a string-only function.
-- **Analysis and proposed action:** preserve the confirmed subset and
-  1,027-2,642 parameter-group bound rather than a zero lower bound. The main
-  group has 9,388-10,997 valid TypeSpec groups and 162-193 impacted projects;
-  exact remaining parameter ownership still needs semantic ancestry. Keep
-  [Azure/typespec-azure#6440](https://github.com/Azure/typespec-azure/issues/6440)
-  closed-as-not-planned status separate from broader scope approval. If an owner
-  later requests a rule fix, it needs a discriminated-model later-sibling
-  violating case and a compliant/exempt discriminator control; this report
-  neither implements nor approves that fix.
-
-The focused direct-parameter witness is the actual
-[PreviewAlertRule/routes.tsp:23-29](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule/routes.tsp#L23-L29).
-Its direct parameter declarations are:
-
-```typespec
-@path resourceId: string,
-```
-
-```typespec
-@body parameters: PreviewAlertRuleRequest,
-```
-
-Neither has authored documentation. The hash-bound November default shard
-contains captured-suppressed ModelProperty diagnostics at lines 26:9 and 28:9
-with those exact names. They establish two distinct source groups, not a
-predicted warning or an unbound run-7 observation. The broader scan confirms
-1,027 direct non-template groups and deliberately leaves model spreads,
-template/sourceProperty ancestry and core-namespace cases pending.
+**Coverage status:**1290 independentlyvalidparametergroups/1427events. **Cause/evidence:** exact parameter model membership, receiving/template/sourceProperty relationships; source default docs go beyond the object-to-string global Swagger selector. The November archive1027direct/1609pendingowners is preserved as historical evidence, not the current bound. **Analysis/action:** parameter owner uncertainty is resolved for current included groups. Whether every source parameter has a retained selected emitted parameter remains a separate applicability relationship, never inferred from common names. The rule's discriminator `return` skips later siblings; issueAzure/typespec-azure#6440 closednotplanned is not retirement. No current affected-case count for that broader behavior is invented.
 
 ## Reconciliation and retained limits
 
-The detailed November quality source is `2c659612...`/core `8574d545...`;
-December compact unfiltered evidence is `216ccf8...`/core `c2b1bf62...`.
-Both refer to the same frozen specs/baseline, but are not the same execution.
-November quality is `88,500 / 8,387`; December unfiltered rule is
-`88,500 / 19,647`. the 11,260 missing-doc difference is a check-scope change,
-not failed capture or inferred TypeSpec regression. Parameter default contribution is now 1,027 confirmed raw occurrences with
-upper bound 2,788; its source-group range is 1,027-2,636. Member blank
-contribution cannot be added twice to the combined quality total.
+Main grouped7841-9648=-1807; scopedraw88500-9792=78708. Individualsemanticinstances/rawchannels and conservative source/check-location summaries remain distinct. All490programs/4342 actualcompilerinputfiles and exact216/corec2b/specs6eeereceipts are retained. Baselinebefore/after and allpackages passed. Freshpublicshared1637indexedfile/490channel audit and20 representativecontrols passed; these are saved-evidence audits, not corpus regeneration.
 
-Independent recount preserves 8,351 + 10 = 8,361 quality groups, 204
-project/diagnostic-source-file pairs, all 490 project raw differences and signed
-directional excess. The read-only [baseline recovery](baseline-recovery.json)
-confirms all 7,841 Swagger groups using actual string descriptions, actual node
-names/context keys, placeholder handling and the pinned normalization predicate.
-Parsed documents are cached, not reread for 88,500 repeats. It also recovers 4,338
-unique spec-owned `.tsp` frozen project-snapshot paths from shared metadata; this
-excludes unlisted compiler imports and is not an exhaustive compiler-input union.
-Historical reports with 462/468 successful/attempted projects,
-older configured-only data and the companion's separate CI targets are not added.
-The tested companion consumer SHA and first-failing entrypoint remain unknown.
-See [recount](refresh-recount.json), [original boundaries](evidence-details.md),
-and [companion causality](companion/causality.md).
-
-Coverage of source predicates, raw-count equality, complete emitted
-correspondence and migration acceptance are separate conclusions. No unapproved
-scope restriction or pending gap is retired by this refresh.
+Name correspondence and five blank emission relationships remain semantic evidence limits. CompanionconsumerSHA, CI, stronger source policy and acceptance are separate unknowns. Neither a source traversal issue closure nor full package/capture success resolves those decisions.

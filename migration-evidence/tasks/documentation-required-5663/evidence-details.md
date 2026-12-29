@@ -1,53 +1,16 @@
 # Documentation quality evidence details
 
-**Current scope note:** the original November analysis below assessed the two
-quality members and excluded all default messages from its 8,387 quality total.
-The current three-member report recovers the same hash-bound archive's
-`analysis/excluded-missing-docs.jsonl`: 11,260 captured defaults, 2,788
-ModelProperty occurrences and 2,636 source groups. Actual direct non-template
-source declarations confirm 1,027 parameter groups; 1,609 other default groups
-retain semantic-owner uncertainty. See [current main report](migration.md) and
-[verified default/source recovery](default-events-recovery.json). This reuses
-the exact November source/core/suppression closure; no archived bytes, hashes
-or original quality counts are rewritten or relabeled as a fresh execution.
+## All-project bounded causes
 
-## Frozen identities
+[The complete 156-project cause account](documentation-causes.md) and [exact target ledger](documentation-cause-ledger.json) reconcile all main and differing member raw slices. Each project separates independently valid uninformative source events, exact default parameter owners and known/pending blank dispositions. Its remaining signed name/emission component is explicitly unassessed; actual source links and exact retained Swagger path/document keys are preserved. This is bounded cause accounting, not semantic approval or fabricated correspondence.
 
-| Role                                          | Identity                                                                                                                                                                               |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Official implementation                       | [Azure/typespec-azure#5663](https://github.com/Azure/typespec-azure/pull/5663), inspected at `2c6596126f281d78ca06fb23afc9ef8ab37684b8`                                                |
-| Official source                               | [require-docs.ts](https://github.com/Azure/typespec-azure/blob/2c6596126f281d78ca06fb23afc9ef8ab37684b8/packages/typespec-azure-core/src/rules/require-docs.ts)                        |
-| Canonical public-rule tests                   | [require-docs.test.ts](https://github.com/Azure/typespec-azure/blob/2c6596126f281d78ca06fb23afc9ef8ab37684b8/packages/typespec-azure-core/test/rules/require-docs.test.ts)             |
-| Compiler/HTTP closure                         | `core` at `8574d5453f7bf9a07dc09bd41edac579af71d94b`; dependencies from the inspected official commit                                                                                  |
-| Name-check source and detailed investigation  | [3753a319](https://github.com/Azure/typespec-azure/blob/3753a319f32f3926005536029f9ff32b94f3c905/packages/typespec-lintdiff/test/fixtures/DescriptionMustNotBeNodeName/migration.md)   |
-| Blank-check source and detailed investigation | [72ab2239](https://github.com/Azure/typespec-azure/blob/72ab22394704fce1a1555c879ff7335da8debf42/packages/typespec-lintdiff/test/fixtures/DescriptiveDescriptionRequired/migration.md) |
-| Historical specs                              | [Azure/azure-rest-api-specs at f6b53f10](https://github.com/Azure/azure-rest-api-specs/tree/f6b53f105b95da05276530a0754a1c71b4f16397)                                                  |
+## Current assessment
 
-The current native run uses specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, tooling `c19c77b9006f7103f4a7a79e408a929845cf113f`, and shared baseline `swagger-arm-20261117-6eeeaa99`, discovered at metadata commit `2c35e1f6a7139768b03234983ad201d8fefa4d0b`. Its baseline identity is `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`.
+The coherent current assessment, exact member union, independent validity, actual blank instance table and remaining source-to-emission limits are in [refresh-assessment.md](refresh-assessment.md) and [current-case-ledger.json](current-case-ledger.json). Current216/corec2b full-3 counts supersede old parameter-owner bounds. Raw events are not missing. Current combined9648 groups/9792 raw/171 projects; parameter1290 groups/1427 raw/47 projects; quality8361 groups/8387 raw. Fresh public saved-packet audits and representative controls passed; no regeneration/wholeCI/default/acceptance claim.
 
-The original source PRs are merged, and their source branch refs no longer resolve. Their commit-pinned investigations remain historical audit evidence. The November 18 run below supersedes their current-corpus totals; it does not rewrite their historical observations.
+## Retained source/schema mechanisms and historical observations
 
-## Current measured population
-
-The full no-filter/no-limit source-scope run compiled **490/490 projects successfully**, with zero failures, no dropped projects and no native budget overrun. The native stage ran from `2026-11-18T10:25:54.206Z` to `2026-11-18T10:49:41.891Z`; setup additionally verified and copied the sealed baseline. Swagger was not generated or validated again.
-
-Candidate compiler 1.17.0 differs from baseline producer compiler 1.18.0. The comparison explicitly uses `frozen-reference`, not identical-emission equivalence. Despite the version difference, every selected source project compiled. Scope remains unprojected source versus selected-version Swagger.
-
-| Family                                               | Configured native | Captured suppressed native | Included native |    Swagger |
-| ---------------------------------------------------- | ----------------: | -------------------------: | --------------: | ---------: |
-| Name quality (`uninformative`)                       |             7,852 |                        503 |           8,355 |     88,500 |
-| Blank quality (`empty`)                              |                 0 |                         32 |              32 |          0 |
-| Existing missing documentation (`default`, excluded) |                 0 |                     11,260 |    Not credited | Not mapped |
-
-The last row is an original quality-only exclusion, not missing raw evidence.
-The current ParameterDescriptionRequired member credits only the confirmed
-1,027 direct parameter subset and retains bounded unresolved owner groups.
-
-The unfiltered pre-suppression rule result is **19,647 = 8,387 quality + 11,260 missing-doc findings**. Standard analyzer receipts retain 7,852 configured findings and deliberately do not invent suppressed diagnostics. The additional sidecars capture the mapped linter's result before compiler suppression on the same program; they reconcile every configured finding by multiset identity. All 490 successful worker receipts have successful observation sidecars. No second compilation or production package modification is used.
-
-The standard mixed-rule analyzer reports 105 overlapping projects out of 107 Swagger-affected projects, because it honors suppressions. Family-scoped, suppression-inclusive analysis restores Commerce's two and PolicyTrackedResourcesApi's one name finding: all 107 Swagger name-check projects overlap with 149 native name-check projects. Neither metric is defect-level coverage. All individual occurrences, including four repeated name-check source identities and repeated blank semantic instances, remain counted.
-
-See [scoped summary](runs/native-20261118/scoped-summary.json), [complete signed/absolute/relative project differences](runs/native-20261118/per-project-counts.json), [zero-failure inventory](runs/native-20261118/failed-projects.json), [quality diagnostics](runs/native-20261118/native-quality.jsonl), and [archive/reanalysis instructions](runs/native-20261118/README.md).
+The following retained source/schema excerpts keep their own cited snapshots and populations. Numerical observations inside them are historical context, not current full-3 totals or a second correction to the main report. Use the current assessment for all present conclusions and member ownership.
 
 ## Current count investigation
 
@@ -80,19 +43,6 @@ The four-project **32-finding** blank population is wholly captured under existi
 
 The [source and actual empty-field inventory](runs/native-20261118/investigation.json) excludes example payload JSON from the emitted-description inventory. The production selector's truthy `@.description` precondition skips `""` before checking it. The four traced empty fields therefore demonstrate a selector false negative; the Network residual is not relabeled as 27 further proven selector omissions. A source location with repeated semantic instances is not one reported diagnostic.
 
-## Current run validation
-
-Required candidate/runtime closure builds passed. Twenty selected Azure/core runtime tarballs were derived from the frozen specs dependencies and candidate workspace closure; every packed `dist` and `.tsp` payload matches the built source. Metadata was initially packed before its explicit build; the payload guard caught it before injection. That archive was preserved, only metadata was repacked, and the complete payload guard then passed. This was artifact preparation, not a rule correction or corpus retry.
-
-The official integration patch/install stages injected the candidate into a dedicated clean runtime at the frozen specs SHA. Tracked specs source and dependency manifests were restored; no companion annotations were applied. Candidate/tooling source remained unchanged.
-
-- **37 applicable portable injected controls passed.** Six fixtures requiring an unrelated unmerged resource-group rule were declared nonapplicable before execution and excluded by the documented test-name selector; they are not passing controls.
-- **16 documentation controls passed** (eight fixtures in configured and target-only modes): separate message families, meaningful compliance, direct/ancestor suppression capture, missing-doc exclusion, JSON wire-name compliance, authored-name violation, and unnamed variant/enum member traversal.
-- **50 canonical documentation/ruleset tests passed** across two files at the inspected PR head.
-- Full source execution and suppression observation passed for **490/490** projects. Target-only execution does not assess each project's default activation; configured controls and canonical ruleset tests provide separate activation evidence.
-
-The [run plan](runs/native-20261118/run-plan.json), [injected documentation receipts](runs/native-20261118/documentation-control-results.json), [payload verification](runs/native-20261118/artifact-source-verification.json), and [immutable archive](runs/native-20261118/archive.json) retain exact commands, packages, source/build hashes and logs. Historical root format/lint and broader tests below are not relabeled as fresh whole-suite execution. This analysis-only refresh does not rerun development/release-readiness reviews, CI or the suppression proposal.
-
 ## Swagger selector evidence
 
 The [historical installed-rule execution matrix](https://github.com/Azure/typespec-azure/blob/72ab22394704fce1a1555c879ff7335da8debf42/packages/typespec-lintdiff/test/fixtures/DescriptiveDescriptionRequired/migration.md#source-and-comparison-population) confirms that missing, empty, null, and numeric descriptions produce zero findings, whitespace/tab descriptions produce one, and meaningful text produces zero. The [pinned selector source](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-common.ts) retains `$..[?(@object() && @.description)].description`: a truthy precondition skips the empty string before the function can reject it. This is the false-negative bug the TypeSpec linter intentionally avoids.
@@ -110,27 +60,6 @@ HTTP path/query/header names and authored multipart names remain distinct metada
 The existing presets already enable `documentation-required`. The combined change intentionally strengthens quality for current users; it is not an opt-in-only migration. A feature changeset summarizes the author-visible change; a separate samples entry covers corrected descriptions and snapshots. No new release note is needed for this report-only publication.
 
 The original lintdiff implementations remain immutable. A future confirmed defect in those pinned sources requires the owning source-repair process, not a silent promotion-only semantic repair. New official-policy changes require explicit review and corresponding tests/evidence; this publication authorizes neither.
-
-## Historical populations and exclusions
-
-Both member notes use 468 attempted ARM projects and 462 successful compilations at the frozen specs revision. The six excluded project suffixes under `specification/` are:
-
-- `deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`
-- `monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`
-- `network/resource-manager/Microsoft.Network/Network/Network`
-- `quota/resource-manager/Microsoft.Quota/Quota`
-- `resources/resource-manager/Microsoft.Resources/deployments`
-- `servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`
-
-Failures are HTTP `duplicate-body` or `missing-uri-param`, not successful rule-only programs. The name-check excluded population contains 15,449 Swagger and 976 TypeSpec raw findings; the blank-check raw shard retains 27 additional Network warnings. Historical Swagger generation was recorded August 6, 2026; no fresh Swagger baseline was produced here.
-
-Historical TypeSpec compilation used source suppressions and unprojected source programs, while Swagger used dataset-selected files and production rule registration without readme suppressions. The name-check selected-version extraction was a separate investigation, reused only after archived diagnostic multisets matched. It is not a common source/emission identity.
-
-The current reader-facing scorecards use the new combined run above, not sums of these two historical implementations. Historical counts remain configured-only observations: the retained investigations provide no separate pre-suppression diagnostic capture, so no additional suppressed historical count is inferred. The companion's proposed annotations remain a separate CI population.
-
-The historical successful-project configured differences are `70,815 - 7,523 = 63,292` for the name check and `0 - 5 = -5` for the blank check. The latter is completely attributed to four selector omissions and one emission omission. The name-check report provides causal witnesses but not a complete per-cause partition of 63,292 or universal cross-engine correspondence; exact attribution remains unassessed. Neither difference is an official-rule suppression-inclusive gap, and they are not combined.
-
-Original raw corpus artifacts were retained outside the source PRs. Their complete downloadable archive/publication binding is not established by this refresh. Commit-pinned human-readable investigations are available, but this report does not claim independent full replay or fresh raw-dataset integrity verification.
 
 ## Historical name-check differences
 
@@ -173,31 +102,20 @@ The authored rule guide at the inspected commit is [documentation-required.md](h
 
 This is a historical one-time receipt, not continuous Markdown-driven coverage or a rerun under the current compiler. No bespoke per-rule Markdown parser was introduced. The literal semantic examples and canonical behavior tests remain.
 
-## Validation and release readiness
-
-At official head `2c6596126f281d78ca06fb23afc9ef8ab37684b8`, the conflict-resolution task recorded:
-
-```text
-mise exec -- pnpm -r --filter "@azure-tools/typespec-azure-rulesets..." build
-mise exec -- pnpm exec vitest run --config vitest.config.fast.ts --pool=threads --maxWorkers=1 --project=@azure-tools/typespec-azure-core --project=@azure-tools/typespec-azure-rulesets require-docs.test.ts validate-rules-defined.test.ts
-mise exec -- pnpm format
-mise exec -- pnpm lint
-```
-
-The build and 50 tests across two files passed; root format/lint passed. The merge retains both documentation enablement and upstream client-name opt-in tests. This is not a full package-suite or corpus result. Inherited main-only whitespace warnings were left unchanged; the PR delta passed whitespace validation.
-
-Earlier October 22 full Azure Core/ruleset validation reported 522 passing tests and two existing skips across 60 files. Earlier whole-test-project type checking had unrelated failures in casing-style tests, a type-only import, and Vitest project boundaries; focused changed-test strict checking passed. These are historical receipts, not proof the current entire test project is clean.
-
-No linter implementation changes occur in this publication. The user explicitly requested the new frozen-corpus run recorded above. It is separate from the previously published consumer patch, which intentionally receives no local companion validation or refresh. Existing acceptance gaps are not waived. Independent prior source/promotion reviews remain in the original investigations and PR history; no new development/release-readiness review loop is claimed.
-
 ## Consumer compatibility and companion status
 
-The current-head [failed job 129697292505](https://github.com/Azure/typespec-azure/actions/runs/42776863168/job/129697292505), in run `42776863168`, tested linter `2c6596126f281d78ca06fb23afc9ef8ab37684b8` with compiler `8574d5453f7bf9a07dc09bd41edac579af71d94b`. Its 10,697 `uninformative` occurrences span 208 project log groups and 7,901 diagnostic tuples in 219 files. Existing missing-doc, blank-doc and other-rule messages are outside the extraction.
+The **historical November** [failed job 129697292505](https://github.com/Azure/typespec-azure/actions/runs/42776863168/job/129697292505), in run `42776863168`, tested linter `2c6596126f281d78ca06fb23afc9ef8ab37684b8` with compiler `8574d5453f7bf9a07dc09bd41edac579af71d94b`. Its 10,697 `uninformative` occurrences span 208 project log groups and 7,901 diagnostic tuples in 219 files. This is not the current-head CI run or the current 490-project corpus. Existing missing-doc, blank-doc and other-rule messages are outside this historical extraction.
 
-All 7,901 tuples independently reconcile to 7,901 authored targets in canonical consumer base `06472951865696fb06a0e36ece718d62bf4edc33`. Exact location, direct documentation and authored/explicit HTTP names establish the intended changed predicate for every target. There are zero unresolved, stale or native-false-positive targets in this extracted population. The [complete causal report](companion/causality.md) documents the base/head source comparison, matching policy, unnamed variants, HTTP headers, raw project provenance, exclusions and machine-readable mappings.
+At that November snapshot, all 7,901 tuples independently reconcile to 7,901 authored targets in consumer base `06472951865696fb06a0e36ece718d62bf4edc33`. Exact location, direct documentation and authored/explicit HTTP names establish the intended changed predicate for every inspected target. The zero-unresolved conclusion applies only to this historical extracted population. The [historical causal report](companion/causality.md) retains the base/head source comparison, matching policy, unnamed variants, HTTP headers, raw project provenance, exclusions and machine-readable mappings.
 
 The full CI checkout log still does not identify its tested consumer commit, and the run has zero downloadable artifacts. **Tested consumer SHA remains unknown**; the proposal base is independently frozen, not presented as the tested SHA. The verifier also omits which entrypoint first failed where both `client.tsp` and `main.tsp` are available. Machine evidence preserves actual project groups and current-base candidate entrypoints without guessing.
 
-The suppression-only draft [Azure/azure-rest-api-specs#48090](https://github.com/Azure/azure-rest-api-specs/pull/48090) uses source branch `Azure/azure-rest-api-specs:suppress/documentation-required-pr5663-20261110` at `369d77dcf0db154c6c71c39a6f6d166aee3bab9b`, targeting canonical `typespec-next`. Complete diff inspection confirms only 7,901 rule-specific annotations in 219 `.tsp` files, with no deleted lines or other source changes. Remote metadata, description, file inventory and all source blobs match. The justification preserves existing published descriptions for backward compatibility.
+The original November **draft snapshot** of [Azure/azure-rest-api-specs#48090](https://github.com/Azure/azure-rest-api-specs/pull/48090) used branch `Azure/azure-rest-api-specs:suppress/documentation-required-pr5663-20261110` at `369d77dcf0db154c6c71c39a6f6d166aee3bab9b`, targeting `typespec-next`. Its inspected diff contained 7,901 rule-specific annotations in 219 `.tsp` files. This historical draft status is not its later state: the [retained December 2 follow-up](companion/followup-20261202/causality.md) records that #48090 merged.
+
+The December follow-up records [run 46793539882 / job 143161806326](https://github.com/Azure/typespec-azure/actions/runs/46793539882/job/143161806326), linter `2d1bb1e6ffbf2e47a5f4abeb49cfd8dad6729ea1` and core `d27e499be722442be9a5b5332b11cb99324b924c`. Its six new diagnostic targets in three files led to the separate proposal [Azure/azure-rest-api-specs#48628](https://github.com/Azure/azure-rest-api-specs/pull/48628), source `9c0a8892d3ffb252440c0c04696ce3930da0164f`. This six-target proposal does not reuse the November 7,901-target population. The retained proposal base `a8128eaedf4d7f92f8ecf64a223b9aec86a99fc5` is not asserted to be the exact CI-tested consumer SHA.
 
 For that companion proposal, local compilation, build, tests, lint, formatting, integration, dependency setup and emission were intentionally not run. Its syntax-only source/diff inspection is not compiler or emitted-output proof. The new corpus uses a different, isolated frozen baseline runtime, not the companion source branch. No CI was requested, rerun or awaited; neither publication establishes green CI or waives the linter PR's failed acceptance gate.
+
+## Gap analysis and decision
+
+Independent current validity and parameter membership are established; remaining emitted name/body/property/enum-value correspondence is not certified. Four actual empty emitted fields expose Swagger selector false negatives; one source-only augmentation and five Network instance groups retain separate limits. Do not port upstream object/string or truthiness defects. Keep the discriminator-sibling traversal behavior deferred and tracked; its closed issue is not approved retirement. Companion proposal/CI/consumer/default decisions stay separate from the complete corpus and public recovery gates.
