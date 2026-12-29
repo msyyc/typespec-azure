@@ -20,29 +20,58 @@
     "accountingSha256": "8cceb6d5d3d2121bdd81f195b9f343700b7534d7b81d402765872bac0113fa9c",
     "sameCheckInspection": "Original function and actual query declarations/HTTP metadata, independent validity and exact source-bound placeholder renames; full per-context proof retained.",
     "stagingMember": {
-      "confirmedMetadataContexts": 298,
-      "remainingRawOccurrences": 97,
+      "confirmedMetadataContexts": 395,
+      "remainingRawOccurrences": 0,
       "allVerbRaw": 395,
       "impactedProjects": 67,
-      "metadataProjects": 42,
+      "metadataProjects": 67,
       "metadataVerbs": {
-        "delete": 56,
         "get": 218,
-        "put": 18,
-        "patch": 6
+        "delete": 138,
+        "put": 30,
+        "patch": 9
       },
       "validGroupBounds": [
-        298,
+        395,
         395
       ],
-      "swagger": "not evaluated in production; no matching staging supplement"
+      "swagger": "completed selected-rule arm-staging-spectral;379 errors/379 valid groups",
+      "numericSourceWireRecovery": {
+        "selectedWireValidGroups": 379,
+        "nativeSourceValidGroups": 395,
+        "matchedGroups": 379,
+        "sourceWireCoveragePercent": 100,
+        "pendingNativeTargets": 0,
+        "pendingWireTargets": 0,
+        "sourceOnlyGroups": 16,
+        "removedVersionSourceOnly": 6,
+        "csharpSourceOnly": 10,
+        "executedStagingDenominator": 379,
+        "evidence": "numeric-query-recovery/complete-query-analysis.json"
+      },
+      "originalRetainedMetadataContexts": 298,
+      "authorizedRecoveredMetadataContexts": 97,
+      "executedStaging": {
+        "supplementIdentity": "ee0bfdb3aa588f877f54ebb8fcdf6dce0fa447ab3ee3901b7552d77594b96f4b",
+        "raw": 379,
+        "valid": 379,
+        "matched": 379,
+        "recallPercent": 100,
+        "projects": 66,
+        "assessedProjects": 490,
+        "swaggerInputs": 652,
+        "failedInputs": 0,
+        "pendingValidity": 0,
+        "sourceOnlyNativeGroups": 16,
+        "publicRecoveryReceipt": "Passed coordinator receipt and exact recovered query reanalysis"
+      }
     }
   },
   "limitations": [
-    "staging member not evaluated; no supplement",
-    "case-sensitive Swagger versus case-insensitive TypeSpec exemption",
-    "source/latest-version producer closure remains distinct",
-    "staging source valid groups 298-395; full impact67 separate from GET42"
+    "Completed staging and public fresh recovery passed; broader source/SDK/version policy and migration acceptance remain separate",
+    "Swagger case-sensitive versus TypeSpec case-insensitive api-version exemption",
+    "Source-program and selected-wire producer/version/client scopes remain explicit",
+    "Full395 source groups are attributed; source impact67 stays separate from production GET42"
   ],
   "inputInventory": {
     "count": 4338,

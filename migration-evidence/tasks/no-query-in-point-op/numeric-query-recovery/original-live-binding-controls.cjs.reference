@@ -1,0 +1,60 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const { createRequire } = require("node:module");
+const { pathToFileURL } = require("node:url");
+const test = require("node:test");
+
+const runtime = JSON.parse(fs.readFileSync(path.join(__dirname, "replay-1", "binding-4", "runtime-bindings.json")));
+const find = (name) => runtime.packages.find((item) => item.name === name);
+const ready = import(pathToFileURL(path.join(__dirname, "resolution_bindings.mjs")).href)
+  .then(({ installPackageBindings }) => installPackageBindings(runtime));
+
+test("innermost nested package boundary wins over containing package", async () => {
+  const binding = await ready;
+  const nested = path.join(find("@azure-tools/typespec-autorest").originalStoreRoot,
+    "node_modules", "@azure-tools", "typespec-azure-examples", "package.json");
+  assert.equal(binding.canonical(nested), path.join(find("@azure-tools/typespec-azure-examples").originalStoreRoot, "package.json"));
+});
+
+test("diverged TypeSpec peer paths bind to the archive-verified original payload", async () => {
+  const binding = await ready;
+  for (const [from, name] of [
+    ["@azure-tools/typespec-azure-core", "@typespec/versioning"],
+    ["@typespec/versioning", "@typespec/http"],
+  ]) {
+    const physical = fs.realpathSync(createRequire(find(from).entrypoint).resolve(name));
+    assert.notEqual(physical, find(name).entrypoint);
+    assert.equal(binding.canonical(physical), find(name).entrypoint);
+  }
+});
+
+test("ordinary missing-file probes retain ENOENT instead of becoming assertion failures", async () => {
+  const binding = await ready;
+  let actual;
+  const host = binding.host({
+    stat: async (file) => {
+      actual = file;
+      const error = new Error("missing");
+      error.code = "ENOENT";
+      throw error;
+    },
+  });
+  await assert.rejects(host.stat(path.join(find("@typespec/versioning").alias, "not-present.tsp")), { code: "ENOENT" });
+  assert.equal(actual, path.join(find("@typespec/versioning").originalStoreRoot, "not-present.tsp"));
+});
+
+test("effective JavaScript peers and TypeSpec source imports share the original closure", async () => {
+  await ready;
+  for (const record of runtime.packages) {
+    const requireFromPackage = createRequire(record.entrypoint);
+    assert.equal(fs.realpathSync(requireFromPackage.resolve("@typespec/compiler")), find("@typespec/compiler").entrypoint);
+  }
+  const actual = await import("@typespec/versioning");
+  const expected = await import(pathToFileURL(find("@typespec/versioning").entrypoint).href);
+  assert.equal(actual.getAddedOnVersions, expected.getAddedOnVersions);
+  for (const imported of runtime.effectiveDependencies) {
+    assert.equal(imported.version, find(imported.name).version);
+    assert.ok(imported.sourceEntrypoint.startsWith(find(imported.name).originalStoreRoot + path.sep));
+  }
+});
