@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/f6cc3f718c92fd58128257728bffc5a600e5154a/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`AvoidAdditionalProperties / RPC-Policy-V1-05, RPC-Put-V1-23`](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/az-arm.ts#L304-L321).
 - **TypeSpec rule:** [`@azure-tools/typespec-azure-resource-manager/arm-no-record`](https://github.com/Azure/typespec-azure/blob/5c78ca491d810a3fbefbcd8e4fc43b76031c82a4/packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------------------------------------------: | -------------------------: | ------------------: |
-|     1,117 confirmed; 1 pending |                           1,070 | 99.10%-99.20% (predicate-aligned key coverage) |                        374 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------------------------------------------: | -------------------------: | ---------------------------: |
+|     1,117 confirmed; 1 pending |                           1,070 | 99.10%-99.20% (predicate-aligned key coverage) |                        374 |                          500 |
 
 ## Why diagnostic counts differ
 
@@ -115,7 +115,8 @@ retains opposing project differences; cancellation does not prove equivalence.
 ## Notes
 
 - **Count basis:** Swagger keys are `(project, rule, literal JSON path)`, without input-file identity. TypeSpec keys are `(project, retained sourceFile, line, column, rule, message)`; one key can contain several occurrences or semantic owners. Swagger has 1,117 confirmed valid keys, three exempt dependency keys and one policy-pending key. TypeSpec has **1,070 confirmed valid keys, zero validity-pending keys and 795 outside-policy keys**. Equivalent cases separately counts **1,059 shared overlap groups on each side**; its endpoint sets remain distinct.
-- **TypeSpec impact and files:** **374** compiled project identities have configured or captured suppressed target-rule findings, including excluded cases. **4,338** unique `.tsp` files are measured from the frozen project snapshots, not the full installed-library/shared-import closure. [Verified inventory](report-authoring/assessment-20261222/input-files.json.gz).
+- **TypeSpec impact and files:** 374 compiling projects have scoped observed configured or captured suppressed diagnostics; 500 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** `1,108 / 1,118 .. 1,108 / 1,117` gives **99.10%-99.20%** outward-rounded predicate-aligned key coverage. The sole denominator uncertainty is the external pricing exception, not missing technical correspondence.
 - **Difference:** The per-engine valid-key difference is **47-48**, not a count of independent missing defects.
 - **Raw difference:** All observations remain `1,535 - 1,964 = -429`, with directional excesses `+387 - 816` and absolute gap 1,203. The completed original-policy occurrence comparison is `1,535 - 1,127 = 408`; the 837 exclusions include all 12 resolved exclusions from the original pending set. The one external-policy decision and the literal-name predicate are not silently removed from those historical raw totals.
