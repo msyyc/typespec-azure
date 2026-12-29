@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`PathContainsSubscriptionId`](https://github.com/Azure/azure-openapi-validator/blob/18a7944e7fc3155e8ef1498665465ed5f455f54a/docs/path-contains-subscription-id.md).
 - **TypeSpec rules:** [`use-scope-path-standard-name`](https://github.com/Azure/typespec-azure/blob/991c7ec6bd093ab253ab4a4af27e3425525c99d2/packages/typespec-azure-resource-manager/src/rules/use-scope-path-standard-name.ts), subscription predicate.
@@ -12,9 +12,9 @@ Member of the [scope-name assessment](../../migration.md).
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |                               0 | Not applicable |                          0 |                4251 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |                               0 | Not applicable |                          0 |                            0 |
 
 ## Why diagnostic counts differ
 
@@ -64,7 +64,8 @@ not added to production corpus totals.
 ## Notes
 
 - **Count basis:** Zero independently positive subscription contexts and zero raw subscription events in the audited recorded corpus. [Recovery](../../scope-member-recovery.json) attributes all 31 actual raw events to uniquely witnessed resource-group-only operations; hidden suppressions remain outside this capture.
-- **TypeSpec impact and files:** Zero metadata-positive member projects, versus three combined-rule impacted projects. [4,251 snapshot `.tsp` inputs](../../report-recount.json) across all 487 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **TypeSpec impact and files:** 0 compiling projects have scoped observed configured or captured suppressed diagnostics; 0 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4251` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Not applicable: zero valid Swagger denominator. Executed controls do not establish corpus prevalence or recall.
 - **Difference:** Comparable positive contexts `0 - 0 = 0`.
 - **Raw difference:** Recorded member slice `0 - 0 = 0`; no positive corpus recall denominator.
