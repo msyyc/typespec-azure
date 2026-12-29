@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`OperationsAPIImplementation`](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/operations-api-implementation.md).
 - **TypeSpec rules:** [`missing-operations-endpoint`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/operations-interface-missing.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| ------------------------------ | ------------------------------- | ---------- | -------------------------- | ------------------- |
-| 244                            | 250                             | 100%       | 250                        | 4342                |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| ------------------------------ | ------------------------------- | ---------- | -------------------------- | ---------------------------- |
+| 244                            | 250                             | 100%       | 250                        | 250                          |
 
 All 244 valid Swagger absence groups have the same provider-service/version absence and TypeSpec namespace/helper witnesses. TypeSpec independently has 250 valid source-policy groups: 244 corresponding absence groups and six real endpoints that fail its stronger name/list/segment requirement. The percentage concerns the original valid absence denominator only.
 
@@ -59,7 +59,8 @@ SQL's 141 and Network's eighteen sibling-file observations are false positives. 
 ## Notes
 
 - **Population scope:** 490/490 successful ARM source programs; zero metadata failures. Source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source program is not a version projection; selected-version Swagger and source-only findings remain distinct.
-- **TypeSpec impact and files:** 4,342 actual unique spec/shared compiler input files in the complete capture, not 4,338 project-owned snapshot files or diagnostic-bearing files.
+- **TypeSpec impact and files:** 250 compiling projects have scoped observed configured or captured suppressed diagnostics; 250 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Revisions and run policy:** completed historical-216 full-3 supplies these results. Canonical diagnostic multisets reconcile with observational metadata, including configured and suppressed channels. All fifteen package payloads/2,965 members and immutable baseline before/after passed. No production source changed and no Swagger was regenerated.
 - **Recovery:** [https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [complete shared packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); fresh download hash, safe extraction and all 1,637 indexed files/490 project channels passed. Twenty representative downloaded common controls passed; these are saved-packet audits and representative controls, not a regenerated corpus.
 - **Acceptance:** target-rule evidence does not establish default activation, green CI, approval of stronger policy, or migration acceptance.
