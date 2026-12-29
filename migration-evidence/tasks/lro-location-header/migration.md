@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [LroLocationHeader / RPC-Async-V1-07](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L164-L178), [case-insensitive header predicate](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/has-header.ts).
 - **TypeSpec rules:** [lro-location-header](https://github.com/Azure/typespec-azure/blob/903e34ac784620601691e3341ef47d93afded981/packages/typespec-azure-resource-manager/src/rules/lro-location-header.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
-|                            156 |                             166 | 100% (proposed Swagger baseline context recall) |                         48 |               4,342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ---------------------------: |
+|                            156 |                             166 | 100% (proposed Swagger baseline context recall) |                         48 |                          111 |
 
 Each Swagger group is a project/path/method/numeric-202 missing-Location context. Each TypeSpec group is a distinct captured operation target with a bad numeric-202 response variant. Independent header predicates establish validity before pairing. All 166 TypeSpec findings are captured suppressed events; configured zero is not compliance.
 
@@ -69,7 +69,8 @@ _Comparison limits (non-additive):_ source programs are unprojected while Swagge
 ## Notes
 
 - **Count basis:** 156 independent valid original contexts; 166 valid distinct actual operation targets. There are 156 same-check pairs, one selected-route improvement and nine outside-comparison source findings. Grouped keys are not independent-defect counts.
-- **TypeSpec impact and files:** 48 diagnostic-bearing compiling projects out of 490; original projects 47, shared 47, TypeSpec-only Kusto 1. The fifth metric is the **4,342 actual spec-owned compiler-input union**, with node_modules/generated/escaping inputs excluded by the retained inventory. The old **4,338 project-snapshot paths** are a different basis; the net difference is not proof of exactly four new compiler files. [Input inventory](runs/refresh-20261228-pr6485/input-files.json).
+- **TypeSpec impact and files:** 48 compiling projects have scoped observed configured or captured suppressed diagnostics; 111 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline context recall = 156 / (156 + 0) × 100. It uses independent validity and exact check correspondence, not 47/47 project overlap or 166/235 raw totals. No blanket equivalence or migration acceptance is claimed.
 - **Difference:** 156 − 166 = −10 valid grouped source/context findings under the stated different engine populations, not ten Swagger defects.
 - **Raw difference:** 235 − 166 = (91 − 13) + (144 − 153) = +78 − 9 = +69; equivalently 79 repeated observations − 10 additional source events. Swagger-higher excess 78, TypeSpec-higher 9, absolute difference 87; 484/490 equal raw-count projects. [Signed project ledger](runs/refresh-20261228-pr6485/project-accounting.csv).
