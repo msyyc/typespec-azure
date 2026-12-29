@@ -1,5 +1,12 @@
 # Response codes: frozen count and correspondence audit
 
+> **Historical pre-backfill assessment.** The earlier218/full398 observations and
+> unresolved source/package/profile binding below remain historical evidence.
+> The [complete current-source assessment](full-case-assessment.md) supersedes the
+> missing-event and unavailable-filtered-count conclusions with220 scoped checks,
+> 178 exclusions and exact member-scoped signed ledgers. No previously rejected
+> named-cache observation is admitted or relabeled by that completed capture.
+
 ## Difference-group summary
 
 The [retained project table](evidence-details.md#3-full-per-project-scoped-comparison-noerrorcoderesponses--getresponsecodes) records the non-PATCH 251/218 scope and its positive/negative project differences. The later manifest records the full 251/398 rule. Neither provides full per-event TypeSpec targets; they must not be silently conflated.
