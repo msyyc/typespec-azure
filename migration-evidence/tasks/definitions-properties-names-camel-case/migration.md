@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [DefinitionsPropertiesNamesCamelCase](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/definitions-properties-names-camel-case.md).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/casing-style](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/casing-style.ts), only its `ModelProperty` camelCase check.
@@ -11,9 +11,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                             Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------------------------------------------------: | -------------------------: | ------------------: |
-|                            568 |                            3192 | 83.27% (exact frozen-baseline original-finding recall) |                        169 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                             Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------------: | -------------------------: | ---------------------------: |
+|                            568 |                            3192 | 83.27% (exact frozen-baseline original-finding recall) |                        169 |                          313 |
 
 ## Why diagnostic counts differ
 
@@ -66,7 +66,8 @@ The seven-row table's source additions can overlap these unpaired endpoint obser
 ## Notes
 
 - **Count basis:** 568 confirmed original member/check findings. The TypeSpec value is 3192 independently valid source-check groups in its stated policy; different domains do not create an exact defect-count gap.
-- **TypeSpec impact and files:** 169 compiling projects with scoped observed diagnostics, including captured suppressions. 4342 actual unique compiler input paths are provenance, not impacted source-file counts. The distinct project-qualified diagnostic-source files are retained in the numerical summary for the later separate column change.
+- **TypeSpec impact and files:** 169 compiling projects have scoped observed configured or captured suppressed diagnostics; 313 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Exact473/568 =83.27% frozen selected ARM baseline recall for the captured Core ModelProperty camelCase owner. All568 original groups are adjudicated:473 detected and95 required uncovered. This is not whole-policy equivalence.
 - **Difference:** Same Coverage operands: [568 - 3192, 568 - 3192] = [-2624, -2624]. This is valid-group bookkeeping across stated source/original domains, not a missed-defect count.
 - **Raw difference:** 614 - 3192 = -2578; every project and both directions are retained in the [bounded signed ledger](numeric-signed-causes.json). Member slices are identified independently in the [case ledger](numeric-coverage.json).
