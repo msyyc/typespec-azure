@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [XmsEnumValidation / R2018](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/native/legacyRules/XmsEnumValidation.ts).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/no-enum](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-enum.ts) and [@azure-tools/typespec-azure-core/no-closed-literal-union](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-closed-literal-union.ts). Automatic `x-ms-enum` emission is a separate [TypeSpec AutoRest emitter](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-autorest/src/openapi.ts) responsibility, not either lint predicate.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------------------------: | -------------------------: | ------------------: |
-|                              1 |                               0 | 0% (Swagger baseline recall) |                          0 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                   Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------------------------: | -------------------------: | ---------------------------: |
+|                              1 |                               0 | 0% (Swagger baseline recall) |                          0 |                            0 |
 
 This is the extension-presence check, not the unrelated extensible-union design guideline. The lone valid Swagger finding is not detected by either mapped TypeSpec linter. No approved exclusion for constants is evidenced.
 
@@ -62,7 +62,8 @@ _Comparison limit (overlapping, not additional cases):_ the 551 excluded warning
 ## Notes
 
 - **Count basis:** one independently valid, captured Swagger target and no matching TypeSpec check. The exact schema/source witness is `definitions.Availability.properties.status` / `status?: 1`; identity is case-sensitive. The actual retained schema passes `isValidEnum` (`type: number`, enum array) and lacks `x-ms-enum`, independently of its captured message. [Schema recovery](baseline-recovery.json).
-- **TypeSpec impact and files:** zero impacted projects for extension-presence diagnostics. Unfiltered design rules affect 105 projects, including SecurityInsights; these must not replace the scoped metric. The file metric is 4,338 unique spec-owned `.tsp` paths from the same-6eee/490 frozen project snapshots in shared `dataset/_meta.json`; all exist. JSON/assets and unlisted library/shared compiler imports are excluded. This is not exhaustive compiler-input inventory.
+- **TypeSpec impact and files:** 0 compiling projects have scoped observed configured or captured suppressed diagnostics; 0 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline recall `M/(M+S) = 0/(0+1) = 0%`, scoped to the one assessed valid baseline case. It is not a test-case percentage or total-ratio metric.
 - **Difference:** valid same-check groups `1 - 0 = +1`.
 - **Raw difference:** same-check `1 - 0 = +1`; unfiltered design-rule bookkeeping `1 - 551 = -550`, with zero Swagger-higher and 550 TypeSpec-higher project excess, 385 equal projects. The opposing target identities are unrelated, not canceled.
