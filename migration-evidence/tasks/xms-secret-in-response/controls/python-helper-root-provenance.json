@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "scope": "Only explicit input/artifact/output-root parameterization; raw hashes retain original source provenance without publishing original private-root text",
+  "acceptedPrePrivacyHandoffSha256": "15b3e803822d0f76f57252c7af3646cf29c7b21c7eaec9d55618b3d7138f9a8a",
+  "helpers": [
+    {
+      "helper": ".numeric-secret-final-audit.py",
+      "originalRawSha256": "b1e96d60498bf2b2ef17209561db0d2a250facd6eba6873cde5c4edc9efe4b09",
+      "parameterizedSha256": "40233c2c905a47a1c4a47c748849f8b23f69cc71ae6cad9ec4845927efec8b3e",
+      "requiredCLIFlags": [
+        "--artifact-root",
+        "--evidence-root",
+        "--capture-root"
+      ],
+      "privateFallback": false,
+      "predicateAndAggregationLogicChanged": false
+    },
+    {
+      "helper": ".numeric-secret-report-repair.py",
+      "originalRawSha256": "a16c771780ca4c2913b55d5d7dd9b3316af1fcc5c8a65f131114c5f77897cd5e",
+      "parameterizedSha256": "b81f993b4eb731141cd70fd4499f7825f7cd0ded72f4a0e8510bc19da8dab95c",
+      "requiredCLIFlags": [
+        "--artifact-root",
+        "--evidence-root",
+        "--specs-root",
+        "--helper-root"
+      ],
+      "privateFallback": false,
+      "predicateAndAggregationLogicChanged": false
+    }
+  ]
+}

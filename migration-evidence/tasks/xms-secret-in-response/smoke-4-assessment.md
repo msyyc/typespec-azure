@@ -1,5 +1,7 @@
 # Completed smoke-4 secret-property validity
 
+**Current assessment:**[403/417 = 96.64% exact original recall](numeric-coverage.md). Original attribution and validity are complete;14 required original gaps remain. The original raw/suppression tables below keep their own channel/input scopes, not the current scoped source denominator. [Current source/schema examples](current-recovery-examples.md) and [current signed causes](signed-cause-ledger.md) supersede earlier unresolved-attribution conclusions.
+
 ## Historical subset context
 
 This completed two-project subset is retained for exact examples. Whole-population validity, capture/recovery gates and current limits are now stated in [complete-assessment.md](complete-assessment.md). Former full-capture-pending language below is historical, not a current blocker.

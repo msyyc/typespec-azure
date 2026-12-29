@@ -1,5 +1,7 @@
 # Verified response-applicability evidence
 
+**Current assessment:**[403/417 = 96.64% exact original recall](numeric-coverage.md). Original attribution and validity are complete;14 required original gaps remain. The original raw/suppression tables below keep their own channel/input scopes, not the current scoped source denominator. [Current source/schema examples](current-recovery-examples.md) and [current signed causes](signed-cause-ledger.md) supersede earlier unresolved-attribution conclusions.
+
 ## Non-Read secret annotation policy
 
 **Project/event:** `specification/sql/resource-manager/Microsoft.Sql/SQL` / `@azure-tools/typespec-azure-resource-manager/secret-prop:1`. Nine SQL and five SqlVirtualMachine targets comprise all14 known non-Read properties.

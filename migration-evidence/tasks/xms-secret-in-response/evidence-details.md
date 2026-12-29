@@ -1,5 +1,7 @@
 # XMSSecretInResponse migration — Supporting Evidence
 
+**Current assessment:**[403/417 = 96.64% exact original recall](numeric-coverage.md). Original attribution and validity are complete;14 required original gaps remain. The original raw/suppression tables below keep their own channel/input scopes, not the current scoped source denominator. [Current source/schema examples](current-recovery-examples.md) and [current signed causes](signed-cause-ledger.md) supersede earlier unresolved-attribution conclusions.
+
 ## Frozen Run Provenance
 
 | Field                                                 | Value                                                                                                      |
@@ -19,7 +21,7 @@
 | Tooling branch / commit                               | `Azure/typespec-azure:feat/native-coverage-batch-evidence` (`9355a41850`)                                  |
 | Assessed projects                                     | `490 / 490` (`0` unassessed, `0` compile failures)                                                         |
 
-## Quantitative Summary (Suppression-Inclusive)
+## Historical unfiltered Quantitative Summary (all445 captured owner warnings)
 
 | Metric                                       |     Value |
 | -------------------------------------------- | --------: |
@@ -37,7 +39,7 @@
 | Sum of Swagger-higher project excesses       |      1120 |
 | Sum of TypeSpec-higher project excesses      |        69 |
 
-The raw receipt numbers above are unchanged. Current discriminator-aware
+The unfiltered raw receipt numbers above are unchanged and do not use the current431 Read-response denominator. Current raw signed1065 / positive1133 / negative68 / absolute-project1201 arithmetic is in [the current ledger](signed-cause-ledger.md). Current discriminator-aware
 analysis confirms **417 valid Swagger groups**, **53 unreachable** and
 **26 non-read-visible false-positive groups** (79 total), with zero unresolved
 graph edges. The earlier 278-valid/218-FP base-only analysis is superseded: it
@@ -51,7 +53,7 @@ matches, new warnings or rewritten raw observations.
   - Eleven non-output keys are false positives under actual GET/PUT/POST response scope: Automation accessToken/refreshToken (2), AzureResilienceManagement skipToken (1), ResourceChanges/ResourceHistory request options (2), and shared MigrationGuidelineContext.contextKey in six Migrate projects (6). This is retained Swagger exposure evidence, not an invented candidate UsageFlags receipt.
   - Flux **BucketDefinition.accessKey is a valid response property**: GET list -> FluxConfigurationsList.value/items -> FluxConfiguration.properties -> FluxConfigurationProperties.bucket -> BucketDefinition. Its source is string | null, outside the TypeSpec builtin-string predicate; this is one confirmed nullable-output gap.
   - Flux **BucketPatchDefinition.accessKey is input-only**, a false-positive key, not a second output gap.
-  - Thus the current disposition is **12 false-positive keys + one functional-gap key = 13**. All exact one-sided paths and the flux response chain are retained in [recovery](baseline-recovery.json). This conclusion remains separate from unassessed TypeSpec matching in overlapping projects.
+  - Thus the current disposition is **12 false-positive keys + one functional-gap key = 13**. All exact one-sided paths and the flux response chain are retained in [recovery](baseline-recovery.json). This original validity conclusion now participates in the complete403/417 exact recall; all14 required gaps remain in the current ledger.
 - **TypeSpec-only population:** 25 projects contain 36 raw occurrences, not 54 grouped cases. The earlier source ledger describes 54 bare-key occurrences across the corpus (including overlapping projects), for example AIGatewayAlias/AppConfiguration/CognitiveServices. It explains the prefix-predicate difference but does not establish 54 additional valid TypeSpec-only groups.
 
 ### Actual discriminator-subtype witness: DataBox
@@ -88,7 +90,7 @@ this distinction. All 139 newly recognized subtype groups, 1,371 graph relations
 source paths and the DataBox relationship are in [recovery](baseline-recovery.json).
 No Swagger or TypeSpec execution was repeated; original raw hashes stay unchanged.
 
-## Top Project Differences
+## Historical unfiltered Top Project Differences
 
 | Project                                                                                                            | Swagger raw | Swagger paths | TypeSpec configured | TypeSpec suppressed | TypeSpec total | Swagger - TypeSpec |
 | ------------------------------------------------------------------------------------------------------------------ | ----------: | ------------: | ------------------: | ------------------: | -------------: | -----------------: |

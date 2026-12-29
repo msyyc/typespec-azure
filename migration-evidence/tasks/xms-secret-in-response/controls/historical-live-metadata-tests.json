@@ -1,0 +1,78 @@
+{
+  "scope": "Historical tests against full saved indexed metadata; not extracted-packet portability",
+  "independentlyAcceptedCorrections": [
+    "SECRET-R1",
+    "SECRET-R2",
+    "SECRET-R3"
+  ],
+  "historicalReceipt": {
+    "schemaVersion": 1,
+    "status": "passed",
+    "focusedControls": {
+      "newConcreteBranchControls": 7,
+      "existingIdentityControls": 8,
+      "passed": 15,
+      "failed": 0
+    },
+    "existingSourcePathTests": {
+      "passed": 2,
+      "failed": 0
+    },
+    "existingReportValidatorRegressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "currentReportContracts": {
+      "reports": 1,
+      "valid": true
+    },
+    "completeIdentityArithmeticAndLinks": {
+      "schemaVersion": 1,
+      "status": "passed",
+      "originalRaw": 1496,
+      "originalGroups": 496,
+      "originalValid": 417,
+      "matchedOriginalGroups": 403,
+      "requiredGaps": 14,
+      "allConcreteFacts": 1809,
+      "verifiedCapturedEventEdges": 1736,
+      "rejectedSiblingEdges": 11992,
+      "nativeCaptured": 445,
+      "nativeRead": 431,
+      "pairedSource": 338,
+      "sourceOnly": 93,
+      "projects": 490,
+      "relativeLinks": 61,
+      "signedRaw": {
+        "swaggerRaw": 1496,
+        "typeSpecScopedRaw": 431,
+        "signedSwaggerMinusTypeSpec": 1065,
+        "absoluteDifference": 1065,
+        "relativeAbsolutePercent": 71.18983957219251,
+        "relativeDenominator": 1496,
+        "relativeDenominatorBasis": "Swagger count in this exact scope",
+        "swaggerHigherExcess": 1133,
+        "typeSpecHigherExcess": 68,
+        "sumAbsoluteProjectDifferences": 1201,
+        "equalProjects": 409
+      },
+      "originalDenominatorPending": 0,
+      "sourceOnlyPendingSelectorRelationships": 6,
+      "limit": "No global raw-emission bijection or unapproved source-only/visibility policy acceptance."
+    },
+    "executedCommands": [
+      "mise exec -- node .\\.numeric-secret-branch-repair.mjs",
+      "mise exec -- python -X utf8 .\\.numeric-secret-report-repair.py",
+      "mise exec -- python -X utf8 .\\.numeric-secret-final-audit.py",
+      "mise exec -- node --test .\\.numeric-secret-branch-controls.test.mjs .\\.numeric-payload-final-controls.test.mjs",
+      "mise exec -- python -X utf8 supporting-controls\\source-paths.test.py",
+      "mise exec -- python -X utf8 <clean merged skill>\\test_validate_migration_report.py (TEMP/TMP constrained to repository-local scratch)",
+      "mise exec -- python -X utf8 <clean merged skill>\\validate_migration_report.py <Secret migration.md> --check-members"
+    ],
+    "newCorpus": false,
+    "productionChanges": false,
+    "installations": false,
+    "push": false,
+    "emails": false
+  }
+}

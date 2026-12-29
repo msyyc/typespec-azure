@@ -1,36 +1,28 @@
-# Complete source-native assessment: xms-secret-in-response
+# Complete scoped numerical assessment: xms-secret-in-response
 
 ## Gap analysis and decision
 
-**Coverage status:** 431-445 independently valid TypeSpec source-check groups. Exact cross-engine correspondence remains separately scoped.
-
-**Cause and evidence:** The 445 suppressed Property warnings are actual canonical events, not absent checks. Independent actual source Read-response witnesses confirm 431 groups. All 14 remaining targets are now shown to be Create/Update-only (or Create-only) properties in Sql and SqlVirtualMachine; their model Output bit does not make them response-visible. The 14 non-Read properties exactly satisfy the implementation's broader model-Output/string/name predicate, but are outside the original response-only applicability. Whether to retain these as broader annotation policy or tighten the owning rule remains unapproved; they are not missing metadata. Swagger validity is417 with79 false positives (53 unreachable and26 non-read-visible). The advertised DataBoxDiskJobDetails.passkey response chain is retained; arbitrary descendants of an external base are not expanded. The flux nullable-string required-behavior gap remains one confirmed key.
-
-**Analysis and proposed action:** Retain the nullable-string gap and narrower type/wire predicates. Decide the 14 proven write-only properties' annotation-policy scope explicitly; do not turn the model Output flag into property-level response reachability or port Swagger definition-selector false positives.
+**Coverage status:**403/417 = 96.64% exact frozen-baseline original-finding recall;431 independently valid scoped source-check groups.
+**Cause and evidence:**Original validity/identity is complete. The [current numerical ledger](numeric-coverage.md) supplies exact per-member targets, source/selected relationships, required gaps and distinct source-only limits.
+**Analysis and proposed action:**Retain all14 required nullable/scalar/declaring-model Output gaps. Keep14 write-only warnings outside response scope; do not approve broader annotation policy or infer response reachability from a model Output bit.
 
 ## Complete scoped counts
 
-- Swagger raw1496; TypeSpec original-check raw445; configured0; suppressed445; excluded0.
-
-- Valid source bounds[431, 445]; observed source/site summaries445; pending-only summaries14.
-
-- Retain all source event targets, callback owners, same-location semantic instances and source/selected program contexts. Do not deduplicate distinct requests, member predicates or message families.
+- Original raw1496; scoped TypeSpec raw431; unfiltered captured owner raw445.
+- Original valid417; detected403; original pending0; required original gaps14.
+- Source-only scoped targets93; exact per-target policy/selector/version limits retained. No distinct callback/check/source target is discarded.
 
 ## Differing projects
 
-The [bounded signed cause ledger](signed-cause-ledger.md) explains every one of the81 differing projects, preserving both raw linter totals, original member/path/exact-message signatures, source-check families, demonstrated signature repetition, independent false positives, explicit policy/scope targets and the exact remaining source-to-selected-wire identity. Its [machine-readable two-sided inventory](signed-cause-ledger.json) preserves every original occurrence and TypeSpec event; no normalized totals become exact matches.
+The [current signed ledger](signed-cause-ledger.md) preserves every differing project and both directions. [Historical signed observations](historical-signed-cause-ledger.md) retain pre-attribution raw/semantic/suppression explanations under their original scope.
 
 ## Exact source-check groups
 
-The [full semantic case ledger](complete-cases.json) retains every target Type/AST identity, actual callback owner, distinct message/check, receiving model/generic/sourceProperty context, source/selected HTTP witness and suppression channel. Raw source-site ambiguity remains bounded; no distinct check is discarded.
+[The complete case ledger](complete-cases.json) retains actual Type/AST targets, callbacks, receiving/concrete generic owners, sourceProperty ancestry, selected contexts and original channels.
 
 ## Representative retained source and schema causes
 
-The [completed historical Advisor/Network smoke examples](smoke-4-assessment.md) retain pinned source/schema excerpts and document owners. They are a two-project subset, not the current full-population result or a pending execution gate. Whole-population source validity and all public capture/recovery gates are now complete; only listed semantic/policy/instance limits remain.
-
-[Verified new source/metadata/schema mechanisms and explicit decisions](review-examples.md).
-
-**SQL example:**800/15,+785;30 signatures,22 independently confirmed Swagger false positives and9 non-Read policy targets. `770+22−9+(8−6)=785`. All original keys, raw inputs and distinct TypeSpec checks remain in the signed ledger.
+[Current recovery examples](current-recovery-examples.md) preserve the newly resolved field/operation identities. [Historical smoke examples](smoke-4-assessment.md) remain their original two-project subset, not a pending execution gate.
 
 ## Final evidence and unresolved decisions
 
@@ -38,5 +30,9 @@ The [completed historical Advisor/Network smoke examples](smoke-4-assessment.md)
 - **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-native capture is not a projected same-version proof.
 - **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file native audit passed; 66 compatible controls passed.
 - **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-native asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
-- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
+- **Attribution and policy:**Exact original recall is complete. Source-only policy/selector limits remain independently scoped; no global raw-emission bijection or migration acceptance is claimed.
 - **Detailed evidence:** [complete whole-population assessment](complete-assessment.md), [case/signed-count ledger](complete-cases.json) and retained original [evidence details](evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
+
+## Concrete branch identity repair
+
+**Concrete identity repair:**The corrected [concrete-branch ledger](secret-concrete-branch-repair.json) independently retains403 matched original checks and rejects11992 unsupported pooled event edges. The recomputed numerator is403, not an assumed preservation of the withdrawn claim. AmazonMWS property3458/event68 is paired; AzureStorage property3397/event7 cannot cover it. Telephony uses actual unmarked property2769 at models.tsp2419; already-secret DirectLineSpeech property2759 is rejected. Explicit @doc and globally scoped @clientName preserve documented concrete declarations; projected namespace object IDs are not AST identities. The recomputed source partition is338 paired and93 unpaired (78 bare-keyword,9 public-substring and6 explicitly pending selector/version relationships). Actual selected/source project, API version, response status, Read payload, original declaring schema, concrete property/model AST/file and advertised branch identity are jointly required. Names, counts and a same-path root alone cannot establish coverage. All14 required gaps remain unapproved for retirement; [corrected pinned examples](current-recovery-examples.md) and [same-scope signed causes](signed-cause-ledger.md) retain the evidence.
