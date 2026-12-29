@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [DescriptionMustNotBeNodeName / R3011](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/native/legacyRules/DescriptionMustNotBeNodeName.ts).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/documentation-required](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/require-docs.ts), only `uninformative`. See the [main report](../../migration.md) and [member matrix](../../refresh-assessment.md#owner-and-control-matrix).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
-|                           7841 |                            8351 | 99.99% (same-check grouped-case recall) |                        149 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ---------------------------: |
+|                           7841 |                            8351 | 99.99% (same-check grouped-case recall) |                        149 |                          142 |
 
 Only actual uninformative name-quality callbacks contribute these 8351 source/check groups. Missing-doc and explicit-blank checks belong to other slices.
 
@@ -63,7 +63,8 @@ Known source/retained-schema differences are in [reviewed source/schema cases](.
 ## Notes
 
 - **Count basis:** 7841 independently valid original rule/project/JSON-path groups and 8351 independently valid TypeSpec project/check/source-location groups; 88500/8355 scoped raw diagnostics. These are different endpoint domains, not a defect-count ratio.
-- **TypeSpec impact and files:** 149 compiling projects have scoped configured or captured suppressed findings. The unchanged Coverage file value 4342 is the frozen full-population compiler-input union. [Queued impacted-source inventory](../../numeric-resolution/impacted-source-files.json) records 196 project-qualified diagnostic source paths for this report; it is not silently substituted for 4342.
+- **TypeSpec impact and files:** 149 compiling projects have scoped observed configured or captured suppressed diagnostics; 142 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** 99.99% (same-check grouped-case recall). Exact same-check recall is 7840/7841. All original groups have a completed same-check decision: 7840 matched and one confirmed library-filtered retention miss. No original correspondence is pending. This is not 9648/7841, a project-overlap score, or function-level coverage; stronger source-policy decisions remain separate.
 - **Difference:** 7841 - 8351 = -510; same Coverage operands, with their distinct grouping domains retained.
 - **Raw difference:** 88500 - 8355 = 80145; [complete signed causal/member accounting](../../documentation-causes.md) separates repetition, still-unpaired name checks, default parameter checks and explicit blanks.

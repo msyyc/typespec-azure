@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [DescriptiveDescriptionRequired](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-common.ts#L398-L409).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/documentation-required](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/require-docs.ts), only `empty`. See the [main report](../../migration.md).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |                              10 | Not applicable |                          4 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |                              10 | Not applicable |                          4 |                            9 |
 
 Ten explicit-blank source/check groups produce 32 captured-suppressed events. Four have exact empty emitted counterparts; six have different retained documentation or source-only augmentation.
 
@@ -62,7 +62,8 @@ Known source/retained-schema differences are in [reviewed source/schema cases](.
 ## Notes
 
 - **Count basis:** 0 independently valid original rule/project/JSON-path groups and 10 independently valid TypeSpec project/check/source-location groups; 0/32 scoped raw diagnostics. These are different endpoint domains, not a defect-count ratio.
-- **TypeSpec impact and files:** 4 compiling projects have scoped configured or captured suppressed findings. The unchanged Coverage file value 4342 is the frozen full-population compiler-input union. [Queued impacted-source inventory](../../numeric-resolution/impacted-source-files.json) records 9 project-qualified diagnostic source paths for this report; it is not silently substituted for 4342.
+- **TypeSpec impact and files:** 4 compiling projects have scoped observed configured or captured suppressed diagnostics; 9 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Not applicable. There are zero independently valid original findings under this member's actual configured Swagger predicate. No recall percentage exists; controls and additional source checks do not change that denominator.
 - **Difference:** 0 - 10 = -10; same Coverage operands, with their distinct grouping domains retained.
 - **Raw difference:** 0 - 32 = -32; [complete signed causal/member accounting](../../documentation-causes.md) separates repetition, still-unpaired name checks, default parameter checks and explicit blanks.

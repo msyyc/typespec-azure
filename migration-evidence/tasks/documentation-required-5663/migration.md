@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ParameterDescriptionRequired](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-common.ts#L410-L423), [DescriptionMustNotBeNodeName / R3011](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/native/legacyRules/DescriptionMustNotBeNodeName.ts), and [DescriptiveDescriptionRequired](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-common.ts#L398-L409).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/documentation-required](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/require-docs.ts). Each member has a different check slice; missing-doc model/enum/union/operation checks must not inflate parameter coverage.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
-|                           7841 |                            9648 | 99.99% (same-check grouped-case recall) |                        171 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ---------------------------: |
+|                           7841 |                            9648 | 99.99% (same-check grouped-case recall) |                        171 |                          247 |
 
 The main union contains 8351 uninformative, ten blank and 1287 default-parameter source/check groups. Three blank parameter groups overlap members and count once.
 
@@ -70,7 +70,8 @@ Known source/retained-schema differences are in [reviewed source/schema cases](r
 - **Public metadata packet — published and freshly recovered:** the coordinator published [portable-documentation-metadata-v2.zip](https://github.com/msyyc/typespec-azure/releases/download/migration-numeric-doc-metadata-20261229/portable-documentation-metadata-v2.zip) under the [immutable release](https://github.com/msyyc/typespec-azure/releases/tag/migration-numeric-doc-metadata-20261229). Fresh download verified ZIP SHA-256 `5cbf6aa8184af4b097fa3450996d36fd33acdce2c571a7e30d0569a09a146e8d`, 64550906 bytes, all 1883 indexed file hashes and 1884 extracted entries. The fresh Python-only saved-data audit passed with no compilation. [Publication and fresh-recovery receipts](numeric-resolution/public-metadata-recovery.json) retain the coordinator's evidence; numeric cases, the published ZIP and original metadata are unchanged.
 - **DataFactory producer provenance:** the earlier 79-case preflight remains historical because its original collector SHA was not recorded. A separately authorized [current producer control](numeric-resolution/datafactory-provenance-control/provenance.md) used the frozen collector SHA `ee301c94cea876ede0bc5037565b4a84e5d15301a8721538feaa382329cf0666`, matched the original 16-rule 443 configured/382 suppressed diagnostics before metadata derivation, and reproduced all 79 case-relevant source/selected-namespace/name/enum facts with zero differences. Sources, package peers and numeric case decisions are unchanged; this is not a retry or relabeling of the old producer.
 - **Count basis:** 7841 independently valid original rule/project/JSON-path groups and 9648 independently valid TypeSpec project/check/source-location groups; 88500/9792 scoped raw diagnostics. These are different endpoint domains, not a defect-count ratio.
-- **TypeSpec impact and files:** 171 compiling projects have scoped configured or captured suppressed findings. The unchanged Coverage file value 4342 is the frozen full-population compiler-input union. [Queued impacted-source inventory](numeric-resolution/impacted-source-files.json) records 301 project-qualified diagnostic source paths for this report; it is not silently substituted for 4342.
+- **TypeSpec impact and files:** 171 compiling projects have scoped observed configured or captured suppressed diagnostics; 247 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** 99.99% (same-check grouped-case recall). Exact same-check recall is 7840/7841. All original groups have a completed same-check decision: 7840 matched and one confirmed library-filtered retention miss. No original correspondence is pending. This is not 9648/7841, a project-overlap score, or function-level coverage; stronger source-policy decisions remain separate.
 - **Difference:** 7841 - 9648 = -1807; same Coverage operands, with their distinct grouping domains retained.
 - **Raw difference:** 88500 - 9792 = 78708; [complete signed causal/member accounting](documentation-causes.md) separates repetition, still-unpaired name checks, default parameter checks and explicit blanks.

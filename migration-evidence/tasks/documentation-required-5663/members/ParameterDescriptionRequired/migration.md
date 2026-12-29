@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ParameterDescriptionRequired](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-common.ts#L410-L423).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-core/documentation-required](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/require-docs.ts), operation-parameter `default`/`empty` checks only. [Main report](../../migration.md), [name member](../DescriptionMustNotBeNodeName/migration.md), and [blank member](../DescriptiveDescriptionRequired/migration.md) retain shared warnings once in the combined group.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |                            1290 | Not applicable |                         47 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |                            1290 | Not applicable |                         47 |                          106 |
 
 Eligible missing or explicitly blank operation.parameters checks contribute 1287 default groups and three blank groups. The eight uninformative parameter events belong only to the name member.
 
@@ -62,7 +62,8 @@ Known source/retained-schema differences are in [reviewed source/schema cases](.
 ## Notes
 
 - **Count basis:** 0 independently valid original rule/project/JSON-path groups and 1290 independently valid TypeSpec project/check/source-location groups; 0/1427 scoped raw diagnostics. These are different endpoint domains, not a defect-count ratio.
-- **TypeSpec impact and files:** 47 compiling projects have scoped configured or captured suppressed findings. The unchanged Coverage file value 4342 is the frozen full-population compiler-input union. [Queued impacted-source inventory](../../numeric-resolution/impacted-source-files.json) records 106 project-qualified diagnostic source paths for this report; it is not silently substituted for 4342.
+- **TypeSpec impact and files:** 47 compiling projects have scoped observed configured or captured suppressed diagnostics; 106 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Not applicable. There are zero independently valid original findings under this member's actual configured Swagger predicate. No recall percentage exists; controls and additional source checks do not change that denominator.
 - **Difference:** 0 - 1290 = -1290; same Coverage operands, with their distinct grouping domains retained.
 - **Raw difference:** 0 - 1427 = -1427; [complete signed causal/member accounting](../../documentation-causes.md) separates repetition, still-unpaired name checks, default parameter checks and explicit blanks.
