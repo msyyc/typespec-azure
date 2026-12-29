@@ -19,17 +19,18 @@ Member of the [scope-name assessment](../../migration.md).
 ## Why diagnostic counts differ
 
 The metadata audit finds zero positive subscription operation/member contexts.
-That semantic result does not manufacture a raw per-member diagnostic total.
+Exact single-member recovery also attributes every actual raw event to the
+resource-group predicate; no raw subscription event remains.
 
-| Comparison                       | Swagger |     TypeSpec | Explanation                                                                                                                                        |
-| -------------------------------- | ------: | -----------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |       0 |            0 | Empty positive context sets; no corpus recall denominator.                                                                                         |
-| Swagger False positives          |       0 |            - | No observed member finding.                                                                                                                        |
-| TypeSpec False Positives         |       - |            0 | No positive subscription context.                                                                                                                  |
-| Functional issues                |       0 |            0 | No corpus-positive required mismatch.                                                                                                              |
-| TypeSpec Improvements            |       - |            0 | No additional subscription context.                                                                                                                |
-| Grouped cases (all observations) |       0 |            0 | Exact predicate-based metadata association, not raw message attribution.                                                                           |
-| Raw diagnostics                  |       0 | Not assessed | Raw TypeSpec per-member attribution absent; combined rule's 31 warnings must not be called 31 subscription findings or silently allocated as zero. |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                                                   |
+| -------------------------------- | ------: | -------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       0 |        0 | Empty positive context sets; no corpus recall denominator.                                                                                                                                                                    |
+| Swagger False positives          |       0 |        - | No observed member finding.                                                                                                                                                                                                   |
+| TypeSpec False Positives         |       - |        0 | No positive subscription context.                                                                                                                                                                                             |
+| Functional issues                |       0 |        0 | No corpus-positive required mismatch.                                                                                                                                                                                         |
+| TypeSpec Improvements            |       - |        0 | No additional subscription context.                                                                                                                                                                                           |
+| Grouped cases (all observations) |       0 |        0 | Exact predicate-based metadata association, not raw message attribution.                                                                                                                                                      |
+| Raw diagnostics                  |       0 |        0 | All 31 combined-rule raw events have unique source operations with only the resource-group predicate and identical selected-version counterparts. This is a complete recorded raw slice, not zero inferred from equal totals. |
 
 Matching grouped totals do not imply raw diagnostics pair or establish recall
 for a member without positive baseline cases.
@@ -62,12 +63,12 @@ not added to production corpus totals.
 
 ## Notes
 
-- **Count basis:** Zero independently positive subscription contexts in the audited corpus; raw TypeSpec attribution remains unassessed.
+- **Count basis:** Zero independently positive subscription contexts and zero raw subscription events in the audited recorded corpus. [Recovery](../../scope-member-recovery.json) attributes all 31 actual raw events to uniquely witnessed resource-group-only operations; hidden suppressions remain outside this capture.
 - **TypeSpec impact and files:** Zero metadata-positive member projects, versus three combined-rule impacted projects. [4,251 snapshot `.tsp` inputs](../../report-recount.json) across all 487 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
 - **Percentage:** Not applicable: zero valid Swagger denominator. Executed controls do not establish corpus prevalence or recall.
 - **Difference:** Comparable positive contexts `0 - 0 = 0`.
-- **Raw difference:** Not assessed because the TypeSpec raw member slice is not recorded.
+- **Raw difference:** Recorded member slice `0 - 0 = 0`; no positive corpus recall denominator.
 - **Population scope:** Same 487-project production source/selected-version scope as the group.
 - **Revisions and run policy:** Same recorded capture working tree, artifact/core closure and published source as the group; no hidden-warning capture or new run.
-- **Validation:** Historical canonical and injected discriminating controls retained. Source/tests and metadata reviewed; not rerun.
+- **Validation:** Historical canonical and injected discriminating controls retained. Dependency-free recovery replays the retained subscription-only and group-only controls and rejects raw allocation of the both-check control. No compilation was rerun.
 - **Evidence:** [Group normalization, source identity and original receipts](../../migration.md#notes); no blanket equivalence or migration acceptance.

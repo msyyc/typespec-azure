@@ -21,15 +21,15 @@ Member of the [scope-name assessment](../../migration.md).
 The common operation/member context uses exact project, path and eligible method,
 not diagnostic-message attribution.
 
-| Comparison                       | Swagger |     TypeSpec | Explanation                                                                                                                        |
-| -------------------------------- | ------: | -----------: | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |      31 |           31 | All positive source and selected-version metadata contexts belong to this predicate.                                               |
-| Swagger False positives          |       0 |            - | Reference repetition retains genuine bad path names.                                                                               |
-| TypeSpec False Positives         |       - |            0 | Source predicate witnesses confirm all comparable contexts.                                                                        |
-| Functional issues                |       0 |            0 | No required naming mismatch in audited contexts.                                                                                   |
-| TypeSpec Improvements            |       - |            0 | Method expansion is count granularity, not added checks.                                                                           |
-| Grouped cases (all observations) |      31 |           31 | 15 Swagger path keys expand to 31 verified eligible operation contexts.                                                            |
-| Raw diagnostics                  |      43 | Not assessed | Raw TypeSpec per-member attribution is not recorded; combined rule has 31. Semantic context association is established separately. |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                       |
+| -------------------------------- | ------: | -------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |      31 |       31 | All positive source and selected-version metadata contexts belong to this predicate.                                                                                              |
+| Swagger False positives          |       0 |        - | Reference repetition retains genuine bad path names.                                                                                                                              |
+| TypeSpec False Positives         |       - |        0 | Source predicate witnesses confirm all comparable contexts.                                                                                                                       |
+| Functional issues                |       0 |        0 | No required naming mismatch in audited contexts.                                                                                                                                  |
+| TypeSpec Improvements            |       - |        0 | Method expansion is count granularity, not added checks.                                                                                                                          |
+| Grouped cases (all observations) |      31 |       31 | 15 Swagger path keys expand to 31 verified eligible operation contexts.                                                                                                           |
+| Raw diagnostics                  |      43 |       31 | Each raw event has a unique source operation, one violating resource-group predicate and an identical selected-version counterpart; no message parsing or multi-check allocation. |
 
 Matching grouped totals do not imply raw diagnostics pair or establish parity
 outside the exact operation/member and version scope.
@@ -62,12 +62,12 @@ These are the [group's two count-only mechanisms](../../migration.md#one-sided-c
 
 ## Notes
 
-- **Count basis:** 31 independently valid and matched operation/member contexts; raw attribution remains unassessed.
+- **Count basis:** 31 independently valid and matched operation/member contexts. [Exact single-member recovery](../../scope-member-recovery.json) additionally attributes all 31 raw events to this predicate, preserving their actual source operation and selected path/method/version.
 - **TypeSpec impact and files:** Three metadata-confirmed impacted projects; [4,251 snapshot `.tsp` inputs](../../report-recount.json) across all 487 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
 - **Percentage:** Proposed scoped context recall `31 / (31 + 0) = 100%`.
 - **Difference:** Valid contexts `31 - 31 = 0`.
-- **Raw difference:** Not assessed per member; combined `43 - 31 = +12` is kept in the group, not assigned by messages.
+- **Raw difference:** `43 - 31 = +12 = +27 - 15`, under the recorded configured corpus scope. This is raw occurrence multiplicity, not 12 missing checks.
 - **Population scope:** Same 487-project production source/selected-version scope as the group; no failed projects.
 - **Revisions and run policy:** Same frozen working-tree/artifact/core identity and published source as the group; no exhaustive suppression capture or later-head relabeling.
-- **Validation:** Historical violating/compliant/template/serialized-name controls and review receipts retained; source/tests and positive metadata inspected, not rerun.
+- **Validation:** Historical violating/compliant/template/serialized-name controls and review receipts retained. Dependency-free recovery checks each source/selected/raw relation and retained single-member controls, while rejecting the ambiguous both-check raw control. No compilation was rerun.
 - **Evidence:** [Group receipts and exact source hash](../../migration.md#notes); all original member links and independent context normalization are retained.

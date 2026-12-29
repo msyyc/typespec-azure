@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "evidenceHead": "9f7cbd7a848b1c9034c0609e9cfafa2234139b6e",
+  "newCompilation": false,
+  "source": "991c7ec6bd093ab253ab4a4af27e3425525c99d2",
+  "ruleSourceBlob": "read directly at source; exact full-path lowercased predicates",
+  "basis": "Each retained raw event has a unique semantic operation witness; that operation has exactly one violating member predicate and one identical selected-version counterpart. No message parsing, name matching, raw-total inference or multi-check allocation.",
+  "rawAttributed": {
+    "PathContainsResourceGroup": 31,
+    "PathContainsSubscriptionId": 0
+  },
+  "projects": 3,
+  "controls": [
+    {
+      "name": "group-only",
+      "result": "passed",
+      "member": "PathContainsResourceGroup"
+    },
+    {
+      "name": "subscription-only",
+      "result": "passed",
+      "member": "PathContainsSubscriptionId"
+    },
+    {
+      "name": "both",
+      "result": "passed: ambiguous allocation rejected"
+    }
+  ],
+  "inputHashes": [
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/controls/group-only/output.json",
+      "sha256": "becf5647a2b2b541817267d8e37b756ea802dc1a5993f60b0a6afd81e12cc8fa"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/control-group-only.operations.json",
+      "sha256": "5c0fbc49ba1c41f432ad9318ad8e1f2cd7e29ee9f85ce40faf7e6f495378dba6"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/controls/subscription-only/output.json",
+      "sha256": "d016f8b04f606841f7b5b82a18ad86f4e9996b453b0498c1b7527d518e874ac4"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/control-subscription-only.operations.json",
+      "sha256": "48ebcd0b1edc246833947c68da6e2765d32cfe05bca10d5a58730175544376c9"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/controls/both/output.json",
+      "sha256": "dc018b0be53920ceb23db542933f443362e0195c99668086fc181b5097f83fb9"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/control-both.operations.json",
+      "sha256": "50e940a1ae3af22dd4bb518af4de7d3dbe975f8bf18a1f1fb33cb58acc4bdf10"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/native-results/native-0.json",
+      "sha256": "33df577b4e6ff1b72057270ca5518b630592bdbe26407fc08c0941accfc5c57d"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/project-0.operations.json",
+      "sha256": "801361f4d4f4f4e15348917b6f7d376e0b2cfcfd5f84ce7a233701cfb4407c0f"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/native-results/native-214.json",
+      "sha256": "9bd5de0e30e217b16d3941542a6e4d8b1e2fa5519393962287d55f79920e6bcb"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/project-214.operations.json",
+      "sha256": "648eecb6b50dfb7e386814975851445dba78eb27905ae285d45060d4f1becd40"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/native-results/native-354.json",
+      "sha256": "357c4d56eadc3936c76824e904a47e08f3ea6ce1b2ff71b65dd5c2dda73bd3d4"
+    },
+    {
+      "gitPath": "migration-evidence/tasks/path-resource-group-20261027-132556/runs/combined-native-20261029-cycle0/operation-member-audit/project-354.operations.json",
+      "sha256": "189345de9f71ca039d6da207fbced33b56fd774e9967a789f4fd5df06ad37f03"
+    }
+  ],
+  "ledger": [
+    {
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "apiVersion": "2026-08-01-preview",
+      "operation": "Microsoft.Advisor.ConfigurationsOperationGroup.listByResourceGroup",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroup}/providers/Microsoft.Advisor/configurations",
+      "verb": "get",
+      "sourceFile": "routes.tsp",
+      "line": 64,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "apiVersion": "2026-08-01-preview",
+      "operation": "Microsoft.Advisor.ConfigurationsOperationGroup.createInResourceGroup",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroup}/providers/Microsoft.Advisor/configurations/{configurationName}",
+      "verb": "put",
+      "sourceFile": "routes.tsp",
+      "line": 82,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}",
+      "verb": "get",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 86,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.createOrUpdate",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}",
+      "verb": "put",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 96,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.update",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}",
+      "verb": "patch",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 116,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.delete",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}",
+      "verb": "delete",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 129,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.listByResourceGroup",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services",
+      "verb": "get",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 151,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.DataMigrationServices.listSkus",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/skus",
+      "verb": "get",
+      "sourceFile": "DataMigrationService.tsp",
+      "line": 220,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectTasks.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "verb": "get",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 79,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectTasks.createOrUpdate",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "verb": "put",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 97,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectTasks.update",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "verb": "patch",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 107,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectTasks.delete",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks/{taskName}",
+      "verb": "delete",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 119,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectTasks.list",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/tasks",
+      "verb": "get",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 137,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ServiceTasks.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "verb": "get",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 214,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ServiceTasks.createOrUpdate",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "verb": "put",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 232,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ServiceTasks.update",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "verb": "patch",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 242,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ServiceTasks.delete",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks/{taskName}",
+      "verb": "delete",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 254,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ServiceTasks.list",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/serviceTasks",
+      "verb": "get",
+      "sourceFile": "ProjectTask.tsp",
+      "line": 272,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.Projects.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}",
+      "verb": "get",
+      "sourceFile": "Project.tsp",
+      "line": 81,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.Projects.createOrUpdate",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}",
+      "verb": "put",
+      "sourceFile": "Project.tsp",
+      "line": 90,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.Projects.update",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}",
+      "verb": "patch",
+      "sourceFile": "Project.tsp",
+      "line": 100,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.Projects.delete",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}",
+      "verb": "delete",
+      "sourceFile": "Project.tsp",
+      "line": 109,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.Projects.list",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects",
+      "verb": "get",
+      "sourceFile": "Project.tsp",
+      "line": 127,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectFiles.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/files/{fileName}",
+      "verb": "get",
+      "sourceFile": "ProjectFile.tsp",
+      "line": 78,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectFiles.createOrUpdate",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/files/{fileName}",
+      "verb": "put",
+      "sourceFile": "ProjectFile.tsp",
+      "line": 87,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectFiles.update",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/files/{fileName}",
+      "verb": "patch",
+      "sourceFile": "ProjectFile.tsp",
+      "line": 97,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectFiles.delete",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/files/{fileName}",
+      "verb": "delete",
+      "sourceFile": "ProjectFile.tsp",
+      "line": 109,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration",
+      "apiVersion": "2025-09-01-preview",
+      "operation": "Microsoft.DataMigration.ProjectFiles.list",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/Microsoft.DataMigration/services/{serviceName}/projects/{projectName}/files",
+      "verb": "get",
+      "sourceFile": "ProjectFile.tsp",
+      "line": 118,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "operation": "Microsoft.Network.SwapResources.get",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/microsoft.Compute/cloudServices/{resourceName}/providers/Microsoft.Network/cloudServiceSlots/{singletonResource}",
+      "verb": "get",
+      "sourceFile": "SwapResource.tsp",
+      "line": 121,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "operation": "Microsoft.Network.SwapResources.create",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/microsoft.Compute/cloudServices/{resourceName}/providers/Microsoft.Network/cloudServiceSlots/{singletonResource}",
+      "verb": "put",
+      "sourceFile": "SwapResource.tsp",
+      "line": 129,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "operation": "Microsoft.Network.SwapResources.list",
+      "path": "/subscriptions/{subscriptionId}/resourceGroups/{groupName}/providers/microsoft.Compute/cloudServices/{resourceName}/providers/Microsoft.Network/cloudServiceSlots",
+      "verb": "get",
+      "sourceFile": "SwapResource.tsp",
+      "line": 146,
+      "column": 3,
+      "member": "PathContainsResourceGroup",
+      "rawOccurrences": 1
+    }
+  ],
+  "limit": "Configured recorded corpus only. Does not supply exhaustive hidden suppression counts, a new head run, or a general multi-check raw allocator."
+}

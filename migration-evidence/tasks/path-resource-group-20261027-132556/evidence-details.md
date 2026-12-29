@@ -58,6 +58,15 @@ separate [operation-unit report](receipts/step8-operation-comparison-full.json)
 preserves each project's raw counts, signed/absolute/relative gaps, and exact
 method-unit comparison.
 
+The current combined member reports also use [single-member raw recovery](scope-member-recovery.json).
+Every recorded positive raw event has exactly one source operation, one violating
+resource-group predicate and an identical selected-version counterpart. This
+attributes 31 raw events to resource-group checks and zero to subscription
+checks without message parsing. Retained group-only/subscription-only controls
+pass the recovery; the both-check control is rejected as ambiguous. This does
+not change historical raw observations, expand suppression coverage or create
+a general same-location member allocator.
+
 Normalization is specific to this one rule:
 
 1. Retain all 43 [original observations](receipts/step6-swagger-member-observations.json).
