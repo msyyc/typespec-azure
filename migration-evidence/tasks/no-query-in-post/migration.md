@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ParametersInPost](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/functions/parameters-in-post.ts).
 - **TypeSpec rules:** [no-query-in-post](https://github.com/Azure/typespec-azure/blob/620c969016b6b053e399266f6ccdb6d8b31e674d/packages/typespec-azure-resource-manager/src/rules/no-query-in-post.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
-|                            474 |                             474 | 100% (proposed Swagger baseline recall) |                         34 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ---------------------------: |
+|                            474 |                             474 | 100% (proposed Swagger baseline recall) |                         34 |                           63 |
 
 These are actual invalid POST/query declaration contexts, not a ratio of diagnostic totals. All TypeSpec observations are captured suppressed findings; configured warnings alone would misleadingly show zero.
 
@@ -65,7 +65,8 @@ _Comparison limit (non-additive):_ TypeSpec checks an unprojected source program
 ## Notes
 
 - **Count basis:** each actual invalid POST/query declaration at an eligible endpoint is counted once. Validity follows independently from the original function and actual query declarations; matching additionally binds document/version, path, verb and source target.
-- **TypeSpec impact and files:** 34 compiling projects emit target diagnostics out of 490 assessed. Saved metadata identifies 63 diagnostic-source project/file pairs, a separate subset. The shared baseline `_meta.json` inventory supplies 4,338 unique project-source snapshot `.tsp` paths across all 490 inputs. Shared imports count only if present in snapshots; installed/generated libraries are excluded. This is not an exhaustive compiler-import closure.
+- **TypeSpec impact and files:** 34 compiling projects have scoped observed configured or captured suppressed diagnostics; 63 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline recall = 474 / (474 + 0) × 100 for the evidenced POST/query comparison, including captured suppressed findings.
 - **Difference:** 474 − 474 = 0 independently valid grouped findings.
 - **Raw difference:** 726 − 474 = (286 − 34) + (440 − 440) = +252; Swagger-higher excess 252, TypeSpec-higher 0, absolute difference 252; [complete 490-project accounting](analysis/query-correspondence.json).
