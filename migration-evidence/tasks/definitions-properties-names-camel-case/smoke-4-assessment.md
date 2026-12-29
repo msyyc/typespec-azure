@@ -1,5 +1,7 @@
 # Completed smoke-4 property validity
 
+**Current numerical assessment:** The [exact case ledger and numerical coverage](numeric-coverage.md) supersedes this appendix's former unassessed correspondence conclusion: 473/568 = 83.27% exact frozen-baseline original-finding recall. Original source/schema, suppression and historical observations below retain their own scope. This is not whole-policy parity; the current case ledger names every remaining gap and decision.
+
 ## Historical subset context
 
 This completed two-project subset is retained for exact examples. Whole-population validity, capture/recovery gates and current limits are now stated in [complete-assessment.md](complete-assessment.md). Former full-capture-pending language below is historical, not a current blocker.

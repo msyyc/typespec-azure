@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "examples": [
+    {
+      "cause": "underscore",
+      "project": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+      "schemaPointer": [
+        "definitions",
+        "CassandraKeyspaceGetPropertiesResource",
+        "properties",
+        "_rid"
+      ],
+      "swaggerFile": "projects/specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB/swagger/stable/2026-07-15/openapi.json",
+      "schema": {
+        "type": "string",
+        "description": "A system generated property. A unique identifier.",
+        "readOnly": true
+      },
+      "sourceFile": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB/models.tsp",
+      "sourceSha256": "be3ab852112f3af093745605139b587baa8afdd1b7ca42c2e28e95f6ecfc3fb6",
+      "sourceLines": [
+        3702,
+        3707
+      ],
+      "sourceExcerpt": "   * A system generated property. A unique identifier.\n   */\n  @visibility(Lifecycle.Read)\n  _rid?: string;\n\n  /**"
+    },
+    {
+      "cause": "encoded-wire",
+      "project": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices",
+      "schemaPointer": [
+        "definitions",
+        "RaiAcsToolDefinition",
+        "properties",
+        "security_labels"
+      ],
+      "swaggerFile": "projects/specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/swagger/preview/2026-11-15-preview/cognitiveservices.json",
+      "schema": {
+        "type": "array",
+        "description": "Labels describing the sink or capability.",
+        "items": {
+          "type": "string"
+        },
+        "x-ms-client-name": "securityLabels"
+      },
+      "sourceFile": "specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/models.tsp",
+      "sourceSha256": "1a2045bf0c169c126f49e1a85a9709da615023947cc11714c8d91b849c8f58af",
+      "sourceLines": [
+        721,
+        726
+      ],
+      "sourceExcerpt": "\n  /** Labels describing the sink or capability. */\n  @encodedName(\"application/json\", \"security_labels\")\n  securityLabels?: string[];\n\n  /** Maximum sensitivity or host-defined clearance metadata. */"
+    },
+    {
+      "cause": "encoded-wire",
+      "project": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components",
+      "schemaPointer": [
+        "definitions",
+        "ApplicationInsightsComponentProperties",
+        "properties",
+        "AzureMonitorWorkspaceResourceId"
+      ],
+      "swaggerFile": "projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components/swagger/preview/2025-01-23-preview/components_API.json",
+      "schema": {
+        "type": "string",
+        "format": "arm-id",
+        "description": "Resource Id of the Azure Monitor workspace which the OpenTelemetry data will be ingested to.",
+        "x-ms-client-name": "azureMonitorWorkspaceResourceId"
+      },
+      "sourceFile": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components/models.tsp",
+      "sourceSha256": "edd4e94a54cea12f82239d487ad00643a2a799960ec6f49e1f2b564cb26cc4e9",
+      "sourceLines": [
+        313,
+        318
+      ],
+      "sourceExcerpt": "   * Resource Id of the Azure Monitor workspace which the OpenTelemetry data will be ingested to.\n   */\n  @added(Versions.v2025_01_23_preview)\n  @encodedName(\"application/json\", \"AzureMonitorWorkspaceResourceId\")\n  azureMonitorWorkspaceResourceId?: Azure.Core.armResourceIdentifier;\n"
+    },
+    {
+      "cause": "encoded-wire",
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk",
+      "schemaPointer": [
+        "definitions",
+        "DiskProperties",
+        "properties",
+        "LastOwnershipUpdateTime"
+      ],
+      "swaggerFile": "projects/specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk/swagger/stable/2026-03-02/DiskRP.json",
+      "schema": {
+        "type": "string",
+        "format": "date-time",
+        "description": "The UTC time when the ownership state of the disk was last changed i.e., the time the disk was last attached or detached from a VM or the time when the VM to which the disk was attached was deallocated or started.",
+        "readOnly": true,
+        "x-ms-client-name": "lastOwnershipUpdateTime"
+      },
+      "sourceFile": "specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk/models.tsp",
+      "sourceSha256": "5caf7fd9e0982b6d50eb7ffaf3aa8678a34d6a4b76b9204328f3dd0f418175d0",
+      "sourceLines": [
+        671,
+        676
+      ],
+      "sourceExcerpt": "   * The UTC time when the ownership state of the disk was last changed i.e., the time the disk was last attached or detached from a VM or the time when the VM to which the disk was attached was deallocated or started.\n   */\n  @visibility(Lifecycle.Read)\n  @encodedName(\"application/json\", \"LastOwnershipUpdateTime\")\n  lastOwnershipUpdateTime?: utcDateTime;\n"
+    }
+  ]
+}

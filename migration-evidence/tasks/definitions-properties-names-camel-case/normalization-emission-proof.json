@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "project": "specification/commerce/resource-manager/Microsoft.Commerce/Commerce",
+  "apiVersion": "2015-06-01-preview",
+  "configPath": "specification/commerce/resource-manager/Microsoft.Commerce/Commerce/tspconfig.yaml",
+  "configSha256": "a721099aa4ad6c91a43a6ab76c58f386bc244840c961fd18b0f5c72f663daf2d",
+  "configText": "parameters:\n  \"service-dir\":\n    default: \"sdk/commerce\"\nemit:\n  - \"@azure-tools/typespec-autorest\"\noptions:\n  \"@azure-tools/typespec-autorest\":\n    omit-unreachable-types: false\n    emitter-output-dir: \"{project-root}\"\n    output-file: \"{version-status}/{version}/commerce.json\"\n    arm-types-dir: \"{project-root}/../../../../common-types/resource-management\"\n    emit-lro-options: \"all\"\n    examples-dir: \"{project-root}/examples\"\n  \"@azure-typespec/http-client-csharp-mgmt\":\n    namespace: \"Azure.ResourceManager.Commerce\"\n    emitter-output-dir: \"{output-dir}/{service-dir}/{namespace}\"\n  \"@azure-tools/typespec-python\":\n    emitter-output-dir: \"{output-dir}/{service-dir}/azure-mgmt-commerce\"\n    namespace: \"azure.mgmt.commerce\"\n    generate-test: true\n    generate-sample: true\n    flavor: \"azure\"\n  \"@azure-tools/typespec-java\":\n    emitter-output-dir: \"{output-dir}/{service-dir}/azure-resourcemanager-commerce\"\n    namespace: \"com.azure.resourcemanager.commerce\"\n    service-name: \"Commerce\" # human-readable service name, whitespace allowed\n    flavor: azure\n  \"@azure-tools/typespec-ts\":\n    emitter-output-dir: \"{output-dir}/{service-dir}/arm-commerce\"\n    flavor: \"azure\"\n    compatibility-lro: true\n    experimental-extensible-enums: true\n    package-details:\n      name: \"@azure/arm-commerce\"\n  \"@azure-tools/typespec-go\":\n    service-dir: \"sdk/resourcemanager/commerce\"\n    emitter-output-dir: \"{output-dir}/{service-dir}/armcommerce\"\n    module: \"github.com/Azure/azure-sdk-for-go/{service-dir}/armcommerce\"\n    fix-const-stuttering: true\n    flavor: \"azure\"\n    generate-samples: true\n    generate-fakes: true\n    head-as-boolean: true\n    inject-spans: true\nlinter:\n  extends:\n    - \"@azure-tools/typespec-azure-rulesets/resource-manager\"\n    - \"@azure-tools/typespec-azure-rulesets/client-sdk\"\n",
+  "omitUnreachableTypes": false,
+  "sourceNamespace": {
+    "id": 2,
+    "metadataProgramId": 0,
+    "kind": "Namespace",
+    "name": "Commerce",
+    "isFinished": true,
+    "typeName": "Microsoft.Commerce",
+    "namespaceId": 268,
+    "source": {
+      "astNodeId": 25,
+      "location": {
+        "sourceFile": "main.tsp",
+        "line": 32,
+        "column": 21
+      },
+      "synthetic": false,
+      "pos": 661,
+      "end": 1060,
+      "fileId": 2,
+      "sourceRangeId": 2
+    },
+    "locationContext": {
+      "type": "project"
+    },
+    "decorators": [
+      {
+        "name": "@armCommonTypesVersion",
+        "namespace": "Azure.ResourceManager",
+        "definitionId": 403,
+        "astNodeId": 26,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "EnumValue",
+              "value": {
+                "typeId": 404
+              },
+              "type": {
+                "typeId": 405
+              }
+            },
+            "jsValue": {
+              "entityKind": "Value",
+              "valueKind": "EnumValue",
+              "value": {
+                "typeId": 404
+              },
+              "type": {
+                "typeId": 405
+              }
+            },
+            "astNodeId": 27
+          }
+        ]
+      },
+      {
+        "name": "@versioned",
+        "namespace": "TypeSpec.Versioning",
+        "definitionId": 406,
+        "astNodeId": 28,
+        "args": [
+          {
+            "value": {
+              "typeId": 407
+            },
+            "jsValue": {
+              "typeId": 407
+            },
+            "astNodeId": 29
+          }
+        ]
+      },
+      {
+        "name": "@service",
+        "namespace": "TypeSpec",
+        "definitionId": 408,
+        "astNodeId": 30,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "ObjectValue",
+              "type": {
+                "typeId": 409
+              },
+              "properties": [
+                {
+                  "key": "title",
+                  "value": {
+                    "name": "title",
+                    "value": {
+                      "entityKind": "Value",
+                      "valueKind": "StringValue",
+                      "value": "UsageManagementClient",
+                      "type": {
+                        "typeId": 410
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "jsValue": {
+              "title": "UsageManagementClient"
+            },
+            "astNodeId": 31
+          }
+        ]
+      },
+      {
+        "name": "@armProviderNamespace",
+        "namespace": "Azure.ResourceManager",
+        "definitionId": 411,
+        "astNodeId": 32,
+        "args": []
+      },
+      {
+        "name": "@clientName",
+        "namespace": "Azure.ClientGenerator.Core",
+        "definitionId": 394,
+        "astNodeId": 33,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "UsageManagementClient",
+              "type": {
+                "typeId": 7
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "UsageManagementClient",
+            "astNodeId": 34
+          },
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "python, javascript",
+              "type": {
+                "typeId": 395
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "python, javascript",
+            "astNodeId": 35
+          }
+        ]
+      },
+      {
+        "name": "@clientName",
+        "namespace": "Azure.ClientGenerator.Core",
+        "definitionId": 394,
+        "astNodeId": 33,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "UsageManagementClient",
+              "type": {
+                "typeId": 7
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "UsageManagementClient",
+            "astNodeId": 34
+          },
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "python, javascript",
+              "type": {
+                "typeId": 395
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "python, javascript",
+            "astNodeId": 35
+          }
+        ]
+      },
+      {
+        "name": "@clientName",
+        "namespace": "Azure.ClientGenerator.Core",
+        "definitionId": 394,
+        "astNodeId": 33,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "UsageManagementClient",
+              "type": {
+                "typeId": 7
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "UsageManagementClient",
+            "astNodeId": 34
+          },
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "python, javascript",
+              "type": {
+                "typeId": 395
+              },
+              "scalar": {
+                "typeId": 7
+              }
+            },
+            "jsValue": "python, javascript",
+            "astNodeId": 35
+          }
+        ]
+      }
+    ],
+    "template": null,
+    "templateAstNodeId": null,
+    "usage": null,
+    "externalRef": null,
+    "parentNamespaceId": 268,
+    "memberExpansion": "Only explicitly seeded project members; no automatic namespace subtree expansion",
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [],
+    "parameterOwnerOperationIds": []
+  },
+  "selectedServices": [
+    {
+      "namespace": "Microsoft.Commerce",
+      "projection": "observed-selected-version-clone",
+      "diagnostics": []
+    }
+  ],
+  "model": {
+    "id": 511,
+    "metadataProgramId": 0,
+    "kind": "Model",
+    "name": "RateCardQueryParameters",
+    "isFinished": true,
+    "typeName": "Microsoft.Commerce.RateCardQueryParameters",
+    "namespaceId": 2,
+    "source": {
+      "astNodeId": 570,
+      "location": {
+        "sourceFile": "models.tsp",
+        "line": 296,
+        "column": 7
+      },
+      "synthetic": false,
+      "pos": 8575,
+      "end": 9907,
+      "fileId": 6,
+      "sourceRangeId": 203
+    },
+    "locationContext": {
+      "type": "project"
+    },
+    "decorators": [
+      {
+        "name": "docFromCommentDecorator",
+        "namespace": null,
+        "definitionId": null,
+        "astNodeId": null,
+        "args": [
+          {
+            "value": {
+              "typeId": 380
+            },
+            "jsValue": "self",
+            "astNodeId": null
+          },
+          {
+            "value": {
+              "typeId": 806
+            },
+            "jsValue": "Parameters that are used in the odata $filter query parameter for providing RateCard information.",
+            "astNodeId": 571
+          }
+        ]
+      }
+    ],
+    "template": null,
+    "templateAstNodeId": null,
+    "usage": {
+      "input": false,
+      "output": false,
+      "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+    },
+    "secret": false,
+    "expression": false,
+    "baseModelId": null,
+    "sourceModelId": null,
+    "sourceModels": [],
+    "propertyIds": [
+      77,
+      78,
+      79,
+      80
+    ],
+    "inheritedPropertyIds": [
+      77,
+      78,
+      79,
+      80
+    ],
+    "indexer": null,
+    "array": false,
+    "record": false,
+    "discriminator": null,
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [],
+    "parameterOwnerOperationIds": [],
+    "description": "Parameters that are used in the odata $filter query parameter for providing RateCard information."
+  },
+  "properties": [
+    {
+      "id": 77,
+      "name": "OfferDurableId",
+      "jsonName": "OfferDurableId",
+      "optional": false,
+      "description": "The Offer ID parameter consists of the 'MS-AZR-' prefix, plus the Offer ID number (e.g., MS-AZR-0026P). See https://azure.microsoft.com/en-us/support/legal/offer-details/ for more information on the list of available Offer IDs, country/region availability, and billing currency.",
+      "type": {
+        "id": 7,
+        "metadataProgramId": 0,
+        "kind": "Scalar",
+        "name": "string",
+        "isFinished": true,
+        "typeName": "string",
+        "namespaceId": 431,
+        "source": {
+          "astNodeId": 67,
+          "location": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_eb2ae0c682b0483eb7d0026f950717cb/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+            "line": 97,
+            "column": 8
+          },
+          "synthetic": false,
+          "pos": 1921,
+          "end": 1980,
+          "fileId": 5,
+          "sourceRangeId": 7
+        },
+        "locationContext": {
+          "type": "compiler"
+        },
+        "decorators": [
+          {
+            "name": "docFromCommentDecorator",
+            "namespace": null,
+            "definitionId": null,
+            "astNodeId": null,
+            "args": [
+              {
+                "value": {
+                  "typeId": 380
+                },
+                "jsValue": "self",
+                "astNodeId": null
+              },
+              {
+                "value": {
+                  "typeId": 432
+                },
+                "jsValue": "A sequence of textual characters.",
+                "astNodeId": 68
+              }
+            ]
+          }
+        ],
+        "template": null,
+        "templateAstNodeId": null,
+        "usage": null,
+        "externalRef": null,
+        "secret": false,
+        "baseScalarId": null,
+        "builtinName": "string",
+        "programIds": [
+          0
+        ],
+        "usageWitnessSetIds": [],
+        "parameterOwnerOperationIds": []
+      },
+      "pattern": "^MS-AZR-\\d{4}P(-\\d{4}P)*$"
+    },
+    {
+      "id": 78,
+      "name": "Currency",
+      "jsonName": "Currency",
+      "optional": false,
+      "description": "The currency in which the rates need to be provided.",
+      "type": {
+        "id": 7,
+        "metadataProgramId": 0,
+        "kind": "Scalar",
+        "name": "string",
+        "isFinished": true,
+        "typeName": "string",
+        "namespaceId": 431,
+        "source": {
+          "astNodeId": 67,
+          "location": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_eb2ae0c682b0483eb7d0026f950717cb/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+            "line": 97,
+            "column": 8
+          },
+          "synthetic": false,
+          "pos": 1921,
+          "end": 1980,
+          "fileId": 5,
+          "sourceRangeId": 7
+        },
+        "locationContext": {
+          "type": "compiler"
+        },
+        "decorators": [
+          {
+            "name": "docFromCommentDecorator",
+            "namespace": null,
+            "definitionId": null,
+            "astNodeId": null,
+            "args": [
+              {
+                "value": {
+                  "typeId": 380
+                },
+                "jsValue": "self",
+                "astNodeId": null
+              },
+              {
+                "value": {
+                  "typeId": 432
+                },
+                "jsValue": "A sequence of textual characters.",
+                "astNodeId": 68
+              }
+            ]
+          }
+        ],
+        "template": null,
+        "templateAstNodeId": null,
+        "usage": null,
+        "externalRef": null,
+        "secret": false,
+        "baseScalarId": null,
+        "builtinName": "string",
+        "programIds": [
+          0
+        ],
+        "usageWitnessSetIds": [],
+        "parameterOwnerOperationIds": []
+      },
+      "pattern": null
+    },
+    {
+      "id": 79,
+      "name": "Locale",
+      "jsonName": "Locale",
+      "optional": false,
+      "description": "The culture in which the resource metadata needs to be localized.",
+      "type": {
+        "id": 7,
+        "metadataProgramId": 0,
+        "kind": "Scalar",
+        "name": "string",
+        "isFinished": true,
+        "typeName": "string",
+        "namespaceId": 431,
+        "source": {
+          "astNodeId": 67,
+          "location": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_eb2ae0c682b0483eb7d0026f950717cb/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+            "line": 97,
+            "column": 8
+          },
+          "synthetic": false,
+          "pos": 1921,
+          "end": 1980,
+          "fileId": 5,
+          "sourceRangeId": 7
+        },
+        "locationContext": {
+          "type": "compiler"
+        },
+        "decorators": [
+          {
+            "name": "docFromCommentDecorator",
+            "namespace": null,
+            "definitionId": null,
+            "astNodeId": null,
+            "args": [
+              {
+                "value": {
+                  "typeId": 380
+                },
+                "jsValue": "self",
+                "astNodeId": null
+              },
+              {
+                "value": {
+                  "typeId": 432
+                },
+                "jsValue": "A sequence of textual characters.",
+                "astNodeId": 68
+              }
+            ]
+          }
+        ],
+        "template": null,
+        "templateAstNodeId": null,
+        "usage": null,
+        "externalRef": null,
+        "secret": false,
+        "baseScalarId": null,
+        "builtinName": "string",
+        "programIds": [
+          0
+        ],
+        "usageWitnessSetIds": [],
+        "parameterOwnerOperationIds": []
+      },
+      "pattern": null
+    },
+    {
+      "id": 80,
+      "name": "RegionInfo",
+      "jsonName": "RegionInfo",
+      "optional": false,
+      "description": "2 letter ISO code where the offer was purchased.",
+      "type": {
+        "id": 7,
+        "metadataProgramId": 0,
+        "kind": "Scalar",
+        "name": "string",
+        "isFinished": true,
+        "typeName": "string",
+        "namespaceId": 431,
+        "source": {
+          "astNodeId": 67,
+          "location": {
+            "sourceFile": "../../../../../node_modules/.pnpm/@typespec+compiler@file+..+_eb2ae0c682b0483eb7d0026f950717cb/node_modules/@typespec/compiler/lib/intrinsics.tsp",
+            "line": 97,
+            "column": 8
+          },
+          "synthetic": false,
+          "pos": 1921,
+          "end": 1980,
+          "fileId": 5,
+          "sourceRangeId": 7
+        },
+        "locationContext": {
+          "type": "compiler"
+        },
+        "decorators": [
+          {
+            "name": "docFromCommentDecorator",
+            "namespace": null,
+            "definitionId": null,
+            "astNodeId": null,
+            "args": [
+              {
+                "value": {
+                  "typeId": 380
+                },
+                "jsValue": "self",
+                "astNodeId": null
+              },
+              {
+                "value": {
+                  "typeId": 432
+                },
+                "jsValue": "A sequence of textual characters.",
+                "astNodeId": 68
+              }
+            ]
+          }
+        ],
+        "template": null,
+        "templateAstNodeId": null,
+        "usage": null,
+        "externalRef": null,
+        "secret": false,
+        "baseScalarId": null,
+        "builtinName": "string",
+        "programIds": [
+          0
+        ],
+        "usageWitnessSetIds": [],
+        "parameterOwnerOperationIds": []
+      },
+      "pattern": null
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "description": "Parameters that are used in the odata $filter query parameter for providing RateCard information.",
+    "properties": {
+      "OfferDurableId": {
+        "type": "string",
+        "description": "The Offer ID parameter consists of the 'MS-AZR-' prefix, plus the Offer ID number (e.g., MS-AZR-0026P). See https://azure.microsoft.com/en-us/support/legal/offer-details/ for more information on the list of available Offer IDs, country/region availability, and billing currency.",
+        "pattern": "^MS-AZR-\\d{4}P(-\\d{4}P)*$"
+      },
+      "Currency": {
+        "type": "string",
+        "description": "The currency in which the rates need to be provided."
+      },
+      "Locale": {
+        "type": "string",
+        "description": "The culture in which the resource metadata needs to be localized."
+      },
+      "RegionInfo": {
+        "type": "string",
+        "description": "2 letter ISO code where the offer was purchased."
+      }
+    },
+    "required": [
+      "OfferDurableId",
+      "Currency",
+      "Locale",
+      "RegionInfo"
+    ]
+  },
+  "capturedPropertyEvents": [
+    {
+      "id": "@azure-tools/typespec-azure-core/casing-style:18",
+      "rule": "@azure-tools/typespec-azure-core/casing-style",
+      "messageId": "default",
+      "format": {
+        "type": "Property",
+        "casing": "camelCase"
+      },
+      "targetType": 77,
+      "targetKind": "ModelProperty",
+      "targetContext": "project",
+      "callback": "modelProperty",
+      "callbackOwnerType": 77,
+      "callbackOwnerContext": null,
+      "operation": null,
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/casing-style",
+        "message": "The names of Property types must use camelCase",
+        "sourceFile": "models.tsp",
+        "line": 302,
+        "column": 3
+      },
+      "graphTarget": {
+        "semanticTargetId": 77,
+        "callbackOwnerId": 77,
+        "callbackContext": {
+          "kind": "type",
+          "semanticId": 77,
+          "programId": 0
+        },
+        "syntaxTarget": false
+      }
+    },
+    {
+      "id": "@azure-tools/typespec-azure-core/casing-style:19",
+      "rule": "@azure-tools/typespec-azure-core/casing-style",
+      "messageId": "default",
+      "format": {
+        "type": "Property",
+        "casing": "camelCase"
+      },
+      "targetType": 78,
+      "targetKind": "ModelProperty",
+      "targetContext": "project",
+      "callback": "modelProperty",
+      "callbackOwnerType": 78,
+      "callbackOwnerContext": null,
+      "operation": null,
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/casing-style",
+        "message": "The names of Property types must use camelCase",
+        "sourceFile": "models.tsp",
+        "line": 308,
+        "column": 3
+      },
+      "graphTarget": {
+        "semanticTargetId": 78,
+        "callbackOwnerId": 78,
+        "callbackContext": {
+          "kind": "type",
+          "semanticId": 78,
+          "programId": 0
+        },
+        "syntaxTarget": false
+      }
+    },
+    {
+      "id": "@azure-tools/typespec-azure-core/casing-style:20",
+      "rule": "@azure-tools/typespec-azure-core/casing-style",
+      "messageId": "default",
+      "format": {
+        "type": "Property",
+        "casing": "camelCase"
+      },
+      "targetType": 79,
+      "targetKind": "ModelProperty",
+      "targetContext": "project",
+      "callback": "modelProperty",
+      "callbackOwnerType": 79,
+      "callbackOwnerContext": null,
+      "operation": null,
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/casing-style",
+        "message": "The names of Property types must use camelCase",
+        "sourceFile": "models.tsp",
+        "line": 314,
+        "column": 3
+      },
+      "graphTarget": {
+        "semanticTargetId": 79,
+        "callbackOwnerId": 79,
+        "callbackContext": {
+          "kind": "type",
+          "semanticId": 79,
+          "programId": 0
+        },
+        "syntaxTarget": false
+      }
+    },
+    {
+      "id": "@azure-tools/typespec-azure-core/casing-style:21",
+      "rule": "@azure-tools/typespec-azure-core/casing-style",
+      "messageId": "default",
+      "format": {
+        "type": "Property",
+        "casing": "camelCase"
+      },
+      "targetType": 80,
+      "targetKind": "ModelProperty",
+      "targetContext": "project",
+      "callback": "modelProperty",
+      "callbackOwnerType": 80,
+      "callbackOwnerContext": null,
+      "operation": null,
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/casing-style",
+        "message": "The names of Property types must use camelCase",
+        "sourceFile": "models.tsp",
+        "line": 320,
+        "column": 3
+      },
+      "graphTarget": {
+        "semanticTargetId": 80,
+        "callbackOwnerId": 80,
+        "callbackContext": {
+          "kind": "type",
+          "semanticId": 80,
+          "programId": 0
+        },
+        "syntaxTarget": false
+      }
+    }
+  ],
+  "emitterCondition": "omit-unreachable-types:false invokes processUnreferencedSchemas and named selected-service namespace traversal.",
+  "emitterSource": "https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-autorest/src/openapi.ts#L1614-L1715"
+}
