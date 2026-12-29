@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [LroWithOriginalUriAsFinalState](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts), [sibling-GET function](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/lro-original-uri.ts).
 - **TypeSpec rules:** [no-operation-at-original-uri](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/lro-helpers.ts#L480-L497), [invalid-final-state](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/state/final-state.ts#L40-L48).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |                               1 | Not applicable |                          1 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |                               1 | Not applicable |                          1 |                            1 |
 
 The one valid TypeSpec source-policy finding is an explicit **POST**, outside the original Swagger rule's PUT/PATCH/DELETE selector. Zero Swagger positives cannot measure recall or establish full semantic coverage.
 
@@ -65,7 +65,8 @@ _Comparison limits (non-additive):_ implicit/computed original-uri PUTs, raw Ope
 ## Notes
 
 - **Count basis:** zero valid original observations and one independently valid TypeSpec explicit-POST source finding; the comparable original scope has zero findings on both sides.
-- **TypeSpec impact and files:** one compiling project emits a captured suppressed diagnostic out of 490 assessed. The shared baseline `_meta.json` inventory supplies 4,338 unique project-source snapshot `.tsp` paths across all 490 inputs. Shared imports count only if present in snapshots; installed/generated libraries are excluded. This is not an exhaustive compiler-import closure.
+- **TypeSpec impact and files:** 1 compiling projects have scoped observed configured or captured suppressed diagnostics; 1 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** not applicable: the valid original Swagger denominator is zero. Four historically reported synthetic controls do not turn this into 100% corpus recall.
 - **Difference:** 0 − 1 = −1 valid grouped source-policy findings; in the original PUT/PATCH/DELETE scope it is 0 − 0 = 0.
 - **Raw difference:** 0 − 1 = −1 including the captured suppressed POST; Swagger-higher 0, TypeSpec-higher 1; 489/490 project raw counts equal. [Captured accounting](runs/batch-20261215/coverage.json).
