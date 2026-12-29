@@ -1,38 +1,85 @@
-# Complete source-native assessment: avoid-anonymous-types
+# Complete assessment: anonymous parameter and type checks
 
 ## Gap analysis and decision
 
-**Coverage status:** 46 independently valid TypeSpec source-check groups. Exact cross-engine correspondence remains separately scoped.
+**Coverage status:** The completed selected-Core comparison has 19 valid original
+groups and 46 valid TypeSpec source-check groups. Five original response groups
+have same-check correspondences. Fourteen named dictionary groups remain
+uncovered: five parameters and nine properties. Forty-one other TypeSpec groups
+enforce additional source naming policy.
 
-**Cause and evidence:** The Swagger linter counts anonymous parameter/schema occurrences. The TypeSpec linter checks actual semantic model/union naming, including library instantiations and SDK-only source operations. All 46 TypeSpec groups are now independently valid: 41 default-family and five response-family groups. This does not turn the historical five response correspondences into a complete current source-to-selected-Swagger pairing. Five request dictionary and nine property dictionary keys remain missing from the selected Core predicate. The related arm-no-record predicate is not a measured second owner in this group. The SDK-only CustomLocations warning is valid source behavior outside selected ARM emission. The two Network BGP operations share a concrete Record model but remain two operation checks; 20 Swagger occurrences must not be collapsed to two raw reports.
+**Cause and evidence:** The original linter checks emitted inline parameter or
+schema structure. Core checks unnamed semantic source types and concrete response
+bodies. A named Record parameter or property can emit an inline dictionary without
+satisfying Core's unnamed-type predicate. Conversely, broader Core source naming
+checks do not require an original emitted-schema warning.
 
-**Analysis and proposed action:** Retain the 14 required dictionary-surface gaps. A responsible ARM/data-plane owning-rule decision is still needed; do not credit an unmeasured related rule or port every inline Swagger schema as an unnamed TypeSpec declaration.
+The five response pairs have actual concrete body types, source-to-selected
+operation relationships, matching API versions and canonical Swagger path/method/
+200 schema nodes. API Management is recovered from the full original shard even
+though equal raw counts omitted it from the differing-project appendix.
+Network's twenty raw observations refer to two actual response-schema targets;
+the shared Record model does not merge the two operation callbacks.
+
+**Analysis and proposed action:** Report `5 / 19 = 26.32%` selected-Core baseline
+recall while retaining the 14 required gaps. Keep the [existing ARM/data-plane
+shape issue](https://github.com/Azure/typespec-azure/issues/6441) and responsible
+owning-rule decision separate. Related ARM source/tests are not measured second-
+owner coverage. Do not port every emitted inline schema, retire original policy,
+or change production code merely to increase this percentage.
 
 ## Complete scoped counts
 
-- Swagger raw37; TypeSpec original-check raw46; configured6; suppressed40; excluded0.
+| Population                        | Swagger | TypeSpec |
+| --------------------------------- | ------: | -------: |
+| Valid grouped cases               |      19 |       46 |
+| Common response groups            |       5 |        5 |
+| One-sided groups                  |      14 |       41 |
+| Raw observations                  |      37 |       46 |
+| Raw observations of common groups |      23 |        5 |
 
-- Valid source bounds[46, 46]; observed source/site summaries46; pending-only summaries0.
+TypeSpec retains six configured and forty suppressed observations. Its default
+family contributes 41 additional source cases; the response family contributes
+five common checks. The parameter member has `0 / 5 = 0%`; the types member has
+`5 / 14 = 35.71%`. These are individually scoped ratios, not averages.
 
-- Retain all source event targets, callback owners, same-location semantic instances and source/selected program contexts. Do not deduplicate distinct requests, member predicates or message families.
+## Complete correspondence and signed causes
 
-## Differing projects
+[Numeric correspondence](numeric-correspondence.md) links all five pairs, every
+uncovered original target and every additional source check. Its [portable
+input/partition data](numeric-correspondence.json) retains original raw
+occurrences, native semantic owners, concrete payloads and actual schema witnesses.
 
-The [bounded signed cause ledger](signed-cause-ledger.md) explains every one of the24 differing projects, preserving both raw linter totals, original member/path/exact-message signatures, source-check families, demonstrated signature repetition, independent false positives, explicit policy/scope targets and the exact remaining source-to-selected-wire identity. Its [machine-readable two-sided inventory](signed-cause-ledger.json) preserves every original occurrence and TypeSpec event; no normalized totals become exact matches.
+The raw net is `37 - 46 = -9 = 18 input repetitions + 14 missing dictionary
+occurrences - 41 additional source observations`. The complete project partition
+retains both directions, including equal-count projects; it does not infer
+matches by subtracting totals.
 
-## Exact source-check groups
+## Retained historical examples
 
-The [full semantic case ledger](complete-cases.json) retains every target Type/AST identity, actual callback owner, distinct message/check, receiving model/generic/sourceProperty context, source/selected HTTP witness and suppression channel. Raw source-site ambiguity remains bounded; no distinct check is discarded.
+[Policy/source evidence](policy-evidence.md),
+[historical Network smoke examples](smoke-4-assessment.md) and
+[the older evidence appendix](evidence-details.md) retain their original source
+and execution identities. Their earlier current-matching limitations are
+superseded by this completed saved-evidence correspondence. Historical source
+controls are not relabeled as a fresh corpus, current-head CI or migration
+acceptance.
 
-## Representative retained source and schema causes
+## Execution and remaining boundaries
 
-The [completed historical Advisor/Network smoke examples](smoke-4-assessment.md) retain pinned source/schema excerpts and document owners. They are a two-project subset, not the current full-population result or a pending execution gate. Whole-population source validity and all public capture/recovery gates are now complete; only listed semantic/policy/instance limits remain.
+The source/semantic capture completed all 490 projects with zero failures at
+source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core
+`c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1 and specs
+`6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The frozen Swagger baseline was
+verified unchanged before and after the captures; no Swagger regeneration
+occurred.
 
-## Final evidence and unresolved decisions
+The [public capture packet](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native)
+retains the complete 15-package closure, controls, native/source observations,
+baseline checks and all project channels. Its prior fresh-download/hash/index
+audit and twenty downloaded controls remain valid supporting recovery evidence.
+This numerical refresh reanalyzes those saved observations.
 
-- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
-- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-native capture is not a projected same-version proof.
-- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file native audit passed; 66 compatible controls passed.
-- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-native asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
-- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
-- **Detailed evidence:** [complete whole-population assessment](complete-assessment.md), [case/signed-count ledger](complete-cases.json) and retained original [evidence details](evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
+The result does not assert general source-program/selected-version equivalence,
+data-plane coverage, every inline composition branch, measured delegated ARM
+warnings, approved policy retirement or final migration acceptance.

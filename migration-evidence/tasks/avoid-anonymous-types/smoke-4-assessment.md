@@ -1,5 +1,7 @@
 # Completed smoke-4 response evidence
 
+> Historical assessment boundary: current selected-Core numerical correspondence is completed in [numeric-correspondence.md](numeric-correspondence.md). Earlier unknown-matching and subset limits below retain their historical scope and are superseded for the current five response pairs. Related owner, audience, policy and acceptance limits are not waived.
+
 ## Historical subset context
 
 This completed two-project subset is retained for exact examples. Whole-population validity, capture/recovery gates and current limits are now stated in [complete-assessment.md](complete-assessment.md). Former full-capture-pending language below is historical, not a current blocker.

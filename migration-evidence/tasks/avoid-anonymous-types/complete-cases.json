@@ -4,7 +4,7 @@
   "source": "216ccf8e69c96faa956791399edc4fe648bd70d9",
   "core": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
   "population": 490,
-  "status": "Complete captured population; semantic matching/decisions separate",
+  "status": "Complete saved-evidence check-level partition; no blanket equivalence verdict",
   "swaggerRules": [
     "AvoidAnonymousParameter",
     "AvoidAnonymousTypes"
@@ -3990,7 +3990,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "equivalent",
       "evidence": {
         "operationTypeId": 7636,
         "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/gateways/{gatewayId}/listTrace",
@@ -4036,8 +4036,47 @@
         ],
         "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
       },
-      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement\",\"response\",null,7636,{\"type\":\"Record<unknown>\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement\",\"response\",null,7636,{\"type\":\"Record<unknown>\"}]",
+      "correspondence": {
+        "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+        "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+        "originalKey": [
+          "AvoidAnonymousTypes",
+          "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+          [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/gateways/{gatewayId}/listTrace",
+            "post",
+            "responses",
+            "200",
+            "schema"
+          ]
+        ],
+        "swaggerRaw": 1,
+        "typeSpecRaw": 1,
+        "sourceOperation": 7636,
+        "sourceBodyType": 7655,
+        "selectedOperations": [
+          {
+            "typeId": 24824,
+            "sourceTypeId": 7636,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ApiManagement/service/{serviceName}/gateways/{gatewayId}/listTrace",
+            "verb": "post"
+          }
+        ],
+        "schemas": [
+          {
+            "document": "projects/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/swagger/preview/2025-09-01-preview/openapi.json",
+            "version": "2025-09-01-preview",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {}
+            }
+          }
+        ]
+      }
     },
     {
       "project": "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement",
@@ -4064,7 +4103,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4077,8 +4116,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement\",\"default\",3455,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement\",\"default\",3455,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
@@ -4105,7 +4147,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4118,8 +4160,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/containerservice/resource-manager/Microsoft.ContainerService/aks\",\"default\",2891,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/containerservice/resource-manager/Microsoft.ContainerService/aks\",\"default\",2891,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
@@ -4146,7 +4191,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4159,8 +4204,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/containerservice/resource-manager/Microsoft.ContainerService/aks\",\"default\",2892,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/containerservice/resource-manager/Microsoft.ContainerService/aks\",\"default\",2892,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
@@ -4187,7 +4235,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "equivalent",
       "evidence": {
         "operationTypeId": 0,
         "path": "/subscriptions/{subscriptionId}/providers/Microsoft.DevHub/locations/{location}/generatePreviewArtifacts",
@@ -4233,8 +4281,49 @@
         ],
         "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
       },
-      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub\",\"response\",null,0,{\"type\":\"Record<string>\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub\",\"response\",null,0,{\"type\":\"Record<string>\"}]",
+      "correspondence": {
+        "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+        "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+        "originalKey": [
+          "AvoidAnonymousTypes",
+          "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+          [
+            "paths",
+            "/subscriptions/{subscriptionId}/providers/Microsoft.DevHub/locations/{location}/generatePreviewArtifacts",
+            "post",
+            "responses",
+            "200",
+            "schema"
+          ]
+        ],
+        "swaggerRaw": 1,
+        "typeSpecRaw": 1,
+        "sourceOperation": 0,
+        "sourceBodyType": 17,
+        "selectedOperations": [
+          {
+            "typeId": 889,
+            "sourceTypeId": 0,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/providers/Microsoft.DevHub/locations/{location}/generatePreviewArtifacts",
+            "verb": "post"
+          }
+        ],
+        "schemas": [
+          {
+            "document": "projects/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/swagger/preview/2025-03-01-preview/openapi.json",
+            "version": "2025-03-01-preview",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
@@ -4261,7 +4350,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4278,8 +4367,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices\",\"default\",570,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices\",\"default\",570,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4306,7 +4398,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4315,8 +4407,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3826,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3826,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4343,7 +4438,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4352,8 +4447,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3827,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3827,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4380,7 +4478,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4389,8 +4487,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3828,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3828,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4417,7 +4518,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4426,8 +4527,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3829,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3829,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4454,7 +4558,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4463,8 +4567,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3830,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3830,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4491,7 +4598,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4500,8 +4607,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3831,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3831,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
@@ -4528,7 +4638,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4537,8 +4647,11 @@
           10069
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3832,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurationmanager\",\"default\",3832,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/edge/resource-manager/Microsoft.Edge/configurations",
@@ -4565,7 +4678,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Union",
         "name": null,
@@ -4574,8 +4687,11 @@
           1394
         ]
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurations\",\"default\",368,null,{\"type\":\"union\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/edge/resource-manager/Microsoft.Edge/configurations\",\"default\",368,null,{\"type\":\"union\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
@@ -4602,7 +4718,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4621,8 +4737,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations\",\"default\",289,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations\",\"default\",289,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters",
@@ -4649,7 +4768,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4662,8 +4781,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters\",\"default\",424,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters\",\"default\",424,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances",
@@ -4690,7 +4812,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4705,8 +4827,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances\",\"default\",278,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances\",\"default\",278,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4733,7 +4858,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4748,8 +4873,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",199,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",199,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4776,7 +4904,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4795,8 +4923,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",200,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",200,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4823,7 +4954,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4836,8 +4967,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",201,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",201,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4864,7 +4998,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4877,8 +5011,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",202,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",202,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4905,7 +5042,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4920,8 +5057,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",203,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",203,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4948,7 +5088,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -4961,8 +5101,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",204,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",204,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -4989,7 +5132,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5002,8 +5145,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",205,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",205,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5030,7 +5176,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5047,8 +5193,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",206,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",206,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5075,7 +5224,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5090,8 +5239,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",207,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",207,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5118,7 +5270,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5133,8 +5285,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",208,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",208,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5161,7 +5316,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5174,8 +5329,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",209,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",209,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5202,7 +5360,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5217,8 +5375,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",210,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",210,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5245,7 +5406,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5280,8 +5441,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",211,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",211,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5308,7 +5472,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5323,8 +5487,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",212,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",212,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5351,7 +5518,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5364,8 +5531,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",213,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",213,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5392,7 +5562,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5407,8 +5577,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",214,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",214,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5435,7 +5608,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5452,8 +5625,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",215,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",215,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5480,7 +5656,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5495,8 +5671,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",216,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",216,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5523,7 +5702,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5536,8 +5715,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",217,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",217,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
@@ -5564,7 +5746,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5579,8 +5761,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",218,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket\",\"default\",218,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
@@ -5607,7 +5792,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5622,8 +5807,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments\",\"default\",460,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments\",\"default\",460,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
@@ -5650,7 +5838,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "equivalent",
       "evidence": {
         "operationTypeId": 733,
         "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HDInsight/clusters/{clusterName}/configurations/{configurationName}",
@@ -5696,8 +5884,49 @@
         ],
         "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
       },
-      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight\",\"response\",null,733,{\"type\":\"Record<string>\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight\",\"response\",null,733,{\"type\":\"Record<string>\"}]",
+      "correspondence": {
+        "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+        "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+        "originalKey": [
+          "AvoidAnonymousTypes",
+          "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+          [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HDInsight/clusters/{clusterName}/configurations/{configurationName}",
+            "get",
+            "responses",
+            "200",
+            "schema"
+          ]
+        ],
+        "swaggerRaw": 1,
+        "typeSpecRaw": 1,
+        "sourceOperation": 733,
+        "sourceBodyType": 726,
+        "selectedOperations": [
+          {
+            "typeId": 2359,
+            "sourceTypeId": 733,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HDInsight/clusters/{clusterName}/configurations/{configurationName}",
+            "verb": "get"
+          }
+        ],
+        "schemas": [
+          {
+            "document": "projects/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/swagger/preview/2025-01-15-preview/openapi.json",
+            "version": "2025-01-15-preview",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "project": "specification/liftrcommvault/Commvault.ContentStore.Management",
@@ -5724,7 +5953,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5739,8 +5968,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/liftrcommvault/Commvault.ContentStore.Management\",\"default\",767,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/liftrcommvault/Commvault.ContentStore.Management\",\"default\",767,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
@@ -5767,7 +5999,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "equivalent",
       "evidence": {
         "operationTypeId": 14943,
         "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
@@ -5813,8 +6045,52 @@
         ],
         "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
       },
-      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14943,{\"type\":\"Record<PeerRoute[]>\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14943,{\"type\":\"Record<PeerRoute[]>\"}]",
+      "correspondence": {
+        "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+        "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+        "originalKey": [
+          "AvoidAnonymousTypes",
+          "specification/network/resource-manager/Microsoft.Network/Network/Network",
+          [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+            "post",
+            "responses",
+            "200",
+            "schema"
+          ]
+        ],
+        "swaggerRaw": 10,
+        "typeSpecRaw": 1,
+        "sourceOperation": 14943,
+        "sourceBodyType": 14957,
+        "selectedOperations": [
+          {
+            "typeId": 38550,
+            "sourceTypeId": 14943,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+            "verb": "post"
+          }
+        ],
+        "schemas": [
+          {
+            "document": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/virtualWan.json",
+            "version": "2026-03-01",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "items": {
+                  "$ref": "#/definitions/PeerRoute"
+                },
+                "type": "array"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
@@ -5841,7 +6117,7 @@
         "suppressed": 0
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "equivalent",
       "evidence": {
         "operationTypeId": 14962,
         "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
@@ -5887,8 +6163,52 @@
         ],
         "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
       },
-      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14962,{\"type\":\"Record<PeerRoute[]>\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14962,{\"type\":\"Record<PeerRoute[]>\"}]",
+      "correspondence": {
+        "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+        "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:1",
+        "originalKey": [
+          "AvoidAnonymousTypes",
+          "specification/network/resource-manager/Microsoft.Network/Network/Network",
+          [
+            "paths",
+            "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+            "post",
+            "responses",
+            "200",
+            "schema"
+          ]
+        ],
+        "swaggerRaw": 10,
+        "typeSpecRaw": 1,
+        "sourceOperation": 14962,
+        "sourceBodyType": 14957,
+        "selectedOperations": [
+          {
+            "typeId": 38568,
+            "sourceTypeId": 14962,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+            "verb": "post"
+          }
+        ],
+        "schemas": [
+          {
+            "document": "projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/virtualWan.json",
+            "version": "2026-03-01",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "items": {
+                  "$ref": "#/definitions/PeerRoute"
+                },
+                "type": "array"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "project": "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation",
@@ -5915,7 +6235,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5934,8 +6254,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation\",\"default\",276,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation\",\"default\",276,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
@@ -5962,7 +6285,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -5981,8 +6304,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated\",\"default\",308,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated\",\"default\",308,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
@@ -6009,7 +6335,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -6024,8 +6350,11 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated\",\"default\",309,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated\",\"default\",309,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     },
     {
       "project": "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover",
@@ -6052,7 +6381,7 @@
         "suppressed": 1
       },
       "validity": "valid",
-      "comparison": "not-attributed",
+      "comparison": "additional-source-policy",
       "evidence": {
         "targetKind": "Model",
         "name": "",
@@ -6065,11 +6394,14 @@
         "template": null,
         "sourceModels": []
       },
-      "blocker": "Independent unnamed source type established; emitted reachability, member attribution and selected-wire matching remain separate.",
-      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover\",\"default\",771,null,{\"type\":\"model\"}]"
+      "blocker": null,
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover\",\"default\",771,null,{\"type\":\"model\"}]",
+      "correspondence": {
+        "originalProjectScopedFindings": 0
+      }
     }
   ],
   "excludedCases": [],
-  "exactEquivalentGroups": "Not assessed",
-  "remaining": "Five request dictionary and nine property dictionary keys remain missing from the selected Core predicate. The related arm-no-record predicate is not a measured second owner in this group. The SDK-only CustomLocations warning is valid source behavior outside selected ARM emission. The two Network BGP operations share a concrete Record model but remain two operation checks; 20 Swagger occurrences must not be collapsed to two raw reports."
+  "exactEquivalentGroups": 5,
+  "remaining": "Known selected-Core gaps:5 parameters and9 dictionary properties; no unresolved case attribution in this selected comparison. Broader audience/policy and migration acceptance remain separate."
 }

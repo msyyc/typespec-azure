@@ -1,5 +1,7 @@
 # AvoidAnonymousTypes historical evidence appendix
 
+> Historical assessment boundary: current selected-Core numerical correspondence is completed in [numeric-correspondence.md](numeric-correspondence.md). Earlier unknown-matching and subset limits below retain their historical scope and are superseded for the current five response pairs. Related owner, audience, policy and acceptance limits are not waived.
+
 This is the November 10 historical assessment. Its blanket generic/dictionary exemption and associated policy recommendations are superseded by the [concrete response naming contract](policy-evidence.md#response-naming-contract). References below to the current head mean the revision assessed on November 10, not the latest PR head.
 
 This appendix supports the [migration report](migration.md). Historical measurements retain their assessed source and execution scope. The completed November 10 external CI is a separate current-head observation, not a rerun of the historical Swagger comparison or benchmark.

@@ -1,5 +1,7 @@
 # Response naming: implementation and evidence
 
+> Historical assessment boundary: current selected-Core numerical correspondence is completed in [numeric-correspondence.md](numeric-correspondence.md). Earlier unknown-matching and subset limits below retain their historical scope and are superseded for the current five response pairs. Related owner, audience, policy and acceptance limits are not waived.
+
 <a id="response-naming-contract"></a>
 
 ## Assessed implementation and contract
