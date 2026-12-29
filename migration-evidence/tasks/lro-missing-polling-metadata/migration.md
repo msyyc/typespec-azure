@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [LroExtension](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-common.ts#L102-L114), [XMSLongRunningOperationProperty](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/xms-long-running-operation-property.ts).
 - **TypeSpec rules:** [lro-missing-polling-metadata](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/lro-missing-polling-metadata.ts); inspected delegated owners [arm-put-operation-response-codes](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/arm-put-response-codes.ts), [arm-delete-operation-response-codes](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/arm-delete-response-codes.ts), [arm-post-operation-response-codes](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/arm-post-response-codes.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
-|                             47 |                              20 | 42.55% (Swagger valid-key counterpart coverage) |                          8 |               4,342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ---------------------------: |
+|                             47 |                              20 | 42.55% (Swagger valid-key counterpart coverage) |                          8 |                           15 |
 
 ## Why diagnostic counts differ
 
@@ -69,7 +69,8 @@ explicit. No M:M combined score or migration acceptance is inferred.
 ## Notes
 
 - **Count basis:** 47 independently valid original keys and 20 independently valid source semantic-check groups. The 20 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.
-- **TypeSpec impact and files:** 8 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.
+- **TypeSpec impact and files:** 8 compiling projects have scoped observed configured or captured suppressed diagnostics; 15 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** 20 / 47 = 42.55% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.
 - **Difference:** 47 - 20 = 27 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.
 - **Raw difference:** 47 - 20 = 27; per-project opposing excesses +28 - 1, absolute29, 474 equal-count projects. [Complete signed ledger](full-case-assessment.md#signed-accounting).

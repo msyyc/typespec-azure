@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "metric": "TypeSpec impacted spec files",
+  "reportPath": "migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/migration.md",
+  "frozenReportHead": "00bf7475f2701f16c5b07ccbb4528de4823fbae9",
+  "frozenReportSha256": "632b48aadcd9acf152035cb83aa1018b2fefbaa3b58d30cd53ecee3b412c3e81",
+  "canonicalIdentity": "Frozen specs-root-relative physical authored file path, normalized before deduplication",
+  "observedScope": {
+    "selection": "Exact committed full-case-ledger native arrays; includes every observed selected event, not matched-only or valid-only groups.",
+    "channels": "Exact per-event channel and canonical configured+suppressed identity multiset checked.",
+    "sourceOwnership": "Immutable specs commit authored specification/**/*.tsp; source diagnostic locations, not all compiler input paths."
+  },
+  "count": 5,
+  "files": [
+    "specification/advisor/resource-manager/Microsoft.Advisor/Advisor/routes.tsp",
+    "specification/help/resource-manager/Microsoft.Help/Help/TroubleshooterResource.tsp",
+    "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb/routes.tsp",
+    "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/MhsmPrivateEndpointConnection.tsp",
+    "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/PrivateEndpointConnection.tsp"
+  ],
+  "compilingProjectCount": 4,
+  "compilingProjects": [
+    "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+    "specification/help/resource-manager/Microsoft.Help/Help",
+    "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+    "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault"
+  ],
+  "historicalInputInventoryFigure": "4,342",
+  "sourceEvidence": {
+    "inventory": {
+      "reportPath": "migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/migration.md",
+      "reportId": "lro-missing-polling-metadata",
+      "head": "00bf7475f2701f16c5b07ccbb4528de4823fbae9",
+      "files": [
+        {
+          "path": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor/routes.tsp",
+          "frozenSourceSha256": "f9b95f5a7c4b8827ef4b883df57818978e59faa6ca441876a9ba6e3464dd9d74",
+          "compilerInputSha256": [
+            "f9b95f5a7c4b8827ef4b883df57818978e59faa6ca441876a9ba6e3464dd9d74"
+          ],
+          "compilingProjects": ["specification/advisor/resource-manager/Microsoft.Advisor/Advisor"],
+          "observations": [
+            {
+              "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "routes.tsp",
+                "line": 116,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/0/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 646,
+              "targetType": 646,
+              "operation": "generate",
+              "verb": "post",
+              "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/generateRecommendations",
+              "memberAttribution": ["LroExtension", "XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\0.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\advisor\\resource-manager\\Microsoft.Advisor\\Advisor",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\0.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor/routes.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\advisor\\resource-manager\\Microsoft.Advisor\\Advisor",
+              "frozenSourceSha256": "f9b95f5a7c4b8827ef4b883df57818978e59faa6ca441876a9ba6e3464dd9d74",
+              "compilerInputSha256": "f9b95f5a7c4b8827ef4b883df57818978e59faa6ca441876a9ba6e3464dd9d74"
+            }
+          ]
+        },
+        {
+          "path": "specification/help/resource-manager/Microsoft.Help/Help/TroubleshooterResource.tsp",
+          "frozenSourceSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6",
+          "compilerInputSha256": [
+            "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6"
+          ],
+          "compilingProjects": ["specification/help/resource-manager/Microsoft.Help/Help"],
+          "observations": [
+            {
+              "project": "specification/help/resource-manager/Microsoft.Help/Help",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "TroubleshooterResource.tsp",
+                "line": 46,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/1/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 211,
+              "targetType": 211,
+              "operation": "continue",
+              "verb": "post",
+              "route": "/{scope}/providers/Microsoft.Help/troubleshooters/{troubleshooterName}/continue",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\271.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\271.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/help/resource-manager/Microsoft.Help/Help/TroubleshooterResource.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "frozenSourceSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6",
+              "compilerInputSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6"
+            },
+            {
+              "project": "specification/help/resource-manager/Microsoft.Help/Help",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "TroubleshooterResource.tsp",
+                "line": 59,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/1/native/1",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 227,
+              "targetType": 227,
+              "operation": "end",
+              "verb": "post",
+              "route": "/{scope}/providers/Microsoft.Help/troubleshooters/{troubleshooterName}/end",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\271.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\271.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/help/resource-manager/Microsoft.Help/Help/TroubleshooterResource.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "frozenSourceSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6",
+              "compilerInputSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6"
+            },
+            {
+              "project": "specification/help/resource-manager/Microsoft.Help/Help",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "TroubleshooterResource.tsp",
+                "line": 71,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/1/native/2",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 241,
+              "targetType": 241,
+              "operation": "restart",
+              "verb": "post",
+              "route": "/{scope}/providers/Microsoft.Help/troubleshooters/{troubleshooterName}/restart",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\271.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\271.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/help/resource-manager/Microsoft.Help/Help/TroubleshooterResource.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\help\\resource-manager\\Microsoft.Help\\Help",
+              "frozenSourceSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6",
+              "compilerInputSha256": "392f9a16f298725e94e9d39c204be1001e96febf2e457c67d8ee4a8dd9bdcac6"
+            }
+          ]
+        },
+        {
+          "path": "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb/routes.tsp",
+          "frozenSourceSha256": "7653ed034a657329d680de8d2b142ae204d81c6a8155e6d8ef704fdb57eda5d1",
+          "compilerInputSha256": [
+            "7653ed034a657329d680de8d2b142ae204d81c6a8155e6d8ef704fdb57eda5d1"
+          ],
+          "compilingProjects": [
+            "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb"
+          ],
+          "observations": [
+            {
+              "project": "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "routes.tsp",
+                "line": 27,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/2/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 106,
+              "targetType": 106,
+              "operation": "createOrReplace",
+              "verb": "put",
+              "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HorizonDb/clusters/{clusterName}",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\272.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\horizondb\\resource-manager\\Microsoft.HorizonDb\\HorizonDb",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\272.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb/routes.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\horizondb\\resource-manager\\Microsoft.HorizonDb\\HorizonDb",
+              "frozenSourceSha256": "7653ed034a657329d680de8d2b142ae204d81c6a8155e6d8ef704fdb57eda5d1",
+              "compilerInputSha256": "7653ed034a657329d680de8d2b142ae204d81c6a8155e6d8ef704fdb57eda5d1"
+            }
+          ]
+        },
+        {
+          "path": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/MhsmPrivateEndpointConnection.tsp",
+          "frozenSourceSha256": "a0088f1fa39cf2f46620e60e9dcfd9e43820b7edd3a8d393fd8aecb0b431b644",
+          "compilerInputSha256": [
+            "a0088f1fa39cf2f46620e60e9dcfd9e43820b7edd3a8d393fd8aecb0b431b644"
+          ],
+          "compilingProjects": [
+            "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault"
+          ],
+          "observations": [
+            {
+              "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "MhsmPrivateEndpointConnection.tsp",
+                "line": 69,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/3/native/1",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 647,
+              "targetType": 647,
+              "operation": "put",
+              "verb": "put",
+              "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/managedHSMs/{name}/privateEndpointConnections/{privateEndpointConnectionName}",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\285.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\keyvault\\resource-manager\\Microsoft.KeyVault\\KeyVault",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\285.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/MhsmPrivateEndpointConnection.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\keyvault\\resource-manager\\Microsoft.KeyVault\\KeyVault",
+              "frozenSourceSha256": "a0088f1fa39cf2f46620e60e9dcfd9e43820b7edd3a8d393fd8aecb0b431b644",
+              "compilerInputSha256": "a0088f1fa39cf2f46620e60e9dcfd9e43820b7edd3a8d393fd8aecb0b431b644"
+            }
+          ]
+        },
+        {
+          "path": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/PrivateEndpointConnection.tsp",
+          "frozenSourceSha256": "58445d516fe249ca3b8a61c05db4a876f5050b7920f769eed82a658f10a22f37",
+          "compilerInputSha256": [
+            "58445d516fe249ca3b8a61c05db4a876f5050b7920f769eed82a658f10a22f37"
+          ],
+          "compilingProjects": [
+            "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault"
+          ],
+          "observations": [
+            {
+              "project": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+                "message": "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+                "sourceFile": "PrivateEndpointConnection.tsp",
+                "line": 64,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+              "pointer": "/projects/3/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 295,
+              "targetType": 295,
+              "operation": "put",
+              "verb": "put",
+              "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.KeyVault/vaults/{vaultName}/privateEndpointConnections/{privateEndpointConnectionName}",
+              "memberAttribution": ["XMSLongRunningOperationProperty"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\285.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\keyvault\\resource-manager\\Microsoft.KeyVault\\KeyVault",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\285.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/PrivateEndpointConnection.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\keyvault\\resource-manager\\Microsoft.KeyVault\\KeyVault",
+              "frozenSourceSha256": "58445d516fe249ca3b8a61c05db4a876f5050b7920f769eed82a658f10a22f37",
+              "compilerInputSha256": "58445d516fe249ca3b8a61c05db4a876f5050b7920f769eed82a658f10a22f37"
+            }
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "project": "specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "Domain.tsp",
+            63,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "Cluster.tsp",
+            122,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "EHNamespace.tsp",
+            79,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "SBNamespace.tsp",
+            75,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "WorkerPoolResource.tsp",
+            288,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "AppServiceEnvironmentResource.tsp",
+            90,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "WorkerPoolResource.tsp",
+            142,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "Site.tsp",
+            1604,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "AppServicePlan.tsp",
+            147,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "Site.tsp",
+            140,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "StaticSiteARMResource.tsp",
+            99,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "SiteSourceControl.tsp",
+            116,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        },
+        {
+          "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+          "identity": [
+            "@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata",
+            "ARM operations indicating asynchronous processing must have native polling metadata. Use an asynchronous ARM template or preserve supported semantic LRO headers.",
+            "SiteSourceControl.tsp",
+            221,
+            3
+          ],
+          "count": 1,
+          "reason": "Outside exact frozen rule/member ledger selection"
+        }
+      ],
+      "missingLocations": [],
+      "sourceScopeExclusions": [],
+      "policy": {
+        "artifacts": [
+          "00bf7475f2701f16c5b07ccbb4528de4823fbae9:migration-evidence/tasks/lro-missing-polling-metadata/members/XMSLongRunningOperationProperty/full-case-ledger.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\capture-audit.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\0.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\0.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\0.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\271.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\271.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\271.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\272.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\272.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\272.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\285.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\285.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\285.json"
+        ],
+        "source": {
+          "candidate": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+          "core": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+          "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "projects": 490,
+          "nativeSuccesses": 490,
+          "metadataFailures": 0,
+          "compilerInputFiles": 4342,
+          "audit": "passed",
+          "baselineBeforeAfter": "passed"
+        },
+        "selection": "Exact committed full-case-ledger native arrays; includes every observed selected event, not matched-only or valid-only groups.",
+        "rules": ["@azure-tools/typespec-azure-resource-manager/lro-missing-polling-metadata"],
+        "members": ["XMSLongRunningOperationProperty"],
+        "expectedProjects": [
+          "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+          "specification/help/resource-manager/Microsoft.Help/Help",
+          "specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb",
+          "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault"
+        ],
+        "expectedObserved": 7,
+        "configuredSuppressed": "Exact per-event channel and canonical configured+suppressed identity multiset checked.",
+        "runtime": "216ccf8e69c96faa956791399edc4fe648bd70d9; core c2b1bf62972de761df5aefe4337d611dc5e25c34"
+      },
+      "coverage": "| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |\n| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |\n|                              6 |                               7 | 100.00% (Swagger valid-key counterpart coverage) |                          4 |               4,342 |",
+      "notes": "- **Count basis:** 6 independently valid original keys and 7 independently valid source semantic-check groups. The 7 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.\n- **TypeSpec impact and files:** 4 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.\n- **Percentage:** 6 / 6 = 100.00% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.\n- **Difference:** 6 - 7 = -1 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.\n- **Raw difference:** 6 - 7 = -1; per-project opposing excesses +0 - 1, absolute1, 489 equal-count projects. [Complete signed ledger](../../full-case-assessment.md#member-xmslongrunningoperationproperty-signed-accounting).\n- **Population scope:**490/490 source-program and metadata executions succeeded, with zero metadata failures. All original baseline99960 files were verified before and after; no Swagger regeneration occurred.\n- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; source/target-only/frozen-reference/capture-suppressed. Actual canonical configured and suppressed arrays are preserved. Current receipts replace unsupported historical target attribution, not older evidence identities.\n- **Validation:** all-file/package/source/channel audit passed; combined ARM328/10-files and TCGC45/2-files controls retain their joint scopes. The66 selected compiled controls and41 applicable portable controls passed; six future-rule fixtures remain not applicable. Public saved-file audit and representative downloaded shared controls passed, not full regeneration. [Source packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip) / [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native).\n- **Member ledger:** [Separately filtered keys, events, exclusions and signed causes](full-case-ledger.json).\n- **Evidence:** [Complete rule/member case ledger and source-backed examples](../../full-case-assessment.md). Production code, default activation, enablement, CI approval, general policy retirement and migration acceptance remain separate decisions."
+    },
+    "inventoryRawSha256": "c59b8d0a1c8d7d5ea8ae64a741293296c7ff952ebc5ee70937859d0a94a2ba85"
+  },
+  "summaryRawSha256": "db8938161b8c17e9d0e4a14a008969a5d02d16c5f6f4a5c65b2972b739841d47",
+  "noNewCompilation": true,
+  "noSwaggerGeneration": true,
+  "publicationAliases": {
+    "SESSION_FILES": "caller-selected retained source/capture artifact root",
+    "WORKTREES_ROOT": "caller-selected verified source/runtime checkout boundary"
+  }
+}
