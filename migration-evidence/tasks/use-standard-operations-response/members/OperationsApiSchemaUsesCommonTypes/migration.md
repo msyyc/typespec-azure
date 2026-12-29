@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [OperationsApiSchemaUsesCommonTypes](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L1071-L1085).
 - **TypeSpec rules:** [use-standard-operations-response](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts), observed named result-body/reference scope.
@@ -12,9 +12,9 @@ Member of the completed [full-2 group](../../migration.md), not an old run2 seal
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                        Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ------------------------------------------------: | -------------------------: | ------------------: |
-|                             86 |                              86 | 100% (proposed named result-body baseline recall) |                         86 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                        Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ------------------------------------------------: | -------------------------: | ---------------------------: |
+|                             86 |                              86 | 100% (proposed named result-body baseline recall) |                         86 |                           86 |
 
 ## Why diagnostic counts differ
 
@@ -68,7 +68,8 @@ explains its retained spelling; no case-folding bridge is used.
 ## Notes
 
 - **Count basis:** 86 independently valid and related named result-body groups. The 36 shape-overlap warnings are not added again; group source total remains 86.
-- **TypeSpec impact and files:** 86 projects with attributed source warnings; 4,342 actual spec-owned compiler inputs across all 490 programs, not historical snapshots or only diagnostic files.
+- **TypeSpec impact and files:** 86 compiling projects have scoped observed configured or captured suppressed diagnostics; 86 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed named result-body baseline recall `86 / (86 + 0) = 100%`; no universal literal-pattern or functional equivalence claim.
 - **Difference:** valid grouped findings `86 - 86 = 0`.
 - **Raw difference:** `88 - 86 = +2`, the two scoped reports. This member count is reconstructed from actual body/reference relations, not copied from equal totals.

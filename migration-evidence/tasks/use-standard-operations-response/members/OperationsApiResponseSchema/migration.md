@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [OperationsApiResponseSchema](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/operations-api-schema.ts).
 - **TypeSpec rules:** [use-standard-operations-response](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts), actual shape-violation subset only.
@@ -13,9 +13,9 @@ historical configured-run attribution.
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                  Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ------------------------------------------: | -------------------------: | ------------------: |
-|                             36 |                              36 | 100% (proposed observed shape-check recall) |                         36 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                  Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ------------------------------------------: | -------------------------: | ---------------------------: |
+|                             36 |                              36 | 100% (proposed observed shape-check recall) |                         36 |                           36 |
 
 ## Why diagnostic counts differ
 
@@ -67,7 +67,8 @@ location is never used as a Type identity.
 ## Notes
 
 - **Count basis:** 36 valid and matched shape groups; shared source warnings overlap the reference member and count once in the group.
-- **TypeSpec impact and files:** 36 projects with shape-attributed source findings; shared rule impacts 86. The 4,342 actual spec-owned compiler-input paths cover all 490 programs, not just these 36 projects.
+- **TypeSpec impact and files:** 36 compiling projects have scoped observed configured or captured suppressed diagnostics; 36 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed observed shape-check recall `36 / (36 + 0) = 100%`; does not establish every authorable branch.
 - **Difference:** valid groups `36 - 36 = 0`.
 - **Raw difference:** `38 - 36 = +2`, the two scoped reports; unfiltered shared-rule 86 is not used as this member's denominator.

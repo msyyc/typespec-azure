@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [OperationsApiResponseSchema](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/operations-api-schema.ts), [OperationsApiSchemaUsesCommonTypes](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts#L1071-L1085).
 - **TypeSpec rules:** [use-standard-operations-response](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts).
@@ -14,9 +14,9 @@ and [reference member](members/OperationsApiSchemaUsesCommonTypes/migration.md) 
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                        Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ------------------------------------------------: | -------------------------: | ------------------: |
-|                             86 |                              86 | 100% (proposed named result-body baseline recall) |                         86 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                        Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ------------------------------------------------: | -------------------------: | ---------------------------: |
+|                             86 |                              86 | 100% (proposed named result-body baseline recall) |                         86 |                           86 |
 
 Counts use project, selected version, tenant GET operations path and its actual
 named 200 result-body requirement. They do not count one shared warning twice.
@@ -92,7 +92,8 @@ common `@clientName`, never case-insensitive matching.
 ## Notes
 
 - **Count basis:** 86 independently valid named result-body groups on both sides. Member contributions are shape 36 and reference 86, overlapping in 36 warnings: combined 86, never 122. All raw original reports remain retained.
-- **TypeSpec impact and files:** 86 diagnostic-bearing projects out of 490. The actual spec-owned compiler-input union is 4,342 paths, excluding node_modules/escaping files. Historical 4,338 project snapshots use another basis and are not added.
+- **TypeSpec impact and files:** 86 compiling projects have scoped observed configured or captured suppressed diagnostics; 86 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed named result-body baseline recall `86 / (86 + 0) = 100%`, requiring the guarded operation/body/check relationship. No blanket functional equivalence, literal-syntax parity or acceptance follows.
 - **Difference:** complete valid grouped findings `86 - 86 = 0`; observed grouped difference `88 - 86 = 2` is the scoped false-positive set.
 - **Raw difference:** `126 - 86 = +40`; 452 equal projects, Swagger-higher excess 40, TypeSpec-higher excess zero. [Signed reconciliation](full-2-case-ledger.json).
