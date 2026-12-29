@@ -1,0 +1,189 @@
+{
+  "cause": "outside-definition-header",
+  "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+  "index": 0,
+  "eventId": "@azure-tools/typespec-azure-core/casing-style:2",
+  "diagnostic": {
+    "rule": "@azure-tools/typespec-azure-core/casing-style",
+    "message": "The names of Property types must use camelCase",
+    "sourceFile": "routes.tsp",
+    "line": 124,
+    "column": 7
+  },
+  "format": {
+    "type": "Property",
+    "casing": "camelCase"
+  },
+  "evidence": {
+    "targetKind": "ModelProperty",
+    "authoredName": "Location",
+    "receivingModelId": 655,
+    "sourcePropertyId": 1971,
+    "jsonName": "Location",
+    "resolvedOptions": {
+      "model": "PascalCase",
+      "modelProperty": "camelCase",
+      "operation": "camelCase",
+      "operationTemplate": "PascalCase",
+      "interface": "PascalCase",
+      "namespace": "PascalCase",
+      "union": false,
+      "unionVariant": false,
+      "enum": false,
+      "enumMember": false,
+      "scalar": false
+    }
+  },
+  "graphSha256": "472e6cb229b7e01a6de1830afdfe0a13a876a8667e47c7ed2e0b70c8eec463c7",
+  "nodes": [
+    {
+      "type": {
+        "id": 658,
+        "metadataProgramId": 0,
+        "kind": "ModelProperty",
+        "name": "Location",
+        "isFinished": true,
+        "typeName": "{ statusCode: 202, retryAfter: int32, Location: string }.Location",
+        "namespaceId": null,
+        "source": {
+          "astNodeId": 1777,
+          "location": {
+            "sourceFile": "routes.tsp",
+            "line": 124,
+            "column": 7
+          },
+          "synthetic": false,
+          "pos": 4679,
+          "end": 4821,
+          "fileId": 0,
+          "sourceRangeId": 317
+        },
+        "locationContext": {
+          "type": "project"
+        },
+        "decorators": [
+          {
+            "name": "docFromCommentDecorator",
+            "namespace": null,
+            "definitionId": null,
+            "astNodeId": null,
+            "args": [
+              {
+                "value": {
+                  "typeId": 2421
+                },
+                "jsValue": "self",
+                "astNodeId": null
+              },
+              {
+                "value": {
+                  "typeId": 3026
+                },
+                "jsValue": "The URL where the status of the asynchronous operation can be checked.",
+                "astNodeId": 1778
+              }
+            ]
+          },
+          {
+            "name": "@header",
+            "namespace": "TypeSpec.Http",
+            "definitionId": 3024,
+            "astNodeId": 1779,
+            "args": [
+              {
+                "value": {
+                  "entityKind": "Value",
+                  "valueKind": "StringValue",
+                  "value": "Location",
+                  "type": {
+                    "typeId": 3025
+                  },
+                  "scalar": {
+                    "typeId": 4
+                  }
+                },
+                "jsValue": "Location",
+                "astNodeId": 1780
+              }
+            ]
+          }
+        ],
+        "template": null,
+        "templateAstNodeId": null,
+        "usage": null,
+        "secret": false,
+        "modelId": 655,
+        "typeId": 4,
+        "sourcePropertyId": 1971,
+        "optional": false,
+        "defaultValue": null,
+        "jsonName": "Location",
+        "lifecycle": [
+          {
+            "name": "Create",
+            "enumMemberId": 2460
+          },
+          {
+            "name": "Read",
+            "enumMemberId": 2461
+          },
+          {
+            "name": "Update",
+            "enumMemberId": 2462
+          },
+          {
+            "name": "Delete",
+            "enumMemberId": 2463
+          },
+          {
+            "name": "Query",
+            "enumMemberId": 2464
+          }
+        ],
+        "http": {
+          "header": true,
+          "statusCode": false,
+          "body": false,
+          "bodyRoot": false,
+          "multipartBody": false,
+          "metadata": true,
+          "headerName": "Location"
+        },
+        "payloadContexts": [
+          {
+            "propertyMetadataId": 3685
+          },
+          {
+            "propertyMetadataId": 3686
+          },
+          {
+            "propertyMetadataId": 3687
+          },
+          {
+            "propertyMetadataId": 3688
+          },
+          {
+            "propertyMetadataId": 3689
+          },
+          {
+            "propertyMetadataId": 3690
+          }
+        ],
+        "programIds": [
+          0
+        ],
+        "usageWitnessSetIds": [],
+        "parameterOwnerOperationIds": []
+      },
+      "sourceRange": {
+        "id": 317,
+        "fileId": 0,
+        "pos": 4679,
+        "end": 4821,
+        "synthetic": false,
+        "excerpt": "/**\n       * The URL where the status of the asynchronous operation can be checked.\n       */\n      @header(\"Location\")\n      Location: string",
+        "excerptComplete": true
+      }
+    }
+  ]
+}
