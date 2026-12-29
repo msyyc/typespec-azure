@@ -45,7 +45,7 @@ There are **9 Swagger-only context groups** and **29 TypeSpec-only warning-targe
 | &nbsp;&nbsp;Marked bodyless 400/404 responses; [examples](../../evidence-details.md#bodyless-errors-and-lro-metadata)                               |            0 |             2 |
 | **Needs investigation**                                                                                                                             |            0 |             0 |
 | **Outside comparison scope**                                                                                                                        |            0 |            27 |
-| &nbsp;&nbsp;Unavailable latest-version declarations                                                                                                 |            0 |            19 |
+| &nbsp;&nbsp;Source declarations absent from the selected API version                                                                                |            0 |            19 |
 | &nbsp;&nbsp;SDK-only declarations                                                                                                                   |            0 |             4 |
 | &nbsp;&nbsp;Source LRO metadata versus emitted true flag                                                                                            |            0 |             4 |
 | **Total (unique observed cases)**                                                                                                                   |        **9** |        **29** |

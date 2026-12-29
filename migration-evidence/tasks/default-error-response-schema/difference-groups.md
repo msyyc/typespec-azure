@@ -6,7 +6,7 @@ and independently inspected saved schema causes. They do not define equivalent
 defects or normalize repeated findings. Equal-count groups are retained in the
 observations asset but omitted below. Opposing groups can cancel in a project total.
 
-See [the semantic investigations](evidence-details.md#difference-investigations)
+See [the semantic investigations](evidence-details.md#matched-check-multiplicity)
 for coverage status, examples, limits and proposed actions. The complete
 [490-project accounting](project-accounting.csv) retains excluded check families
 and signed, absolute and relative differences. A zero Swagger denominator has

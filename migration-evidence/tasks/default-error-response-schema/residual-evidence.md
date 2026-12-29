@@ -59,8 +59,8 @@ hash, annotation and saved reference chain.
 - **Evidence:** all 46 targets have exact authored `@@override` statements and
   are absent from the captured service HTTP graph.
 
-The [IoTHub example](evidence-details.md#source-program-sdk-overrides-are-not-emitted-service-operations)
-shows the three structural-default cases. The other 43 warnings have custom
+The [source-population evidence](evidence-details.md#source-population)
+preserves the SDK-only boundary for IoTHub's three structural-default cases. The other 43 warnings have custom
 source defaults with encoded `error.code` and `error.message` properties.
 They still violate standard-model identity.
 
@@ -211,7 +211,7 @@ paths and both byte identities remain retained.
 ## Reanalysis
 
 With the same recovered variables described in
-[the main appendix](evidence-details.md#reanalyze-saved-data-without-running-either-linter):
+[the main appendix](evidence-details.md#reproducibility-and-review-boundaries):
 
 ```powershell
 python "$Task\trace-source-population.py" `

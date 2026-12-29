@@ -45,7 +45,7 @@ There are **0 Swagger-only**, **4,398 TypeSpec-only** and **273 shared** default
 | **Needs investigation**                                                                                                                                     |            0 |             0 |
 | **Outside comparison scope**                                                                                                                                |            0 |           113 |
 | &nbsp;&nbsp;SDK-only overrides; [source evidence](../../evidence-details.md#source-population)                                                              |            0 |            46 |
-| &nbsp;&nbsp;Unavailable latest-version declarations; [source evidence](../../evidence-details.md#source-population)                                         |            0 |            67 |
+| &nbsp;&nbsp;Source declarations absent from the selected API version; [source evidence](../../evidence-details.md#source-population)                        |            0 |            67 |
 | **Total (unique observed cases)**                                                                                                                           |        **0** |      **4398** |
 
 The WorkBookOperations interface now retains the inherited custom-error warning at `main.tsp:43`; its project error has top-level code/message and lacks outer error. The observed shared delta is 42 added/0 removed, not 42 new default defects: five structural misses close, 37 existing-policy identity warnings remain separate. For [Azure/typespec-azure#6446](https://github.com/Azure/typespec-azure/issues/6446); [source/Swagger excerpt](../../evidence-details.md#inherited-provider-repair).
