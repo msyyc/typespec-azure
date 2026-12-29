@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ValidQueryParametersForPointOperations](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/functions/valid-query-parameters-for-point-operations.ts).
 - **TypeSpec rules:** [no-query-in-point-op](https://github.com/Azure/typespec-azure/blob/c06bde4f3d7dbd6e3a4f913283c257b9f728cab3/packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.ts).
@@ -16,9 +16,9 @@ local analysis. No count-only correspondence assumption is used.
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------------------------: | -------------------------: | ------------------: |
-|                            379 |                             395 | 100% (staging same-check recall) |                         67 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                       Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------------------------: | -------------------------: | ---------------------------: |
+|                            379 |                             395 | 100% (staging same-check recall) |                         67 |                          197 |
 
 All379 executed Swagger findings have independently verified invalid query
 declarations and match actual TypeSpec endpoint/query targets. This is the full
@@ -91,7 +91,8 @@ approval to retire checks or change SDK lint policy.
 ## Notes
 
 - **Count basis:**379 independently valid retained selected-wire cases and395 independently valid concrete source checks. All81 formerly pending wire cases and97 TypeSpec occurrences now have complete target attribution;16 source-only cases remain preserved.
-- **TypeSpec impact and files:**67 full-rule diagnostic-bearing compiling projects out of490;197 unique project-qualified scoped diagnostic source paths are retained separately. Coverage keeps4,338 project-source snapshot input files across all490 inputs, excluding installed/generated libraries, not an exhaustive compiler-import closure.
+- **TypeSpec impact and files:** 67 compiling projects have scoped observed configured or captured suppressed diagnostics; 197 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:**staging same-check grouped-case recall =379/379×100, established by executed original findings, independent validity and exact source/HTTP matching. This is not full-policy equivalence.
 - **Difference:**displayed Coverage totals give Swagger379−TypeSpec395=−16, explained by6 removed-version+10 C#-scoped source groups. The comparable selected-wire valid difference is379−379=0. These units remain separate; all395 source findings are preserved.
 - **Raw difference:**379−395=−16; Swagger-higher excess0, TypeSpec-higher16, absolute difference16 across490 projects. These are the retained source-only cases, not missing Swagger checks. Production GET551−218=+333 remains separate.

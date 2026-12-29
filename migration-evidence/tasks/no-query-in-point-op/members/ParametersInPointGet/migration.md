@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ParametersInPointGet](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/functions/parameters-in-point-get.ts).
 - **TypeSpec rules:** [no-query-in-point-op](https://github.com/Azure/typespec-azure/blob/c06bde4f3d7dbd6e3a4f913283c257b9f728cab3/packages/typespec-azure-resource-manager/src/rules/no-query-in-point-op.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
-|                            218 |                             218 | 100% (proposed Swagger baseline recall) |                         42 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ---------------------------: |
+|                            218 |                             218 | 100% (proposed Swagger baseline recall) |                         42 |                          130 |
 
 ## Why diagnostic counts differ
 
@@ -61,7 +61,8 @@ _Comparison limits (non-additive):_ unprojected source/latest-emitted scope; Typ
 ## Notes
 
 - **Count basis:** independent invalid GET/query declarations plus actual source/HTTP correspondence, not total equality or path-only grouping.
-- **TypeSpec impact and files:** 42 diagnostic-bearing projects out of 490; 4,338 unique project-source snapshot `.tsp` paths across all inputs, excluding installed/generated libraries, not an exhaustive compiler closure.
+- **TypeSpec impact and files:** 42 compiling projects have scoped observed configured or captured suppressed diagnostics; 130 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed baseline recall 218/(218+0) × 100, only for recorded GET/query contexts.
 - **Difference:** 218 − 218 = 0 valid grouped findings.
 - **Raw difference:** 551 − 218 = (359 − 26)+(192 − 192) = +333; Swagger-higher 333, TypeSpec-higher 0, absolute 333.
