@@ -1,43 +1,43 @@
-# OperationsAPIImplementation migration — Supporting Evidence
+# OperationsAPIImplementation supporting evidence
 
-## Frozen Run Provenance
+## Difference summary
 
-| Field | Value |
-| --- | --- |
-| Task ID | `operations-api-implementation` |
-| Swagger linter(s) | `OperationsAPIImplementation` |
-| TypeSpec linter target(s) | `@azure-tools/typespec-azure-resource-manager/missing-operations-endpoint` |
-| Candidate commit (`Azure/typespec-azure:main`) | `216ccf8e69c96faa956791399edc4fe648bd70d9` |
-| Core submodule commit | `c2b1bf62972de761df5aefe4337d611dc5e25c34` |
-| Frozen specs commit (`Azure/azure-rest-api-specs`) | `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` |
-| Specs preservation ref (`msyyc/azure-rest-api-specs`) | `evidence/shared-swagger-baseline-20261117-source` |
-| Shared Swagger baseline ID | `swagger-arm-20261117-6eeeaa99` |
-| Baseline discovery metadata commit | `2c35e1f6a7139768b03234983ad201d8fefa4d0b` |
-| Baseline content identity | `7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8` |
-| Baseline reuse policy | `frozen-reference` (Swagger reused without regeneration) |
-| Execution mode | Single-pass `--batch-manifest`, `--scope source`, `--native-mode target-only`, `--capture-suppressed true` |
-| Tooling branch / commit | `Azure/typespec-azure:feat/native-coverage-batch-evidence` (`9355a41850`) |
-| Assessed projects | `490 / 490` (`0` unassessed, `0` compile failures) |
+| Project                                                                                                          | Swagger raw | TypeSpec raw | Cause                                                  | Disposition                                        |
+| ---------------------------------------------------------------------------------------------------------------- | ----------- | ------------ | ------------------------------------------------------ | -------------------------------------------------- |
+| specification/network/resource-manager/Microsoft.Network/Network/Network                                         | 18          | 0            | Sibling-file false positive                            | Swagger false positive                             |
+| specification/sql/resource-manager/Microsoft.Sql/SQL                                                             | 141         | 0            | Sibling-file false positive                            | Swagger false positive                             |
+| specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub                                        | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs                                      | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/quota/resource-manager/Microsoft.Quota/Quota                                                       | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations                         | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth                            | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters | 0           | 1            | Actual GET path; source name/list/segment helper fails | Stronger source policy; ARM owner approval pending |
+| specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI                             | 2           | 1            | Emitted multiplicity                                   | Count-only                                         |
 
-## Quantitative Summary (Suppression-Inclusive)
+## Current matching
 
-| Metric | Value |
-| --- | ---: |
-| Swagger raw diagnostics | 404 |
-| Swagger file-independent JSON paths | 246 |
-| TypeSpec configured diagnostics | 0 |
-| TypeSpec captured suppressed diagnostics | 250 |
-| TypeSpec suppression-inclusive total | 250 |
-| Swagger affected projects | 246 |
-| TypeSpec suppression-inclusive projects | 250 |
-| Same-project overlap (suppression-inclusive) | 244 |
-| Swagger-only projects | 2 |
-| TypeSpec-only projects | 6 |
-| Projects with equal raw counts | 481 / 490 |
-| Sum of Swagger-higher project excesses | 160 |
-| Sum of TypeSpec-higher project excesses | 6 |
+All244valid original absence groups have corresponding namespace/provider/helper and selected-path absence witnesses in [current ledger](current-case-ledger.json). The six stronger source-policy findings have actual GET endpoints. Two invalid absence groups contain159 raw sibling-file observations. Raw404/250 gives154=160-6;481 equalprojects. No count equality substitutes for these identities.
 
 ## Detailed Causal Notes and Witnesses
+
+The assessed TypeSpec helper recognizes an interface named `Operations`, a
+`list` operation and segment `operations`. It does not compare canonical
+template identity. The six custom-interface dispositions below remain source
+policy findings, not proof that every hand-written interface fails or that
+its HTTP endpoint is absent. Current exact correspondence needs the actual
+service namespace, helper result, selected path/method/version and emitted
+inventory for each captured diagnostic. The 244-project intersection alone
+does not supply that relation.
+
+Read-only inspection of the retained rulesets `2.2.6` implementation confirms
+the original Global root selector calls `ArmHelper.getOperationApi()`.
+Its anchored case-insensitive tenant-path regex walks `paths` and `x-ms-paths`
+across `inventory.getDocuments()`. A qualifying path supplies a result even
+when GET, 200 or its schema is absent. Thus the original predicate is path
+presence, not a direct GET/body-validity test. The root inventory is not
+automatically the union of all sibling service files. Actual per-root inventory
+membership still needs execution evidence; this source inspection does not
+reconstruct historical callback inventories.
 
 - **2 Swagger-only projects (multi-file false positives):**
   - `Microsoft.Sql/SQL`: 141 emitted Swagger files flagged individually even though `SQL` defines `Azure.ResourceManager.Operations`.
@@ -50,24 +50,10 @@
   - `Microsoft.ResourceHealth/ResourceHealth` (`main.tsp:38`)
   - `Microsoft.ServiceFabric/ServiceFabricManagedClusters` (`main.tsp:37`)
 
-## Top Project Differences
+## Gap analysis and decision
 
-| Project | Swagger raw | Swagger paths | TypeSpec configured | TypeSpec suppressed | TypeSpec total | Swagger - TypeSpec |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `specification/sql/resource-manager/Microsoft.Sql/SQL` | 141 | 1 | 0 | 0 | 0 | +141 |
-| `specification/network/resource-manager/Microsoft.Network/Network/Network` | 18 | 1 | 0 | 0 | 0 | +18 |
-| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub` | 0 | 0 | 0 | 1 | 1 | -1 |
-| `specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs` | 0 | 0 | 0 | 1 | 1 | -1 |
-| `specification/quota/resource-manager/Microsoft.Quota/Quota` | 0 | 0 | 0 | 1 | 1 | -1 |
-| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations` | 0 | 0 | 0 | 1 | 1 | -1 |
-| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth` | 0 | 0 | 0 | 1 | 1 | -1 |
-| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI` | 2 | 1 | 0 | 1 | 1 | +1 |
-| `specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters` | 0 | 0 | 0 | 1 | 1 | -1 |
+**Coverage status:** all244valid absence groups correspond; six stronger source checks are separately valid. **Cause/evidence:** actual helper checks literal Operations/list/operations segment, not canonical inheritance or HTTP body; original Global inventory accepts a qualifying path even without GET. **Analysis/action:** do not port sibling-file false positives. ARM owners must approve applying the stronger named-interface requirement to the six legacy custom services. No production correction or blanket policy equivalence is implied.
 
-## Replay and Recovery
+## Recovery and scope
 
-1. Recover the immutable shared Swagger baseline descriptor at `msyyc/azure-rest-api-specs` commit `2c35e1f6a7139768b03234983ad201d8fefa4d0b` (`.lintdiff-baselines/swagger-arm-20261117-6eeeaa99/baseline.json`) and fetch its checksummed release asset `swagger-arm-20261117-6eeeaa99.tar.gz` via `shared_baseline.py fetch`.
-2. Check out `Azure/azure-rest-api-specs` at `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` (or `msyyc/azure-rest-api-specs` ref `evidence/shared-swagger-baseline-20261117-source`).
-3. Build and pack the 20-package official Azure (`0.74.0`) + core (`1.18.1`) closure from `Azure/typespec-azure` commit `216ccf8e69c96faa956791399edc4fe648bd70d9` (core `c2b1bf62972de761df5aefe4337d611dc5e25c34`).
-4. Run `native-coverage.ts` from `packages/typespec-lintdiff` (on `feat/native-coverage-batch-evidence` at `9355a41850`) with `--baseline-run <verified-baseline> --baseline-policy frozen-reference --scope source --native-mode target-only --capture-suppressed true`.
-5. Raw per-project counts and member observations are preserved in [`runs/batch-20261215/coverage.json`](runs/batch-20261215/coverage.json).
+Full-3 all490source/metadata and allpackage/input/baseline audits passed; fresh public1637file/490channel audit and20 representative common controls passed. This is saved-evidence recovery, not a regenerated corpus, whole CI, default activation or acceptance.
