@@ -14,26 +14,25 @@ Member of the [production PATCH assessment](../../migration.md).
 
 | Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
 | -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                        623-721 |                    Not assessed | Not assessed |               Not assessed |                4338 |
+|                        623-721 |                             912 | Not assessed |                        112 |                4342 |
 
 ## Why diagnostic counts differ
 
-Required/default/visibility predicates need a member-specific target inventory.
-The current owner's 1,422 occurrences must not be reused as this member's total.
+All433 defaults and479 required checks are independently valid, including seven actual library-descendant/project-fallback witnesses and dotted JSON names. Original truthiness/default and98 safety-policy occurrences remain separately unresolved; this is not912 exact Swagger matches.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                         |
-| -------------------------------- | -----------: | -----------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 | Not assessed | Not assessed | 94/97 observed project overlap does not prove per-field coverage.                                                                                                                   |
-| Swagger False positives          |            0 |            - | Zero confirmed subtotal; 98 raw occurrences still lack a unique exact property witness. Effective-input alignment is a separate policy decision.                                    |
-| TypeSpec False Positives         |            - | Not assessed | No admissibly bound latest family-target ledger; potential local rows cannot be attached to this report's producer/closure.                                                         |
-| Functional issues                | Not assessed | Not assessed | Source/wire visibility and optionality decisions remain pending.                                                                                                                    |
-| TypeSpec Improvements            |            - | Not assessed | Falsy defaults have historical evidence, not a current unique-group subtotal.                                                                                                       |
-| Grouped cases (all observations) |          709 | Not assessed | Provisional exact-route/check/property keys: 623 have actual required/default/mutability witnesses and 86 are unresolved; unresolved aliases can still collide with confirmed keys. |
-| Raw diagnostics                  |          721 | Not assessed | Current Swagger member total; no admissibly bound TypeSpec family slice. Potential local rows not imported; full owner total excluded.                                              |
-
-Matching grouped totals do not imply individual diagnostics pair or project-overlap recall.
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                            |
+| -------------------------------- | -----------: | -----------: | ---------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Swagger False positives          |            0 |            - | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec False Positives         |            - | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Functional issues                | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec Improvements            |            - | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Grouped cases (all observations) |          709 |          912 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Raw diagnostics                  |          721 |          912 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
 
 ## One-sided cases
+
+All433 defaults and479 required checks are independently valid, including seven actual library-descendant/project-fallback witnesses and dotted JSON names. Original truthiness/default and98 safety-policy occurrences remain separately unresolved; this is not912 exact Swagger matches. Original member predicates, controls, exemptions and representative cases remain in the directly linked [shared evidence](../../complete-assessment.md) and [retained differences](../../evidence-details.md). Exact unmatched counts remain Not assessed; independently valid source totals do not depend on that matching.
 
 | Disposition                                                              |     Swagger-only |    TypeSpec-only |
 | ------------------------------------------------------------------------ | ---------------: | ---------------: |
@@ -47,11 +46,6 @@ Matching grouped totals do not imply individual diagnostics pair or project-over
 | **Outside comparison scope**                                             |     Not assessed |     Not assessed |
 | **Total (unique observed cases)**                                        | **Not assessed** | **Not assessed** |
 
-The three Swagger-only projects are AzureResilienceManagement (two raw reports),
-ConfidentialLedger and SAPDiscoverySites (one each). Four occurrences are known;
-their distinct valid group count and policy disposition are not. Historical
-falsy/default and removed Workbench examples stay in the group as separate causes.
-
 ## Function-level coverage
 
 | Swagger behavior                                     | TypeSpec outcome and limit                                                                                                                                                                                |
@@ -63,12 +57,18 @@ falsy/default and removed Workbench examples stay in the group as separate cause
 
 ## Notes
 
-- **Count basis:** [Saved-schema recovery](../../report-recount.json) independently confirms 623 distinct exact-route/check/property groups; remaining 98 occurrences form 86 provisional unresolved keys. Multiple same-name descendants are not matched by name alone. Valid bounds `623-721`, not 721 automatically valid groups.
-- **TypeSpec impact and files:** Member impacted project union unassessed; combined owner impacts 134. [4,338 production snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
-- **Percentage:** Not assessed; 94/97 project overlap is not recall.
-- **Difference:** Not assessed because current TypeSpec family/group totals are absent, despite known Swagger validity bounds.
-- **Raw difference:** Not assessed without current required/default/visibility slice; do not subtract 1,422.
-- **Population scope:** Current 490-project production run; historical 487-project family controls kept separate.
-- **Revisions and run policy:** Same frozen candidate/core/specs and suppression policy as the group.
-- **Validation:** Source/tests inspected, no rerun. The [named-cache audit](../../named-cache-audit.json) found potential individual `run-7-presupp` rows, but no immutable output-to-source/core/complete-payload binding. An adjacent unfinished manifest cannot certify them; no rows imported. Effective-input decisions and exact attribution remain pending.
-- **Evidence:** [Group source, historical family matrix, current receipts and existing issues](../../migration.md#notes).
+- **Count basis:** Shared group context, not per-member attribution: actual semantic check targets and callback/source owner contexts; valid TypeSpec group bounds [1334, 1337]. Retain same-location distinct semantic instances and all original raw member occurrences.
+- **TypeSpec impact and files:** Shared group context, not per-member attribution: 130 original-check diagnostic projects; 4,342 actual unique compiler input paths. Member-specific impacted projects are stated in Coverage.
+- **Percentage:** Not assessed where exact retained source-to-selected-wire matching or an original-policy decision is unsupported. Independent source validity is not held unknown for this reason.
+- **Difference:** Coverage bookkeeping: `623-721 - 912 = [-289, -191]`. Different linter grouping domains require this arithmetic to remain bookkeeping, not exact matched defects or recall.
+- **Raw difference:** Shared group context, not per-member attribution: `981 - 1337 = -356 = 103 - 459`; 404 equal-count projects. Preserve both directions and excluded mixed-owner checks.
+- **Population scope:** 490/490 source programs and metadata packets succeeded, with zero partial projects. Source-program and selected-version Swagger scopes remain distinct; this is not inferred projection parity.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; frozen original Swagger baseline; configured plus captured suppressed checks. Exact installed package/control/audit closure is retained in the public packet.
+- **Evidence:** complete case ledger and source/semantic graph; exact source/property/HTTP witnesses, remaining policy/instance limits and original representative source/schema cases are linked below. No production code change or policy acceptance is inferred.
+
+- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
+- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-program capture is not a projected same-version proof.
+- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file TypeSpec linter audit passed; 66 compatible controls passed.
+- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-program asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
+- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
+- **Detailed evidence:** [complete whole-population assessment](../../complete-assessment.md), [case/signed-count ledger](../../complete-cases.json) and retained original [evidence details](../../evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.

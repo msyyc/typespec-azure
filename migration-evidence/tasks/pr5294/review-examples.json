@@ -1,0 +1,1463 @@
+[
+  {
+    "cause": "library-descendant-project-fallback",
+    "project": "specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter",
+    "index": 220,
+    "eventId": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties:0",
+    "diagnostic": {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties",
+      "message": "Properties of a PATCH request body must not be required, property:properties.sku.name.",
+      "sourceFile": "models.tsp",
+      "line": 1681,
+      "column": 3
+    },
+    "format": {
+      "propertyName": "properties.sku.name"
+    },
+    "evidence": {
+      "ownerKind": "Interface",
+      "ownerTypeId": 1478,
+      "targetName": "sku",
+      "witnesses": [],
+      "sourcePredicateWitnesses": [],
+      "formattedPathFallbackWitnesses": [
+        {
+          "operationTypeId": 1536,
+          "propertyId": 1503,
+          "targetTypeId": 1508,
+          "actualJsonName": "name",
+          "metadata": {
+            "id": 3127,
+            "programId": 0,
+            "propertyId": 1503,
+            "typeId": 6,
+            "receivingModelId": 8316,
+            "sourcePropertyId": null,
+            "authoredName": "name",
+            "jsonName": "name",
+            "visibility": 4,
+            "isExplicit": false,
+            "included": true,
+            "optional": false,
+            "never": false
+          },
+          "nodeVisibility": 4,
+          "basis": "actual library descendant and retained project ancestor fallback",
+          "formattedPathMatch": {
+            "states": [
+              {
+                "nodeId": 51,
+                "offset": 0
+              },
+              {
+                "nodeId": 259,
+                "offset": 11
+              },
+              {
+                "nodeId": 595,
+                "offset": 15
+              },
+              {
+                "nodeId": 489,
+                "offset": 19
+              }
+            ],
+            "finals": [
+              {
+                "nodeId": 489,
+                "offset": 19,
+                "id": 3
+              }
+            ],
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "edgeId": 214
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "edgeId": 1011
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "edgeId": 2061
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "graphSha256": "a4a86f7a5b95dd3d1e29b61a03db72bead56452a6ae72b6bc943df989f911ca1",
+    "nodes": [
+      {
+        "type": {
+          "id": 1508,
+          "metadataProgramId": 0,
+          "kind": "ModelProperty",
+          "name": "sku",
+          "isFinished": true,
+          "typeName": "Microsoft.DevCenter.DevBoxDefinitionUpdateProperties.sku",
+          "namespaceId": null,
+          "source": {
+            "astNodeId": 2900,
+            "location": {
+              "sourceFile": "models.tsp",
+              "line": 1681,
+              "column": 3
+            },
+            "synthetic": false,
+            "pos": 53162,
+            "end": 53268,
+            "fileId": 8,
+            "sourceRangeId": 452
+          },
+          "locationContext": {
+            "type": "project"
+          },
+          "decorators": [
+            {
+              "name": "@doc",
+              "namespace": "TypeSpec",
+              "definitionId": 9856,
+              "astNodeId": 2901,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "The SKU for Dev Boxes created using this definition.",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "The SKU for Dev Boxes created using this definition.",
+                  "astNodeId": 2902
+                }
+              ]
+            }
+          ],
+          "template": null,
+          "templateAstNodeId": null,
+          "usage": null,
+          "secret": false,
+          "modelId": 8315,
+          "typeId": 8316,
+          "sourcePropertyId": null,
+          "optional": true,
+          "defaultValue": null,
+          "jsonName": "sku",
+          "lifecycle": [
+            {
+              "name": "Create",
+              "enumMemberId": 9907
+            },
+            {
+              "name": "Read",
+              "enumMemberId": 9908
+            },
+            {
+              "name": "Update",
+              "enumMemberId": 9909
+            },
+            {
+              "name": "Delete",
+              "enumMemberId": 9910
+            },
+            {
+              "name": "Query",
+              "enumMemberId": 9911
+            }
+          ],
+          "http": {
+            "header": false,
+            "statusCode": false,
+            "body": false,
+            "bodyRoot": false,
+            "multipartBody": false,
+            "metadata": false,
+            "headerName": null
+          },
+          "payloadContexts": [
+            {
+              "propertyMetadataId": 2382
+            },
+            {
+              "propertyMetadataId": 10679
+            },
+            {
+              "propertyMetadataId": 2395
+            },
+            {
+              "propertyMetadataId": 10680
+            },
+            {
+              "propertyMetadataId": 10681
+            },
+            {
+              "propertyMetadataId": 10682
+            }
+          ],
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 452,
+          "fileId": 8,
+          "pos": 53162,
+          "end": 53268,
+          "synthetic": false,
+          "excerpt": "@doc(\"The SKU for Dev Boxes created using this definition.\")\n  sku?: Azure.ResourceManager.CommonTypes.Sku",
+          "excerptComplete": true
+        }
+      },
+      {
+        "type": {
+          "id": 1503,
+          "metadataProgramId": 0,
+          "kind": "ModelProperty",
+          "name": "name",
+          "isFinished": true,
+          "typeName": "Azure.ResourceManager.CommonTypes.Sku.name",
+          "namespaceId": null,
+          "source": {
+            "astNodeId": 2890,
+            "location": {
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/common-types/types.tsp",
+              "line": 99,
+              "column": 3
+            },
+            "synthetic": false,
+            "pos": 3658,
+            "end": 3746,
+            "fileId": 3,
+            "sourceRangeId": 447
+          },
+          "locationContext": {
+            "type": "library",
+            "metadata": {
+              "type": "module",
+              "name": "@azure-tools/typespec-azure-resource-manager",
+              "homepage": "https://azure.github.io/typespec-azure",
+              "bugs": {
+                "url": "https://github.com/Azure/typespec-azure/issues"
+              },
+              "version": "0.74.0"
+            },
+            "features": [
+              "type-info-provider"
+            ]
+          },
+          "decorators": [
+            {
+              "name": "docFromCommentDecorator",
+              "namespace": null,
+              "definitionId": null,
+              "astNodeId": null,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 9846
+                  },
+                  "jsValue": "self",
+                  "astNodeId": null
+                },
+                {
+                  "value": {
+                    "typeId": 10574
+                  },
+                  "jsValue": "The name of the SKU. Ex - P3. It is typically a letter+number code",
+                  "astNodeId": 2891
+                }
+              ]
+            }
+          ],
+          "template": null,
+          "templateAstNodeId": null,
+          "usage": null,
+          "secret": false,
+          "modelId": 8316,
+          "typeId": 6,
+          "sourcePropertyId": null,
+          "optional": false,
+          "defaultValue": null,
+          "jsonName": "name",
+          "lifecycle": [
+            {
+              "name": "Create",
+              "enumMemberId": 9907
+            },
+            {
+              "name": "Read",
+              "enumMemberId": 9908
+            },
+            {
+              "name": "Update",
+              "enumMemberId": 9909
+            },
+            {
+              "name": "Delete",
+              "enumMemberId": 9910
+            },
+            {
+              "name": "Query",
+              "enumMemberId": 9911
+            }
+          ],
+          "http": {
+            "header": false,
+            "statusCode": false,
+            "body": false,
+            "bodyRoot": false,
+            "multipartBody": false,
+            "metadata": false,
+            "headerName": null
+          },
+          "payloadContexts": [
+            {
+              "propertyMetadataId": 3113
+            },
+            {
+              "propertyMetadataId": 10664
+            },
+            {
+              "propertyMetadataId": 3127
+            },
+            {
+              "propertyMetadataId": 10665
+            },
+            {
+              "propertyMetadataId": 3791
+            },
+            {
+              "propertyMetadataId": 10666
+            }
+          ],
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 447,
+          "fileId": 3,
+          "pos": 3658,
+          "end": 3746,
+          "synthetic": false,
+          "excerpt": "/** The name of the SKU. Ex - P3. It is typically a letter+number code */\n  name: string",
+          "excerptComplete": true
+        }
+      }
+    ]
+  },
+  {
+    "cause": "receiving-model-metadata-exclusion",
+    "project": "specification/automation/resource-manager/Microsoft.Automation/Automation",
+    "index": 41,
+    "eventId": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties:2",
+    "diagnostic": {
+      "rule": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties",
+      "message": "The property 'name' in the request body either does not appear in the resource model or is nested at the wrong level.",
+      "sourceFile": "models.tsp",
+      "line": 2334,
+      "column": 3
+    },
+    "format": {
+      "propertyName": "name"
+    },
+    "evidence": {
+      "ownerKind": "Interface",
+      "ownerTypeId": 133,
+      "targetName": "name",
+      "witnesses": [
+        {
+          "operationTypeId": 206,
+          "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Automation/automationAccounts/{automationAccountName}",
+          "verb": "patch",
+          "body": {
+            "bodyId": 13,
+            "payloadId": 13,
+            "nodeId": 5
+          },
+          "match": {
+            "matched": true,
+            "states": [
+              {
+                "id": 0,
+                "nodeId": 5,
+                "offset": 0
+              },
+              {
+                "id": 1,
+                "nodeId": 300,
+                "offset": 1
+              }
+            ],
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "edgeId": 26
+              }
+            ],
+            "finalStateIds": [
+              1
+            ]
+          }
+        }
+      ],
+      "sourcePredicateWitnesses": [],
+      "comparisonWitnesses": [
+        {
+          "operationTypeId": 206,
+          "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Automation/automationAccounts/{automationAccountName}",
+          "comparison": {
+            "kind": "body",
+            "typeId": 134,
+            "isExplicit": false,
+            "basis": "actual associated resource"
+          },
+          "counterpart": {
+            "kind": "present",
+            "property": {
+              "id": 168,
+              "metadataProgramId": 0,
+              "kind": "ModelProperty",
+              "name": "name",
+              "isFinished": true,
+              "typeName": "Microsoft.Automation.AutomationAccount.name",
+              "namespaceId": null,
+              "source": {
+                "astNodeId": 122,
+                "location": {
+                  "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+                  "line": 45,
+                  "column": 3
+                },
+                "synthetic": false,
+                "pos": 1623,
+                "end": 1773,
+                "fileId": 7,
+                "sourceRangeId": 11
+              },
+              "locationContext": {
+                "type": "library",
+                "metadata": {
+                  "type": "module",
+                  "name": "@azure-tools/typespec-azure-resource-manager",
+                  "homepage": "https://azure.github.io/typespec-azure",
+                  "bugs": {
+                    "url": "https://github.com/Azure/typespec-azure/issues"
+                  },
+                  "version": "0.74.0"
+                },
+                "features": [
+                  "type-info-provider"
+                ]
+              },
+              "decorators": [
+                {
+                  "name": "@path",
+                  "namespace": "TypeSpec.Http",
+                  "definitionId": 11746,
+                  "astNodeId": 123,
+                  "args": []
+                },
+                {
+                  "name": "@defaultResourceKeySegmentName",
+                  "namespace": "Azure.ResourceManager.Private",
+                  "definitionId": 11756,
+                  "astNodeId": 124,
+                  "args": [
+                    {
+                      "value": {
+                        "typeId": 134
+                      },
+                      "jsValue": {
+                        "typeId": 134
+                      },
+                      "astNodeId": 125
+                    },
+                    {
+                      "value": {
+                        "entityKind": "Value",
+                        "valueKind": "StringValue",
+                        "value": "automationAccountName",
+                        "type": {
+                          "typeId": 6
+                        },
+                        "scalar": {
+                          "typeId": 6
+                        }
+                      },
+                      "jsValue": "automationAccountName",
+                      "astNodeId": 126
+                    },
+                    {
+                      "value": {
+                        "entityKind": "Value",
+                        "valueKind": "StringValue",
+                        "value": "automationAccounts",
+                        "type": {
+                          "typeId": 6
+                        },
+                        "scalar": {
+                          "typeId": 6
+                        }
+                      },
+                      "jsValue": "automationAccounts",
+                      "astNodeId": 127
+                    }
+                  ]
+                },
+                {
+                  "name": "@pattern",
+                  "namespace": "TypeSpec",
+                  "definitionId": 11753,
+                  "astNodeId": 128,
+                  "args": [
+                    {
+                      "value": {
+                        "entityKind": "Value",
+                        "valueKind": "StringValue",
+                        "value": "",
+                        "type": {
+                          "typeId": 6
+                        },
+                        "scalar": {
+                          "typeId": 6
+                        }
+                      },
+                      "jsValue": "",
+                      "astNodeId": 129
+                    }
+                  ]
+                },
+                {
+                  "name": "@doc",
+                  "namespace": "TypeSpec",
+                  "definitionId": 11684,
+                  "astNodeId": 130,
+                  "args": [
+                    {
+                      "value": {
+                        "entityKind": "Value",
+                        "valueKind": "StringValue",
+                        "value": "The name of the {name}",
+                        "type": {
+                          "typeId": 6
+                        },
+                        "scalar": {
+                          "typeId": 6
+                        }
+                      },
+                      "jsValue": "The name of the {name}",
+                      "astNodeId": 131
+                    },
+                    {
+                      "value": {
+                        "typeId": 134
+                      },
+                      "jsValue": {
+                        "typeId": 134
+                      },
+                      "astNodeId": 132
+                    }
+                  ]
+                },
+                {
+                  "name": "@doc",
+                  "namespace": "TypeSpec",
+                  "definitionId": 11684,
+                  "astNodeId": 133,
+                  "args": [
+                    {
+                      "value": {
+                        "entityKind": "Value",
+                        "valueKind": "StringValue",
+                        "value": "The name of the automation account.",
+                        "type": {
+                          "typeId": 6
+                        },
+                        "scalar": {
+                          "typeId": 6
+                        }
+                      },
+                      "jsValue": "The name of the automation account.",
+                      "astNodeId": 134
+                    }
+                  ]
+                }
+              ],
+              "template": {
+                "partial": false,
+                "args": [
+                  {
+                    "typeId": 134
+                  },
+                  {
+                    "entityKind": "Indeterminate",
+                    "valueKind": null,
+                    "type": {
+                      "typeId": 11757
+                    }
+                  },
+                  {
+                    "entityKind": "Indeterminate",
+                    "valueKind": null,
+                    "type": {
+                      "typeId": 11758
+                    }
+                  },
+                  {
+                    "entityKind": "Indeterminate",
+                    "valueKind": null,
+                    "type": {
+                      "typeId": 11759
+                    }
+                  },
+                  {
+                    "typeId": 6
+                  }
+                ],
+                "substitutions": [
+                  {
+                    "parameterId": 11760,
+                    "argument": {
+                      "typeId": 134
+                    }
+                  },
+                  {
+                    "parameterId": 11761,
+                    "argument": {
+                      "entityKind": "Indeterminate",
+                      "valueKind": null,
+                      "type": {
+                        "typeId": 11757
+                      }
+                    }
+                  },
+                  {
+                    "parameterId": 11762,
+                    "argument": {
+                      "entityKind": "Indeterminate",
+                      "valueKind": null,
+                      "type": {
+                        "typeId": 11758
+                      }
+                    }
+                  },
+                  {
+                    "parameterId": 11763,
+                    "argument": {
+                      "entityKind": "Indeterminate",
+                      "valueKind": null,
+                      "type": {
+                        "typeId": 11759
+                      }
+                    }
+                  },
+                  {
+                    "parameterId": 11764,
+                    "argument": {
+                      "typeId": 6
+                    }
+                  }
+                ],
+                "sourceAstNodeId": 136
+              },
+              "templateAstNodeId": null,
+              "usage": null,
+              "secret": false,
+              "modelId": 134,
+              "typeId": 6,
+              "sourcePropertyId": 10113,
+              "optional": false,
+              "defaultValue": null,
+              "jsonName": "name",
+              "lifecycle": [
+                {
+                  "name": "Read",
+                  "enumMemberId": 11735
+                }
+              ],
+              "http": {
+                "header": false,
+                "statusCode": false,
+                "body": false,
+                "bodyRoot": false,
+                "multipartBody": false,
+                "metadata": true,
+                "headerName": null
+              },
+              "payloadContexts": [
+                {
+                  "propertyMetadataId": 2355
+                },
+                {
+                  "propertyMetadataId": 6337
+                },
+                {
+                  "propertyMetadataId": 6338
+                },
+                {
+                  "propertyMetadataId": 6339
+                },
+                {
+                  "propertyMetadataId": 6340
+                },
+                {
+                  "propertyMetadataId": 6341
+                }
+              ],
+              "programIds": [
+                0
+              ],
+              "usageWitnessSetIds": [],
+              "parameterOwnerOperationIds": []
+            }
+          },
+          "input": {
+            "matched": true,
+            "states": [
+              {
+                "id": 0,
+                "nodeId": 5,
+                "offset": 0
+              },
+              {
+                "id": 1,
+                "nodeId": 300,
+                "offset": 1
+              }
+            ],
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "edgeId": 26
+              }
+            ],
+            "finalStateIds": [
+              1
+            ]
+          },
+          "state": "unknown"
+        }
+      ],
+      "metadataCounterpartExclusion": {
+        "project": "specification/automation/resource-manager/Microsoft.Automation/Automation",
+        "eventId": "@azure-tools/typespec-azure-resource-manager/no-unsafe-patch-body-properties:2",
+        "counterpartPropertyId": 168,
+        "actualOwners": [
+          168,
+          134
+        ],
+        "decorator": {
+          "name": "@includeInapplicableMetadataInPayload",
+          "namespace": "TypeSpec.Http.Private",
+          "definitionId": 11716,
+          "astNodeId": 485,
+          "args": [
+            {
+              "value": {
+                "entityKind": "Value",
+                "valueKind": "BooleanValue",
+                "value": false,
+                "type": {
+                  "typeId": 9398
+                },
+                "scalar": {
+                  "typeId": 9398
+                }
+              },
+              "jsValue": false,
+              "astNodeId": 486
+            }
+          ]
+        },
+        "comparison": {
+          "kind": "body",
+          "typeId": 134,
+          "isExplicit": false,
+          "basis": "actual associated resource"
+        },
+        "basis": "Pinned http/private.decorators.ts:382-396 property/receiving-model/namespace policy search"
+      }
+    },
+    "graphSha256": "ef2c8dd008650fc9df69536ab8a7c5d0dd55cd4996fb5b6011b30f6111e37faa",
+    "nodes": [
+      {
+        "type": {
+          "id": 222,
+          "metadataProgramId": 0,
+          "kind": "ModelProperty",
+          "name": "name",
+          "isFinished": true,
+          "typeName": "Microsoft.Automation.AutomationAccountUpdateParameters.name",
+          "namespaceId": null,
+          "source": {
+            "astNodeId": 717,
+            "location": {
+              "sourceFile": "models.tsp",
+              "line": 2334,
+              "column": 3
+            },
+            "synthetic": false,
+            "pos": 42303,
+            "end": 42372,
+            "fileId": 10,
+            "sourceRangeId": 151
+          },
+          "locationContext": {
+            "type": "project"
+          },
+          "decorators": [
+            {
+              "name": "docFromCommentDecorator",
+              "namespace": null,
+              "definitionId": null,
+              "astNodeId": null,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 11682
+                  },
+                  "jsValue": "self",
+                  "astNodeId": null
+                },
+                {
+                  "value": {
+                    "typeId": 11996
+                  },
+                  "jsValue": "Gets or sets the name of the resource.",
+                  "astNodeId": 718
+                }
+              ]
+            }
+          ],
+          "template": null,
+          "templateAstNodeId": null,
+          "usage": null,
+          "secret": false,
+          "modelId": 227,
+          "typeId": 6,
+          "sourcePropertyId": null,
+          "optional": true,
+          "defaultValue": null,
+          "jsonName": "name",
+          "lifecycle": [
+            {
+              "name": "Create",
+              "enumMemberId": 11734
+            },
+            {
+              "name": "Read",
+              "enumMemberId": 11735
+            },
+            {
+              "name": "Update",
+              "enumMemberId": 11736
+            },
+            {
+              "name": "Delete",
+              "enumMemberId": 11737
+            },
+            {
+              "name": "Query",
+              "enumMemberId": 11738
+            }
+          ],
+          "http": {
+            "header": false,
+            "statusCode": false,
+            "body": false,
+            "bodyRoot": false,
+            "multipartBody": false,
+            "metadata": false,
+            "headerName": null
+          },
+          "payloadContexts": [
+            {
+              "propertyMetadataId": 6563
+            },
+            {
+              "propertyMetadataId": 6564
+            },
+            {
+              "propertyMetadataId": 2366
+            },
+            {
+              "propertyMetadataId": 6565
+            },
+            {
+              "propertyMetadataId": 2665
+            },
+            {
+              "propertyMetadataId": 6566
+            }
+          ],
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 151,
+          "fileId": 10,
+          "pos": 42303,
+          "end": 42372,
+          "synthetic": false,
+          "excerpt": "/**\n   * Gets or sets the name of the resource.\n   */\n  name?: string",
+          "excerptComplete": true
+        }
+      },
+      {
+        "type": {
+          "id": 168,
+          "metadataProgramId": 0,
+          "kind": "ModelProperty",
+          "name": "name",
+          "isFinished": true,
+          "typeName": "Microsoft.Automation.AutomationAccount.name",
+          "namespaceId": null,
+          "source": {
+            "astNodeId": 122,
+            "location": {
+              "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+              "line": 45,
+              "column": 3
+            },
+            "synthetic": false,
+            "pos": 1623,
+            "end": 1773,
+            "fileId": 7,
+            "sourceRangeId": 11
+          },
+          "locationContext": {
+            "type": "library",
+            "metadata": {
+              "type": "module",
+              "name": "@azure-tools/typespec-azure-resource-manager",
+              "homepage": "https://azure.github.io/typespec-azure",
+              "bugs": {
+                "url": "https://github.com/Azure/typespec-azure/issues"
+              },
+              "version": "0.74.0"
+            },
+            "features": [
+              "type-info-provider"
+            ]
+          },
+          "decorators": [
+            {
+              "name": "@path",
+              "namespace": "TypeSpec.Http",
+              "definitionId": 11746,
+              "astNodeId": 123,
+              "args": []
+            },
+            {
+              "name": "@defaultResourceKeySegmentName",
+              "namespace": "Azure.ResourceManager.Private",
+              "definitionId": 11756,
+              "astNodeId": 124,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 134
+                  },
+                  "jsValue": {
+                    "typeId": 134
+                  },
+                  "astNodeId": 125
+                },
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "automationAccountName",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "automationAccountName",
+                  "astNodeId": 126
+                },
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "automationAccounts",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "automationAccounts",
+                  "astNodeId": 127
+                }
+              ]
+            },
+            {
+              "name": "@pattern",
+              "namespace": "TypeSpec",
+              "definitionId": 11753,
+              "astNodeId": 128,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "",
+                  "astNodeId": 129
+                }
+              ]
+            },
+            {
+              "name": "@doc",
+              "namespace": "TypeSpec",
+              "definitionId": 11684,
+              "astNodeId": 130,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "The name of the {name}",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "The name of the {name}",
+                  "astNodeId": 131
+                },
+                {
+                  "value": {
+                    "typeId": 134
+                  },
+                  "jsValue": {
+                    "typeId": 134
+                  },
+                  "astNodeId": 132
+                }
+              ]
+            },
+            {
+              "name": "@doc",
+              "namespace": "TypeSpec",
+              "definitionId": 11684,
+              "astNodeId": 133,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "The name of the automation account.",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "The name of the automation account.",
+                  "astNodeId": 134
+                }
+              ]
+            }
+          ],
+          "template": {
+            "partial": false,
+            "args": [
+              {
+                "typeId": 134
+              },
+              {
+                "entityKind": "Indeterminate",
+                "valueKind": null,
+                "type": {
+                  "typeId": 11757
+                }
+              },
+              {
+                "entityKind": "Indeterminate",
+                "valueKind": null,
+                "type": {
+                  "typeId": 11758
+                }
+              },
+              {
+                "entityKind": "Indeterminate",
+                "valueKind": null,
+                "type": {
+                  "typeId": 11759
+                }
+              },
+              {
+                "typeId": 6
+              }
+            ],
+            "substitutions": [
+              {
+                "parameterId": 11760,
+                "argument": {
+                  "typeId": 134
+                }
+              },
+              {
+                "parameterId": 11761,
+                "argument": {
+                  "entityKind": "Indeterminate",
+                  "valueKind": null,
+                  "type": {
+                    "typeId": 11757
+                  }
+                }
+              },
+              {
+                "parameterId": 11762,
+                "argument": {
+                  "entityKind": "Indeterminate",
+                  "valueKind": null,
+                  "type": {
+                    "typeId": 11758
+                  }
+                }
+              },
+              {
+                "parameterId": 11763,
+                "argument": {
+                  "entityKind": "Indeterminate",
+                  "valueKind": null,
+                  "type": {
+                    "typeId": 11759
+                  }
+                }
+              },
+              {
+                "parameterId": 11764,
+                "argument": {
+                  "typeId": 6
+                }
+              }
+            ],
+            "sourceAstNodeId": 136
+          },
+          "templateAstNodeId": null,
+          "usage": null,
+          "secret": false,
+          "modelId": 134,
+          "typeId": 6,
+          "sourcePropertyId": 10113,
+          "optional": false,
+          "defaultValue": null,
+          "jsonName": "name",
+          "lifecycle": [
+            {
+              "name": "Read",
+              "enumMemberId": 11735
+            }
+          ],
+          "http": {
+            "header": false,
+            "statusCode": false,
+            "body": false,
+            "bodyRoot": false,
+            "multipartBody": false,
+            "metadata": true,
+            "headerName": null
+          },
+          "payloadContexts": [
+            {
+              "propertyMetadataId": 2355
+            },
+            {
+              "propertyMetadataId": 6337
+            },
+            {
+              "propertyMetadataId": 6338
+            },
+            {
+              "propertyMetadataId": 6339
+            },
+            {
+              "propertyMetadataId": 6340
+            },
+            {
+              "propertyMetadataId": 6341
+            }
+          ],
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 11,
+          "fileId": 7,
+          "pos": 1623,
+          "end": 1773,
+          "synthetic": false,
+          "excerpt": "@doc(\"The name of the {name}\", Resource)\n  @pattern(NamePattern)\n  @defaultResourceKeySegmentName(Resource, KeyName, SegmentName)\n  @path\n  name: Type",
+          "excerptComplete": true
+        }
+      },
+      {
+        "type": {
+          "id": 134,
+          "metadataProgramId": 0,
+          "kind": "Model",
+          "name": "AutomationAccount",
+          "isFinished": true,
+          "typeName": "Microsoft.Automation.AutomationAccount",
+          "namespaceId": 2,
+          "source": {
+            "astNodeId": 483,
+            "location": {
+              "sourceFile": "AutomationAccount.tsp",
+              "line": 16,
+              "column": 7
+            },
+            "synthetic": false,
+            "pos": 303,
+            "end": 1107,
+            "fileId": 11,
+            "sourceRangeId": 98
+          },
+          "locationContext": {
+            "type": "project"
+          },
+          "decorators": [
+            {
+              "name": "docFromCommentDecorator",
+              "namespace": null,
+              "definitionId": null,
+              "astNodeId": null,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 11682
+                  },
+                  "jsValue": "self",
+                  "astNodeId": null
+                },
+                {
+                  "value": {
+                    "typeId": 11910
+                  },
+                  "jsValue": "Concrete tracked resource types can be created by aliasing this type using a specific property type.\n\nSee more details on [different Azure Resource Manager resource type here.](https://azure.github.io/typespec-azure/docs/howtos/ARM/resource-type)",
+                  "astNodeId": 484
+                }
+              ]
+            },
+            {
+              "name": "@includeInapplicableMetadataInPayload",
+              "namespace": "TypeSpec.Http.Private",
+              "definitionId": 11716,
+              "astNodeId": 485,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "BooleanValue",
+                    "value": false,
+                    "type": {
+                      "typeId": 9398
+                    },
+                    "scalar": {
+                      "typeId": 9398
+                    }
+                  },
+                  "jsValue": false,
+                  "astNodeId": 486
+                }
+              ]
+            },
+            {
+              "name": "@armResourceInternal",
+              "namespace": "Azure.ResourceManager.Private",
+              "definitionId": 11717,
+              "astNodeId": 487,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 10111
+                  },
+                  "jsValue": {
+                    "typeId": 10111
+                  },
+                  "astNodeId": 488
+                }
+              ]
+            },
+            {
+              "name": "@doc",
+              "namespace": "TypeSpec",
+              "definitionId": 11684,
+              "astNodeId": 489,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "Concrete tracked resource types can be created by aliasing this type using a specific property type.",
+                    "type": {
+                      "typeId": 6
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "Concrete tracked resource types can be created by aliasing this type using a specific property type.",
+                  "astNodeId": 490
+                }
+              ]
+            },
+            {
+              "name": "docFromCommentDecorator",
+              "namespace": null,
+              "definitionId": null,
+              "astNodeId": null,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 11682
+                  },
+                  "jsValue": "self",
+                  "astNodeId": null
+                },
+                {
+                  "value": {
+                    "typeId": 11911
+                  },
+                  "jsValue": "Definition of the automation account type.",
+                  "astNodeId": 491
+                }
+              ]
+            },
+            {
+              "name": "@usage",
+              "namespace": "Azure.ClientGenerator.Core",
+              "definitionId": 11912,
+              "astNodeId": 492,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 11913
+                  },
+                  "jsValue": {
+                    "typeId": 11913
+                  },
+                  "astNodeId": 493
+                },
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "StringValue",
+                    "value": "csharp",
+                    "type": {
+                      "typeId": 11914
+                    },
+                    "scalar": {
+                      "typeId": 6
+                    }
+                  },
+                  "jsValue": "csharp",
+                  "astNodeId": 494
+                }
+              ]
+            }
+          ],
+          "template": null,
+          "templateAstNodeId": null,
+          "usage": {
+            "input": true,
+            "output": true,
+            "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+          },
+          "secret": false,
+          "expression": false,
+          "baseModelId": 10115,
+          "sourceModelId": 11915,
+          "sourceModels": [
+            {
+              "usage": "is",
+              "modelId": 11915,
+              "astNodeId": 495
+            },
+            {
+              "usage": "spread",
+              "modelId": 11916,
+              "astNodeId": 136
+            }
+          ],
+          "propertyIds": [
+            167,
+            168,
+            169,
+            174
+          ],
+          "inheritedPropertyIds": [
+            167,
+            168,
+            169,
+            174,
+            175,
+            176,
+            73,
+            74,
+            81
+          ],
+          "indexer": null,
+          "array": false,
+          "record": false,
+          "discriminator": null,
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [
+            9
+          ],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 98,
+          "fileId": 11,
+          "pos": 303,
+          "end": 1107,
+          "synthetic": false,
+          "excerpt": "/**\n * Definition of the automation account type.\n */\nmodel AutomationAccount\n  is Azure.ResourceManager.TrackedResource<AutomationAccountProperties> {\n  ...ResourceNameParameter<\n    Resource = AutomationAccount,\n    KeyName = \"automationAccountName\",\n    SegmentName = \"automationAccounts\",\n    NamePattern = \"\"\n  >;\n\n  /**\n   * Gets or sets the etag of the resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-resource-invalid-envelope-property\" \"Keep the existing identity property to keep the swagger compatibility.\"\n  etag?: string;\n\n  /**\n   * Identity for the resource.\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/arm-resource-invalid-envelope-property\" \"Keep the existing identity property to keep the swagger compatibility.\"\n  identity?: Identity;\n}",
+          "excerptComplete": true
+        }
+      }
+    ]
+  }
+]

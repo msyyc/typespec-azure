@@ -14,26 +14,25 @@ Member of the [production PATCH assessment](../../migration.md).
 
 | Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
 | -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|       60 confirmed; 46 pending |                    Not assessed | Not assessed |               Not assessed |                4338 |
+|       60 confirmed; 46 pending |                              62 | Not assessed |                         22 |                4342 |
 
 ## Why diagnostic counts differ
 
-Reserved-root immutability differs from generic lifecycle immutability; effective
-payload filtering must be adjudicated separately from raw occurrence counts.
+All62 dedicated reserved-field source checks are valid. The76 generic lifecycle-immutable checks are additional owning-rule behavior outside this original member. The46 original ref-sibling annotations remain unapproved policy, not false positives or retired checks.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                |
-| -------------------------------- | -----------: | -----------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 | Not assessed | Not assessed | 39/44 project overlap does not prove property/check matching.                                                                                                              |
-| Swagger False positives          |            0 |            - | Zero confirmed subtotal. Sixty groups have writable-field witnesses; 46 have readOnly/non-Update annotations adjacent to references, whose interpretation remains pending. |
-| TypeSpec False Positives         |            - | Not assessed | Current family targets lack admissible producer/closure binding; potential local rows are not imported.                                                                    |
-| Functional issues                | Not assessed | Not assessed | Pending input-policy decisions are not confirmed defects.                                                                                                                  |
-| TypeSpec Improvements            |            - | Not assessed | Generic immutability extension not independently grouped in current data.                                                                                                  |
-| Grouped cases (all observations) |          106 | Not assessed | Exact project/route/immutable-field groups recovered from retained schemas.                                                                                                |
-| Raw diagnostics                  |          106 | Not assessed | No admissibly bound TypeSpec original reserved-field slice. Potential local rows and full owner 1,422 are not measured member totals.                                      |
-
-Matching grouped totals do not imply individual diagnostics pair or project-overlap recall.
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                            |
+| -------------------------------- | -----------: | -----------: | ---------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Swagger False positives          |            0 |            - | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec False Positives         |            - | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Functional issues                | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| TypeSpec Improvements            |            - | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Grouped cases (all observations) |          106 |           62 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Raw diagnostics                  |          106 |           62 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
 
 ## One-sided cases
+
+All62 dedicated reserved-field source checks are valid. The76 generic lifecycle-immutable checks are additional owning-rule behavior outside this original member. The46 original ref-sibling annotations remain unapproved policy, not false positives or retired checks. Original member predicates, controls, exemptions and representative cases remain in the directly linked [shared evidence](../../complete-assessment.md) and [retained differences](../../evidence-details.md). Exact unmatched counts remain Not assessed; independently valid source totals do not depend on that matching.
 
 | Disposition                                                                 |     Swagger-only |    TypeSpec-only |
 | --------------------------------------------------------------------------- | ---------------: | ---------------: |
@@ -47,18 +46,6 @@ Matching grouped totals do not imply individual diagnostics pair or project-over
 | **Outside comparison scope**                                                |     Not assessed |     Not assessed |
 | **Total (unique observed cases)**                                           | **Not assessed** | **Not assessed** |
 
-Five Swagger-only projects retain eight raw observations: DynatraceObservability,
-Elastic, Help and ServiceGroups (one each), SecurityConnectorsDevOpsAPI (four).
-The named `provisioningState`/`location` source fields are outside effective PATCH
-input under Read/Create visibility. This explains absence, but does not approve
-removing the original check or establish eight unique valid group findings.
-
-Across the complete member, 46 keys have exemption annotations beside `$ref`.
-An annotation-preserving read makes the original predicate false; treating
-reference siblings differently can change that result. Keep their independent
-validity pending until the ARM/Swagger owner confirms the applicable reference
-and resolution contract. Do not call all 106 observed groups valid.
-
 ## Function-level coverage
 
 | Swagger behavior                                              | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                |
@@ -69,13 +56,18 @@ and resolution contract. Do not call all 106 observed groups valid.
 
 ## Notes
 
-- **Count basis:** [Retained-schema recovery](../../report-recount.json) confirms 60 distinct writable original reserved-field groups. Another 46 have reference-sibling exemption annotations requiring interpretation; valid total is 60 confirmed with 46 pending. Eight project-only raw observations remain a subset, not the total. TypeSpec current member groups remain unassessed.
-- **TypeSpec impact and files:** Member project union unassessed; combined 134. [4,338 production snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
-- **Percentage:** Not assessed; 39/44 project overlap is not recall.
-- **Difference:** Not assessed without current independently valid member groups.
-- **Raw difference:** Not assessed without current reserved-policy immutable slice.
-- **Population scope:** 490-project production; older 487-project counts separate.
-- **Revisions and run policy:** Same frozen candidate/closure/specs and suppression policy as the group.
-- **Predicate scope:** [Exact production and staging source](../../predicate-scope.json) distinguishes dedicated paths from counterpart-dependent lifecycle enforcement; no measured standalone systemData prohibition.
-- **Validation:** Source/tests inspected, no rerun. The [named-cache audit](../../named-cache-audit.json) found potential `run-7-presupp` rows, but no immutable source/core/complete-loaded-payload binding; no rows imported. Reference-annotation policy and current attribution remain pending.
-- **Evidence:** [Group exact source, historical policy ledger, latest receipt and existing tracking](../../migration.md#notes).
+- **Count basis:** Shared group context, not per-member attribution: actual semantic check targets and callback/source owner contexts; valid TypeSpec group bounds [1334, 1337]. Retain same-location distinct semantic instances and all original raw member occurrences.
+- **TypeSpec impact and files:** Shared group context, not per-member attribution: 130 original-check diagnostic projects; 4,342 actual unique compiler input paths. Member-specific impacted projects are stated in Coverage.
+- **Percentage:** Not assessed where exact retained source-to-selected-wire matching or an original-policy decision is unsupported. Independent source validity is not held unknown for this reason.
+- **Difference:** Coverage bookkeeping: `60 confirmed; 46 pending - 62 = [-2, 44]`. Different linter grouping domains require this arithmetic to remain bookkeeping, not exact matched defects or recall.
+- **Raw difference:** Shared group context, not per-member attribution: `981 - 1337 = -356 = 103 - 459`; 404 equal-count projects. Preserve both directions and excluded mixed-owner checks.
+- **Population scope:** 490/490 source programs and metadata packets succeeded, with zero partial projects. Source-program and selected-version Swagger scopes remain distinct; this is not inferred projection parity.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; frozen original Swagger baseline; configured plus captured suppressed checks. Exact installed package/control/audit closure is retained in the public packet.
+- **Evidence:** complete case ledger and source/semantic graph; exact source/property/HTTP witnesses, remaining policy/instance limits and original representative source/schema cases are linked below. No production code change or policy acceptance is inferred.
+
+- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
+- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-program capture is not a projected same-version proof.
+- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file TypeSpec linter audit passed; 66 compatible controls passed.
+- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-program asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
+- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
+- **Detailed evidence:** [complete whole-population assessment](../../complete-assessment.md), [case/signed-count ledger](../../complete-cases.json) and retained original [evidence details](../../evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
