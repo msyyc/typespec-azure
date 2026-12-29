@@ -1,0 +1,2814 @@
+{
+  "schemaVersion": 1,
+  "scope": "Only completed smoke-4 Advisor index0 and Network index357",
+  "source": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "core": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "reportId": "xms-secret-in-response",
+  "nativeRule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+  "validSourceSmokeSubtotal": 21,
+  "fullPopulationStatus": "Not assessed: full-3 is running; no partly written full output was read",
+  "exactSwaggerEquivalentCases": "Not assessed",
+  "newPercentage": "Not assessed",
+  "projects": [
+    {
+      "projectIndex": 0,
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "apiVersion": "2026-10-01",
+      "graphSha256": "472e6cb229b7e01a6de1830afdfe0a13a876a8667e47c7ed2e0b70c8eec463c7",
+      "canonicalConfigured": 13,
+      "canonicalSuppressed": 85,
+      "canonicalAndInstrumentedMultisetsIdentical": true
+    },
+    {
+      "projectIndex": 357,
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "graphSha256": "46d603da94a5d4cba4d49289c1bb3fa672f780e25e7a99a4fa4920206fe78f71",
+      "canonicalConfigured": 974,
+      "canonicalSuppressed": 361,
+      "canonicalAndInstrumentedMultisetsIdentical": true
+    }
+  ],
+  "caseRows": [
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:0",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 24342,
+      "callbackOwnerTypeId": 24342,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "password"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'password' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 7026,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "password",
+        "jsonName": "password",
+        "modelId": 53731,
+        "modelName": "Microsoft.Network.ApplicationGatewaySslCertificatePropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 0,
+            "nodeId": 0,
+            "operationTypeId": 0,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3,
+            "nodeId": 0,
+            "operationTypeId": 103,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 4,
+            "nodeId": 0,
+            "operationTypeId": 103,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 7,
+            "nodeId": 0,
+            "operationTypeId": 123,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 10,
+            "nodeId": 4,
+            "operationTypeId": 156,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 12,
+            "nodeId": 4,
+            "operationTypeId": 171,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1866,
+            "nodeId": 554,
+            "operationTypeId": 15303,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1869,
+            "nodeId": 554,
+            "operationTypeId": 15351,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1870,
+            "nodeId": 554,
+            "operationTypeId": 15351,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1873,
+            "nodeId": 556,
+            "operationTypeId": 15384,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1875,
+            "nodeId": 556,
+            "operationTypeId": 15396,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2054,
+            "nodeId": 0,
+            "operationTypeId": 17588,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2057,
+            "nodeId": 0,
+            "operationTypeId": 17602,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2058,
+            "nodeId": 0,
+            "operationTypeId": 17602,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2061,
+            "nodeId": 0,
+            "operationTypeId": 17615,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2063,
+            "nodeId": 4,
+            "operationTypeId": 17628,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2065,
+            "nodeId": 4,
+            "operationTypeId": 17638,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3516,
+            "nodeId": 554,
+            "operationTypeId": 23773,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3519,
+            "nodeId": 554,
+            "operationTypeId": 23785,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3520,
+            "nodeId": 554,
+            "operationTypeId": 23785,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3522,
+            "nodeId": 556,
+            "operationTypeId": 23798,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3524,
+            "nodeId": 556,
+            "operationTypeId": 23808,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",24342,24342,{\"propertyName\":\"password\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:1",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2183,
+      "callbackOwnerTypeId": 2183,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 11725,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 44745,
+        "modelName": "Microsoft.Network.AuthorizationPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 252,
+            "nodeId": 73,
+            "operationTypeId": 2166,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 255,
+            "nodeId": 73,
+            "operationTypeId": 2191,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 256,
+            "nodeId": 73,
+            "operationTypeId": 2191,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 259,
+            "nodeId": 75,
+            "operationTypeId": 2230,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2240,
+            "nodeId": 73,
+            "operationTypeId": 18316,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2243,
+            "nodeId": 73,
+            "operationTypeId": 18330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2244,
+            "nodeId": 73,
+            "operationTypeId": 18330,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2246,
+            "nodeId": 75,
+            "operationTypeId": 18345,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2183,2183,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:2",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2518,
+      "callbackOwnerTypeId": 2518,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "sharedKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'sharedKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 11811,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "sharedKey",
+        "jsonName": "sharedKey",
+        "modelId": 44832,
+        "modelName": "Microsoft.Network.ExpressRouteCircuitPeeringPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 293,
+            "nodeId": 85,
+            "operationTypeId": 2493,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 296,
+            "nodeId": 85,
+            "operationTypeId": 2547,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 297,
+            "nodeId": 85,
+            "operationTypeId": 2547,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 300,
+            "nodeId": 87,
+            "operationTypeId": 2586,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1220,
+            "nodeId": 386,
+            "operationTypeId": 10334,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1223,
+            "nodeId": 386,
+            "operationTypeId": 10363,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1224,
+            "nodeId": 386,
+            "operationTypeId": 10363,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1227,
+            "nodeId": 386,
+            "operationTypeId": 10383,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1230,
+            "nodeId": 388,
+            "operationTypeId": 10411,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1232,
+            "nodeId": 388,
+            "operationTypeId": 10426,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2273,
+            "nodeId": 85,
+            "operationTypeId": 18447,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2276,
+            "nodeId": 85,
+            "operationTypeId": 18461,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2277,
+            "nodeId": 85,
+            "operationTypeId": 18461,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2279,
+            "nodeId": 87,
+            "operationTypeId": 18476,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2979,
+            "nodeId": 386,
+            "operationTypeId": 21804,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2982,
+            "nodeId": 386,
+            "operationTypeId": 21818,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2983,
+            "nodeId": 386,
+            "operationTypeId": 21818,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2986,
+            "nodeId": 386,
+            "operationTypeId": 21831,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2988,
+            "nodeId": 388,
+            "operationTypeId": 21844,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2990,
+            "nodeId": 388,
+            "operationTypeId": 21854,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2518,2518,{\"propertyName\":\"sharedKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:3",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2717,
+      "callbackOwnerTypeId": 2717,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 12042,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 44882,
+        "modelName": "Microsoft.Network.ExpressRouteCircuitConnectionPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 293,
+            "nodeId": 85,
+            "operationTypeId": 2493,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 296,
+            "nodeId": 85,
+            "operationTypeId": 2547,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 297,
+            "nodeId": 85,
+            "operationTypeId": 2547,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 300,
+            "nodeId": 87,
+            "operationTypeId": 2586,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 314,
+            "nodeId": 91,
+            "operationTypeId": 2695,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 317,
+            "nodeId": 91,
+            "operationTypeId": 2727,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 318,
+            "nodeId": 91,
+            "operationTypeId": 2727,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 321,
+            "nodeId": 93,
+            "operationTypeId": 2770,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1220,
+            "nodeId": 386,
+            "operationTypeId": 10334,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1223,
+            "nodeId": 386,
+            "operationTypeId": 10363,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1224,
+            "nodeId": 386,
+            "operationTypeId": 10363,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1227,
+            "nodeId": 386,
+            "operationTypeId": 10383,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1230,
+            "nodeId": 388,
+            "operationTypeId": 10411,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1232,
+            "nodeId": 388,
+            "operationTypeId": 10426,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2273,
+            "nodeId": 85,
+            "operationTypeId": 18447,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2276,
+            "nodeId": 85,
+            "operationTypeId": 18461,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2277,
+            "nodeId": 85,
+            "operationTypeId": 18461,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2279,
+            "nodeId": 87,
+            "operationTypeId": 18476,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2290,
+            "nodeId": 91,
+            "operationTypeId": 18512,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2293,
+            "nodeId": 91,
+            "operationTypeId": 18528,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2294,
+            "nodeId": 91,
+            "operationTypeId": 18528,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2296,
+            "nodeId": 93,
+            "operationTypeId": 18545,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2979,
+            "nodeId": 386,
+            "operationTypeId": 21804,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2982,
+            "nodeId": 386,
+            "operationTypeId": 21818,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2983,
+            "nodeId": 386,
+            "operationTypeId": 21818,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2986,
+            "nodeId": 386,
+            "operationTypeId": 21831,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2988,
+            "nodeId": 388,
+            "operationTypeId": 21844,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2990,
+            "nodeId": 388,
+            "operationTypeId": 21854,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2717,2717,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:4",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2283,
+      "callbackOwnerTypeId": 2283,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "serviceKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'serviceKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 12181,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "serviceKey",
+        "jsonName": "serviceKey",
+        "modelId": 44772,
+        "modelName": "Microsoft.Network.ExpressRouteCircuitPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2283,2283,{\"propertyName\":\"serviceKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:5",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2295,
+      "callbackOwnerTypeId": 2295,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "activationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'activationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 12233,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "activationKey",
+        "jsonName": "activationKey",
+        "modelId": 44772,
+        "modelName": "Microsoft.Network.ExpressRouteCircuitPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2295,2295,{\"propertyName\":\"activationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:6",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 2299,
+      "callbackOwnerTypeId": 2299,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 12255,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 44772,
+        "modelName": "Microsoft.Network.ExpressRouteCircuitPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 264,
+            "nodeId": 77,
+            "operationTypeId": 2263,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 267,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 268,
+            "nodeId": 77,
+            "operationTypeId": 2310,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 271,
+            "nodeId": 77,
+            "operationTypeId": 2330,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 274,
+            "nodeId": 79,
+            "operationTypeId": 2357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 276,
+            "nodeId": 79,
+            "operationTypeId": 2372,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2248,
+            "nodeId": 77,
+            "operationTypeId": 18357,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2251,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2252,
+            "nodeId": 77,
+            "operationTypeId": 18369,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2255,
+            "nodeId": 77,
+            "operationTypeId": 18382,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2257,
+            "nodeId": 79,
+            "operationTypeId": 18395,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2259,
+            "nodeId": 79,
+            "operationTypeId": 18405,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",2299,2299,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:7",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 3047,
+      "callbackOwnerTypeId": 3047,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "sharedKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'sharedKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 12618,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "sharedKey",
+        "jsonName": "sharedKey",
+        "modelId": 44968,
+        "modelName": "Microsoft.Network.ExpressRouteCrossConnectionPeeringProperties",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 327,
+            "nodeId": 96,
+            "operationTypeId": 2838,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 330,
+            "nodeId": 96,
+            "operationTypeId": 2868,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 333,
+            "nodeId": 96,
+            "operationTypeId": 2884,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 335,
+            "nodeId": 98,
+            "operationTypeId": 2896,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 337,
+            "nodeId": 98,
+            "operationTypeId": 2911,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 346,
+            "nodeId": 100,
+            "operationTypeId": 2983,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 351,
+            "nodeId": 102,
+            "operationTypeId": 3023,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 354,
+            "nodeId": 102,
+            "operationTypeId": 3059,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 355,
+            "nodeId": 102,
+            "operationTypeId": 3059,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2302,
+            "nodeId": 96,
+            "operationTypeId": 18589,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2305,
+            "nodeId": 96,
+            "operationTypeId": 18601,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2308,
+            "nodeId": 96,
+            "operationTypeId": 18614,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2310,
+            "nodeId": 98,
+            "operationTypeId": 18627,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2312,
+            "nodeId": 98,
+            "operationTypeId": 18637,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2323,
+            "nodeId": 102,
+            "operationTypeId": 3024,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2326,
+            "nodeId": 102,
+            "operationTypeId": 3060,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2327,
+            "nodeId": 102,
+            "operationTypeId": 3060,
+            "statusCodes": 201
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",3047,3047,{\"propertyName\":\"sharedKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:8",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 3419,
+      "callbackOwnerTypeId": 3419,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 13193,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 45033,
+        "modelName": "Microsoft.Network.ExpressRoutePortAuthorizationPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 408,
+            "nodeId": 117,
+            "operationTypeId": 3402,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 411,
+            "nodeId": 117,
+            "operationTypeId": 3427,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 412,
+            "nodeId": 117,
+            "operationTypeId": 3427,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 415,
+            "nodeId": 119,
+            "operationTypeId": 3467,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",3419,3419,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:9",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 24343,
+      "callbackOwnerTypeId": 24343,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "key"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'key' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 14092,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "key",
+        "jsonName": "key",
+        "modelId": 54001,
+        "modelName": "Microsoft.Network.LabelSelectorExpression",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 491,
+            "nodeId": 143,
+            "operationTypeId": 4095,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 494,
+            "nodeId": 143,
+            "operationTypeId": 4121,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 495,
+            "nodeId": 143,
+            "operationTypeId": 4121,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 498,
+            "nodeId": 145,
+            "operationTypeId": 4160,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2419,
+            "nodeId": 143,
+            "operationTypeId": 19029,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2422,
+            "nodeId": 143,
+            "operationTypeId": 19043,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 2423,
+            "nodeId": 143,
+            "operationTypeId": 19043,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 2425,
+            "nodeId": 145,
+            "operationTypeId": 19058,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",24343,24343,{\"propertyName\":\"key\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:10",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 4733,
+      "callbackOwnerTypeId": 4733,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "skipToken"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'skipToken' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 15512,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "skipToken",
+        "jsonName": "skipToken",
+        "modelId": 4734,
+        "modelName": "Microsoft.Network.NetworkManagerDeploymentStatusListResult",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 568,
+            "nodeId": 171,
+            "operationTypeId": 4711,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",4733,4733,{\"propertyName\":\"skipToken\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:11",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 4664,
+      "callbackOwnerTypeId": 4664,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "skipToken"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'skipToken' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 15586,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "skipToken",
+        "jsonName": "skipToken",
+        "modelId": 4665,
+        "modelName": "Microsoft.Network.ActiveConnectivityConfigurationsListResult",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 558,
+            "nodeId": 166,
+            "operationTypeId": 4643,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",4664,4664,{\"propertyName\":\"skipToken\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:12",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 4684,
+      "callbackOwnerTypeId": 4684,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "skipToken"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'skipToken' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 15815,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "skipToken",
+        "jsonName": "skipToken",
+        "modelId": 4685,
+        "modelName": "Microsoft.Network.ActiveSecurityAdminRulesListResult",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 561,
+            "nodeId": 167,
+            "operationTypeId": 4666,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",4684,4684,{\"propertyName\":\"skipToken\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:13",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 11177,
+      "callbackOwnerTypeId": 11177,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "skipToken"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'skipToken' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 16100,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "skipToken",
+        "jsonName": "skipToken",
+        "modelId": 11178,
+        "modelName": "Microsoft.Network.NetworkManagerEffectiveConnectivityConfigurationListResult",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1332,
+            "nodeId": 415,
+            "operationTypeId": 11156,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",11177,11177,{\"propertyName\":\"skipToken\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:14",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 11197,
+      "callbackOwnerTypeId": 11197,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "skipToken"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'skipToken' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 16119,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "skipToken",
+        "jsonName": "skipToken",
+        "modelId": 11198,
+        "modelName": "Microsoft.Network.NetworkManagerEffectiveSecurityAdminRulesListResult",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1335,
+            "nodeId": 416,
+            "operationTypeId": 11179,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",11197,11197,{\"propertyName\":\"skipToken\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:15",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 24344,
+      "callbackOwnerTypeId": 24344,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 22347,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 52393,
+        "modelName": "Microsoft.Network.VirtualNetworkGatewayConnectionListEntityPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1378,
+            "nodeId": 430,
+            "operationTypeId": 11595,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",24344,24344,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:16",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 24345,
+      "callbackOwnerTypeId": 24345,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "sharedKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'sharedKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 22388,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "sharedKey",
+        "jsonName": "sharedKey",
+        "modelId": 52393,
+        "modelName": "Microsoft.Network.VirtualNetworkGatewayConnectionListEntityPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": false,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1378,
+            "nodeId": 430,
+            "operationTypeId": 11595,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",24345,24345,{\"propertyName\":\"sharedKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:17",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 12161,
+      "callbackOwnerTypeId": 12161,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 23561,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 47454,
+        "modelName": "Microsoft.Network.VirtualNetworkGatewayConnectionPropertiesFormat",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1455,
+            "nodeId": 449,
+            "operationTypeId": 12146,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1458,
+            "nodeId": 449,
+            "operationTypeId": 12208,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1459,
+            "nodeId": 449,
+            "operationTypeId": 12208,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1462,
+            "nodeId": 449,
+            "operationTypeId": 12228,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1465,
+            "nodeId": 451,
+            "operationTypeId": 12259,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3163,
+            "nodeId": 449,
+            "operationTypeId": 22501,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3166,
+            "nodeId": 449,
+            "operationTypeId": 22513,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3167,
+            "nodeId": 449,
+            "operationTypeId": 22513,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3170,
+            "nodeId": 449,
+            "operationTypeId": 22526,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3172,
+            "nodeId": 451,
+            "operationTypeId": 22539,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",12161,12161,{\"propertyName\":\"authorizationKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:18",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 13018,
+      "callbackOwnerTypeId": 13018,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "siteKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'siteKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 24114,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "siteKey",
+        "jsonName": "siteKey",
+        "modelId": 47694,
+        "modelName": "Microsoft.Network.VpnSiteProperties",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1571,
+            "nodeId": 480,
+            "operationTypeId": 12997,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1574,
+            "nodeId": 480,
+            "operationTypeId": 13033,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1575,
+            "nodeId": 480,
+            "operationTypeId": 13033,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1578,
+            "nodeId": 480,
+            "operationTypeId": 13053,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1581,
+            "nodeId": 482,
+            "operationTypeId": 13080,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1583,
+            "nodeId": 482,
+            "operationTypeId": 13095,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3260,
+            "nodeId": 480,
+            "operationTypeId": 22873,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3263,
+            "nodeId": 480,
+            "operationTypeId": 22885,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3264,
+            "nodeId": 480,
+            "operationTypeId": 22885,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3267,
+            "nodeId": 480,
+            "operationTypeId": 22898,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3269,
+            "nodeId": 482,
+            "operationTypeId": 22911,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3271,
+            "nodeId": 482,
+            "operationTypeId": 22921,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",13018,13018,{\"propertyName\":\"siteKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:19",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 13963,
+      "callbackOwnerTypeId": 13963,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "sharedKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'sharedKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 25464,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "sharedKey",
+        "jsonName": "sharedKey",
+        "modelId": 47943,
+        "modelName": "Microsoft.Network.VpnConnectionProperties",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1671,
+            "nodeId": 508,
+            "operationTypeId": 13780,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1674,
+            "nodeId": 508,
+            "operationTypeId": 13808,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1675,
+            "nodeId": 508,
+            "operationTypeId": 13808,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1678,
+            "nodeId": 508,
+            "operationTypeId": 13828,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1681,
+            "nodeId": 510,
+            "operationTypeId": 13859,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1683,
+            "nodeId": 510,
+            "operationTypeId": 13874,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1686,
+            "nodeId": 508,
+            "operationTypeId": 13881,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1695,
+            "nodeId": 513,
+            "operationTypeId": 13939,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1698,
+            "nodeId": 513,
+            "operationTypeId": 13979,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1699,
+            "nodeId": 513,
+            "operationTypeId": 13979,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1710,
+            "nodeId": 517,
+            "operationTypeId": 14064,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3346,
+            "nodeId": 508,
+            "operationTypeId": 23192,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3349,
+            "nodeId": 508,
+            "operationTypeId": 23204,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3350,
+            "nodeId": 508,
+            "operationTypeId": 23204,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3353,
+            "nodeId": 508,
+            "operationTypeId": 23217,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3355,
+            "nodeId": 510,
+            "operationTypeId": 23230,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3357,
+            "nodeId": 510,
+            "operationTypeId": 23240,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3360,
+            "nodeId": 508,
+            "operationTypeId": 13882,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3369,
+            "nodeId": 513,
+            "operationTypeId": 13940,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3372,
+            "nodeId": 513,
+            "operationTypeId": 13980,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3373,
+            "nodeId": 513,
+            "operationTypeId": 13980,
+            "statusCodes": 201
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",13963,13963,{\"propertyName\":\"sharedKey\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:20",
+      "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+      "messageId": "default",
+      "targetTypeId": 14666,
+      "callbackOwnerTypeId": 14666,
+      "callback": "modelProperty",
+      "format": {
+        "propertyName": "authorizationKey"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/secret-prop",
+        "message": "Property 'authorizationKey' looks like it contains sensitive information. Consider marking it with @secret decorator to ensure it is handled securely.",
+        "sourceFile": "models.tsp",
+        "line": 26048,
+        "column": 3
+      },
+      "channel": "suppressed",
+      "channelRawCounts": {
+        "configured": 0,
+        "suppressed": 1
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "authoredName": "authorizationKey",
+        "jsonName": "authorizationKey",
+        "modelId": 48088,
+        "modelName": "Microsoft.Network.ExpressRouteConnectionProperties",
+        "sourcePropertyId": null,
+        "typeId": 6,
+        "builtinName": "string",
+        "propertySecret": false,
+        "typeSecret": false,
+        "sourceModelUsage": {
+          "input": true,
+          "output": true,
+          "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+        },
+        "keyValueExempt": false,
+        "actualSourceReadResponseRoots": [
+          {
+            "rootId": 1769,
+            "nodeId": 532,
+            "operationTypeId": 14549,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1772,
+            "nodeId": 532,
+            "operationTypeId": 14577,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1773,
+            "nodeId": 532,
+            "operationTypeId": 14577,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1776,
+            "nodeId": 532,
+            "operationTypeId": 14597,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1780,
+            "nodeId": 534,
+            "operationTypeId": 14628,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1783,
+            "nodeId": 534,
+            "operationTypeId": 14643,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1786,
+            "nodeId": 536,
+            "operationTypeId": 14651,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1787,
+            "nodeId": 536,
+            "operationTypeId": 14651,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 1790,
+            "nodeId": 536,
+            "operationTypeId": 14685,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 1795,
+            "nodeId": 537,
+            "operationTypeId": 14719,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3428,
+            "nodeId": 532,
+            "operationTypeId": 23453,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3431,
+            "nodeId": 532,
+            "operationTypeId": 23465,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3432,
+            "nodeId": 532,
+            "operationTypeId": 23465,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3435,
+            "nodeId": 532,
+            "operationTypeId": 23478,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3438,
+            "nodeId": 534,
+            "operationTypeId": 14629,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3441,
+            "nodeId": 534,
+            "operationTypeId": 14644,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3444,
+            "nodeId": 536,
+            "operationTypeId": 14652,
+            "statusCodes": 200
+          },
+          {
+            "rootId": 3445,
+            "nodeId": 536,
+            "operationTypeId": 14652,
+            "statusCodes": 201
+          },
+          {
+            "rootId": 3448,
+            "nodeId": 536,
+            "operationTypeId": 14686,
+            "statusCodes": 200
+          }
+        ]
+      },
+      "blocker": "Independent source Output and actual Read response exposure confirmed; selected property clone/wire pairing remains separate.",
+      "groupKey": "[\"@azure-tools/typespec-azure-resource-manager/secret-prop\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"default\",14666,14666,{\"propertyName\":\"authorizationKey\"}]"
+    }
+  ],
+  "inputVerification": {
+    "Advisor": {
+      "apiVersion": "2026-10-01",
+      "actualInputFiles": 13,
+      "baselineSnapshotTypeSpecFiles": 13,
+      "checkedInputHashes": 13,
+      "differences": [],
+      "snapshotOnly": [],
+      "verifiedSharedInputs": []
+    },
+    "Network": {
+      "apiVersion": "2026-03-01",
+      "actualInputFiles": 162,
+      "baselineSnapshotTypeSpecFiles": 133,
+      "checkedInputHashes": 133,
+      "differences": [
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/main.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterface.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceIPConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceTapConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PublicIPAddress.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkSecurityGroup.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ApplicationSecurityGroup.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/RouteTable.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicy.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpoint.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NatGateway.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FlowLog.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkTap.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateLinkService.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Subnet.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/BackendAddressPool.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancer.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FrontendIPConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/InboundNatRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Route.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/SecurityRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicyDefinition.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpointConnection.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancingRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/OutboundRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Probe.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetwork.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkPeering.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkWatcher.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        }
+      ],
+      "snapshotOnly": [],
+      "verifiedSharedInputs": [
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/main.tsp",
+          "sha256": "7b597e7607b442c2926330d7399c10935d73155856b0669cd435565c9bce9334",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterface.tsp",
+          "sha256": "eb2997c779b5b57b9fde0de7afb0ec2025386dbf52141d924b7e6954bd1ef58f",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceIPConfiguration.tsp",
+          "sha256": "355612aa01f3d9002a8e5c236b8a80d7506600699729e4eee9ce553dd2ee9c08",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceTapConfiguration.tsp",
+          "sha256": "4763d3d1e3701f4a8a71bff05f873f55e32fb79c1921a70304ab48187c4f510e",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PublicIPAddress.tsp",
+          "sha256": "33dc6dc9907898087605433ae7e314fb8108193fba0128c39a3287d39f775b48",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkSecurityGroup.tsp",
+          "sha256": "22c15368d61953266c7d56b944eddbf8b968d793600f1456e8cec63a82f12b72",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ApplicationSecurityGroup.tsp",
+          "sha256": "57a979a19cf0b9d6b0e76030a8ff7a29ab809e0554d71fb73966f765c1ebdf87",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/RouteTable.tsp",
+          "sha256": "d26699dabdd929917e5ede0e6b20d28887927e9e08a9a753cc4fd721eb032347",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicy.tsp",
+          "sha256": "cb0636876f2f8c14adb26982737b101c1b0c29800649375f367e7fd52813cc42",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpoint.tsp",
+          "sha256": "97753e1667409065e8b2a3d09498c97b6251d70a9d9136a43ff24ceb810a01c2",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NatGateway.tsp",
+          "sha256": "bc7f767f93c8b1c8cf78dfc262adc5b7bed05dc92371de8800fda8a5d40e93b1",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FlowLog.tsp",
+          "sha256": "0b2dcf81b7f2a71b3856473d5996bb28e75c248f6c6e705f14266c831d753ddf",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkTap.tsp",
+          "sha256": "2aa05b200e881dfd50f312d8b349ed12407842d22e3de4d269e5c1c6e130933b",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateLinkService.tsp",
+          "sha256": "b3f3caf7fef1a249cd781fd0ecb9edfcfc7f43d58b6974f00e0445d7d97d6149",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Subnet.tsp",
+          "sha256": "75dc178716306e90da08f09d5e9991722b8ca73aa502373a069f1532e94a58fa",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/BackendAddressPool.tsp",
+          "sha256": "82ebf2e91b8fba550ed4954293d408a073f0ec31f41710f8370703fcbe6df1c5",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancer.tsp",
+          "sha256": "d4b77209ce1f9500b30e79806bfe1838a0dc1993d90384e1469c4c8d3ad89370",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FrontendIPConfiguration.tsp",
+          "sha256": "3ef1e0e2698342309a0469adfc9586b05491c7b5fda011051683b9db7f47b226",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/InboundNatRule.tsp",
+          "sha256": "137afa7f5e857824009f3849960be48ea962e69a58e4eb9dc5e5f2443247b5c3",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Route.tsp",
+          "sha256": "dcc59ba272622786301e0a43770784ae9b6c88e2139c15ea4226f27551f08c0c",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/SecurityRule.tsp",
+          "sha256": "efefd93b6f9ef0dd524b2d47644efaf6fcd28c1d5400f9800b98e0659eb9682c",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicyDefinition.tsp",
+          "sha256": "8ae28f41f589429a6602442948fac6d5900e6bc3d88c7191f758f2ec210ef5d4",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpointConnection.tsp",
+          "sha256": "7f334d6004951ed71637f7cadb46c5dbfa249deff00220a8114f9f73c9a48a79",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancingRule.tsp",
+          "sha256": "54efcb6a3e13c88821f2a4ab80b949e79fb9f083531f187cdca577bd2e730bfc",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/OutboundRule.tsp",
+          "sha256": "e2508aecd2f9c2a7fdf4be6caf78b836506c9262f65907a49c89a046d63d114a",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Probe.tsp",
+          "sha256": "4a4dc49eb89884d16de7ce0d7cf307869d549217927c0c514a101e12b21d32d9",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetwork.tsp",
+          "sha256": "730a98381a9d02d6391092edf162c458c646c130a8fa12c78658512e17586d45",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkPeering.tsp",
+          "sha256": "fa06c5a437415f9141b1e892902ece7264fabea62de9bd9b98ab0c6474e972fd",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkWatcher.tsp",
+          "sha256": "21b60536695605b325ebb607d156ee62b509873e37e3e46f86374f465fed33ab",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        }
+      ]
+    }
+  },
+  "matchingLimit": "Actual source semantic targets and callback owners establish source-valid checks. Exact selected/wire/schema-member correspondence is independent; no producer relationship or whole-population count is fabricated."
+}

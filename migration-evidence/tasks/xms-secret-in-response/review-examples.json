@@ -1,0 +1,219 @@
+{
+  "source": {
+    "cause": "non-read-secret-policy",
+    "project": "specification/sql/resource-manager/Microsoft.Sql/SQL",
+    "index": 469,
+    "eventId": "@azure-tools/typespec-azure-resource-manager/secret-prop:1",
+    "format": {
+      "propertyName": "storageContainerSasKey"
+    },
+    "evidence": {
+      "authoredName": "storageContainerSasKey",
+      "jsonName": "storageContainerSasKey",
+      "modelId": 31382,
+      "modelName": "Microsoft.Sql.DatabaseVulnerabilityAssessmentProperties",
+      "sourcePropertyId": null,
+      "typeId": 6,
+      "builtinName": "string",
+      "propertySecret": false,
+      "typeSecret": false,
+      "sourceModelUsage": {
+        "input": true,
+        "output": true,
+        "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+      },
+      "keyValueExempt": false,
+      "actualSourceReadResponseRoots": []
+    },
+    "graphSha256": "615b6b57625a8e13d6f22c0557ce98b53cd62af87fb157c80c44a949e3777682",
+    "nodes": [
+      {
+        "type": {
+          "id": 3255,
+          "metadataProgramId": 0,
+          "kind": "ModelProperty",
+          "name": "storageContainerSasKey",
+          "isFinished": true,
+          "typeName": "Microsoft.Sql.DatabaseVulnerabilityAssessmentProperties.storageContainerSasKey",
+          "namespaceId": null,
+          "source": {
+            "astNodeId": 5006,
+            "location": {
+              "sourceFile": "models.tsp",
+              "line": 7295,
+              "column": 3
+            },
+            "synthetic": false,
+            "pos": 175929,
+            "end": 176454,
+            "fileId": 8,
+            "sourceRangeId": 905
+          },
+          "locationContext": {
+            "type": "project"
+          },
+          "decorators": [
+            {
+              "name": "docFromCommentDecorator",
+              "namespace": null,
+              "definitionId": null,
+              "astNodeId": null,
+              "args": [
+                {
+                  "value": {
+                    "typeId": 37829
+                  },
+                  "jsValue": "self",
+                  "astNodeId": null
+                },
+                {
+                  "value": {
+                    "typeId": 39408
+                  },
+                  "jsValue": "A shared access signature (SAS Key) that has write access to the blob container specified in 'storageContainerPath' parameter. If 'storageAccountAccessKey' isn't specified, StorageContainerSasKey is required. Applies only if the storage account is not behind a Vnet or a firewall",
+                  "astNodeId": 5007
+                }
+              ]
+            },
+            {
+              "name": "@visibility",
+              "namespace": "TypeSpec",
+              "definitionId": 37930,
+              "astNodeId": 5008,
+              "args": [
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "EnumValue",
+                    "value": {
+                      "typeId": 37883
+                    },
+                    "type": {
+                      "typeId": 37931
+                    }
+                  },
+                  "jsValue": {
+                    "entityKind": "Value",
+                    "valueKind": "EnumValue",
+                    "value": {
+                      "typeId": 37883
+                    },
+                    "type": {
+                      "typeId": 37931
+                    }
+                  },
+                  "astNodeId": 5009
+                },
+                {
+                  "value": {
+                    "entityKind": "Value",
+                    "valueKind": "EnumValue",
+                    "value": {
+                      "typeId": 37885
+                    },
+                    "type": {
+                      "typeId": 37931
+                    }
+                  },
+                  "jsValue": {
+                    "entityKind": "Value",
+                    "valueKind": "EnumValue",
+                    "value": {
+                      "typeId": 37885
+                    },
+                    "type": {
+                      "typeId": 37931
+                    }
+                  },
+                  "astNodeId": 5010
+                }
+              ]
+            }
+          ],
+          "template": null,
+          "templateAstNodeId": null,
+          "usage": null,
+          "secret": false,
+          "modelId": 31382,
+          "typeId": 6,
+          "sourcePropertyId": null,
+          "optional": true,
+          "defaultValue": null,
+          "jsonName": "storageContainerSasKey",
+          "lifecycle": [
+            {
+              "name": "Create",
+              "enumMemberId": 37883
+            },
+            {
+              "name": "Update",
+              "enumMemberId": 37885
+            }
+          ],
+          "http": {
+            "header": false,
+            "statusCode": false,
+            "body": false,
+            "bodyRoot": false,
+            "multipartBody": false,
+            "metadata": false,
+            "headerName": null
+          },
+          "payloadContexts": [
+            {
+              "propertyMetadataId": 10593
+            },
+            {
+              "propertyMetadataId": 31916
+            },
+            {
+              "propertyMetadataId": 31917
+            },
+            {
+              "propertyMetadataId": 31918
+            },
+            {
+              "propertyMetadataId": 31919
+            },
+            {
+              "propertyMetadataId": 31920
+            }
+          ],
+          "programIds": [
+            0
+          ],
+          "usageWitnessSetIds": [],
+          "parameterOwnerOperationIds": []
+        },
+        "sourceRange": {
+          "id": 905,
+          "fileId": 8,
+          "pos": 175929,
+          "end": 176454,
+          "synthetic": false,
+          "excerpt": "/**\n   * A shared access signature (SAS Key) that has write access to the blob container specified in 'storageContainerPath' parameter. If 'storageAccountAccessKey' isn't specified, StorageContainerSasKey is required. Applies only if the storage account is not behind a Vnet or a firewall\n   */\n  #suppress \"@azure-tools/typespec-azure-resource-manager/secret-prop\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  @visibility(Lifecycle.Create, Lifecycle.Update)\n  storageContainerSasKey?: string",
+          "excerptComplete": true
+        }
+      }
+    ]
+  },
+  "schema": {
+    "archivePath": "dataset/projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/common.json",
+    "documentSha256": "bf705a2257f85350cf8d9138ac6f6e9830e4976da47265938657f60d07d8ec29",
+    "jsonPath": [
+      "definitions",
+      "DatabaseVulnerabilityAssessmentProperties",
+      "properties",
+      "storageContainerSasKey"
+    ],
+    "schema": {
+      "type": "string",
+      "description": "A shared access signature (SAS Key) that has write access to the blob container specified in 'storageContainerPath' parameter. If 'storageAccountAccessKey' isn't specified, StorageContainerSasKey is required. Applies only if the storage account is not behind a Vnet or a firewall",
+      "x-ms-mutability": [
+        "update",
+        "create"
+      ]
+    },
+    "limit": "An independently verified retained Swagger property example; no exact source3255/wire-instance match is claimed."
+  }
+}
