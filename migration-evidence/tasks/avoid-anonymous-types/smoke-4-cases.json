@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "scope": "Only completed smoke-4 Advisor index0 and Network index357",
+  "source": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+  "core": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+  "reportId": "avoid-anonymous-types",
+  "nativeRule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+  "validSourceSmokeSubtotal": 2,
+  "fullPopulationStatus": "Not assessed: full-3 is running; no partly written full output was read",
+  "exactSwaggerEquivalentCases": "Not assessed",
+  "newPercentage": "Not assessed",
+  "projects": [
+    {
+      "projectIndex": 0,
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "apiVersion": "2026-10-01",
+      "graphSha256": "472e6cb229b7e01a6de1830afdfe0a13a876a8667e47c7ed2e0b70c8eec463c7",
+      "canonicalConfigured": 13,
+      "canonicalSuppressed": 85,
+      "canonicalAndInstrumentedMultisetsIdentical": true
+    },
+    {
+      "projectIndex": 357,
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "graphSha256": "46d603da94a5d4cba4d49289c1bb3fa672f780e25e7a99a4fa4920206fe78f71",
+      "canonicalConfigured": 974,
+      "canonicalSuppressed": 361,
+      "canonicalAndInstrumentedMultisetsIdentical": true
+    }
+  ],
+  "caseRows": [
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+      "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+      "messageId": "response",
+      "targetTypeId": null,
+      "callbackOwnerTypeId": 14943,
+      "callback": "operation",
+      "format": {
+        "type": "Record<PeerRoute[]>"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+        "message": "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.",
+        "sourceFile": "BgpConnection.tsp",
+        "line": 108,
+        "column": 3
+      },
+      "channel": "configured",
+      "channelRawCounts": {
+        "configured": 1,
+        "suppressed": 0
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "operationTypeId": 14943,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+        "verb": "post",
+        "bodies": [
+          {
+            "bodyId": 1825,
+            "typeId": 14957,
+            "name": "Record",
+            "typeName": "Record<Microsoft.Network.PeerRoute[]>",
+            "template": {
+              "partial": false,
+              "args": [
+                {
+                  "typeId": 49659
+                }
+              ],
+              "substitutions": [
+                {
+                  "parameterId": 63593,
+                  "argument": {
+                    "typeId": 49659
+                  }
+                }
+              ],
+              "sourceAstNodeId": 18188
+            },
+            "indexer": {
+              "keyId": 6,
+              "valueId": 49659
+            },
+            "statusCodes": 200
+          }
+        ],
+        "selectedOperations": [
+          {
+            "typeId": 38550,
+            "sourceTypeId": 14943,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/learnedRoutes",
+            "verb": "post"
+          }
+        ],
+        "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
+      },
+      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14943,{\"type\":\"Record<PeerRoute[]>\"}]"
+    },
+    {
+      "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "apiVersion": "2026-03-01",
+      "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:1",
+      "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+      "messageId": "response",
+      "targetTypeId": null,
+      "callbackOwnerTypeId": 14962,
+      "callback": "operation",
+      "format": {
+        "type": "Record<PeerRoute[]>"
+      },
+      "diagnostic": {
+        "rule": "@azure-tools/typespec-azure-core/no-unnamed-types",
+        "message": "Response model 'Record<PeerRoute[]>' should be defined as a named model declaration or a template with @friendlyName.",
+        "sourceFile": "BgpConnection.tsp",
+        "line": 123,
+        "column": 3
+      },
+      "channel": "configured",
+      "channelRawCounts": {
+        "configured": 1,
+        "suppressed": 0
+      },
+      "validity": "valid",
+      "comparison": "not-attributed",
+      "evidence": {
+        "operationTypeId": 14962,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+        "verb": "post",
+        "bodies": [
+          {
+            "bodyId": 1828,
+            "typeId": 14957,
+            "name": "Record",
+            "typeName": "Record<Microsoft.Network.PeerRoute[]>",
+            "template": {
+              "partial": false,
+              "args": [
+                {
+                  "typeId": 49659
+                }
+              ],
+              "substitutions": [
+                {
+                  "parameterId": 63593,
+                  "argument": {
+                    "typeId": 49659
+                  }
+                }
+              ],
+              "sourceAstNodeId": 18188
+            },
+            "indexer": {
+              "keyId": 6,
+              "valueId": 49659
+            },
+            "statusCodes": 200
+          }
+        ],
+        "selectedOperations": [
+          {
+            "typeId": 38568,
+            "sourceTypeId": 14962,
+            "mapping": "actual-mutator-source-or-object-identity",
+            "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualHubs/{hubName}/bgpConnections/{connectionName}/advertisedRoutes",
+            "verb": "post"
+          }
+        ],
+        "identityBasis": "Unique actual concrete generic response model at this callback operation; printed short/full type names are not used as identity."
+      },
+      "blocker": "Exact selected operation relation is retained; no new emitter/schema-instance relationship is fabricated.",
+      "groupKey": "[\"@azure-tools/typespec-azure-core/no-unnamed-types\",\"specification/network/resource-manager/Microsoft.Network/Network/Network\",\"response\",null,14962,{\"type\":\"Record<PeerRoute[]>\"}]"
+    }
+  ],
+  "inputVerification": {
+    "Advisor": {
+      "apiVersion": "2026-10-01",
+      "actualInputFiles": 13,
+      "baselineSnapshotTypeSpecFiles": 13,
+      "checkedInputHashes": 13,
+      "differences": [],
+      "snapshotOnly": [],
+      "verifiedSharedInputs": []
+    },
+    "Network": {
+      "apiVersion": "2026-03-01",
+      "actualInputFiles": 162,
+      "baselineSnapshotTypeSpecFiles": 133,
+      "checkedInputHashes": 133,
+      "differences": [
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/main.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterface.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceIPConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceTapConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PublicIPAddress.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkSecurityGroup.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ApplicationSecurityGroup.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/RouteTable.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicy.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpoint.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NatGateway.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FlowLog.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkTap.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateLinkService.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Subnet.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/BackendAddressPool.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancer.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FrontendIPConfiguration.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/InboundNatRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Route.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/SecurityRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicyDefinition.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpointConnection.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancingRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/OutboundRule.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Probe.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetwork.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkPeering.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkWatcher.tsp",
+          "cause": "actual-input-not-in-project-snapshot"
+        }
+      ],
+      "snapshotOnly": [],
+      "verifiedSharedInputs": [
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/main.tsp",
+          "sha256": "7b597e7607b442c2926330d7399c10935d73155856b0669cd435565c9bce9334",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterface.tsp",
+          "sha256": "eb2997c779b5b57b9fde0de7afb0ec2025386dbf52141d924b7e6954bd1ef58f",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceIPConfiguration.tsp",
+          "sha256": "355612aa01f3d9002a8e5c236b8a80d7506600699729e4eee9ce553dd2ee9c08",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkInterfaceTapConfiguration.tsp",
+          "sha256": "4763d3d1e3701f4a8a71bff05f873f55e32fb79c1921a70304ab48187c4f510e",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PublicIPAddress.tsp",
+          "sha256": "33dc6dc9907898087605433ae7e314fb8108193fba0128c39a3287d39f775b48",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkSecurityGroup.tsp",
+          "sha256": "22c15368d61953266c7d56b944eddbf8b968d793600f1456e8cec63a82f12b72",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ApplicationSecurityGroup.tsp",
+          "sha256": "57a979a19cf0b9d6b0e76030a8ff7a29ab809e0554d71fb73966f765c1ebdf87",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/RouteTable.tsp",
+          "sha256": "d26699dabdd929917e5ede0e6b20d28887927e9e08a9a753cc4fd721eb032347",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicy.tsp",
+          "sha256": "cb0636876f2f8c14adb26982737b101c1b0c29800649375f367e7fd52813cc42",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpoint.tsp",
+          "sha256": "97753e1667409065e8b2a3d09498c97b6251d70a9d9136a43ff24ceb810a01c2",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NatGateway.tsp",
+          "sha256": "bc7f767f93c8b1c8cf78dfc262adc5b7bed05dc92371de8800fda8a5d40e93b1",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FlowLog.tsp",
+          "sha256": "0b2dcf81b7f2a71b3856473d5996bb28e75c248f6c6e705f14266c831d753ddf",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkTap.tsp",
+          "sha256": "2aa05b200e881dfd50f312d8b349ed12407842d22e3de4d269e5c1c6e130933b",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateLinkService.tsp",
+          "sha256": "b3f3caf7fef1a249cd781fd0ecb9edfcfc7f43d58b6974f00e0445d7d97d6149",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Subnet.tsp",
+          "sha256": "75dc178716306e90da08f09d5e9991722b8ca73aa502373a069f1532e94a58fa",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/BackendAddressPool.tsp",
+          "sha256": "82ebf2e91b8fba550ed4954293d408a073f0ec31f41710f8370703fcbe6df1c5",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancer.tsp",
+          "sha256": "d4b77209ce1f9500b30e79806bfe1838a0dc1993d90384e1469c4c8d3ad89370",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/FrontendIPConfiguration.tsp",
+          "sha256": "3ef1e0e2698342309a0469adfc9586b05491c7b5fda011051683b9db7f47b226",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/InboundNatRule.tsp",
+          "sha256": "137afa7f5e857824009f3849960be48ea962e69a58e4eb9dc5e5f2443247b5c3",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Route.tsp",
+          "sha256": "dcc59ba272622786301e0a43770784ae9b6c88e2139c15ea4226f27551f08c0c",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/SecurityRule.tsp",
+          "sha256": "efefd93b6f9ef0dd524b2d47644efaf6fcd28c1d5400f9800b98e0659eb9682c",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/ServiceEndpointPolicyDefinition.tsp",
+          "sha256": "8ae28f41f589429a6602442948fac6d5900e6bc3d88c7191f758f2ec210ef5d4",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/PrivateEndpointConnection.tsp",
+          "sha256": "7f334d6004951ed71637f7cadb46c5dbfa249deff00220a8114f9f73c9a48a79",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/LoadBalancingRule.tsp",
+          "sha256": "54efcb6a3e13c88821f2a4ab80b949e79fb9f083531f187cdca577bd2e730bfc",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/OutboundRule.tsp",
+          "sha256": "e2508aecd2f9c2a7fdf4be6caf78b836506c9262f65907a49c89a046d63d114a",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/Probe.tsp",
+          "sha256": "4a4dc49eb89884d16de7ce0d7cf307869d549217927c0c514a101e12b21d32d9",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetwork.tsp",
+          "sha256": "730a98381a9d02d6391092edf162c458c646c130a8fa12c78658512e17586d45",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/VirtualNetworkPeering.tsp",
+          "sha256": "fa06c5a437415f9141b1e892902ece7264fabea62de9bd9b98ab0c6474e972fd",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        },
+        {
+          "path": "specification/network/resource-manager/Microsoft.Network/Network/Common/NetworkWatcher.tsp",
+          "sha256": "21b60536695605b325ebb607d156ee62b509873e37e3e46f86374f465fed33ab",
+          "scope": "shared compiler input outside this project snapshot; exact frozen specs source verified"
+        }
+      ]
+    }
+  },
+  "matchingLimit": "Actual source semantic targets and callback owners establish source-valid checks. Exact selected/wire/schema-member correspondence is independent; no producer relationship or whole-population count is fabricated."
+}

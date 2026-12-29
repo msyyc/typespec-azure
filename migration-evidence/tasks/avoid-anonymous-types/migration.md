@@ -16,74 +16,44 @@ ARM dictionary predicate, not a second measured owner added to this M:1 total.
 
 | Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
 | -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                             19 |                            6-46 | Not assessed |                         18 |                4338 |
+|                             19 |                              46 | Not assessed |                         18 |                4342 |
 
 ## Why diagnostic counts differ
 
-Swagger groups retain `(member, project, schema/parameter JSON path)`; 37 raw
-occurrences form 19 file-independent keys. The two members inspect separate
-request/response/property predicates, so their identities must not be merged
-merely because a schema name matches. TypeSpec validity follows source naming:
-five documented response targets and the SDK-only anonymous target are confirmed;
-the 40 suppressed anonymous model/union occurrences still need a complete
-source/check grouping inventory. Their existence is known, not discarded.
+The Swagger linter counts anonymous parameter/schema occurrences. The TypeSpec linter checks actual semantic model/union naming, including library instantiations and SDK-only source operations. All 46 TypeSpec groups are now independently valid: 41 default-family and five response-family groups. This does not turn the historical five response correspondences into a complete current source-to-selected-Swagger pairing.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                                                  |
-| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Equivalent cases                 | Not assessed | Not assessed | Five response correspondences are documented in the historical selected-response assessment, but its source/closure and 487-project population must not be relabeled as an exact 490-project pairing ledger. |
-| Swagger False positives          |            0 |            - | Named TypeSpec dictionaries do not make the actual inline Swagger dictionary predicates false positives.                                                                                                     |
-| TypeSpec False Positives         |            - |            0 | No confirmed false positive; zero is a known subtotal, not complete adjudication of the 40 suppressed occurrences.                                                                                           |
-| Functional issues                |           14 |            0 | Five request-body and nine dictionary-property keys lack the selected Core predicate. Related ARM checks do not by themselves prove captured same-check coverage; data-plane ownership remains missing.      |
-| TypeSpec Improvements            |            - |            1 | Confirmed SDK-only anonymous model under Core's source naming policy; additional suppressed source groups remain uncounted until independently grouped.                                                      |
-| Grouped cases (all observations) |           19 | Not assessed | Swagger: five parameter keys plus 14 type keys. TypeSpec has 46 occurrences, not a proven count of 46 distinct groups.                                                                                       |
-| Raw diagnostics                  |           37 |           46 | Correct retained batch split is six configured plus 40 suppressed, not the old main report's zero plus 46. The selected Core check is counted once.                                                          |
+| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                                             |
+| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | Not assessed | Not assessed | Complete source-to-selected-wire semantic-instance pairing is unsupported; no equal totals or position-only matches are credited.                                                                       |
+| Swagger False positives          |            0 |            - | Independently assessed original predicates and actual retained Swagger reachability/visibility; unrelated member findings remain separate.                                                              |
+| TypeSpec False Positives         |            - |            0 | Source validity is now fully confirmed for anonymous/casing/list; PATCH retains one check and two raw-site ambiguities, and secret retains14 proven write-only response-applicability policy questions. |
+| Functional issues                |           14 |            0 | Known required-behavior gaps only; unresolved original-policy boundaries are not counted as code bugs.                                                                                                  |
+| TypeSpec Improvements            |            - |            1 | Known same-family source additions only. Broader source predicates and their exact selected-wire attribution are retained separately.                                                                   |
+| Grouped cases (all observations) |           19 |           46 | Actual semantic check groups retained. PATCH's two repeated target/callback-site summaries are not proved duplicate violations; the raw upper bound is preserved.                                       |
+| Raw diagnostics                  |           37 |           46 | Same original-check slice; TypeSpec 6 configured + 40 suppressed. Excluded unfiltered checks: 0.                                                                                                        |
 
-Matching grouped totals do not imply individual diagnostics pair, and shared keys
-do not establish operation-level, path-level, or API-version-level parity.
+Matching grouped totals do not establish equivalent cases. TypeSpec linter source checks and emitted Swagger occurrences have different units.
 
 ## One-sided cases
 
-The five request dictionary and nine property dictionary keys are absent from
-the selected Core check. Other exact one-sided sets remain unassessed. A source
-dictionary warning is not interchangeable with every anonymous-schema predicate.
+Five request dictionary and nine property dictionary keys remain missing from the selected Core predicate. The related arm-no-record predicate is not a measured second owner in this group. The SDK-only CustomLocations warning is valid source behavior outside selected ARM emission. The two Network BGP operations share a concrete Record model but remain two operation checks; 20 Swagger occurrences must not be collapsed to two raw reports.
 
-| Disposition                                                                                               |                                                               Swagger-only |                                                                                                                                                                                TypeSpec-only |
-| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Swagger False positives**                                                                               |                                                                          0 |                                                                                                                                                                                            0 |
-| **TypeSpec False Positives**                                                                              |                                                                          0 |                                                                                                                                                                                            0 |
-| **Functional issues - Swagger**                                                                           |                                                                          0 |                                                                                                                                                                                            0 |
-| **Functional issues - TypeSpec**                                                                          |                                                                         14 |                                                                                                                                                                                            0 |
-| &nbsp;&nbsp;Named Record request parameters and dictionary properties not rejected by selected Core check | [14](members/AvoidAnonymousParameter/migration.md#function-level-coverage) |                                                                                                                                                                                            0 |
-| **TypeSpec Improvements**                                                                                 |                                                                          0 |                                                                                                                                                                                            1 |
-| &nbsp;&nbsp;SDK-only anonymous HTTP payload in CustomLocations                                            |                                                                          0 | [1](https://github.com/msyyc/typespec-azure/blob/c344e9e8f1ba740b243b3e3b0f13295682588969/migration-evidence/tasks/avoid-anonymous-types/evidence-details.md#sdk-override-and-compatibility) |
-| **Needs investigation**                                                                                   |                                                               Not assessed |                                                                                                                                                                                 Not assessed |
-| &nbsp;&nbsp;Latest-batch exact response correspondence and suppressed target/check inventory              |                                                               Not assessed |                                                                                                                                                                                 Not assessed |
-| **Outside comparison scope**                                                                              |                                                                          0 |                                                                                                                                                                                            0 |
-| **Total (unique observed cases)**                                                                         |                                                           **Not assessed** |                                                                                                                                                                             **Not assessed** |
+| Disposition                                                                                              | Swagger-only | TypeSpec-only |
+| -------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                              |            0 |             0 |
+| &nbsp;&nbsp;Independently verified Swagger selector/inheritance/reachability causes                      |            0 |             0 |
+| **TypeSpec False Positives**                                                                             |            0 |             0 |
+| **Functional issues - Swagger**                                                                          |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                         |           14 |             0 |
+| &nbsp;&nbsp;Confirmed required-behavior gaps only; explicit policy questions stay separate               |           14 |             0 |
+| **TypeSpec Improvements**                                                                                |            0 |             1 |
+| &nbsp;&nbsp;Established same-family additional source scope, not raw-count subtraction                   |            0 |             1 |
+| **Needs investigation**                                                                                  | Not assessed |  Not assessed |
+| &nbsp;&nbsp;Remaining exact semantic-instance/policy attribution; source validity independently measured | Not assessed |  Not assessed |
+| **Outside comparison scope**                                                                             |            0 |             0 |
+| **Total (unique observed cases)**                                                                        | Not assessed |  Not assessed |
 
-DeveloperHub's retained `generatePreviewArtifacts` response is
-`ArmResponse<Record<string>> | ErrorResponse`; Swagger emits
-`{"type":"object","additionalProperties":{"type":"string"}}`. It is an actual
-anonymous Swagger dictionary, while the selected Core response policy requires
-a concrete response declaration or friendly name. The historical assessment
-verifies five such response contexts, including two Network dictionaries repeated
-as 20 Swagger occurrences. Preserve that source/schema relation and all 20
-reports; do not infer every input repetition is one raw-owner pair.
-
-Request-body dictionaries in DataFactory, DeveloperHub, HDInsight,
-MachineLearningServices and OffAzure instead reach `modelProperty` under
-`arm-no-record`. At the assessed source it tests a model named `Record`, plus
-`extends`/`is` bases and union variants. A direct property, spread model or array
-is not interchangeable with every wrapped/nullable dictionary shape.
-Existing suppressions establish author intent, not exact captured contributions.
-The previously quoted project totals `60,4,10,37,23` are whole-owner observations,
-not five attributed parameter detections.
-
-CustomLocations' JavaScript override has an implicit anonymous response with
-`statusCode`, `body`, `azureAsyncOperation`, and `retryAfter` lacking HTTP metadata.
-The service Swagger instead uses a named resource response. Its Core finding is
-valid under source HTTP semantics, but outside selected ARM emission; count it
-as added source enforcement, not Swagger recall or a Swagger defect.
+The complete raw partition is `32 - 41 = -9` across466 equal-count projects. Both directions remain visible; a net difference does not cancel opposing project gaps. See [every differing project and exact source-check group](complete-assessment.md#differing-projects).
 
 ## Function-level coverage
 
@@ -97,12 +67,18 @@ as added source enforcement, not Swagger recall or a Swagger defect.
 
 ## Notes
 
-- **Count basis:** 19 valid Swagger member/location groups: five parameters, five response contexts and nine dictionary-property contexts. TypeSpec has six confirmed distinct documented source targets, with at most 46 valid groups from 46 occurrences; the remaining grouping/adjudication is bounded but incomplete.
-- **TypeSpec impact and files:** 18 suppression-inclusive impacted projects out of 490, from `nativeInclusiveProjects`. [4,338 unique current project-source snapshot `.tsp` inputs](report-recount.json) recovered from the pinned 490-project archive, not the historical 487-project catalog. Include captured client/back-compat inputs; exclude installed libraries and outside-snapshot shared imports. Not a complete compiler-input closure or diagnostic-file subset.
-- **Percentage:** Not assessed. No complete latest-batch correspondence ledger; neither total ratios nor project overlap measure recall. ARM-related predicates are not extra measured members.
-- **Difference:** With independent bounds, `19 - [6,46] = [-27,+13]`; not the old exact raw difference.
-- **Raw difference:** Selected Core occurrence difference `37 - 46 = -9`. Preserve six configured/40 suppressed and all member occurrences. Historic November response-only comparison is separately `32 - 5 = +27` after one SDK-only exclusion, not an alternative total for this batch.
-- **Population scope:** 490 successful ARM projects, zero failures; source program versus selected-version baseline `swagger-arm-20261117-6eeeaa99`. Data-plane corpus recall remains unassessed.
-- **Revisions and run policy:** Batch source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler `1.18.1`; specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, `frozen-reference`, exhaustive suppression capture. Historical response source `af1c08da26fdbd4c9932b56124de0e11e896dccc` and later CI head/closure remain separate.
-- **Validation:** Assessed [Core tests](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/test/rules/no-unnamed-types.test.ts) and [ARM Record source](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/arm-no-record.ts) were inspected. Parameter work also came from [Azure/typespec-azure#5522](https://github.com/Azure/typespec-azure/pull/5522). The historical 116 Core/7 ARM/19 ruleset tests and injected controls are not new batch executions. Latest recorded public External Integration fails nine of 611 projects at head `a96c4c6393604f834ff5d04bfbf43e651e5bff76`; it is not frozen-corpus validation.
-- **Evidence:** [Batch observations](https://github.com/msyyc/typespec-azure/blob/c344e9e8f1ba740b243b3e3b0f13295682588969/migration-evidence/tasks/avoid-anonymous-types/runs/batch-20261215/coverage.json), [historical response assessment](https://github.com/msyyc/typespec-azure/blob/c344e9e8f1ba740b243b3e3b0f13295682588969/migration-evidence/tasks/avoid-anonymous-types/assessment.json), [policy examples](https://github.com/msyyc/typespec-azure/blob/c344e9e8f1ba740b243b3e3b0f13295682588969/migration-evidence/tasks/avoid-anonymous-types/policy-evidence.md), and [compatibility limits](https://github.com/msyyc/typespec-azure/blob/c344e9e8f1ba740b243b3e3b0f13295682588969/migration-evidence/tasks/avoid-anonymous-types/compatibility.md). The [draft companion Azure/azure-rest-api-specs#48088](https://github.com/Azure/azure-rest-api-specs/pull/48088) is a suppression proposal, not verified enablement or green rollout. The [pinned AvoidAdditionalProperties assessment](https://github.com/msyyc/typespec-azure/blob/fda83b21c7563161203e354f6bdeb8b78dc46868/migration-evidence/tasks/avoid-additional-properties/migration.md) has another source/closure and predicate scope; its totals are not imported. Private consumer evidence remains private and was not revalidated here.
+- **Count basis:** actual semantic check targets and callback/source owner contexts; valid TypeSpec group bounds [46, 46]. Retain same-location distinct semantic instances and all original raw member occurrences.
+- **TypeSpec impact and files:** 18 original-check diagnostic projects; 4,342 actual unique compiler input paths. Member-specific impacted projects are stated in Coverage.
+- **Percentage:** Not assessed where exact retained source-to-selected-wire matching or an original-policy decision is unsupported. Independent source validity is not held unknown for this reason.
+- **Difference:** Coverage bookkeeping: `19 - 46 = -27`. Different linter grouping domains require this arithmetic to remain bookkeeping, not exact matched defects or recall.
+- **Raw difference:** `37 - 46 = -9 = 32 - 41`; 466 equal-count projects. Preserve both directions and excluded mixed-owner checks.
+- **Population scope:** 490/490 source programs and metadata packets succeeded, with zero partial projects. Source-program and selected-version Swagger scopes remain distinct; this is not inferred projection parity.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; frozen original Swagger baseline; configured plus captured suppressed checks. Exact installed package/control/audit closure is retained in the public packet.
+- **Evidence:** [bounded two-sided signed causes for every differing project](signed-cause-ledger.md) and [all original occurrences/source-owner identities](signed-cause-ledger.json); complete case ledger and source/semantic graph; exact source/property/HTTP witnesses, remaining policy/instance limits and original representative source/schema cases are linked below. No production code change or policy acceptance is inferred.
+
+- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
+- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-program capture is not a projected same-version proof.
+- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file TypeSpec linter audit passed; 66 compatible controls passed.
+- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-program asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
+- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
+- **Detailed evidence:** [complete whole-population assessment](complete-assessment.md), [case/signed-count ledger](complete-cases.json) and retained original [evidence details](evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
