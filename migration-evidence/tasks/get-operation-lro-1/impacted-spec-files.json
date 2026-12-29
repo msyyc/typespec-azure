@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "metric": "TypeSpec impacted spec files",
+  "reportPath": "migration-evidence/tasks/get-operation-lro-1/migration.md",
+  "frozenReportHead": "1833c909ce06a1357efa7d6e870be6b268ab7cb5",
+  "frozenReportSha256": "f6f7abe92f0b0ce1e15fb8561c7cd70172666647fbaf22ee814efdc491e3dae5",
+  "canonicalIdentity": "Frozen specs-root-relative physical authored file path, normalized before deduplication",
+  "observedScope": {
+    "selection": "Exact committed full-case-ledger native arrays; includes every observed selected event, not matched-only or valid-only groups.",
+    "channels": "Exact per-event channel and canonical configured+suppressed identity multiset checked.",
+    "sourceOwnership": "Immutable specs commit authored specification/**/*.tsp; source diagnostic locations, not all compiler input paths."
+  },
+  "count": 3,
+  "files": [
+    "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/GenerateDetailedCostReportOperationResult.tsp",
+    "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/routes.tsp",
+    "specification/web/resource-manager/Microsoft.Web/AppService/CsmDeploymentStatus.tsp"
+  ],
+  "compilingProjectCount": 2,
+  "compilingProjects": [
+    "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+    "specification/web/resource-manager/Microsoft.Web/AppService"
+  ],
+  "historicalInputInventoryFigure": "4,342",
+  "sourceEvidence": {
+    "inventory": {
+      "reportPath": "migration-evidence/tasks/get-operation-lro-1/migration.md",
+      "reportId": "get-operation-lro-1",
+      "head": "1833c909ce06a1357efa7d6e870be6b268ab7cb5",
+      "files": [
+        {
+          "path": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/GenerateDetailedCostReportOperationResult.tsp",
+          "frozenSourceSha256": "8ac9cc214b934d782cbe764e644b8450da36c61087810630c0a1a5bd64df2634",
+          "compilerInputSha256": [
+            "8ac9cc214b934d782cbe764e644b8450da36c61087810630c0a1a5bd64df2634"
+          ],
+          "compilingProjects": [
+            "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement"
+          ],
+          "observations": [
+            {
+              "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-client-generator-core/no-get-lro",
+                "message": "GET SDK operations must not be marked as long-running with Legacy.markAsLro.",
+                "sourceFile": "GenerateDetailedCostReportOperationResult.tsp",
+                "line": 34,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "1833c909ce06a1357efa7d6e870be6b268ab7cb5:migration-evidence/tasks/get-operation-lro-1/full-case-ledger.json",
+              "pointer": "/projects/0/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 287,
+              "targetType": 287,
+              "operation": "get",
+              "verb": "get",
+              "route": "/{scope}/providers/Microsoft.CostManagement/operationResults/{operationId}",
+              "memberAttribution": ["GetOperationMustNotBeLongRunning"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\207.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\cost-management\\resource-manager\\Microsoft.CostManagement\\CostManagement",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\207.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/GenerateDetailedCostReportOperationResult.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\cost-management\\resource-manager\\Microsoft.CostManagement\\CostManagement",
+              "frozenSourceSha256": "8ac9cc214b934d782cbe764e644b8450da36c61087810630c0a1a5bd64df2634",
+              "compilerInputSha256": "8ac9cc214b934d782cbe764e644b8450da36c61087810630c0a1a5bd64df2634"
+            }
+          ]
+        },
+        {
+          "path": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/routes.tsp",
+          "frozenSourceSha256": "22f56e37c06a45964ea40a7f71de7a3faf1c71701ea0011e6f2eb00440b0edd9",
+          "compilerInputSha256": [
+            "22f56e37c06a45964ea40a7f71de7a3faf1c71701ea0011e6f2eb00440b0edd9"
+          ],
+          "compilingProjects": [
+            "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement"
+          ],
+          "observations": [
+            {
+              "project": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-client-generator-core/no-get-lro",
+                "message": "GET SDK operations must not be marked as long-running with Legacy.markAsLro.",
+                "sourceFile": "routes.tsp",
+                "line": 1187,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "1833c909ce06a1357efa7d6e870be6b268ab7cb5:migration-evidence/tasks/get-operation-lro-1/full-case-ledger.json",
+              "pointer": "/projects/0/native/1",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 903,
+              "targetType": 903,
+              "operation": "getOperationResults",
+              "verb": "get",
+              "route": "/{scope}/providers/Microsoft.CostManagement/costDetailsOperationResults/{operationId}",
+              "memberAttribution": ["GetOperationMustNotBeLongRunning"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\207.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\cost-management\\resource-manager\\Microsoft.CostManagement\\CostManagement",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\207.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/routes.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\cost-management\\resource-manager\\Microsoft.CostManagement\\CostManagement",
+              "frozenSourceSha256": "22f56e37c06a45964ea40a7f71de7a3faf1c71701ea0011e6f2eb00440b0edd9",
+              "compilerInputSha256": "22f56e37c06a45964ea40a7f71de7a3faf1c71701ea0011e6f2eb00440b0edd9"
+            }
+          ]
+        },
+        {
+          "path": "specification/web/resource-manager/Microsoft.Web/AppService/CsmDeploymentStatus.tsp",
+          "frozenSourceSha256": "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc",
+          "compilerInputSha256": [
+            "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc"
+          ],
+          "compilingProjects": ["specification/web/resource-manager/Microsoft.Web/AppService"],
+          "observations": [
+            {
+              "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-client-generator-core/no-get-lro",
+                "message": "GET SDK operations must not be marked as long-running with Legacy.markAsLro.",
+                "sourceFile": "CsmDeploymentStatus.tsp",
+                "line": 70,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "1833c909ce06a1357efa7d6e870be6b268ab7cb5:migration-evidence/tasks/get-operation-lro-1/full-case-ledger.json",
+              "pointer": "/projects/1/native/0",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 9009,
+              "targetType": 9009,
+              "operation": "getProductionSiteDeploymentStatus",
+              "verb": "get",
+              "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/deploymentStatus/{deploymentStatusId}",
+              "memberAttribution": ["GetOperationMustNotBeLongRunning"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\484.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\web\\resource-manager\\Microsoft.Web\\AppService",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\484.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/web/resource-manager/Microsoft.Web/AppService/CsmDeploymentStatus.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\web\\resource-manager\\Microsoft.Web\\AppService",
+              "frozenSourceSha256": "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc",
+              "compilerInputSha256": "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc"
+            },
+            {
+              "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+              "diagnostic": {
+                "rule": "@azure-tools/typespec-client-generator-core/no-get-lro",
+                "message": "GET SDK operations must not be marked as long-running with Legacy.markAsLro.",
+                "sourceFile": "CsmDeploymentStatus.tsp",
+                "line": 133,
+                "column": 3
+              },
+              "channel": "configured",
+              "artifact": "1833c909ce06a1357efa7d6e870be6b268ab7cb5:migration-evidence/tasks/get-operation-lro-1/full-case-ledger.json",
+              "pointer": "/projects/1/native/1",
+              "check": "default",
+              "targetContext": "project",
+              "targetKind": "Operation",
+              "semanticOperationId": 9058,
+              "targetType": 9058,
+              "operation": "getSlotSiteDeploymentStatusSlot",
+              "verb": "get",
+              "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/deploymentStatus/{deploymentStatusId}",
+              "memberAttribution": ["GetOperationMustNotBeLongRunning"],
+              "validity": "valid",
+              "predicateWitness": true,
+              "rawArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\484.json",
+              "rawIdentityReconciled": true,
+              "projectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\web\\resource-manager\\Microsoft.Web\\AppService",
+              "compilerInputArtifact": "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\484.json",
+              "compilerInputPointer": "/inputFiles",
+              "canonicalFile": "specification/web/resource-manager/Microsoft.Web/AppService/CsmDeploymentStatus.tsp",
+              "canonicalProjectRoot": "${WORKTREES_ROOT}\\specs-template-traversal-6438\\specification\\web\\resource-manager\\Microsoft.Web\\AppService",
+              "frozenSourceSha256": "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc",
+              "compilerInputSha256": "4a315b9aede73b00fc95a49b81dbca28fffb99973c3365a955facd2da41e6dfc"
+            }
+          ]
+        }
+      ],
+      "exclusions": [],
+      "missingLocations": [],
+      "sourceScopeExclusions": [],
+      "policy": {
+        "artifacts": [
+          "1833c909ce06a1357efa7d6e870be6b268ab7cb5:migration-evidence/tasks/get-operation-lro-1/full-case-ledger.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\capture-audit.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\207.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\207.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\207.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\results\\484.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\inputs\\484.json",
+          "${SESSION_FILES}\\unassessed-resolution\\historical-216\\full-3\\metadata\\484.json"
+        ],
+        "source": {
+          "candidate": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+          "core": "c2b1bf62972de761df5aefe4337d611dc5e25c34",
+          "specs": "6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc",
+          "projects": 490,
+          "nativeSuccesses": 490,
+          "metadataFailures": 0,
+          "compilerInputFiles": 4342,
+          "audit": "passed",
+          "baselineBeforeAfter": "passed"
+        },
+        "selection": "Exact committed full-case-ledger native arrays; includes every observed selected event, not matched-only or valid-only groups.",
+        "rules": ["@azure-tools/typespec-client-generator-core/no-get-lro"],
+        "members": ["GetOperationMustNotBeLongRunning"],
+        "expectedProjects": [
+          "specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement",
+          "specification/web/resource-manager/Microsoft.Web/AppService"
+        ],
+        "expectedObserved": 4,
+        "configuredSuppressed": "Exact per-event channel and canonical configured+suppressed identity multiset checked.",
+        "runtime": "216ccf8e69c96faa956791399edc4fe648bd70d9; core c2b1bf62972de761df5aefe4337d611dc5e25c34"
+      },
+      "coverage": "| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |\n| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |\n|                              4 |                               4 | 100.00% (Swagger valid-key counterpart coverage) |                          2 |               4,342 |",
+      "notes": "- **Count basis:** 4 independently valid original keys and 4 independently valid source semantic-check groups. The 4 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.\n- **TypeSpec impact and files:** 2 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.\n- **Percentage:** 4 / 4 = 100.00% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.\n- **Difference:** 4 - 4 = 0 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.\n- **Raw difference:** 4 - 4 = 0; per-project opposing excesses +0 - 0, absolute0, 490 equal-count projects. [Complete signed ledger](full-case-assessment.md#signed-accounting).\n- **Population scope:**490/490 source-program and metadata executions succeeded, with zero metadata failures. All original baseline99960 files were verified before and after; no Swagger regeneration occurred.\n- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; source/target-only/frozen-reference/capture-suppressed. Actual canonical configured and suppressed arrays are preserved. Current receipts replace unsupported historical target attribution, not older evidence identities.\n- **Validation:** all-file/package/source/channel audit passed; combined ARM328/10-files and TCGC45/2-files controls retain their joint scopes. The66 selected compiled controls and41 applicable portable controls passed; six future-rule fixtures remain not applicable. Public saved-file audit and representative downloaded shared controls passed, not full regeneration. [Source packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip) / [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native).\n- **Evidence:** [Complete rule/member case ledger and source-backed examples](full-case-assessment.md). Production code, default activation, enablement, CI approval, general policy retirement and migration acceptance remain separate decisions."
+    },
+    "inventoryRawSha256": "614fe90f07cb8c6c6ae63278ef69822c1794726963a86fa2a1494270eb5bb5ee"
+  },
+  "summaryRawSha256": "db8938161b8c17e9d0e4a14a008969a5d02d16c5f6f4a5c65b2972b739841d47",
+  "noNewCompilation": true,
+  "noSwaggerGeneration": true,
+  "publicationAliases": {
+    "SESSION_FILES": "caller-selected retained source/capture artifact root",
+    "WORKTREES_ROOT": "caller-selected verified source/runtime checkout boundary"
+  }
+}
