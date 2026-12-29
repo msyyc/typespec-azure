@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [SubscriptionsAndResourceGroupCasing](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/docs/subscriptions-and-resource-group-casing.md), implemented by [path-segment-casing.ts](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/functions/path-segment-casing.ts).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-resource-manager/scope-path-segment-casing](https://github.com/Azure/typespec-azure/blob/79f0139ffafa5d11fc05bccc72fb114acd914b5f/packages/typespec-azure-resource-manager/src/rules/scope-path-segment-casing.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                          Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------: | -------------------------: | ------------------: |
-|                             34 |                              49 | 100% (Swagger baseline path recall) |                          7 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                          Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------: | -------------------------: | ---------------------------: |
+|                             34 |                              49 | 100% (Swagger baseline path recall) |                          7 |                            9 |
 
 Swagger groups are project + selected API version + exact wire path + canonical scope-segment check. TypeSpec groups are actual semantic operation + project + the checked segment occurrence; the corpus has one captured mismatch per operation and 49 distinct source keys. The common display unit is the 34 proven path/check relation groups, not equal engine endpoint totals. The 4,342 files are actual spec-owned compiler inputs, not the separate 4,338 frozen project snapshots.
 
@@ -64,7 +64,8 @@ The four count-difference projects are Resources **7/15**, deployments **8/11**,
 ## Notes
 
 - **Count basis:** 34 valid Swagger path/check groups; 49 valid semantic operation/check groups. The common equivalent unit is 34 explicit relations, not 34/49 forced endpoint equality. No distinct raw warnings are deleted.
-- **TypeSpec impact and files:** seven diagnostic-bearing compiling/source-owning projects; all 49 event targets are project-owned and source positions are distinct in this corpus. The measured input union is 4,342 actual spec-owned `.tsp` compiler files, excluding node_modules/escaping inputs. Frozen project snapshots separately contain 4,338 files. [Input basis and hashes](runs/refresh-20261228-pr6487/input-summary.json).
+- **TypeSpec impact and files:** 7 compiling projects have scoped observed configured or captured suppressed diagnostics; 9 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline path recall `34/(34+0) = 100%`, based on independently valid baseline path checks and exact source/selected-version/wire relations. It is not code equivalence, raw-diagnostic ratio or project-overlap recall.
 - **Difference:** grouped bookkeeping `34 - 49 = -15`; the engine units differ. There are zero unmatched required path/check relations, not fifteen extra defects.
 - **Raw difference:** `34 - 49 = -15`; Swagger-higher excess zero, TypeSpec-higher excess fifteen. Four projects differ; 486 have equal raw counts (483 zero and three positive equal-count projects).
