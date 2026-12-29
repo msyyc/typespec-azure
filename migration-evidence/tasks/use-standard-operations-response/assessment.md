@@ -1,85 +1,95 @@
 # Standard operations response assessment
 
-Reader-facing [group report](migration.md) and both members use this current
-assessment. The immutable historical `evidence-details.md` is retained as
-history, not as proof of its stronger exact-correspondence conclusion.
+The [main report](migration.md) and both members use the completed new full-2
+assessment. Historical configured run2 remains separate: its original individual
+ledger was not recovered, and new events are not relabeled as that run.
 
-## Swagger-only membership recount
+## Member and warning matrix
 
-The original member observations have 88 distinct `(project, GET path)` keys.
-Their tenant subset is 86; two scoped keys are outside the tenant guideline.
-The following counts concern **Swagger reports only**, not attributed TypeSpec
-diagnostics:
+| Actual category                                            | Swagger endpoint groups | Original raw reports | Attributed shared TypeSpec warnings |
+| ---------------------------------------------------------- | ----------------------: | -------------------: | ----------------------------------: |
+| Tenant custom body, shape passes and local reference fails |                      50 |                   50 |                                  50 |
+| Tenant custom body, shape and local reference fail         |                      36 |                   72 |                                  36 |
+| Scoped suffix endpoint reported by both originals          |                       2 |                    4 |                                   0 |
+| Total observed                                             |                      88 |                  126 |                                  86 |
 
-| Swagger category                                     | Endpoint groups | Raw reports | TypeSpec corresponding groups                             |
-| ---------------------------------------------------- | --------------: | ----------: | --------------------------------------------------------- |
-| Tenant endpoint reported only by common-types member |              50 |          50 | Not assessed                                              |
-| Tenant endpoint reported by both original members    |              36 |          72 | Not assessed                                              |
-| Scoped endpoint reported by both originals           |               2 |           4 | Source excludes paths; actual corpus ledger not recovered |
-| Total                                                |              88 |         126 | Not assessed                                              |
+This matrix follows actual body/check evidence, not project overlap or equal
+totals. The shape slice has 36 warnings; the reference slice has 86. They overlap
+in the same 36 captured warnings, so the group remains 86, not 122.
+The other 50 source warnings are unrelated identity-only checks in the shape
+slice and are retained in the reference/group evidence.
 
-TypeSpec's shared rule reports 86 occurrences across 86 projects. The report has
-no operation/diagnostic/version/body inventory for those occurrences. They might
-follow the expected source policy, but equal endpoint/project totals cannot
-establish the same check, body or source-to-wire target.
+## Independent validity
+
+- **Swagger:** 86 tenant endpoint groups independently violate at least one
+  original predicate. The two scoped suffix groups are false positives under
+  the already assessed tenant requirement.
+- **TypeSpec:** all 86 captured warnings have actual eligible single 200 custom
+  bodies. The source kind/name/namespace predicate fails, the project operation
+  or interface target is retained, and exact configured/suppressed callback
+  multisets reconcile. Canonical-library origin is verified separately.
+- **Source policy versus pointer:** production checks names and namespace, not
+  pointer equality. Analysis does not call a same-named user model canonical
+  merely because its name matches.
+
+## Deterministic relationships
+
+Every admitted relation requires:
+
+1. Actual semantic operation identity and source/selected mutator mapping.
+2. Exact project, selected version, GET path and unique 200 body.
+3. Separate source and selected Type IDs, with non-template named body/item
+   declaration witnesses and no ambiguous dispatch.
+4. Actual body/bodyRoot property type binding or direct response-model identity.
+5. The unchanged Swagger-producer/TypeSpec-source `Operations<Response>` return and
+   `ArmResponse<ResponseBody>` body templates. Their bytes also match sealed
+   producer package members.
+6. The pinned named-reference producer contract, no source ref/common-definition
+   override, and exact emitted name. ResourceConnector uses its actual common
+   `@clientName("applianceOperationsList")`.
+7. Hash-verified retained schema/reference and matching material source,
+   selected and schema check fingerprints.
+
+The literal is never used as a canonical Type ID. Body owner, type binding and
+producer branch are established first. The [complete ledger](full-2-case-ledger.json)
+retains every raw observation, actual edge, input hash, body witness and guard.
 
 ## Scoped Swagger groups
 
-SiteRecovery reports GET
+SiteRecovery reports
 `/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations`.
-KubernetesConfiguration reports an operations suffix under a cluster resource
-and second provider. The original suffix regex admits these; the assessed
-TypeSpec source anchors the tenant path `^/providers/[^/]+/operations$`.
-Both Swagger members report each scoped endpoint, yielding four raw reports and
-two false-positive endpoint groups under the tenant requirement. The
-KubernetesConfiguration project's separate tenant observation remains in scope.
+KubernetesConfiguration reports a second provider below a cluster resource.
+Both original suffix patterns admit these paths. The TypeSpec anchored tenant
+pattern excludes them. Each endpoint supplies two raw reports; no entire
+KubernetesConfiguration project is excluded.
 
-## Source controls and limits
+## Execution and count reconciliation
 
-The assessed rule/tests distinguish canonical models, transparent aliases,
-shape-valid custom models, shape-invalid custom models, copies/spreads,
-same-named user models, missing/empty 200 responses, mixed response unions,
-status ranges and inherited project targets. These establish an implemented
-source predicate and discriminating controls, not which warning occurred at
-which one of the 86 corpus endpoints.
-
-Literal `$ref` strings and semantic canonical type identity are different
-domains. A custom model can pass the original shape check but fail identity.
-That possibility does not justify allocating 50 shared-rule warnings to one
-member or 36 to the other without actual source/body/operation evidence.
-
-## Bounded same-run recovery
-
-[Recovery receipt](same-run-recovery.json) records the exact run2 evidence SHA,
-candidate/core identity and checked artifacts:
-
-- The committed task tree has baseline, coverage, manifest, main/member reports
-  and historical conclusions, but no individual TypeSpec result/operation ledger.
-- The task's published-file hashes name no same-run diagnostic archive.
-- The manifest retains 18 package hashes and completed execution timestamps, but
-  no individual output index or archive binding.
-- Its own baseline has `schemaVersion/context/files/projects`; it is baseline
-  material, not this candidate's TypeSpec operation ledger.
-- One bounded page of same-repository release metadata had no matching family,
-  candidate or issue tag. This does not claim that an unreferenced asset is absent
-  from all history.
-
-No unrelated cache was substituted. No admissibly bound ledger was recovered.
-The precise missing data is run2's original TypeSpec operation/path, 200 body,
-source target, selected-version and diagnostic/member inventory tied to this
-candidate/core/package set.
+Full-2 completed 490 TypeSpec and 490 metadata results, with no failures,
+86 configured and zero suppressed warnings, in 1,921.279 seconds under 3,600.
+The original frozen Swagger observations remain 38 shape plus 88 reference.
+Raw `126 - 86 = 40 = 36 + 4`; 452 projects have equal raw counts, Swagger-higher
+excess is 40 and TypeSpec-higher excess is zero.
+The actual spec-owned compiler-input union is 4,342, not the 4,338 project
+snapshot inventory.
 
 ## Gap analysis and decision
 
-Retain the 86 independently supported Swagger tenant groups, the 86 recorded
-TypeSpec occurrences/project impact, raw 126/86 difference, source controls and
-two scoped examples. Withhold exact corpus recall, TypeSpec endpoint totals,
-36/50 TypeSpec attribution and blanket equivalence. TypeSpec valid grouped
-findings remain bounded by zero to 86 raw occurrences pending actual validity.
+**Observed coverage:** all 86 valid named result-body groups are related;
+36 also have a confirmed material shape violation. No observed group remains
+unclassified or demonstrates a required-check mismatch in this declared scope.
 
-Arithmetic `126 - 86 = 40` and the Swagger member co-occurrence partition are
-reproducible bookkeeping, not a correspondence certificate. Obtain the original
-producer-qualified ledger if available for further matching; this bounded
-report-only pass does not authorize new compilation/corpus work, a production
-change or policy approval. Existing [Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207)
-remains tracking, not a new acceptance decision.
+**Cause:** one source body warning replaces overlapping original member reports,
+while two scoped suffix groups are excluded. Matching follows actual nominal
+body ownership and source/selected/schema checks, not literal-name coincidence.
+
+**Analysis and proposed action:** retain the observed source rule; no production
+change is justified to equalize raw reports. Source namespace/name policy does
+not independently enforce every literal-reference override or transformed-common
+emission branch. Focused authorability/control and owning-library/emitter review
+remain required before broad original-syntax equivalence or policy retirement.
+The code-backed limitation remains visible even though no corpus case exposes it.
+
+Keep [Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207),
+package availability, enablement, large-packet audit, whole-PR CI and acceptance
+separate. The coordinator owns packet publication and its pending audit.

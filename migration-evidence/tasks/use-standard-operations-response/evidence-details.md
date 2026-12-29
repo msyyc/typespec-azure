@@ -1,63 +1,151 @@
-# Supporting Evidence: `OperationsApiResponseSchema` + `OperationsApiSchemaUsesCommonTypes` -> `@azure-tools/typespec-azure-resource-manager/use-standard-operations-response`
+# Standard operations response — supporting evidence
 
-## 1. Assessed Revision and Pinned Baseline
+## Differing groups and raw reports
 
-- **Candidate repository:** `Azure/typespec-azure`
-- **Candidate branch / commit:** `migrate/use-standard-operations-response` @ `d38fce3a4eba573615eaa2e78bb739c588a8f1f7`
-- **Core submodule commit:** `c2b1bf62972de761df5aefe4337d611dc5e25c34`
-- **Shared Swagger baseline ID:** `swagger-arm-20261117-6eeeaa99`
-- **Baseline metadata commit:** `msyyc/azure-rest-api-specs` (`evidence/shared-swagger-baseline`) @ `2c35e1f6a7139768b03234983ad201d8fefa4d0b`
-- **Frozen specs source commit:** `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc` (490 ARM projects, 0 compile/validation failures)
-- **Baseline reuse policy:** `--baseline-policy frozen-reference`
-- **Upstream Swagger validator reference:** `Azure/azure-openapi-validator@405e6f094fa8280e05af23327845f6202a8edc65`
-  - `OperationsApiResponseSchema`: `packages/rulesets/src/spectral/functions/operations-api-schema.ts`, `docs/operations-api-response-schema.md`
-  - `OperationsApiSchemaUsesCommonTypes`: `packages/rulesets/src/spectral/az-arm.ts` (L1071-L1085), `docs/operations-api-schema-uses-common-types.md`
-- **Run artifacts:** [manifest.json](runs/run-2/manifest.json), [coverage.json](runs/run-2/coverage.json), [coverage.md](runs/run-2/coverage.md), [baseline.json](runs/run-2/baseline.json)
+| Cause                                               |                   Groups | Swagger raw | TypeSpec raw | Disposition                                            |
+| --------------------------------------------------- | -----------------------: | ----------: | -----------: | ------------------------------------------------------ |
+| Both original members report one tenant custom body |                       36 |          72 |           36 | Same body with two original checks; one source warning |
+| Scoped suffix matches                               |                        2 |           4 |            0 | Swagger false positives                                |
+| Reference-only tenant body controls                 |                       50 |          50 |           50 | Matching controls, not difference groups               |
+| Full raw totals                                     | 88 Swagger / 86 TypeSpec |         126 |           86 | Difference 40; no raw report discarded                 |
 
-## 2. Exact Reconciliation of All 126 Raw Swagger Diagnostics vs 86 TypeSpec Diagnostics
+The first two rows explain every raw differing project; the last matching
+control row is retained separately. All individual projects and directional
+differences remain in [the ledger](full-2-case-ledger.json).
 
-| Category | Projects | Raw Swagger diagnostics | TypeSpec diagnostics | Raw difference (Swagger - TypeSpec) | Cause & disposition |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Tenant `GET /providers/{provider}/operations` failing `OperationsApiSchemaUsesCommonTypes` only | 50 | 50 | 50 | 0 | Exact 1:1 match (tenant operations endpoints using custom/non-common-types models whose shape passes `OperationsApiResponseSchema`). |
-| Tenant `GET /providers/{provider}/operations` failing BOTH `OperationsApiResponseSchema` and `OperationsApiSchemaUsesCommonTypes` | 36 | 72 | 36 | +36 | Same tenant operations endpoint violates both Swagger rules (`schema` and `schema.$ref`); merged TypeSpec rule reports one diagnostic per operation. |
-| Non-tenant scoped path in `SiteRecovery` (`GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations`) | 1 | 2 | 0 | +2 | Confirmed Swagger false positive from unanchored regex `/\/providers\/\w+\.\w+\/operations$/i`. Not ported; tenant-level anchor `/^\/providers\/[^/]+\/operations$/i` intentionally excludes scoped paths. |
-| Non-tenant scoped path in `KubernetesConfiguration` (`GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/operations`) | 1 (also in tenant set above) | 2 | 0 | +2 | Confirmed Swagger false positive from the same unanchored regex. Note: `KubernetesConfiguration` also has a tenant `GET /providers/Microsoft.KubernetesConfiguration/operations` endpoint counted in the first row (`3` raw Swagger total vs `1` TypeSpec). |
-| **Total** | **87 Swagger / 86 TypeSpec** | **126** | **86** | **+40** | **0 unexplained findings; 0 TypeSpec false positives (`nativeExcess = 0`).** |
+## Gap example: overlapping shape/reference reports
 
-## 3. Non-Tenant Swagger False Positives (Confirmed)
+- **Classification:** count-only.
+- **Status:** explained under the observed named-body scope.
+- **Project/API version:** Advisor / `2026-10-01`.
+- **Exact endpoint:** GET `/providers/Microsoft.Advisor/operations`.
 
-1. `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`
-   - `OperationsApiResponseSchema`: `['paths', '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations', 'get', 'responses', '200', 'schema']`
-   - `OperationsApiSchemaUsesCommonTypes`: `['paths', '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations', 'get', 'responses', '200', 'schema', '$ref']`
-2. `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`
-   - `OperationsApiResponseSchema`: `['paths', '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/operations', 'get', 'responses', '200', 'schema']`
-   - `OperationsApiSchemaUsesCommonTypes`: `['paths', '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{clusterRp}/{clusterResourceName}/{clusterName}/providers/Microsoft.KubernetesConfiguration/operations', 'get', 'responses', '200', 'schema', '$ref']`
+Actual source at `main.tsp:72`:
 
-## 4. Discriminating Unit Tests (`packages/typespec-azure-resource-manager/test/rules/use-standard-operations-response.test.ts`)
-
-- Standard `interface Operations extends Azure.ResourceManager.Operations {}` -> valid.
-- `Azure.ResourceManager.Legacy.Operations<ArmResponse<CommonTypes.OperationListResult>>` -> valid.
-- Transparent alias, explicit `@body` wrapper with HTTP headers, and direct `CommonTypes.OperationListResult | ErrorResponse` return -> valid.
-- Custom model with matching `value`/`name`/`isDataAction`/`display` shape (discriminates `OperationsApiSchemaUsesCommonTypes` without `OperationsApiResponseSchema`) -> 1 diagnostic.
-- Custom model missing `isDataAction`/`display` (matches doc `Incorrect` example; triggers both Swagger rules) -> 1 diagnostic.
-- Copies (`model Copy is CommonTypes.OperationListResult`), spreads (`{ ...CommonTypes.OperationListResult }`), and same-named `OperationListResult` in user namespace -> 1 diagnostic each.
-- Missing `200` response (`NoContentResponse`), empty `200` body, mixed `200` union (`OperationListResult | CustomResult`), and `200..299` `HttpStatusCodeRange` with custom body -> 1 diagnostic each.
-- Case-insensitive `/Providers/Microsoft.Contoso.Sub/Operations` and `@sharedRoute` on `/providers/Microsoft.Contoso/operations` -> checked accurately.
-- Non-GET verbs (`@post`) and non-tenant / differently shaped paths (`/subscriptions/.../resourceGroups/.../providers/Microsoft.Contoso/operations`, `/providers/Microsoft.Contoso/locations/{location}/operations`, `/providers/Microsoft.Contoso/operations/{operationId}`, `/providers/Microsoft.Contoso/operations/status`, `/providers/Microsoft.Contoso/otherOperations`, `/operations`) -> valid.
-
-## 5. Reproduction Command
-
-```powershell
-node --import tsx/esm test\harness\native-coverage.ts `
-  --candidate-repo <candidate-repo> `
-  --specs-repo <specs-repo> `
-  --tgz-dir <tgz-dir> `
-  --validator-rule OperationsApiResponseSchema `
-  --validator-rule OperationsApiSchemaUsesCommonTypes `
-  --tsp-rule @azure-tools/typespec-azure-resource-manager/use-standard-operations-response `
-  --scope source `
-  --baseline-run <baseline-run> `
-  --baseline-policy frozen-reference `
-  --output <run-output> `
-  --concurrency 4
+```typespec
+interface Operations
+  extends Azure.ResourceManager.Legacy.Operations<
+      ArmResponse<OperationEntityListResult>,
+      ArmDefaultErrorResponse
+    > {}
 ```
+
+Actual source at `models.tsp:1546`:
+
+```typespec
+model OperationEntityListResult is Azure.Core.Page<OperationEntity>;
+```
+
+`OperationEntity` has `name` and `display`, not `isDataAction`. The actual
+selected body and hash-verified retained schema lack the same direct field.
+The retained 200 body is:
+
+```json
+{ "$ref": "#/definitions/OperationEntityListResult" }
+```
+
+| Engine          | Observed result                                                |
+| --------------- | -------------------------------------------------------------- |
+| Swagger linter  | One shape report and one invalid common-types reference report |
+| TypeSpec linter | One configured warning on project interface `main.tsp:72:11`   |
+
+**Explanation:** the inherited library operation has an actual project interface
+target. Its source operation type 2 maps to selected operation type 1; source
+body 13 and selected body 26 remain distinct semantic IDs. Actual body-property
+binding, source/item declarations, selected 200 body, direct named reference and
+missing-field check establish the relation. No location/name-only join is used.
+
+**Coverage status:** the two original checks are evidenced at this body; the
+shared warning is counted once.
+
+**Analysis:** preserve the source rule and raw member multiplicity. No code fix
+is justified by the `2 / 1` report count.
+
+Network supplies the same mechanism at GET
+`/providers/Microsoft.Network/operations`, version `2026-03-01`.
+Its project warning is at `main.tsp:203:11`; the body is
+`Microsoft.Network.OperationListResult`, not the same-named canonical library
+model. It also lacks direct `isDataAction`. The ledger retains complete source
+spans and both body/operation IDs.
+
+## Gap example: scoped suffix endpoints
+
+- **Classification:** Swagger-linter-only.
+- **Status:** confirmed Swagger false positives in the tenant requirement.
+- **Project:** SiteRecovery and KubernetesConfiguration.
+
+SiteRecovery's retained path is:
+
+```text
+/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.RecoveryServices/operations
+```
+
+The original regex matches the operations suffix without a beginning anchor.
+The TypeSpec predicate is `^/providers/[^/]+/operations$` and excludes the scope.
+KubernetesConfiguration's cluster-extension path has the same suffix mechanism,
+while its independent tenant endpoint remains included.
+
+| Engine          | Observed result                                                     |
+| --------------- | ------------------------------------------------------------------- |
+| Swagger linter  | Both original members report each scoped endpoint: four raw reports |
+| TypeSpec linter | No corresponding warning at either scoped endpoint                  |
+
+**Coverage status:** two invalid Swagger endpoint groups, not four valid misses.
+
+**Analysis:** keep the anchored tenant scope. Do not exclude a whole project or
+create a production rule merely to reproduce these suffix false positives.
+
+## Code-backed exact naming bridge
+
+ResourceConnector's source model is `ApplianceOperationsList`; its retained
+reference is `#/definitions/applianceOperationsList`.
+The actual model has the common annotation
+`@clientName("applianceOperationsList")`. The pinned producer uses that common
+name when assigning the named definition. The matcher accepts only this exact
+annotation and actual body/type binding; it never lowercases model names.
+
+This is a matching control, not a new difference category. All 50 shape-valid
+custom bodies are also retained as reference-only controls. They are excluded
+from the shape member's check slice, not treated as shape false positives.
+
+## Producer and identity contracts
+
+The frozen Swagger producer is source
+`42a033215c7512522f4117a71b02dc60b8aff060`; the new rule source is
+`d38fce3a4eba573615eaa2e78bb739c588a8f1f7`.
+
+The following source files are byte-identical:
+
+- `lib/legacy-types/interfaces.tsp`: `Operations<Response>` returns `Response | Error`.
+- `lib/responses.tsp`: `ArmResponse<ResponseBody>` has `@bodyRoot body: ResponseBody`.
+- `typespec-autorest/src/openapi.ts`: external/common references precede local
+  named-schema processing; actual common client-name overrides assign definitions.
+
+The two TSP hashes also match the sealed producer package members. The source
+reference-code pin is retained separately from coordinator-owned package/source
+audit; no newly emitted Swagger is substituted.
+
+Actual Model kind/name/full namespace, actual canonical library origin and
+pointer equality are separate facts. The production predicate uses the first
+three, not pointer equality. The reference bridge requires an actual named body,
+body-property/direct-return type identity, unique source/selected operation,
+no applicable ref/common-definition override, exact naming and retained
+check fingerprints before relating the literal.
+
+## Gap analysis and decision
+
+The observed 86 named-body requirements are accounted for. The shape contribution
+is 36 and the reference contribution 86, overlapping in 36 captured warnings.
+Valid grouped difference is zero; raw difference is 40.
+
+No observed functional mismatch requires a production edit. Nevertheless,
+literal-reference syntax is not independently enforced by the kind/name/namespace
+predicate. `useRef`/external-ref overrides and transformed-common emission can
+decouple the accepted type from the reference. Focused controls and owning-library/
+emitter policy review remain required before full syntax equivalence or retirement.
+No positive corpus count is invented for those unobserved branches.
+
+Full-2 is a new source/target-only capture over all 490 frozen projects. It does
+not recover run2's missing original ledger or certify defaults, whole-PR CI,
+package availability, enablement or migration acceptance. Keep existing
+[Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207).

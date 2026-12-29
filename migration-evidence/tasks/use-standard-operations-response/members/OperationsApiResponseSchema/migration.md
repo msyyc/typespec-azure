@@ -1,74 +1,77 @@
-# Migration report: `OperationsApiResponseSchema`
+# Migration report: OperationsApiResponseSchema
 
 ## Scope
 
 _If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
-- **Swagger rules:** [`OperationsApiResponseSchema`](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/operations-api-schema.ts).
-- **TypeSpec rules:** [`use-standard-operations-response`](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts).
+- **Swagger rules:** [OperationsApiResponseSchema](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/operations-api-schema.ts).
+- **TypeSpec rules:** [use-standard-operations-response](https://github.com/Azure/typespec-azure/blob/d38fce3a4eba573615eaa2e78bb739c588a8f1f7/packages/typespec-azure-resource-manager/src/rules/use-standard-operations-response.ts), actual shape-violation subset only.
 - **Implementation PR:**
 
-Member of the [group assessment](../../migration.md).
+Member of the completed [full-2 group](../../migration.md). This is not the
+historical configured-run attribution.
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                             36 |                    Not assessed | Not assessed |               Not assessed |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                  Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ------------------------------------------: | -------------------------: | ------------------: |
+|                             36 |                              36 | 100% (proposed observed shape-check recall) |                         36 |                4342 |
 
 ## Why diagnostic counts differ
 
-Swagger has 36 tenant shape groups and two scoped groups. The shared TypeSpec
-rule reports 86 occurrences, but individual operation/body/version records and
-member attribution are absent. Do not call 36 of those warnings attributed matches.
+Groups use actual project/version/GET endpoint and material result-body shape
+check. The shared source rule's 50 identity-only findings are excluded from this
+member slice, not declared false positives or silently dropped from the group.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                        |
-| -------------------------------- | -----------: | -----------: | ------------------------------------------------------------------------------------------------------------------ |
-| Equivalent cases                 | Not assessed | Not assessed | The 36 observed Swagger tenant groups have no recovered same-run TypeSpec body/operation ledger.                   |
-| Swagger False positives          |            2 |            - | Scoped suffix matches, not tenant provider operations endpoints.                                                   |
-| TypeSpec False Positives         |            - | Not assessed | Actual source targets/bodies are not retained.                                                                     |
-| Functional issues                | Not assessed | Not assessed | Required-shape corpus correspondence is not adjudicated.                                                           |
-| TypeSpec Improvements            |            - | Not assessed | Identity-only versus shape/body contributions are unmeasured.                                                      |
-| Grouped cases (all observations) |           38 | Not assessed | Swagger 36 tenant plus two scoped groups; shared owner project counts do not supply this member's endpoint groups. |
-| Raw diagnostics                  |           38 | Not assessed | Shared rule total 86 is known, not a member-attributed 36 or 86.                                                   |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                   |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |      36 |       36 | Exact source/selected named body and retained-schema missing-field relation; canonical library shape is independently verified.                               |
+| Swagger False positives          |       2 |        - | Two scoped suffix endpoint groups outside tenant operations.                                                                                                  |
+| TypeSpec False Positives         |       - |        0 | All 36 scoped source findings have actual matching material shape violations.                                                                                 |
+| Functional issues                |       0 |        0 | No confirmed affected group in this observed slice; broader override and identity limits remain in the group.                                                 |
+| TypeSpec Improvements            |       - |        0 | Identity-only findings are another check slice, not 50 shape improvements.                                                                                    |
+| Grouped cases (all observations) |      38 |       36 | 36 shared tenant groups plus two scoped Swagger groups.                                                                                                       |
+| Raw diagnostics                  |      38 |       36 | Member-attributed TypeSpec subset 36, versus unfiltered shared-rule 86; 50 identity-only warnings excluded here and retained in the reference/group evidence. |
 
-Matching grouped totals do not imply individual diagnostics pair or establish recall.
+Matching totals do not prove raw bijection or coverage outside these actual checks.
 
 ## One-sided cases
 
-| Disposition                                                       |                                   Swagger-only |    TypeSpec-only |
-| ----------------------------------------------------------------- | ---------------------------------------------: | ---------------: |
-| **Swagger False positives**                                       |                                              2 |                0 |
-| &nbsp;&nbsp;Scoped suffix paths admitted by unanchored regex      | [2](../../assessment.md#scoped-swagger-groups) |                0 |
-| **TypeSpec False Positives**                                      |                                              0 |     Not assessed |
-| **Functional issues - Swagger**                                   |                                   Not assessed |     Not assessed |
-| **Functional issues - TypeSpec**                                  |                                   Not assessed |     Not assessed |
-| **TypeSpec Improvements**                                         |                                              0 |     Not assessed |
-| **Needs investigation**                                           |                                   Not assessed |     Not assessed |
-| &nbsp;&nbsp;Same-run operation/body/version and shape attribution |                                   Not assessed |     Not assessed |
-| **Outside comparison scope**                                      |                                              0 |                0 |
-| **Total (unique observed cases)**                                 |                               **Not assessed** | **Not assessed** |
+| Disposition                                                     |                                   Swagger-only | TypeSpec-only |
+| --------------------------------------------------------------- | ---------------------------------------------: | ------------: |
+| **Swagger False positives**                                     |                                              2 |             0 |
+| &nbsp;&nbsp;Scoped suffix paths admitted by unanchored selector | [2](../../assessment.md#scoped-swagger-groups) |             0 |
+| **TypeSpec False Positives**                                    |                                              0 |             0 |
+| **Functional issues - Swagger**                                 |                                              0 |             0 |
+| **Functional issues - TypeSpec**                                |                                              0 |             0 |
+| **TypeSpec Improvements**                                       |                                              0 |             0 |
+| **Needs investigation**                                         |                                              0 |             0 |
+| **Outside comparison scope**                                    |                                              0 |             0 |
+| **Total (unique observed cases)**                               |                                          **2** |         **0** |
 
-The group preserves SiteRecovery and KubernetesConfiguration's scoped path
-examples. The Swagger-only inventory reports 36 tenant endpoints under both
-original members; this does not identify 36 TypeSpec shape detections.
+Advisor and Network's actual page items lack direct `isDataAction`. Their
+project-interface warnings, library operations, selected bodies and exact
+retained schemas are linked in the [source/case evidence](../../evidence-details.md).
+All 36 relations retain distinct semantic Type IDs and source owners; one AST
+location is never used as a Type identity.
 
 ## Function-level coverage
 
-| Swagger behavior                              | TypeSpec outcome and limit                                                                                                                                                                        |
-| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Required value-array item fields              | **Related source implementation.** Canonical common-type identity supplies its required fields, but corpus detection of the 36 tenant groups is not proved without actual operation/body records. |
-| Shape-valid versus shape-invalid custom model | **Distinguished in source tests.** Both can trigger canonical-identity enforcement. Test cases do not assign corpus warnings to this shape member.                                                |
-| Non-tenant operations suffix                  | **Source exclusion.** Two independently scoped Swagger groups; do not exclude the whole KubernetesConfiguration project.                                                                          |
+| Swagger behavior                                             | TypeSpec outcome and limit                                                                                                                                                                                                                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Value/items and required item/display property presence      | **Observed 36-group coverage.** Original getProperty/allOf and truthiness branches are reproduced against retained bytes. Source/selected encoded-property shapes share the material missing field. This checks presence, not JSON required flags or scalar types. |
+| Canonical model supplies correct shape                       | **Related enforcement, not a separate literal-field predicate.** The source rule requires Model name/namespace; the actual library model's shape is verified. Shape-valid custom bodies belong to the identity slice.                                              |
+| Missing/empty 200, mixed unions and status ranges            | **Executed source controls; original selector limits separate.** Absent original schema selection is not automatically a shape diagnostic. Ambiguous body relationships are not matched.                                                                           |
+| Canonical reference overrides or transformed-common payloads | **Broader limit retained.** Source kind/name/namespace alone does not inspect every emitted shape/reference mutation; no full functional parity or retirement is claimed.                                                                                          |
 
 ## Notes
 
-- **Count basis:** 36 valid Swagger tenant groups; actual TypeSpec member groups not assessed. Shared owner output 86 remains a separate known total.
-- **TypeSpec impact and files:** Member impact not attributed; shared rule impacts 86 projects. [4,338 snapshots](../../report-recount.json) across all 490 programs, not full compiler imports or diagnostic files.
-- **Percentage:** Not assessed; no exact 36/36 corpus correspondence.
-- **Difference:** Not assessed without valid member-attributed TypeSpec groups.
-- **Raw difference:** Not assessed; old `38 - 36` assigns an unsupported TypeSpec subset.
-- **Population scope:** Same 490-project source/selected-version run2 scope as the group.
-- **Revisions and run policy:** Same frozen d38 source/core/package identity; no different-head relabeling or exhaustive suppression total.
-- **Validation:** Source/tests and bounded same-run recovery inspected; no new execution. No admissibly bound individual ledger recovered.
-- **Evidence:** [Current group assessment](../../assessment.md), [same-run missing-data receipt](../../same-run-recovery.json), raw receipts in [group Notes](../../migration.md#notes), and existing [Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207). No migration acceptance.
+- **Count basis:** 36 valid and matched shape groups; shared source warnings overlap the reference member and count once in the group.
+- **TypeSpec impact and files:** 36 projects with shape-attributed source findings; shared rule impacts 86. The 4,342 actual spec-owned compiler-input paths cover all 490 programs, not just these 36 projects.
+- **Percentage:** proposed observed shape-check recall `36 / (36 + 0) = 100%`; does not establish every authorable branch.
+- **Difference:** valid groups `36 - 36 = 0`.
+- **Raw difference:** `38 - 36 = +2`, the two scoped reports; unfiltered shared-rule 86 is not used as this member's denominator.
+- **Population scope:** full-2 490/490 ARM programs, no TypeSpec/metadata failures; same source/selected-version and reference policy as the group.
+- **Revisions and run policy:** exact d38/core c2/specs 6eee new target-only suppression capture; no retrospective configured-run seal.
+- **Validation:** exact actual diagnostic/body/check subset and deterministic full-population matcher pass. Coordinator packet audit/publication, defaults, whole-PR CI and acceptance remain separate.
+- **Evidence:** [complete ledger](../../full-2-case-ledger.json), [member matrix](../../assessment.md), [group](../../migration.md) and existing [Azure/typespec-azure#6207](https://github.com/Azure/typespec-azure/issues/6207).
