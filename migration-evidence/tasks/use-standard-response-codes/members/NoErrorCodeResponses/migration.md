@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [NoErrorCodeResponses](https://github.com/Azure/azure-openapi-validator/blob/55717c46eebaa1e25b403510c9f131f3aaa395e9/packages/rulesets/src/spectral/functions/no-error-code-responses.ts).
 - **TypeSpec rules:** [use-standard-response-codes](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/use-standard-response-codes.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
-|                            155 |                             196 | 100.00% (Swagger valid-key counterpart coverage) |                         22 |               4,342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ---------------------------: |
+|                            155 |                             196 | 100.00% (Swagger valid-key counterpart coverage) |                         22 |                           59 |
 
 ## Why diagnostic counts differ
 
@@ -68,7 +68,8 @@ explicit. No M:M combined score or migration acceptance is inferred.
 ## Notes
 
 - **Count basis:** 155 independently valid original keys and 196 independently valid source semantic-check groups. The 193 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.
-- **TypeSpec impact and files:** 22 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.
+- **TypeSpec impact and files:** 22 compiling projects have scoped observed configured or captured suppressed diagnostics; 59 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** 155 / 155 = 100.00% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.
 - **Difference:** 155 - 196 = -41 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.
 - **Raw difference:** 155 - 196 = -41; per-project opposing excesses +0 - 41, absolute41, 486 equal-count projects. [Complete signed ledger](../../full-case-assessment.md#member-noerrorcoderesponses-signed-accounting).
