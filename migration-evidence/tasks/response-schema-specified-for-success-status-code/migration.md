@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [ResponseSchemaSpecifiedForSuccessStatusCode / RPC-Put-V1-24](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/functions/response-schema-specified-for-success-status-code.ts).
 - **TypeSpec rules:** [no-response-body](https://github.com/Azure/typespec-azure/blob/4782bf32fc101ca7a4e961fba1180af3a9af1430/packages/typespec-azure-resource-manager/src/rules/no-response-body.ts), scoped to actual PUT 200/201 required-body events.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
-|                              9 |                               9 | 100% (proposed Swagger baseline context recall) |                          6 |               4,342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ---------------------------: |
+|                              9 |                               9 | 100% (proposed Swagger baseline context recall) |                          6 |                            6 |
 
 Each group retains project/PUT route/status/missing-body check. All nine captured original violations and selected TypeSpec events are PUT 200. This is not the owner's entire default-message family: its 66 events include other verbs and 21 first-404 false positives. All nine scoped events are captured suppressed, not configured compliance.
 
@@ -66,7 +66,8 @@ _Comparison limits (non-additive):_ source/latest-service version, unfiltered ow
 ## Notes
 
 - **Count basis:** nine valid original project/PUT/status groups and nine valid actual operation targets, with nine independently proven same-check pairs. Distinct statuses are not collapsed merely because original diagnostics share a PUT path.
-- **TypeSpec impact and files:** six scoped diagnostic-bearing projects of 490, not every full-owner/default-family project. Actual spec-owned compiler-input union is 4,342; historical project snapshots are 4,338, a separate inventory. [Input files](runs/refresh-20261228-pr6489/input-files.json).
+- **TypeSpec impact and files:** 6 compiling projects have scoped observed configured or captured suppressed diagnostics; 6 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed baseline context recall = 9/(9+0) × 100 for the observed original PUT check. It does not prove first-response/201/general semantic coverage or migration acceptance.
 - **Difference:** 9 − 9 = 0 valid scoped grouped findings.
 - **Raw difference:** 23 − 9 = (15 − 1)+(8 − 8) = +14; Swagger-higher excess 14, TypeSpec-higher 0; 489/490 projects have equal scoped raw counts. [Project ledger](runs/refresh-20261228-pr6489/project-accounting.csv).
