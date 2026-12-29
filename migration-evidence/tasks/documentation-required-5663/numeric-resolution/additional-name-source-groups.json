@@ -1,0 +1,327 @@
+[
+  {
+    "relation": {
+      "sourceCaseIndex": 4665,
+      "sourceGroup": [
+        "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "uninformative",
+        "kubefleet/apis/placement/v1/types.tsp",
+        91,
+        7
+      ],
+      "sourceTarget": 1218,
+      "selectedTarget": 4786,
+      "semanticOwnerIdentity": "('Model', 2083, None, ())",
+      "surface": "operation-rooted-payload-owner",
+      "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+      "jsonPath": [
+        "definitions",
+        "Placement.V1.ClusterSelector",
+        "description"
+      ],
+      "description": "ClusterSelector",
+      "witness": {
+        "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "apiVersion": "2026-11-02-preview",
+        "operationType": 2307,
+        "sourceOperationType": 437,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+        "method": "get",
+        "role": "response",
+        "statusCodes": 200,
+        "visibility": 1,
+        "referenceChain": [
+          {
+            "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+            "jsonPath": [
+              "definitions",
+              "Placement.V1.ClusterAffinity",
+              "properties",
+              "requiredDuringSchedulingIgnoredDuringExecution"
+            ]
+          }
+        ]
+      }
+    },
+    "actualSwaggerNode": {
+      "type": "object",
+      "description": "ClusterSelector",
+      "properties": {
+        "clusterSelectorTerms": {
+          "type": "array",
+          "description": "ClusterSelectorTerms is a list of cluster selector terms. The terms are `ORed`.",
+          "items": {
+            "$ref": "#/definitions/Placement.V1.ClusterSelectorTerm"
+          },
+          "x-ms-identifiers": []
+        }
+      },
+      "required": [
+        "clusterSelectorTerms"
+      ]
+    },
+    "actualSwaggerNodeName": "Placement.V1.ClusterSelector",
+    "sourceName": "ClusterSelector",
+    "originalNamePredicateViolates": false,
+    "sourceNamePredicateViolates": true,
+    "status": "VERIFIED additional valid source-name scope; not an original same-check match or approved retirement"
+  },
+  {
+    "relation": {
+      "sourceCaseIndex": 4666,
+      "sourceGroup": [
+        "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "uninformative",
+        "kubefleet/apis/placement/v1/types.tsp",
+        98,
+        7
+      ],
+      "sourceTarget": 1219,
+      "selectedTarget": 4843,
+      "semanticOwnerIdentity": "('Model', 2086, None, ())",
+      "surface": "operation-rooted-payload-owner",
+      "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+      "jsonPath": [
+        "definitions",
+        "Placement.V1.ClusterSelectorTerm",
+        "description"
+      ],
+      "description": "ClusterSelectorTerm",
+      "witness": {
+        "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "apiVersion": "2026-11-02-preview",
+        "operationType": 2307,
+        "sourceOperationType": 437,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+        "method": "get",
+        "role": "response",
+        "statusCodes": 200,
+        "visibility": 1048577,
+        "referenceChain": [
+          {
+            "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+            "jsonPath": [
+              "definitions",
+              "Placement.V1.ClusterSelector",
+              "properties",
+              "clusterSelectorTerms",
+              "items"
+            ]
+          }
+        ]
+      }
+    },
+    "actualSwaggerNode": {
+      "type": "object",
+      "description": "ClusterSelectorTerm",
+      "properties": {
+        "labelSelector": {
+          "$ref": "#/definitions/Meta.V1.LabelSelector",
+          "description": "LabelSelector is a label query over all the joined member clusters. Clusters matching the query are selected. If you specify both label and property selectors in the same term, the results are AND'd."
+        },
+        "propertySelector": {
+          "$ref": "#/definitions/Placement.V1.PropertySelector",
+          "description": "PropertySelector is a property query over all joined member clusters. Clusters matching the query are selected. If you specify both label and property selectors in the same term, the results are AND'd. At this moment, PropertySelector can only be used with `RequiredDuringSchedulingIgnoredDuringExecution` affinity terms. This field is beta-level; it is for the property-based scheduling feature and is only functional when a property provider is enabled in the deployment."
+        }
+      }
+    },
+    "actualSwaggerNodeName": "Placement.V1.ClusterSelectorTerm",
+    "sourceName": "ClusterSelectorTerm",
+    "originalNamePredicateViolates": false,
+    "sourceNamePredicateViolates": true,
+    "status": "VERIFIED additional valid source-name scope; not an original same-check match or approved retirement"
+  },
+  {
+    "relation": {
+      "sourceCaseIndex": 4667,
+      "sourceGroup": [
+        "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "uninformative",
+        "k8s.io/api/core/v1/types.tsp",
+        15,
+        7
+      ],
+      "sourceTarget": 1220,
+      "selectedTarget": 4792,
+      "semanticOwnerIdentity": "('Union', 2092, None, ())",
+      "surface": "operation-rooted-payload-owner",
+      "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+      "jsonPath": [
+        "definitions",
+        "Core.V1.TaintEffect",
+        "description"
+      ],
+      "description": "TaintEffect",
+      "witness": {
+        "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/fleet",
+        "apiVersion": "2026-11-02-preview",
+        "operationType": 2307,
+        "sourceOperationType": 437,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}/managedNamespaces/{managedNamespaceName}",
+        "method": "get",
+        "role": "response",
+        "statusCodes": 200,
+        "visibility": 1048577,
+        "referenceChain": [
+          {
+            "document": "projects/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/swagger/preview/2026-11-02-preview/fleets.json",
+            "jsonPath": [
+              "definitions",
+              "Placement.V1.Toleration",
+              "properties",
+              "effect"
+            ]
+          }
+        ]
+      }
+    },
+    "actualSwaggerNode": {
+      "type": "string",
+      "description": "TaintEffect",
+      "enum": [
+        "NoSchedule"
+      ],
+      "x-ms-enum": {
+        "name": "TaintEffect",
+        "modelAsString": true,
+        "values": [
+          {
+            "name": "NoSchedule",
+            "value": "NoSchedule",
+            "description": "Do not allow new pods to schedule onto the node unless they tolerate the taint, but allow all pods submitted to Kubelet without going through the scheduler to start, and allow all already-running pods to continue running. Enforced by the scheduler."
+          }
+        ]
+      }
+    },
+    "actualSwaggerNodeName": "Core.V1.TaintEffect",
+    "sourceName": "TaintEffect",
+    "originalNamePredicateViolates": false,
+    "sourceNamePredicateViolates": true,
+    "status": "VERIFIED additional valid source-name scope; not an original same-check match or approved retirement"
+  },
+  {
+    "relation": {
+      "sourceCaseIndex": 10180,
+      "sourceGroup": [
+        "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "uninformative",
+        "FeaturesetVersion.tsp",
+        149,
+        3
+      ],
+      "sourceTarget": 3569,
+      "selectedTarget": 12370,
+      "semanticOwnerIdentity": "('Operation', 5411, None, ())",
+      "surface": "selected-operation",
+      "document": "projects/specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/swagger/preview/2026-09-15-preview/openapi.json",
+      "jsonPath": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.MachineLearningServices/workspaces/{workspaceName}/featuresets/{name}/versions/{version}/backfill",
+        "post",
+        "description"
+      ],
+      "description": "Backfill.",
+      "witness": {
+        "project": "specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices",
+        "apiVersion": "2026-09-15-preview",
+        "operationType": 12370,
+        "sourceOperationType": 3569,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.MachineLearningServices/workspaces/{workspaceName}/featuresets/{name}/versions/{version}/backfill",
+        "method": "post"
+      }
+    },
+    "actualSwaggerNode": {
+      "operationId": "FeaturesetVersions_Backfill",
+      "tags": [
+        "FeaturesetVersions"
+      ],
+      "summary": "Backfill.",
+      "description": "Backfill.",
+      "parameters": [
+        {
+          "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/ApiVersionParameter"
+        },
+        {
+          "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/SubscriptionIdParameter"
+        },
+        {
+          "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/parameters/ResourceGroupNameParameter"
+        },
+        {
+          "name": "workspaceName",
+          "in": "path",
+          "description": "Azure Machine Learning Workspace Name",
+          "required": true,
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{2,32}$"
+        },
+        {
+          "name": "name",
+          "in": "path",
+          "description": "Container name. This is case-sensitive.",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "version",
+          "in": "path",
+          "description": "Version identifier. This is case-sensitive.",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "body",
+          "in": "body",
+          "description": "Feature set version backfill request entity.",
+          "required": true,
+          "schema": {
+            "$ref": "#/definitions/FeaturesetVersionBackfillRequest"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Azure operation completed successfully.",
+          "schema": {
+            "$ref": "#/definitions/FeaturesetVersionBackfillResponse"
+          }
+        },
+        "202": {
+          "description": "Resource operation accepted.",
+          "headers": {
+            "Location": {
+              "type": "string",
+              "description": "The Location header contains the URL where the status of the long running operation can be checked."
+            },
+            "Retry-After": {
+              "type": "integer",
+              "format": "int32",
+              "description": "The Retry-After header can indicate how long the client should wait before polling the operation status."
+            }
+          }
+        },
+        "default": {
+          "description": "An unexpected error response.",
+          "schema": {
+            "$ref": "../../../../../../../../../common-types/resource-management/v3/types.json#/definitions/ErrorResponse"
+          }
+        }
+      },
+      "x-ms-examples": {
+        "Backfill Workspace Featureset Version.": {
+          "$ref": "./examples/Workspace/FeaturesetVersion/backfill.json"
+        }
+      },
+      "x-ms-long-running-operation-options": {
+        "final-state-via": "location",
+        "final-state-schema": "#/definitions/FeaturesetVersionBackfillResponse"
+      },
+      "x-ms-long-running-operation": true
+    },
+    "actualSwaggerNodeName": "post",
+    "sourceName": "backfill",
+    "originalNamePredicateViolates": false,
+    "sourceNamePredicateViolates": true,
+    "status": "VERIFIED additional valid source-name scope; not an original same-check match or approved retirement"
+  }
+]

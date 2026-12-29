@@ -10,65 +10,66 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage     | TypeSpec impacted projects | TypeSpec spec files |
-| ------------------------------ | ------------------------------- | -------------- | -------------------------- | ------------------- |
-| 0                              | 10                              | Not applicable | 4                          | 4342                |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
+|                              0 |                              10 | Not applicable |                          4 |                4342 |
 
-Ten exact blank source/check groups/32 raw: four traced empty emitted fields skipped by the Swagger truthy selector, one source-only ResourceHealth augmentation, five Network groups with incomplete instance-to-emission attribution. Three of the Network groups/22 raw are exactly parameter-owned and shared with that member.
+Ten explicit-blank source/check groups produce 32 captured-suppressed events. Four have exact empty emitted counterparts; six have different retained documentation or source-only augmentation.
 
 ## Why diagnostic counts differ
 
-| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                           |
-| -------------------------------- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 | 0       | 0        | Confirmed common subtotal; zero genuine original violations makes recall Not applicable for zero-denominator members. |
-| Swagger False positives          | 0       | -        | Independent actual-schema validity; production zero does not certify documentation compliance.                        |
-| TypeSpec False Positives         | -       | 0        | Actual message family and semantic owner establish independent source validity.                                       |
-| Functional issues                | 0       | 4        | Swagger selector defect for the blank member; no guessed affected count for deferred source traversal.                |
-| TypeSpec Improvements            | -       | 1        | Confirmed additional source-check subtotal, not a complete inferred unmatched name count.                             |
-| Grouped cases (all observations) | 0       | 10       | Source/check-location/member scope; shared blank parameter groups count once in the main union.                       |
-| Raw diagnostics                  | 0       | 32       | Actual scoped families; unfiltered 19,647 belongs to the complete rule context only.                                  |
+The first six rows use grouped observations, not raw events. Equivalent cases use proven original rule/project/JSON-path relation groups; their TypeSpec endpoint count remains separately recorded. Partial cause categories overlap and are not an additive partition.
+
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                          |
+| -------------------------------- | ------: | -------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       0 |        0 | No original member finding exists in this configured baseline; same-check common overlap is measured zero, not proof of compliance or 100% recall.                                                   |
+| Swagger False positives          |       0 |        - | Zero observed original groups means no observed false-positive group; the selector limit does not prove compliance.                                                                                  |
+| TypeSpec False Positives         |       - |        0 | Scoped source predicates and exact eligible owners establish validity independently; source-only checks are not false positives.                                                                     |
+| Functional issues                |       0 |        4 | Four exact empty emitted operation/model descriptions expose Swagger's truthy-selector defect. Count affected groups, not engine bugs.                                                               |
+| TypeSpec Improvements            |       - |        6 | Six source-only/replaced blank groups, not Swagger selector misses.                                                                                                                                  |
+| Grouped cases (all observations) |       0 |       10 | 0 = 0 matched original endpoints + 0 unpaired original endpoints; 10 = 0 matched source endpoints + 10 unpaired source endpoints. These endpoints have different domains.                            |
+| Raw diagnostics                  |       0 |       32 | Scoped configured plus captured suppressed diagnostics. [Signed cause accounting](../../documentation-causes.md) preserves repeated emitted references, actual source instances and member overlaps. |
+
+Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
 
 ## One-sided cases
 
-| Disposition                       | Swagger-only | TypeSpec-only |
-| --------------------------------- | ------------ | ------------- |
-| **Swagger False positives**       | 0            | 0             |
-| **TypeSpec False Positives**      | 0            | 0             |
-| **Functional issues - Swagger**   | 0            | 4             |
-| **Functional issues - TypeSpec**  | 0            | 0             |
-| **TypeSpec Improvements**         | 0            | 1             |
-| **Needs investigation**           | 0            | 5             |
-| **Outside comparison scope**      | 0            | 0             |
-| **Total (unique observed cases)** | 0            | 10            |
+The original observed set is empty under this member's executable Swagger predicate. Source findings are disposed below using their actual check and retained context; zero common groups does not establish recall.
 
-Ten exact blank source/check groups/32 raw: four traced empty emitted fields skipped by the Swagger truthy selector, one source-only ResourceHealth augmentation, five Network groups with incomplete instance-to-emission attribution. Three of the Network groups/22 raw are exactly parameter-owned and shared with that member.
+| Disposition                                                                                          | Swagger-only | TypeSpec-only |
+| ---------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                          |            0 |             0 |
+| **TypeSpec False Positives**                                                                         |            0 |             0 |
+| **Functional issues - Swagger**                                                                      |            0 |             4 |
+| &nbsp;&nbsp;Exact empty operation/model descriptions skipped by the truthy selector                  |            0 |             4 |
+| **Functional issues - TypeSpec**                                                                     |            0 |             0 |
+| **TypeSpec Improvements**                                                                            |            0 |             6 |
+| &nbsp;&nbsp;Network singleton/standard-resource documentation and ResourceHealth source augmentation |            0 |             6 |
+| **Needs investigation**                                                                              |            0 |             0 |
+| **Outside comparison scope**                                                                         |            0 |             0 |
+| **Total (unique observed cases)**                                                                    |        **0** |        **10** |
 
-Current independent owner counts replace old November parameter-owner bounds. Member comparisons do not allocate shared warnings from aggregate equality.
+Known source/retained-schema differences are in [reviewed source/schema cases](../../refresh-assessment.md). The five Network blank groups are resolved as additional source checks, not pending emission matches or 27 further selector failures. Version/source limits can overlap these endpoints and are not extra cases.
 
 ## Function-level coverage
 
-| Swagger behavior                                                                                                          | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                           |
-| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [ParameterDescriptionRequired](../ParameterDescriptionRequired/migration.md): global parameter descriptions               | **Different and additional source coverage.** Object inputs are skipped by the string-only Swagger function. Exact current receiving/sourceProperty/template/operation owners identify 1,290 parameter groups; 1,287 default and three explicit blank. Eight parameter uninformative events belong to name quality, not this member. |
-| [DescriptionMustNotBeNodeName](../DescriptionMustNotBeNodeName/migration.md): normalized name/description and placeholder | **Covered source predicate; incomplete emitted correspondence.** 8,351 valid current groups. Ordinary authored names can differ from JSON names; parameters use HTTP names and operations account for HTTP verbs. Status properties skip name quality, not explicit blanks.                                                          |
-| [DescriptiveDescriptionRequired](../DescriptiveDescriptionRequired/migration.md): explicitly blank descriptions           | **Covered and stronger selector.** Ten groups/32 events; four traced empty emitted fields are skipped by the Swagger truthy selector. One source-only augmentation and five Network groups have distinct scope/attribution limits.                                                                                                   |
-| Discriminator sibling traversal                                                                                           | **Deferred broader missing-doc behavior.** The model loop returns at an excluded discriminator rather than continuing; later siblings are skipped. Issue #6440 closed not-planned does not retire the behavior or establish a current zero defect count.                                                                             |
-| Template/generic/sourceProperty instances and encoded payload names                                                       | **Owners recovered, wire identity still separate.** Semantic Type IDs distinguish receiving instances at one location; neither source locations, doc text nor resolveUsages flags prove exact emitted definition/visibility/flattened-property/enum-value identity.                                                                  |
+| Swagger behavior                                                       | TypeSpec outcome and limit                                                                                                                                                                                                                                     |
+| ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Truthy description selector followed by a blank-string predicate       | **Different and stronger source enforcement.** Empty emitted strings are skipped before Swagger's function runs; four selected operation/model witnesses retain that false negative. The original configured denominator is zero.                              |
+| Explicit source blanks on model/property/parameter/union/enum surfaces | **Covered source checks.** Ten groups/32 semantic events. Six groups have no selected emitted blank counterpart; Network standard resource-name docs replace blanks and singleton keys become route literals. The 27 Network events are not 27 Swagger misses. |
+| Blank status-code properties and exempt declarations                   | **Covered source predicate, with existing exemptions.** Blank checks run before name-quality exclusions. Focused canonical controls remain separate from corpus recall.                                                                                        |
 
 ## Notes
 
-- **Differing member causes:** [complete project/member account](../../documentation-causes.md) and [exact cause/target ledger](../../documentation-cause-ledger.json). Main raw rows and each differing member slice reconcile separately; blank-parameter overlaps are not added twice.
-
-- **Count basis:**0 independentlyvalidSwaggergroups/10 independentlyvalidTypeSpecsource-checklocationgroups;0/32 raw.
-- **TypeSpec impact and files:**4impactedprojects;4342 actualcompilerinputfiles across the full490population,notdiagnosticfiles or4338project-onlysnapshotpaths.
-- **Percentage:**Not applicable;zero valid original denominator.
-- **Difference:**0-10=-10;differentlocationdomains,not missingdefectcardinality.
-- **Raw difference:**0-32=-32;completefamily/member scoped raw,not unfiltered19647.
-- **Population scope:**490/490 successfulARMsourceprograms;selected-versionSwagger versus unprojected source;zero metadata failures.
-- **Revisions and run policy:**source216ccf8e69c96faa956791399edc4fe648bd70d9/corec2b1bf62972de761df5aefe4337d611dc5e25c34/compiler1.18.1/specs6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/source-target-only-frozen-reference/configured+suppressed;completefull3used.
-- **Evidence:**[current union/owner ledger](../../current-case-ledger.json),[current assessment](../../current-assessment.json),[controls and source/schema limits](../../refresh-assessment.md),[main report](../../migration.md).
-- **Recovery:**all1637 indexedpublicsharedfiles/490 raw+semanticprojectchannels and20 representativedownloadedcontrols passed. This is saved-evidence recovery,not regeneration/wholeCI/default/acceptance.
-- **Member/union limits:**threeemptyparametergroups/22 raw belong to both parameter and blank members and count once inmain. Parameterdefault1287 groups/1405 raw adds to quality8361 groups/8387 raw. Source/receiving/template/parameterowners recovered;emittedparameter/definition/property/enum-value identities remain separate.267 parametergroups have selected-operationownerjoins;1023lack that join,not proof of version exclusion.
-- **Semantic/tracking limits:**fourtracedemptyemitteddescriptions expose Swagger truthy-selector false negatives;onesource-onlyResourceHealthaugmentation andfiveNetworkblankgroups/27instances retain distinct limits. Discriminator-return sibling behavior/issueAzure/typespec-azure#6440 is not retired. Companionconsumer/CI/policyapproval remain separate.
-
-- **Signed project accounting:** Swagger excess 0; TypeSpec excess 32; 486 equal-count projects. Complete raw rows remain in the current case ledger; opposite project differences are not cancelled.
+- **Count basis:** 0 independently valid original rule/project/JSON-path groups and 10 independently valid TypeSpec project/check/source-location groups; 0/32 scoped raw diagnostics. These are different endpoint domains, not a defect-count ratio.
+- **TypeSpec impact and files:** 4 compiling projects have scoped configured or captured suppressed findings. The unchanged Coverage file value 4342 is the frozen full-population compiler-input union. [Queued impacted-source inventory](../../numeric-resolution/impacted-source-files.json) records 9 project-qualified diagnostic source paths for this report; it is not silently substituted for 4342.
+- **Percentage:** Not applicable. There are zero independently valid original findings under this member's actual configured Swagger predicate. No recall percentage exists; controls and additional source checks do not change that denominator.
+- **Difference:** 0 - 10 = -10; same Coverage operands, with their distinct grouping domains retained.
+- **Raw difference:** 0 - 32 = -32; [complete signed causal/member accounting](../../documentation-causes.md) separates repetition, still-unpaired name checks, default parameter checks and explicit blanks.
+- **Captured channels:** 0 configured and 32 captured suppressed scoped source diagnostics. [Exact channel ledger](../../numeric-resolution/scoped-channels.json) verifies pure canonical source/check-location channels and original result hashes; library-filtered callbacks are neither channel.
+- **Signed project accounting:** Swagger excess 0; TypeSpec excess 32; 486 equal-count projects. All 490 project rows are retained, including positive equal-count cases.
+- **Population scope:** 490/490 successful ARM source programs, no capture failures. TypeSpec source programs are unprojected; correspondence edges use actual selected-version operations and visibility, then exact retained Swagger references and field/value identities. No version or visibility exclusion is inferred from an absent name.
+- **Revisions and run policy:** assessed source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The original Swagger producer remains separately pinned in [baseline descriptor](../../runs/native-20261118/baseline-descriptor.json). DataFactory's preflight recovered79cases;8named captures recovered43. [Selected Common dependency proofs](../../numeric-resolution/common-dependency-proof.json) resolve27Vmss cases. The two earlier prerequisite failures were BOM/hash-reader mismatches, not source drift. Separately authorized frozen-source isolated captures recovered4SecurityInsights and7SQL cases; pinned NodeHost source-text hashes, real package peers and original16-rule multisets passed before derived metadata. [Recovery packet](../../numeric-resolution/compact-metadata/manifest.json) retains old failures and both new attempts. No full corpus, production edit, package install, shared mutation or Swagger generation occurred.
+- **Validation:** [identity and saved-evidence receipts](../../numeric-resolution/validation.json) cover focused correspondence/collision controls, retained six DOC regressions, arithmetic and report/link validation. Committed publication links and independent final acceptance remain coordinator gates; a local contract pass does not certify policy approval.
+- **Evidence:** [exact correspondence](../../numeric-resolution/correspondence.json), [residual inventory](../../numeric-resolution/residual-original-groups.json), [source/schema examples and decisions](../../refresh-assessment.md), [source/member ledger](../../current-case-ledger.json).
+- **Tracking:** [Azure/typespec-azure#6440](https://github.com/Azure/typespec-azure/issues/6440) is closed not-planned, not an approved retirement of discriminator-sibling missing-doc behavior. Preserve [Azure/azure-rest-api-specs#48090](https://github.com/Azure/azure-rest-api-specs/pull/48090) and the distinct [Azure/azure-rest-api-specs#48628](https://github.com/Azure/azure-rest-api-specs/pull/48628) follow-up. Their consumer SHA, CI, source-policy approval and acceptance limits stay separate.

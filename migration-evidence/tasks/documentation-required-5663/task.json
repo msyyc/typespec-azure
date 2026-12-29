@@ -37,8 +37,24 @@
         "currentOfficialCorpus": "See currentNativeAssessment; historical totals remain separate"
       }
     ],
-    "currentCombinedCorrespondingViolationTotals": null,
-    "currentCombinedCoveragePercentage": null
+    "currentCombinedCorrespondingViolationTotals": {
+      "matchedOriginalGroups": 7840,
+      "matchedSourceCheckGroups": 7200,
+      "remainingOriginalGroups": 1,
+      "confirmedUnmatchedLibraryFilteredGroups": 1
+    },
+    "currentCombinedCoveragePercentage": {
+      "name": "same-check grouped-case recall",
+      "numeratorConfirmed": 7840,
+      "originalDenominator": 7841,
+      "pendingOriginalGroups": 0,
+      "confirmedUnmatchedOriginalGroups": 1,
+      "lowerPercent": 99.98724652467797,
+      "upperPercent": 99.98724652467797,
+      "display": "99.99% (same-check grouped-case recall)",
+      "exactPercent": 99.98724652467797,
+      "basis": "Completed same-check decisions for all7841independently valid original groups:7840actual retained source/check matches and one confirmed library-filtered callback-retention miss. No original relationship is pending; source-policy retirement and migration acceptance are not approved."
+    }
   },
   "companion": {
     "linterPr": "https://github.com/Azure/typespec-azure/pull/5663",
@@ -68,11 +84,15 @@
     "messageScope": "uninformative only; excludes existing missing-doc and blank-doc checks",
     "suite": {
       "pattern": "specification/**/tspconfig.yaml",
-      "exclude": ["specification/ai-foundry/data-plane/Foundry/**"],
+      "exclude": [
+        "specification/ai-foundry/data-plane/Foundry/**"
+      ],
       "entrypoints": [
         {
           "name": "client.tsp",
-          "options": ["--no-emit"]
+          "options": [
+            "--no-emit"
+          ]
         },
         {
           "name": "main.tsp",
@@ -200,28 +220,33 @@
   "reports": [
     {
       "path": "migration.md",
-      "sha256": "58ddfe0f04e95d51637ba46310289c29230a3243e2895414d8630454e940fcd6",
-      "bytes": 12104
+      "sha256": "129145bbf1b60a8189928a6992eef5c0ac041131663720be234088f421c518a5",
+      "bytes": 11579
     },
     {
       "path": "evidence-details.md",
-      "sha256": "bbb1e70b57930253eddd59c163070304ca821049da8c43f3b7f8e1e4c9890813",
-      "bytes": 28856
+      "sha256": "b8a09e49d2011a002bbecdc58c69611b5dd4db84e6b40f0c898ddcb0df59b7f4",
+      "bytes": 15534
+    },
+    {
+      "path": "refresh-assessment.md",
+      "sha256": "dba28704e574cd2b7553896da7b3725998f3e256c4de3ee3644ed48b528090b7",
+      "bytes": 25754
     },
     {
       "path": "members/DescriptionMustNotBeNodeName/migration.md",
-      "sha256": "dd2b34134e2fb9ef8a427f26cc79098cb15af432006c5cba9939d15a299487b8",
-      "bytes": 10549
+      "sha256": "dae01e83e4637a5c38689224aa4ffdf30be43efda655a7783afe39f01cfe665e",
+      "bytes": 10445
     },
     {
       "path": "members/DescriptiveDescriptionRequired/migration.md",
-      "sha256": "d53530be9b17d1be82cb0b62a2d9fae5820994ae0cb6c1ab22973f66a24932d7",
-      "bytes": 9446
+      "sha256": "6393cd42ee1a371a51234bf6051ef621b194149a518cb74f416e37c65152124e",
+      "bytes": 9423
     },
     {
-      "path": "companion/causality.md",
-      "sha256": "ae1148aee7746e78514ad5a02726b036b29359ef94843fda98b9f9f1e85b5fda",
-      "bytes": 10830
+      "path": "members/ParameterDescriptionRequired/migration.md",
+      "sha256": "9896b74d6f7f64c91c7df08bdc982524b3a8f2a558954fb7ee436a6e0e588ba9",
+      "bytes": 9729
     }
   ],
   "currentNativeAssessment": {
@@ -240,12 +265,19 @@
     "combined": {
       "swaggerReported": 88500,
       "nativeConfigured": 7852,
-      "nativeCapturedSuppressed": 535,
-      "nativeReportedIncludingCapturedSuppressed": 8387,
-      "swaggerDirectionalExcess": 81140,
-      "nativeDirectionalExcess": 1027,
-      "projectsEqual": 359,
-      "netSwaggerMinusNative": 80113
+      "nativeCapturedSuppressed": 1940,
+      "nativeReportedIncludingCapturedSuppressed": 9792,
+      "swaggerValidGrouped": 7841,
+      "nativeValidSourceCheckGrouped": 9648,
+      "swaggerDirectionalExcess": 81077,
+      "nativeDirectionalExcess": 2369,
+      "projectsEqual": 334,
+      "netSwaggerMinusNative": 78708,
+      "matchedOriginalSameCheckGroups": 7840,
+      "matchedNativeSourceCheckGroups": 7200,
+      "sharedBlankParameterRawCountedOnce": 22,
+      "sharedBlankParameterGroupsCountedOnce": 3,
+      "scope": "Name quality, explicit blanks and exact eligible default-parameter source checks; not unfiltered documentation-required."
     },
     "members": {
       "DescriptionMustNotBeNodeName": {
@@ -254,7 +286,21 @@
         "nativeConfigured": 7852,
         "nativeCapturedSuppressed": 503,
         "nativeReportedIncludingCapturedSuppressed": 8355,
-        "netSwaggerMinusNative": 80145
+        "validGroupedSourceChecks": 8351,
+        "matchedOriginalGroups": 7840,
+        "coveragePercentage": {
+          "name": "same-check grouped-case recall",
+          "numeratorConfirmed": 7840,
+          "originalDenominator": 7841,
+          "pendingOriginalGroups": 0,
+          "confirmedUnmatchedOriginalGroups": 1,
+          "lowerPercent": 99.98724652467797,
+          "upperPercent": 99.98724652467797,
+          "display": "99.99% (same-check grouped-case recall)",
+          "exactPercent": 99.98724652467797,
+          "basis": "Completed same-check decisions for all7841independently valid original groups:7840actual retained source/check matches and one confirmed library-filtered callback-retention miss. No original relationship is pending; source-policy retirement and migration acceptance are not approved."
+        },
+        "impactedSourceFiles": 196
       },
       "DescriptiveDescriptionRequired": {
         "nativeMessageFamily": "empty",
@@ -262,17 +308,79 @@
         "nativeConfigured": 0,
         "nativeCapturedSuppressed": 32,
         "nativeReportedIncludingCapturedSuppressed": 32,
-        "netSwaggerMinusNative": -32
+        "validGroupedSourceChecks": 10,
+        "matchedOriginalGroups": 0,
+        "coveragePercentage": {
+          "name": "same-check grouped-case recall",
+          "originalDenominator": 0,
+          "display": "Not applicable"
+        },
+        "impactedSourceFiles": 9
+      },
+      "ParameterDescriptionRequired": {
+        "nativeMessageFamily": "default plus eligible empty",
+        "assessedSwaggerRaw": 0,
+        "nativeConfigured": 0,
+        "nativeCapturedSuppressed": 1427,
+        "nativeReportedIncludingCapturedSuppressed": 1427,
+        "validGroupedSourceChecks": 1290,
+        "matchedOriginalGroups": 0,
+        "coveragePercentage": {
+          "name": "same-check grouped-case recall",
+          "originalDenominator": 0,
+          "display": "Not applicable"
+        },
+        "impactedSourceFiles": 106
       }
     },
     "excludedExistingMissingDocumentation": {
-      "configured": 0,
-      "capturedSuppressed": 11260,
-      "beforeSuppression": 11260
+      "raw": 9855,
+      "scope": "Default non-parameter source checks outside these three original members.",
+      "unfilteredDocumentationRequiredRaw": 19647,
+      "unfilteredSourceCheckGroups": 19452,
+      "scopedMainRaw": 9792,
+      "scopedMainSourceCheckGroups": 9648
     },
-    "equivalentDefectCoverage": null,
-    "coveragePercentage": null,
-    "remainingLimits": "Name-check per-cause allocation and27 Network blank semantic-instance/emission correspondences unresolved; ARM source scope versus selected-version Swagger; no identical-emission assumption",
+    "equivalentDefectCoverage": {
+      "originalGroupedUnit": "rule/project/exact file-independent JSON path",
+      "matchedOriginalGroups": 7840,
+      "matchedSourceCheckGroups": 7200,
+      "confirmedLibraryFilteredOriginalMisses": 1,
+      "pendingOriginalEnumGroups": 0,
+      "metric": {
+        "name": "same-check grouped-case recall",
+        "numeratorConfirmed": 7840,
+        "originalDenominator": 7841,
+        "pendingOriginalGroups": 0,
+        "confirmedUnmatchedOriginalGroups": 1,
+        "lowerPercent": 99.98724652467797,
+        "upperPercent": 99.98724652467797,
+        "display": "99.99% (same-check grouped-case recall)",
+        "exactPercent": 99.98724652467797,
+        "basis": "Completed same-check decisions for all7841independently valid original groups:7840actual retained source/check matches and one confirmed library-filtered callback-retention miss. No original relationship is pending; source-policy retirement and migration acceptance are not approved."
+      },
+      "blankRelationshipPendingGroups": 0,
+      "knownAdditionalSourceNameGroups": 4
+    },
+    "coveragePercentage": {
+      "name": "same-check grouped-case recall",
+      "numeratorConfirmed": 7840,
+      "originalDenominator": 7841,
+      "pendingOriginalGroups": 0,
+      "confirmedUnmatchedOriginalGroups": 1,
+      "lowerPercent": 99.98724652467797,
+      "upperPercent": 99.98724652467797,
+      "display": "99.99% (same-check grouped-case recall)",
+      "exactPercent": 99.98724652467797,
+      "basis": "Completed same-check decisions for all7841independently valid original groups:7840actual retained source/check matches and one confirmed library-filtered callback-retention miss. No original relationship is pending; source-policy retirement and migration acceptance are not approved."
+    },
+    "remainingLimits": [
+      "Every independently valid original group has a completed same-check decision. SecurityInsights4andSQL7were resolved by separately authorized frozen-source isolated captures after verifying the historical BOM/source-text hash basis.",
+      "One original GroupQuotasEntity.properties same-check callback is library-origin and not retained; a Patch property is not its owner.",
+      "1147 unpaired source name-check groups have no guessed universal source-only/version/policy disposition.",
+      "Discriminator-sibling broader missing-doc behavior is not retired by closed-not-planned issue #6440.",
+      "Consumer SHA, CI, stronger source policy/default activation and acceptance remain separate reviewer decisions."
+    ],
     "archive": {
       "repository": "msyyc/typespec-azure",
       "release": "native-documentation-required-5663-20261118",
@@ -377,6 +485,31 @@
         "bytes": 36133,
         "sha256": "cb9584467a866972c4eec33647466f493cc87ee032ab00c18ce5f26926886dec"
       }
-    ]
+    ],
+    "qualityOnlyAssessedSlice": {
+      "swaggerReported": 88500,
+      "nativeConfigured": 7852,
+      "nativeCapturedSuppressed": 535,
+      "nativeReportedIncludingCapturedSuppressed": 8387,
+      "swaggerDirectionalExcess": 81140,
+      "nativeDirectionalExcess": 1027,
+      "projectsEqual": 359,
+      "netSwaggerMinusNative": 80113
+    }
+  },
+  "numericReportRefresh": {
+    "frozenCurrentReport": "2fc8c339b45c0e0a7d1061736ac1d72e1db93f2d",
+    "reportOnlySavedEvidenceReanalysis": true,
+    "newCorpusUsed": false,
+    "productionChanged": false,
+    "frozenInputsMutated": false,
+    "singleAuthorizedMetadataPreflight": "numeric-resolution/preflight-summary.json",
+    "authorizedNamedMetadataExecution": "numeric-resolution/compact-metadata/manifest.json",
+    "commonDependencyCases": "numeric-resolution/common-dependency-proof.json",
+    "reviewStatus": "review-ready exact original-scope recall; Quota retention miss and unapproved source-policy/acceptance decisions remain visible",
+    "recoveryRequest": "numeric-resolution/recovery-request.json",
+    "impactedSourceInventoryQueued": "numeric-resolution/impacted-source-files.json",
+    "coverageSchemaUnchanged": true,
+    "oldPr6526SourceBranchNotUpdated": true
   }
 }

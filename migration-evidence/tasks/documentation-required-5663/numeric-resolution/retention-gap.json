@@ -1,0 +1,1145 @@
+{
+  "status": "VERIFIED same-check callback, but absent configured/captured-suppressed retained warning",
+  "project": "specification/quota/resource-manager/Microsoft.Quota/Quota",
+  "apiVersion": "2026-09-01-preview",
+  "originalGroup": [
+    "definitions",
+    "GroupQuotasEntity",
+    "properties",
+    "properties",
+    "description"
+  ],
+  "original": {
+    "rule": "DescriptionMustNotBeNodeName",
+    "level": "error",
+    "project": "specification/quota/resource-manager/Microsoft.Quota/Quota",
+    "swaggerFile": "projects/specification/quota/resource-manager/Microsoft.Quota/Quota/swagger/preview/2026-09-01-preview/openapi.json",
+    "validatorInputFile": "projects/specification/quota/resource-manager/Microsoft.Quota/Quota/swagger/preview/2026-09-01-preview/openapi.json",
+    "sourceDocuments": [
+      "projects/specification/quota/resource-manager/Microsoft.Quota/Quota/swagger/preview/2026-09-01-preview/openapi.json"
+    ],
+    "sourceAttribution": "reported",
+    "message": "Description must not match the name of the node it is supposed to describe. Node name:'properties' Description:'Properties'",
+    "path": [
+      "definitions",
+      "GroupQuotasEntity",
+      "properties",
+      "properties",
+      "description"
+    ],
+    "details": {
+      "jsonpath": [
+        "definitions",
+        "GroupQuotasEntity",
+        "properties",
+        "properties",
+        "description"
+      ],
+      "validationCategory": "ARMViolation",
+      "providerNamespace": false,
+      "resourceType": false,
+      "range": {
+        "start": {
+          "line": 3696,
+          "column": 26
+        },
+        "end": {
+          "line": 3696,
+          "column": 38
+        }
+      }
+    }
+  },
+  "sourceEvent": {
+    "id": "@azure-tools/typespec-azure-core/documentation-required:family-c-event:49",
+    "rule": "@azure-tools/typespec-azure-core/documentation-required",
+    "messageId": "uninformative",
+    "format": {
+      "name": "properties",
+      "description": "Properties"
+    },
+    "targetType": 15,
+    "targetKind": "ModelProperty",
+    "targetContext": "library",
+    "callback": "modelProperty",
+    "callbackOwnerType": 15,
+    "callbackOwnerContext": "type",
+    "operation": null,
+    "diagnostic": {
+      "rule": "@azure-tools/typespec-azure-core/documentation-required",
+      "message": "Description must not match the name of the node it describes. Node name:'properties' Description:'Properties'",
+      "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+      "line": 124,
+      "column": 3
+    }
+  },
+  "sourceTarget": {
+    "id": 15,
+    "metadataProgramId": 0,
+    "kind": "ModelProperty",
+    "name": "properties",
+    "isFinished": true,
+    "typeName": "Microsoft.Quota.GroupQuotasEntity.properties",
+    "namespaceId": null,
+    "source": {
+      "astNodeId": 126,
+      "location": {
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "synthetic": false,
+      "pos": 5263,
+      "end": 5404,
+      "fileId": 7,
+      "sourceRangeId": 12
+    },
+    "locationContext": {
+      "type": "library",
+      "metadata": {
+        "type": "module",
+        "name": "@azure-tools/typespec-azure-resource-manager",
+        "homepage": "https://azure.github.io/typespec-azure",
+        "bugs": {
+          "url": "https://github.com/Azure/typespec-azure/issues"
+        },
+        "version": "0.74.0"
+      },
+      "features": [
+        "type-info-provider"
+      ]
+    },
+    "decorators": [
+      {
+        "name": "@armResourcePropertiesOptionality",
+        "namespace": "Azure.ResourceManager.Private",
+        "definitionId": 3466,
+        "astNodeId": 127,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "BooleanValue",
+              "value": true,
+              "type": {
+                "typeId": 2845
+              },
+              "scalar": {
+                "typeId": 2845
+              }
+            },
+            "jsValue": true,
+            "astNodeId": 128
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 129,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "The resource-specific properties for this resource.",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "The resource-specific properties for this resource.",
+            "astNodeId": 130
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 131,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "Properties",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "Properties",
+            "astNodeId": 132
+          }
+        ]
+      }
+    ],
+    "template": {
+      "partial": false,
+      "args": [
+        {
+          "typeId": 2137
+        },
+        {
+          "entityKind": "Indeterminate",
+          "valueKind": null,
+          "type": {
+            "typeId": 3413
+          }
+        }
+      ],
+      "substitutions": [
+        {
+          "parameterId": 3467,
+          "argument": {
+            "typeId": 2137
+          }
+        },
+        {
+          "parameterId": 3468,
+          "argument": {
+            "entityKind": "Indeterminate",
+            "valueKind": null,
+            "type": {
+              "typeId": 3413
+            }
+          }
+        }
+      ],
+      "sourceAstNodeId": 55
+    },
+    "templateAstNodeId": null,
+    "usage": null,
+    "secret": false,
+    "modelId": 4,
+    "typeId": 2137,
+    "sourcePropertyId": 2136,
+    "optional": true,
+    "defaultValue": null,
+    "jsonName": "properties",
+    "lifecycle": [
+      {
+        "name": "Create",
+        "enumMemberId": 3433
+      },
+      {
+        "name": "Read",
+        "enumMemberId": 3434
+      },
+      {
+        "name": "Update",
+        "enumMemberId": 3435
+      },
+      {
+        "name": "Delete",
+        "enumMemberId": 3436
+      },
+      {
+        "name": "Query",
+        "enumMemberId": 3437
+      }
+    ],
+    "http": {
+      "header": false,
+      "statusCode": false,
+      "body": false,
+      "bodyRoot": false,
+      "multipartBody": false,
+      "metadata": false,
+      "headerName": null
+    },
+    "payloadContexts": [
+      {
+        "propertyMetadataId": 479
+      },
+      {
+        "propertyMetadataId": 1447
+      },
+      {
+        "propertyMetadataId": 1448
+      },
+      {
+        "propertyMetadataId": 1449
+      },
+      {
+        "propertyMetadataId": 1450
+      },
+      {
+        "propertyMetadataId": 1451
+      }
+    ],
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [],
+    "parameterOwnerOperationIds": []
+  },
+  "selectedTarget": {
+    "id": 1311,
+    "metadataProgramId": 0,
+    "kind": "ModelProperty",
+    "name": "properties",
+    "isFinished": true,
+    "typeName": "Microsoft.Quota.GroupQuotasEntity.properties",
+    "namespaceId": null,
+    "source": {
+      "astNodeId": 126,
+      "location": {
+        "sourceFile": "../../../../../node_modules/.pnpm/@azure-tools+typespec-azure_d37ae71a1bf7c1c08fe4752a23b9fd85/node_modules/@azure-tools/typespec-azure-resource-manager/lib/models.tsp",
+        "line": 124,
+        "column": 3
+      },
+      "synthetic": false,
+      "pos": 5263,
+      "end": 5404,
+      "fileId": 7,
+      "sourceRangeId": 12
+    },
+    "locationContext": {
+      "type": "library",
+      "metadata": {
+        "type": "module",
+        "name": "@azure-tools/typespec-azure-resource-manager",
+        "homepage": "https://azure.github.io/typespec-azure",
+        "bugs": {
+          "url": "https://github.com/Azure/typespec-azure/issues"
+        },
+        "version": "0.74.0"
+      },
+      "features": [
+        "type-info-provider"
+      ]
+    },
+    "decorators": [
+      {
+        "name": "@armResourcePropertiesOptionality",
+        "namespace": "Azure.ResourceManager.Private",
+        "definitionId": 3466,
+        "astNodeId": 127,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "BooleanValue",
+              "value": true,
+              "type": {
+                "typeId": 2845
+              },
+              "scalar": {
+                "typeId": 2845
+              }
+            },
+            "jsValue": true,
+            "astNodeId": 128
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 129,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "The resource-specific properties for this resource.",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "The resource-specific properties for this resource.",
+            "astNodeId": 130
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 131,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "Properties",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "Properties",
+            "astNodeId": 132
+          }
+        ]
+      }
+    ],
+    "template": {
+      "partial": false,
+      "args": [
+        {
+          "typeId": 3003
+        },
+        {
+          "entityKind": "Indeterminate",
+          "valueKind": null,
+          "type": {
+            "typeId": 3413
+          }
+        }
+      ],
+      "substitutions": [
+        {
+          "parameterId": 3467,
+          "argument": {
+            "typeId": 3003
+          }
+        },
+        {
+          "parameterId": 3468,
+          "argument": {
+            "entityKind": "Indeterminate",
+            "valueKind": null,
+            "type": {
+              "typeId": 3413
+            }
+          }
+        }
+      ],
+      "sourceAstNodeId": 55
+    },
+    "templateAstNodeId": null,
+    "usage": null,
+    "secret": false,
+    "modelId": 1301,
+    "typeId": 3003,
+    "sourcePropertyId": 3004,
+    "optional": true,
+    "defaultValue": null,
+    "jsonName": "properties",
+    "lifecycle": [
+      {
+        "name": "Create",
+        "enumMemberId": 3433
+      },
+      {
+        "name": "Read",
+        "enumMemberId": 3434
+      },
+      {
+        "name": "Update",
+        "enumMemberId": 3435
+      },
+      {
+        "name": "Delete",
+        "enumMemberId": 3436
+      },
+      {
+        "name": "Query",
+        "enumMemberId": 3437
+      }
+    ],
+    "http": {
+      "header": false,
+      "statusCode": false,
+      "body": false,
+      "bodyRoot": false,
+      "multipartBody": false,
+      "metadata": false,
+      "headerName": null
+    },
+    "payloadContexts": [
+      {
+        "propertyMetadataId": 574
+      },
+      {
+        "propertyMetadataId": 6372
+      },
+      {
+        "propertyMetadataId": 6373
+      },
+      {
+        "propertyMetadataId": 6374
+      },
+      {
+        "propertyMetadataId": 6375
+      },
+      {
+        "propertyMetadataId": 6376
+      }
+    ],
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [],
+    "parameterOwnerOperationIds": []
+  },
+  "selectedOperation": {
+    "id": 1,
+    "typeId": 1299,
+    "sourceType": 0,
+    "sourceOperation": 0,
+    "mapping": "actual-mutator-source-or-object-identity",
+    "http": {
+      "schemaVersion": 2,
+      "operationId": 1299,
+      "sourceOperationId": 0,
+      "programId": 0,
+      "selectedVersion": "2026-09-01-preview",
+      "scope": "selected",
+      "verb": "get",
+      "path": "/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Quota/groupQuotas/{groupQuotaName}",
+      "uriTemplate": "/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Quota/groupQuotas/{groupQuotaName}{?api%2Dversion}",
+      "containerId": 1300,
+      "requestVisibility": 16,
+      "list": false,
+      "paging": {
+        "isList": false,
+        "metadata": null,
+        "pageItems": null,
+        "nextLink": null,
+        "probeDiagnostics": [
+          {
+            "code": "missing-paging-items",
+            "severity": "error",
+            "message": "Paged operation 'get' return type must have a property annotated with @pageItems.",
+            "target": {
+              "semanticTargetId": 1299,
+              "callbackOwnerId": 1299,
+              "callbackContext": {
+                "kind": "type",
+                "semanticId": 1299,
+                "programId": 0
+              },
+              "syntaxTarget": false
+            }
+          }
+        ],
+        "probeStatus": "diagnostics-returned"
+      },
+      "resourceTypeId": 1301,
+      "resourceOperationKind": "read",
+      "recognizedArmResource": {
+        "name": "GroupQuotasEntity",
+        "kind": "Extension",
+        "typespecType": {
+          "typeId": 1301
+        },
+        "collectionName": "groupQuotas",
+        "keyName": "groupQuotaName",
+        "armProviderNamespace": "Microsoft.Quota"
+      },
+      "parameters": [
+        {
+          "kind": "query",
+          "name": "api-version",
+          "property": {
+            "propertyId": 1302,
+            "propertyMetadataId": 299
+          },
+          "options": {
+            "type": "query",
+            "explode": false,
+            "name": "api-version",
+            "param": {
+              "typeId": 1302
+            }
+          }
+        },
+        {
+          "kind": "path",
+          "name": "managementGroupId",
+          "property": {
+            "propertyId": 1305,
+            "propertyMetadataId": 300
+          },
+          "options": {
+            "type": "path",
+            "explode": false,
+            "allowReserved": false,
+            "style": "simple",
+            "name": "managementGroupId",
+            "param": {
+              "typeId": 1305
+            }
+          }
+        },
+        {
+          "kind": "path",
+          "name": "groupQuotaName",
+          "property": {
+            "propertyId": 1307,
+            "propertyMetadataId": 301
+          },
+          "options": {
+            "type": "path",
+            "explode": false,
+            "allowReserved": false,
+            "style": "simple",
+            "name": "groupQuotaName",
+            "param": {
+              "typeId": 1307
+            }
+          }
+        }
+      ],
+      "parameterProperties": [
+        {
+          "kind": "query",
+          "propertyId": 1302,
+          "path": [
+            "apiVersion"
+          ],
+          "options": {
+            "explode": false,
+            "name": "api-version"
+          }
+        },
+        {
+          "kind": "path",
+          "propertyId": 1305,
+          "path": [
+            "managementGroupId"
+          ],
+          "options": {
+            "explode": false,
+            "allowReserved": false,
+            "style": "simple",
+            "name": "managementGroupId"
+          }
+        },
+        {
+          "kind": "path",
+          "propertyId": 1307,
+          "path": [
+            "groupQuotaName"
+          ],
+          "options": {
+            "explode": false,
+            "allowReserved": false,
+            "style": "simple",
+            "name": "groupQuotaName"
+          }
+        }
+      ],
+      "body": null,
+      "responses": [
+        {
+          "responseId": 149,
+          "variantPayloads": [
+            {
+              "index": 0,
+              "body": {
+                "bodyId": 156,
+                "payloadId": 156,
+                "nodeId": 48
+              }
+            }
+          ]
+        },
+        {
+          "responseId": 150,
+          "variantPayloads": [
+            {
+              "index": 0,
+              "body": {
+                "bodyId": 157,
+                "payloadId": 157,
+                "nodeId": 49
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sourceModel": {
+    "id": 4,
+    "metadataProgramId": 0,
+    "kind": "Model",
+    "name": "GroupQuotasEntity",
+    "isFinished": true,
+    "typeName": "Microsoft.Quota.GroupQuotasEntity",
+    "namespaceId": 2,
+    "source": {
+      "astNodeId": 42,
+      "location": {
+        "sourceFile": "GroupQuotasEntity.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "synthetic": false,
+      "pos": 298,
+      "end": 688,
+      "fileId": 0,
+      "sourceRangeId": 4
+    },
+    "locationContext": {
+      "type": "project"
+    },
+    "decorators": [
+      {
+        "name": "docFromCommentDecorator",
+        "namespace": null,
+        "definitionId": null,
+        "astNodeId": null,
+        "args": [
+          {
+            "value": {
+              "typeId": 3376
+            },
+            "jsValue": "self",
+            "astNodeId": null
+          },
+          {
+            "value": {
+              "typeId": 3414
+            },
+            "jsValue": "Concrete extension resource types can be created by aliasing this type using a specific property type.\n\nSee more details on [different Azure Resource Manager resource type here.](https://azure.github.io/typespec-azure/docs/howtos/ARM/resource-type)",
+            "astNodeId": 43
+          }
+        ]
+      },
+      {
+        "name": "@includeInapplicableMetadataInPayload",
+        "namespace": "TypeSpec.Http.Private",
+        "definitionId": 3415,
+        "astNodeId": 44,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "BooleanValue",
+              "value": false,
+              "type": {
+                "typeId": 2845
+              },
+              "scalar": {
+                "typeId": 2845
+              }
+            },
+            "jsValue": false,
+            "astNodeId": 45
+          }
+        ]
+      },
+      {
+        "name": "@armResourceInternal",
+        "namespace": "Azure.ResourceManager.Private",
+        "definitionId": 3416,
+        "astNodeId": 46,
+        "args": [
+          {
+            "value": {
+              "typeId": 2137
+            },
+            "jsValue": {
+              "typeId": 2137
+            },
+            "astNodeId": 47
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 48,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "Concrete extension resource types can be created by aliasing this type using a specific property type.",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "Concrete extension resource types can be created by aliasing this type using a specific property type.",
+            "astNodeId": 49
+          }
+        ]
+      },
+      {
+        "name": "@extensionResource",
+        "namespace": "Azure.ResourceManager",
+        "definitionId": 3417,
+        "astNodeId": 50,
+        "args": []
+      },
+      {
+        "name": "docFromCommentDecorator",
+        "namespace": null,
+        "definitionId": null,
+        "astNodeId": null,
+        "args": [
+          {
+            "value": {
+              "typeId": 3376
+            },
+            "jsValue": "self",
+            "astNodeId": null
+          },
+          {
+            "value": {
+              "typeId": 3418
+            },
+            "jsValue": "Properties and filters for ShareQuota. The request parameter is optional, if there are no filters specified.",
+            "astNodeId": 51
+          }
+        ]
+      },
+      {
+        "name": "@clientName",
+        "namespace": "Azure.ClientGenerator.Core",
+        "definitionId": 3409,
+        "astNodeId": 52,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "GroupQuotaEntity",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "GroupQuotaEntity",
+            "astNodeId": 53
+          },
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "csharp",
+              "type": {
+                "typeId": 3410
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "csharp",
+            "astNodeId": 54
+          }
+        ]
+      }
+    ],
+    "template": null,
+    "templateAstNodeId": null,
+    "usage": {
+      "input": true,
+      "output": true,
+      "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+    },
+    "secret": false,
+    "expression": false,
+    "baseModelId": 3419,
+    "sourceModelId": 3420,
+    "sourceModels": [
+      {
+        "usage": "is",
+        "modelId": 3420,
+        "astNodeId": 55
+      },
+      {
+        "usage": "spread",
+        "modelId": 3421,
+        "astNodeId": 56
+      }
+    ],
+    "propertyIds": [
+      15,
+      16
+    ],
+    "inheritedPropertyIds": [
+      15,
+      16,
+      17,
+      18,
+      25
+    ],
+    "indexer": null,
+    "array": false,
+    "record": false,
+    "discriminator": null,
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [
+      0
+    ],
+    "parameterOwnerOperationIds": []
+  },
+  "selectedModel": {
+    "id": 1301,
+    "metadataProgramId": 0,
+    "kind": "Model",
+    "name": "GroupQuotasEntity",
+    "isFinished": true,
+    "typeName": "Microsoft.Quota.GroupQuotasEntity",
+    "namespaceId": 4302,
+    "source": {
+      "astNodeId": 42,
+      "location": {
+        "sourceFile": "GroupQuotasEntity.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "synthetic": false,
+      "pos": 298,
+      "end": 688,
+      "fileId": 0,
+      "sourceRangeId": 4
+    },
+    "locationContext": {
+      "type": "project"
+    },
+    "decorators": [
+      {
+        "name": "docFromCommentDecorator",
+        "namespace": null,
+        "definitionId": null,
+        "astNodeId": null,
+        "args": [
+          {
+            "value": {
+              "typeId": 3376
+            },
+            "jsValue": "self",
+            "astNodeId": null
+          },
+          {
+            "value": {
+              "typeId": 3414
+            },
+            "jsValue": "Concrete extension resource types can be created by aliasing this type using a specific property type.\n\nSee more details on [different Azure Resource Manager resource type here.](https://azure.github.io/typespec-azure/docs/howtos/ARM/resource-type)",
+            "astNodeId": 43
+          }
+        ]
+      },
+      {
+        "name": "@includeInapplicableMetadataInPayload",
+        "namespace": "TypeSpec.Http.Private",
+        "definitionId": 3415,
+        "astNodeId": 44,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "BooleanValue",
+              "value": false,
+              "type": {
+                "typeId": 2845
+              },
+              "scalar": {
+                "typeId": 2845
+              }
+            },
+            "jsValue": false,
+            "astNodeId": 45
+          }
+        ]
+      },
+      {
+        "name": "@armResourceInternal",
+        "namespace": "Azure.ResourceManager.Private",
+        "definitionId": 3416,
+        "astNodeId": 46,
+        "args": [
+          {
+            "value": {
+              "typeId": 3003
+            },
+            "jsValue": {
+              "typeId": 3003
+            },
+            "astNodeId": 47
+          }
+        ]
+      },
+      {
+        "name": "@doc",
+        "namespace": "TypeSpec",
+        "definitionId": 3378,
+        "astNodeId": 48,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "Concrete extension resource types can be created by aliasing this type using a specific property type.",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "Concrete extension resource types can be created by aliasing this type using a specific property type.",
+            "astNodeId": 49
+          }
+        ]
+      },
+      {
+        "name": "@extensionResource",
+        "namespace": "Azure.ResourceManager",
+        "definitionId": 3417,
+        "astNodeId": 50,
+        "args": []
+      },
+      {
+        "name": "docFromCommentDecorator",
+        "namespace": null,
+        "definitionId": null,
+        "astNodeId": null,
+        "args": [
+          {
+            "value": {
+              "typeId": 3376
+            },
+            "jsValue": "self",
+            "astNodeId": null
+          },
+          {
+            "value": {
+              "typeId": 3418
+            },
+            "jsValue": "Properties and filters for ShareQuota. The request parameter is optional, if there are no filters specified.",
+            "astNodeId": 51
+          }
+        ]
+      },
+      {
+        "name": "@clientName",
+        "namespace": "Azure.ClientGenerator.Core",
+        "definitionId": 3409,
+        "astNodeId": 52,
+        "args": [
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "GroupQuotaEntity",
+              "type": {
+                "typeId": 6
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "GroupQuotaEntity",
+            "astNodeId": 53
+          },
+          {
+            "value": {
+              "entityKind": "Value",
+              "valueKind": "StringValue",
+              "value": "csharp",
+              "type": {
+                "typeId": 3410
+              },
+              "scalar": {
+                "typeId": 6
+              }
+            },
+            "jsValue": "csharp",
+            "astNodeId": 54
+          }
+        ]
+      }
+    ],
+    "template": null,
+    "templateAstNodeId": null,
+    "usage": {
+      "input": false,
+      "output": false,
+      "basis": "exact compiler source UsageFlags; its helper follows derivedModels, so this is not actual selected HTTP/property reachability"
+    },
+    "secret": false,
+    "expression": false,
+    "baseModelId": 4319,
+    "sourceModelId": 4320,
+    "sourceModels": [
+      {
+        "usage": "is",
+        "modelId": 4320,
+        "astNodeId": 55
+      },
+      {
+        "usage": "spread",
+        "modelId": 4321,
+        "astNodeId": 56
+      }
+    ],
+    "propertyIds": [
+      1311,
+      1312
+    ],
+    "inheritedPropertyIds": [
+      1311,
+      1312,
+      1313,
+      1314,
+      1321
+    ],
+    "indexer": null,
+    "array": false,
+    "record": false,
+    "discriminator": null,
+    "programIds": [
+      0
+    ],
+    "usageWitnessSetIds": [
+      131
+    ],
+    "parameterOwnerOperationIds": []
+  },
+  "sameNameCounterexample": {
+    "target": 62,
+    "typeName": "Microsoft.Quota.GroupQuotasEntityPatch.properties",
+    "model": 64,
+    "notThisOriginalViolation": true
+  },
+  "cause": "Actual uninformative callback targets a library-origin generic property. The compiler project-location filter does not retain it, despite the project resource's Properties override. This is not suppression, absent predicate execution, or a match to GroupQuotasEntityPatch.properties.",
+  "functionalOwner": "TypeSpec diagnostic retention/target attribution",
+  "requiredAction": "Retain this original valid unmatched group. Review a project-owned receiving-model or authored augmentation target for the existing rule, with exact field identity and duplicate/noise controls; no production edit or scope retirement is authorized.",
+  "sourceRange": {
+    "id": 12,
+    "fileId": 7,
+    "pos": 5263,
+    "end": 5404,
+    "synthetic": false,
+    "excerpt": "@doc(\"The resource-specific properties for this resource.\")\n  @armResourcePropertiesOptionality(PropertiesOptional)\n  properties?: Properties",
+    "excerptComplete": true
+  },
+  "receipts": [
+    {
+      "path": "metadata/390.json",
+      "sha256": "c242781212aad21d256d39f83878d21e7c631a1dc9dfdbca78ccb31a38570f61"
+    },
+    {
+      "path": "results/390.json",
+      "sha256": "784d056afc77d89fe42a0c42348482d834974afbc67eed6b80e3d4a5aeddd370"
+    }
+  ]
+}

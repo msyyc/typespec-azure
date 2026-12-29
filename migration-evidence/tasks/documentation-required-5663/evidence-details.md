@@ -1,47 +1,20 @@
 # Documentation quality evidence details
 
-## All-project bounded causes
+## Current exact and bounded conclusions
 
-[The complete 156-project cause account](documentation-causes.md) and [exact target ledger](documentation-cause-ledger.json) reconcile all main and differing member raw slices. Each project separates independently valid uninformative source events, exact default parameter owners and known/pending blank dispositions. Its remaining signed name/emission component is explicitly unassessed; actual source links and exact retained Swagger path/document keys are preserved. This is bounded cause accounting, not semantic approval or fabricated correspondence.
+[The current same-check assessment](refresh-assessment.md) and [exact correspondence ledger](numeric-resolution/correspondence.json) replace the earlier generic not-attributed conclusion. Original/source valid groups remain 7841/9648. Confirmed common original groups are 7840, linked to 7200 source/check endpoints. One original library-filtered callback is an unmatched retained-warning gap; no original enum identity is pending. Current exact grouped-case recall is 99.99%, not a raw diagnostic ratio or a migration-acceptance claim.
 
-## Current assessment
+All five Network blank groups have concrete selected source/retained-schema contexts. They are additional source/retained-document checks, not generic pending relationships or 27 further emitted blank defects. Four exact empty emitted fields remain the Swagger truthy-selector defects; ResourceHealth remains source-only. Four exact additional source-name groups differ from qualified definition/HTTP-method wire names; 1147 other source name groups remain pending. The parameter member has 1290 groups and a zero original configured denominator.
 
-The coherent current assessment, exact member union, independent validity, actual blank instance table and remaining source-to-emission limits are in [refresh-assessment.md](refresh-assessment.md) and [current-case-ledger.json](current-case-ledger.json). Current216/corec2b full-3 counts supersede old parameter-owner bounds. Raw events are not missing. Current combined9648 groups/9792 raw/171 projects; parameter1290 groups/1427 raw/47 projects; quality8361 groups/8387 raw. Fresh public saved-packet audits and representative controls passed; no regeneration/wholeCI/default/acceptance claim.
+All main/member/project signed accounting, including positive equal-count projects, is in [documentation-causes.md](documentation-causes.md). [Current source and member ledgers](current-case-ledger.json) preserve raw configured/suppressed events, exclusions and semantic owners. [Queued impacted-source files](numeric-resolution/impacted-source-files.json) are separate from the unchanged 4342 compiler-input Coverage value.
 
-## Retained source/schema mechanisms and historical observations
+## Current source/schema decisions
 
-The following retained source/schema excerpts keep their own cited snapshots and populations. Numerical observations inside them are historical context, not current full-3 totals or a second correction to the main report. Use the current assessment for all present conclusions and member ownership.
+The [finite verified cases](numeric-resolution/verified-cases.json) retain source snippets, actual schema nodes, selected version/operation/visibility, real source owners and negative controls. The [Quota retention case](numeric-resolution/retention-gap.json) distinguishes an actual library-origin callback from a retained warning and from the different same-name Patch model. [Completed recovery](numeric-resolution/recovery-request.json) retains the authorized exact-input captures and hash-basis correction; no original artifact or full corpus is now needed.
 
-## Current count investigation
+## Historical selector and implementation controls
 
-Every one of the 42 native-only name-check projects has an inspected frozen-source witness and a complete source-location inventory in [investigation.json](runs/native-20261118/investigation.json). The first witness for every project was read, alongside all ten blank-check source identities and representative positive/negative outliers. This confirms authored predicates and source-policy examples; exact emission matching for every finding remains unresolved.
-
-SQL contributes **65,199 Swagger / 613 native name findings**; Network contributes **17,221 / 936**. Their large raw gaps do not imply missing native checks. SQL's `models.tsp` declares `ColumnDataType` at line 189, with 34 documented variants at lines 195-360. All 34 have actual captured native diagnostics. The saved production validator has **3,774 ColumnDataType occurrences across 111 input/receipt file labels**, using 34 file-independent member paths. Of those, **34 explicitly report `common.json`** and 3,740 use input-fallback attribution. The reported common document contains `definitions.ColumnDataType.x-ms-enum.values[0].description = "image"`, agreeing with the qualified authored union member and exact diagnostic source.
-
-This is a concrete repeated-reference/input-context witness, not permission to equate every fallback input with its diagnostic source or to subtract all 3,740 as globally proven duplicate defects. Across the complete name shard, **80,659 observations are input-fallback and 7,841 explicitly report source documents**. Raw input contexts, project-plus-JSON-path keys and source locations are retained as different identities. No fuzzy name-only cross-engine normalization is applied.
-
-All other projects sum to **6,080 / 6,806**, including **ContainerApps 192/255** and **Reservations 138/185**. Both files contain directly inspected repeated-name members; full selected-version/emitted reachability for the opposing excess is not proven. Preserve the observed counts rather than invent a complete per-cause allocation.
-
-The one-sided witnesses include:
-
-- Advisor's `PriorityName` is explicitly removed from `v2026_03_01_preview`; the source program still contains its members.
-- ApiManagement, EventHub, KeyVault and Storage have client compatibility types; AppService has an alternate client type.
-- LiveTokenApi, AttributeNamespaces, several Insights APIs and Security APIs import common declarations that produce source findings independently of their selected API output.
-- IoTOperations documents version enum members; Fleet documents an authored `ClusterSelector` model under a qualified emitted naming scheme; Manufacturing documents an authored resource key as `Name.`.
-- RecoveryServicesBackup's `backupStorageConfigName` is a constant path parameter; source-level checks need not survive emission as a separate parameter.
-
-These are source-backed examples, not exhaustive causal labels for every diagnostic in a project. The complete **80,145 name-check net gap remains incompletely allocated by cause**, with positive excess 81,167 and negative excess 1,022. The combined quality net is 80,113, with opposing excesses 81,140 and 1,027. Equal/project-net cancellation cannot establish equivalent defects or waive unresolved semantic correspondence.
-
-### Current blank witnesses
-
-The four-project **32-finding** blank population is wholly captured under existing source suppressions. Saved selected-version Swagger and authored source were inspected without emission:
-
-- DataProtection: the operation `findRestorableTimeRanges` has an actual empty emitted `description`; its native target is `BackupInstanceResource.tsp:291`.
-- RecoveryServicesBackup: `BackupResourceEncryptionConfigExtendedResource`, `BackupResourceEncryptionConfigResource` and `ResourceGuardProxyBaseResource` each have explicit `@doc("")` and an empty emitted model description in `bms.json`.
-- ResourceHealth: `AvailabilityStatus.tsp:197` applies `@@doc(AvailabilityStatus.name, "")`; the native target is inherited `models.tsp:1489`. No empty description field occurs in this project's saved Swagger.
-- Network: five source locations yield **1 + 1 + 10 + 6 + 9 = 27** semantic diagnostics. The source targets are ApplicationGatewayWafDynamicManifestResult, SwapResource, SignaturesOverrides, ApplicationGatewayAvailableSslOptions and FirewallPolicyDraft parameter/property declarations. Two empty emitted firewallPolicy parameter descriptions were found, but all 27 semantic instances are not exactly mapped to emitted targets. Their finer cause partition remains unassessed.
-
-The [source and actual empty-field inventory](runs/native-20261118/investigation.json) excludes example payload JSON from the emitted-description inventory. The production selector's truthy `@.description` precondition skips `""` before checking it. The four traced empty fields therefore demonstrate a selector false negative; the Network residual is not relabeled as 27 further proven selector omissions. A source location with repeated semantic instances is not one reported diagnostic.
+The following retained selector, policy, fixture and companion records keep their own snapshots. They are not substituted for the current candidate's same-check metric, not new canonical test execution, and not approval of broader policy.
 
 ## Swagger selector evidence
 
@@ -49,7 +22,7 @@ The [historical installed-rule execution matrix](https://github.com/Azure/typesp
 
 The November 10 upstream source read verifies that selector text, not a new Spectral execution. This upstream source pin is not a recovered historical runtime identity; the original report remains the authority for the captured installed-rule behavior.
 
-## Authorized policy adaptations
+## Historical implementation policy changes
 
 The combined official rule has three messages: `default` for existing missing documentation, `empty` for explicitly blank documentation, and `uninformative` for repeated names/placeholder text. The quality checks run through semantic callbacks, including the compiler's emitted `enumMember` callback. No new public rule ID or emitter dependency is introduced.
 
@@ -118,4 +91,4 @@ For that companion proposal, local compilation, build, tests, lint, formatting, 
 
 ## Gap analysis and decision
 
-Independent current validity and parameter membership are established; remaining emitted name/body/property/enum-value correspondence is not certified. Four actual empty emitted fields expose Swagger selector false negatives; one source-only augmentation and five Network instance groups retain separate limits. Do not port upstream object/string or truthiness defects. Keep the discriminator-sibling traversal behavior deferred and tracked; its closed issue is not approved retirement. Companion proposal/CI/consumer/default decisions stay separate from the complete corpus and public recovery gates.
+Use the current exact independent counts, actual common overlap and exact original recall. Preserve the single library-filtered warning-retention gap; every original enum relationship is decided. Do not pair different documentation message families, same-name owners or unrelated blank parameters. Four Swagger selector defects and six source/retained blank differences are distinct. Source policy, discriminator-sibling behavior and companion consumer/CI/default/acceptance decisions remain unapproved and separate. This is a report-only evidence refresh with separately authorized metadata-only recovery.

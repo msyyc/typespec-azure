@@ -1,2163 +1,2221 @@
-# Documentation differing-project causes
-
-Only the 156 projects with a nonzero scoped raw difference are listed in the main table. The [exact cause ledger](documentation-cause-ledger.json) retains every source target, semantic owner, captured source-file hash/link, and every original Swagger JSON path/document/occurrence index. All 130 name, 47 parameter and four blank differing member slices are also included, even where member directions cancel in the main project total.
-
-For each project, `S - U - P - B = (S - U) - P - B`: `S` is original Swagger name-check raw, `U` is TypeSpec uninformative raw, `P` is default parameter raw and `B` is explicit blank raw. The name component is a signed **unassessed source/emission residual**, not an approved defect or multiplicity classification. Parameter contributions have actual semantic owners; blank contributions have their known selector/source-only/pending-instance dispositions. Source groups and Swagger location groups remain different identity domains. Shared blank-parameter events count once in the main union.
-
-| Project                                                                                                                      | Swagger raw S | Uninformative U | Parameter default P | Blank B | Difference | Name residual S-U | Grouped S/T | Details                     |
-| ---------------------------------------------------------------------------------------------------------------------------- | ------------: | --------------: | ------------------: | ------: | ---------: | ----------------: | ----------- | --------------------------- |
-| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |             0 |               6 |                   0 |       0 |         -6 |                -6 | 0/6         | [Project 1](#project-1)     |
-| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |             0 |              40 |                   0 |       0 |        -40 |               -40 | 0/40        | [Project 2](#project-2)     |
-| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |           200 |              85 |                   0 |       0 |        115 |               115 | 200/85      | [Project 3](#project-3)     |
-| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |            28 |              28 |                   2 |       0 |         -2 |                 0 | 28/30       | [Project 4](#project-4)     |
-| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |             0 |               4 |                   0 |       0 |         -4 |                -4 | 0/4         | [Project 5](#project-5)     |
-| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |             0 |               1 |                   4 |       0 |         -5 |                -1 | 0/5         | [Project 6](#project-6)     |
-| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |           192 |             255 |                   0 |       0 |        -63 |               -63 | 192/255     | [Project 7](#project-7)     |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |            21 |              13 |                   0 |       0 |          8 |                 8 | 21/13       | [Project 8](#project-8)     |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |             4 |               6 |                   0 |       0 |         -2 |                -2 | 4/6         | [Project 9](#project-9)     |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |             9 |              14 |                   0 |       0 |         -5 |                -5 | 9/14        | [Project 10](#project-10)   |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |             5 |               9 |                   0 |       0 |         -4 |                -4 | 5/9         | [Project 11](#project-11)   |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |            12 |              10 |                   0 |       0 |          2 |                 2 | 12/10       | [Project 12](#project-12)   |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |             0 |               5 |                   0 |       0 |         -5 |                -5 | 0/5         | [Project 13](#project-13)   |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |             6 |               8 |                   0 |       0 |         -2 |                -2 | 6/8         | [Project 14](#project-14)   |
-| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |             0 |               4 |                   0 |       0 |         -4 |                -4 | 0/4         | [Project 15](#project-15)   |
-| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |             0 |               5 |                   0 |       0 |         -5 |                -5 | 0/5         | [Project 16](#project-16)   |
-| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |             2 |               6 |                   0 |       0 |         -4 |                -4 | 2/6         | [Project 17](#project-17)   |
-| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |             5 |              10 |                   0 |       0 |         -5 |                -5 | 5/10        | [Project 18](#project-18)   |
-| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |             3 |               8 |                   0 |       0 |         -5 |                -5 | 3/8         | [Project 19](#project-19)   |
-| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |           244 |             236 |                   1 |       0 |          7 |                 8 | 244/237     | [Project 20](#project-20)   |
-| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |           179 |             183 |                   0 |       0 |         -4 |                -4 | 179/183     | [Project 21](#project-21)   |
-| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |           489 |             487 |                   1 |       0 |          1 |                 2 | 489/488     | [Project 22](#project-22)   |
-| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                                  |             0 |               0 |                  17 |       0 |        -17 |                 0 | 0/17        | [Project 23](#project-23)   |
-| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                                       |             0 |               0 |                  29 |       0 |        -29 |                 0 | 0/29        | [Project 24](#project-24)   |
-| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                                 |             0 |               0 |                  15 |       0 |        -15 |                 0 | 0/1         | [Project 25](#project-25)   |
-| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                             |             0 |               0 |                  11 |       0 |        -11 |                 0 | 0/11        | [Project 26](#project-26)   |
-| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |             4 |               2 |                   0 |       0 |          2 |                 2 | 4/2         | [Project 27](#project-27)   |
-| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |            54 |              64 |                   0 |       0 |        -10 |               -10 | 54/64       | [Project 28](#project-28)   |
-| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                                   |             0 |               0 |                  12 |       0 |        -12 |                 0 | 0/8         | [Project 29](#project-29)   |
-| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                                     |             0 |               0 |                   2 |       0 |         -2 |                 0 | 0/2         | [Project 30](#project-30)   |
-| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |            66 |              70 |                   0 |       0 |         -4 |                -4 | 66/70       | [Project 31](#project-31)   |
-| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |             0 |               3 |                   0 |       0 |         -3 |                -3 | 0/3         | [Project 32](#project-32)   |
-| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |             0 |               7 |                  28 |       0 |        -35 |                -7 | 0/35        | [Project 33](#project-33)   |
-| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                                     |             0 |               0 |                   8 |       0 |         -8 |                 0 | 0/8         | [Project 34](#project-34)   |
-| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                               |             0 |               0 |                 159 |       0 |       -159 |                 0 | 0/159       | [Project 35](#project-35)   |
-| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |            60 |              56 |                   0 |       0 |          4 |                 4 | 60/56       | [Project 36](#project-36)   |
-| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |           455 |             452 |                  15 |       0 |        -12 |                 3 | 455/457     | [Project 37](#project-37)   |
-| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |           319 |             332 |                   0 |       0 |        -13 |               -13 | 319/332     | [Project 38](#project-38)   |
-| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                                      |             0 |               0 |                  12 |       1 |        -13 |                 0 | 0/13        | [Project 39](#project-39)   |
-| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |             0 |               7 |                   0 |       0 |         -7 |                -7 | 0/7         | [Project 40](#project-40)   |
-| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |             0 |               8 |                   1 |       0 |         -9 |                -8 | 0/9         | [Project 41](#project-41)   |
-| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`                     |             0 |               0 |                  29 |       0 |        -29 |                 0 | 0/29        | [Project 42](#project-42)   |
-| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |            38 |              42 |                   0 |       0 |         -4 |                -4 | 38/42       | [Project 43](#project-43)   |
-| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |            16 |              24 |                   0 |       0 |         -8 |                -8 | 16/24       | [Project 44](#project-44)   |
-| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                           |             0 |               0 |                   2 |       0 |         -2 |                 0 | 0/2         | [Project 45](#project-45)   |
-| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |           365 |             329 |                   0 |       0 |         36 |                36 | 365/329     | [Project 46](#project-46)   |
-| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |             0 |               9 |                   0 |       0 |         -9 |                -9 | 0/9         | [Project 47](#project-47)   |
-| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |             3 |               7 |                   7 |       0 |        -11 |                -4 | 3/14        | [Project 48](#project-48)   |
-| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |           216 |             215 |                   2 |       0 |         -1 |                 1 | 216/217     | [Project 49](#project-49)   |
-| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                                 |             0 |               0 |                   4 |       0 |         -4 |                 0 | 0/4         | [Project 50](#project-50)   |
-| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |            58 |              59 |                   0 |       0 |         -1 |                -1 | 58/59       | [Project 51](#project-51)   |
-| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |            43 |              47 |                   0 |       0 |         -4 |                -4 | 43/47       | [Project 52](#project-52)   |
-| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |           128 |             129 |                   0 |       0 |         -1 |                -1 | 128/129     | [Project 53](#project-53)   |
-| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |            44 |              46 |                   0 |       0 |         -2 |                -2 | 44/46       | [Project 54](#project-54)   |
-| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |            88 |              99 |                  11 |       0 |        -22 |               -11 | 88/107      | [Project 55](#project-55)   |
-| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |             0 |               3 |                   0 |       0 |         -3 |                -3 | 0/3         | [Project 56](#project-56)   |
-| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |             0 |               6 |                  18 |       0 |        -24 |                -6 | 0/24        | [Project 57](#project-57)   |
-| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`                        |             0 |               0 |                   1 |       0 |         -1 |                 0 | 0/1         | [Project 58](#project-58)   |
-| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |            42 |              26 |                   1 |       0 |         15 |                16 | 42/27       | [Project 59](#project-59)   |
-| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`                        |             0 |               0 |                   1 |       0 |         -1 |                 0 | 0/1         | [Project 60](#project-60)   |
-| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |             6 |              10 |                   0 |       0 |         -4 |                -4 | 6/10        | [Project 61](#project-61)   |
-| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |             0 |               1 |                   5 |       0 |         -6 |                -1 | 0/6         | [Project 62](#project-62)   |
-| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |             5 |               9 |                   0 |       0 |         -4 |                -4 | 5/9         | [Project 63](#project-63)   |
-| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |             0 |               1 |                   0 |       0 |         -1 |                -1 | 0/1         | [Project 64](#project-64)   |
-| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |             9 |              22 |                   0 |       0 |        -13 |               -13 | 9/22        | [Project 65](#project-65)   |
-| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                               |             0 |               0 |                   2 |       0 |         -2 |                 0 | 0/2         | [Project 66](#project-66)   |
-| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |             0 |               2 |                   0 |       0 |         -2 |                -2 | 0/2         | [Project 67](#project-67)   |
-| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |             0 |               7 |                  11 |       0 |        -18 |                -7 | 0/18        | [Project 68](#project-68)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |             4 |              11 |                   0 |       0 |         -7 |                -7 | 4/11        | [Project 69](#project-69)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |             0 |              10 |                   0 |       0 |        -10 |               -10 | 0/10        | [Project 70](#project-70)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |             5 |              15 |                   0 |       0 |        -10 |               -10 | 5/15        | [Project 71](#project-71)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |             0 |              10 |                   0 |       0 |        -10 |               -10 | 0/10        | [Project 72](#project-72)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |            38 |              42 |                   0 |       0 |         -4 |                -4 | 38/42       | [Project 73](#project-73)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |             2 |              16 |                   0 |       0 |        -14 |               -14 | 2/16        | [Project 74](#project-74)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |             0 |              10 |                   0 |       0 |        -10 |               -10 | 0/10        | [Project 75](#project-75)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |            25 |              30 |                   0 |       0 |         -5 |                -5 | 25/30       | [Project 76](#project-76)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |             5 |              13 |                   0 |       0 |         -8 |                -8 | 5/13        | [Project 77](#project-77)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |            28 |              32 |                   0 |       0 |         -4 |                -4 | 28/32       | [Project 78](#project-78)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |             0 |               6 |                   0 |       0 |         -6 |                -6 | 0/6         | [Project 79](#project-79)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |            12 |              16 |                   0 |       0 |         -4 |                -4 | 12/16       | [Project 80](#project-80)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |            26 |              35 |                   0 |       0 |         -9 |                -9 | 26/35       | [Project 81](#project-81)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |             0 |              10 |                   0 |       0 |        -10 |               -10 | 0/10        | [Project 82](#project-82)   |
-| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |             3 |              10 |                   0 |       0 |         -7 |                -7 | 3/10        | [Project 83](#project-83)   |
-| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |         17221 |             936 |                  23 |      27 |      16235 |             16285 | 912/956     | [Project 84](#project-84)   |
-| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |           116 |             116 |                  21 |       0 |        -21 |                 0 | 116/137     | [Project 85](#project-85)   |
-| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |             8 |              15 |                   0 |       0 |         -7 |                -7 | 8/15        | [Project 86](#project-86)   |
-| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |           132 |             123 |                   0 |       0 |          9 |                 9 | 132/123     | [Project 87](#project-87)   |
-| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |             7 |               7 |                  37 |       0 |        -37 |                 0 | 7/44        | [Project 88](#project-88)   |
-| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |            38 |               9 |                   0 |       0 |         29 |                29 | 38/9        | [Project 89](#project-89)   |
-| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |             4 |               1 |                   0 |       0 |          3 |                 3 | 4/1         | [Project 90](#project-90)   |
-| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |            14 |              22 |                   0 |       0 |         -8 |                -8 | 14/22       | [Project 91](#project-91)   |
-| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |            92 |              77 |                   0 |       0 |         15 |                15 | 92/77       | [Project 92](#project-92)   |
-| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |             2 |               1 |                  17 |       0 |        -16 |                 1 | 2/18        | [Project 93](#project-93)   |
-| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                                |             0 |               0 |                   4 |       0 |         -4 |                 0 | 0/4         | [Project 94](#project-94)   |
-| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |             0 |               6 |                 207 |       3 |       -216 |                -6 | 0/213       | [Project 95](#project-95)   |
-| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |             0 |               2 |                   0 |       0 |         -2 |                -2 | 0/2         | [Project 96](#project-96)   |
-| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |           229 |             221 |                   0 |       0 |          8 |                 8 | 229/221     | [Project 97](#project-97)   |
-| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |            17 |              21 |                   0 |       0 |         -4 |                -4 | 17/21       | [Project 98](#project-98)   |
-| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |            53 |              58 |                   0 |       0 |         -5 |                -5 | 53/58       | [Project 99](#project-99)   |
-| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |           138 |             185 |                   0 |       0 |        -47 |               -47 | 138/185     | [Project 100](#project-100) |
-| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |             1 |               5 |                   0 |       0 |         -4 |                -4 | 1/5         | [Project 101](#project-101) |
-| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |             8 |              10 |                   0 |       0 |         -2 |                -2 | 8/10        | [Project 102](#project-102) |
-| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |            10 |              16 |                   0 |       0 |         -6 |                -6 | 10/16       | [Project 103](#project-103) |
-| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |            41 |              48 |                   0 |       1 |         -8 |                -7 | 41/49       | [Project 104](#project-104) |
-| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |             0 |               4 |                   0 |       0 |         -4 |                -4 | 0/4         | [Project 105](#project-105) |
-| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |            13 |              19 |                   0 |       0 |         -6 |                -6 | 13/19       | [Project 106](#project-106) |
-| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |            11 |              11 |                   6 |       0 |         -6 |                 0 | 11/13       | [Project 107](#project-107) |
-| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |            20 |              24 |                   0 |       0 |         -4 |                -4 | 20/24       | [Project 108](#project-108) |
-| `specification/search/resource-manager/Microsoft.Search/Search`                                                              |             0 |               0 |                  31 |       0 |        -31 |                 0 | 0/31        | [Project 109](#project-109) |
-| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |            16 |              31 |                   0 |       0 |        -15 |               -15 | 16/31       | [Project 110](#project-110) |
-| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |             3 |              18 |                   0 |       0 |        -15 |               -15 | 3/18        | [Project 111](#project-111) |
-| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |             1 |              15 |                   0 |       0 |        -14 |               -14 | 1/15        | [Project 112](#project-112) |
-| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 113](#project-113) |
-| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |           150 |             159 |                   0 |       0 |         -9 |                -9 | 150/159     | [Project 114](#project-114) |
-| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 115](#project-115) |
-| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |            23 |              34 |                   0 |       0 |        -11 |               -11 | 23/34       | [Project 116](#project-116) |
-| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 117](#project-117) |
-| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 118](#project-118) |
-| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 119](#project-119) |
-| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 120](#project-120) |
-| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 121](#project-121) |
-| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |             5 |              18 |                   0 |       0 |        -13 |               -13 | 5/18        | [Project 122](#project-122) |
-| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |            11 |              26 |                   0 |       0 |        -15 |               -15 | 11/26       | [Project 123](#project-123) |
-| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |             9 |              22 |                   0 |       0 |        -13 |               -13 | 9/22        | [Project 124](#project-124) |
-| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 125](#project-125) |
-| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 126](#project-126) |
-| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |             0 |              18 |                   0 |       0 |        -18 |               -18 | 0/18        | [Project 127](#project-127) |
-| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 128](#project-128) |
-| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |             3 |              17 |                   0 |       0 |        -14 |               -14 | 3/17        | [Project 129](#project-129) |
-| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 130](#project-130) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 131](#project-131) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |            42 |              57 |                   0 |       0 |        -15 |               -15 | 42/57       | [Project 132](#project-132) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |            37 |              54 |                  63 |       0 |        -80 |               -17 | 37/76       | [Project 133](#project-133) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |             0 |              15 |                   0 |       0 |        -15 |               -15 | 0/15        | [Project 134](#project-134) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |            25 |              39 |                   0 |       0 |        -14 |               -14 | 25/39       | [Project 135](#project-135) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |            26 |              41 |                   0 |       0 |        -15 |               -15 | 26/41       | [Project 136](#project-136) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |             4 |              19 |                   0 |       0 |        -15 |               -15 | 4/19        | [Project 137](#project-137) |
-| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |             4 |               2 |                   0 |       0 |          2 |                 2 | 4/2         | [Project 138](#project-138) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |             3 |              18 |                   0 |       0 |        -15 |               -15 | 3/18        | [Project 139](#project-139) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |            12 |              27 |                  11 |       0 |        -26 |               -15 | 12/38       | [Project 140](#project-140) |
-| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |             2 |              17 |                   0 |       0 |        -15 |               -15 | 2/17        | [Project 141](#project-141) |
-| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |            10 |              19 |                   0 |       0 |         -9 |                -9 | 10/19       | [Project 142](#project-142) |
-| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |            10 |              20 |                   0 |       0 |        -10 |               -10 | 10/20       | [Project 143](#project-143) |
-| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |           333 |             305 |                   0 |       0 |         28 |                28 | 333/304     | [Project 144](#project-144) |
-| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |             4 |               8 |                   0 |       0 |         -4 |                -4 | 4/8         | [Project 145](#project-145) |
-| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                                         |             0 |               0 |                  28 |       0 |        -28 |                 0 | 0/28        | [Project 146](#project-146) |
-| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                             |             0 |               0 |                  32 |       0 |        -32 |                 0 | 0/32        | [Project 147](#project-147) |
-| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |            58 |              66 |                   0 |       0 |         -8 |                -8 | 58/66       | [Project 148](#project-148) |
-| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |         65199 |             613 |                  32 |       0 |      64554 |             64586 | 849/634     | [Project 149](#project-149) |
-| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |             0 |               2 |                  11 |       0 |        -13 |                -2 | 0/12        | [Project 150](#project-150) |
-| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                                      |             0 |               0 |                   1 |       0 |         -1 |                 0 | 0/1         | [Project 151](#project-151) |
-| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |           159 |             155 |                   0 |       0 |          4 |                 4 | 159/155     | [Project 152](#project-152) |
-| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |            11 |              19 |                   0 |       0 |         -8 |                -8 | 11/19       | [Project 153](#project-153) |
-| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |             0 |               2 |                 441 |       0 |       -443 |                -2 | 0/428       | [Project 154](#project-154) |
-| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                           |             0 |               0 |                  21 |       0 |        -21 |                 0 | 0/21        | [Project 155](#project-155) |
-| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                            |             0 |               0 |                   8 |       0 |         -8 |                 0 | 0/1         | [Project 156](#project-156) |
-
-## Project 1
-
-`specification/advisor/resource-manager/Microsoft.Advisor/Advisor` / selected version `2026-10-01`.
-
-- **Raw accounting:** 0 - 6 - 0 - 0 = -6.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 6 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/0`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `High`, [models.tsp:299:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/advisor/resource-manager/Microsoft.Advisor/Advisor/models.tsp#L299); semantic target `814`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:91`. This is an exact source witness, not a cross-engine match.
-
-## Project 2
-
-`specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations` / selected version `2023-08-01-preview`.
-
-- **Raw accounting:** 0 - 40 - 0 - 0 = -40.
-- **Name/emission residual:** -40; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 40 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/1`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations/models.tsp#L22); semantic target `54`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 3
-
-`specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement` / selected version `2025-05-25-preview`.
-
-- **Raw accounting:** 200 - 85 - 0 - 0 = 115.
-- **Name/emission residual:** 115; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 200 original rule/project/JSON-path groups; 85 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/2`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Sev0`, [models.tsp:115:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement/models.tsp#L115); semantic target `313`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:15`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement/swagger/preview/2025-05-25-preview/AlertsManagement.json`, exact JSON path `["paths", "/{scope}/providers/Microsoft.AlertsManagement/alerts", "get", "parameters", 5, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 4
-
-`specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule` / selected version `2025-07-01-preview`.
-
-- **Raw accounting:** 28 - 28 - 2 - 0 = -2.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 2 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 28 original rule/project/JSON-path groups; 30 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/3`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `LogAlert`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule/models.tsp#L21); semantic target `41`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:15`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `resourceId`, [routes.tsp:26:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule/routes.tsp#L26); semantic target `6`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:44`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule/swagger/preview/2025-07-01-preview/PreviewAlertRule.json`, exact JSON path `["definitions", "AlertSeverity", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 5
-
-`specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups` / selected version `2023-03-01`.
-
-- **Raw accounting:** 0 - 4 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 4 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/4`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups/models.tsp#L23); semantic target `138`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:15`. This is an exact source witness, not a cross-engine match.
-
-## Project 6
-
-`specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement` / selected version `2025-09-01-preview`.
-
-- **Raw accounting:** 0 - 1 - 4 - 0 = -5.
-- **Name/emission residual:** -1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 4 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 5 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/5`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Created`, [client.tsp:49:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/client.tsp#L49); semantic target `17512`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:553`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `serviceName`, [client.tsp:205:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/client.tsp#L205); semantic target `13687`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:23`. This is an exact source witness, not a cross-engine match.
-
-## Project 7
-
-`specification/app/resource-manager/Microsoft.App/ContainerApps` / selected version `2026-07-01`.
-
-- **Raw accounting:** 192 - 255 - 0 - 0 = -63.
-- **Name/emission residual:** -63; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 192 original rule/project/JSON-path groups; 255 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/6`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `RedirectToLoginPage`, [models.tsp:614:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/app/resource-manager/Microsoft.App/ContainerApps/models.tsp#L614); semantic target `4217`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json`, exact JSON path `["definitions", "AccessMode", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 8
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems` / selected version `2015-05-01`.
-
-- **Raw accounting:** 21 - 13 - 0 - 0 = 8.
-- **Name/emission residual:** 8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 21 original rule/project/JSON-path groups; 13 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/7`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `shared`, [models.tsp:36:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems/models.tsp#L36); semantic target `175`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems/swagger/stable/2015-05-01/analyticsItems_API.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/microsoft.insights/components/{resourceName}/{scopePath}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 9
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` / selected version `2020-03-01-preview`.
-
-- **Raw accounting:** 4 - 6 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 6 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/8`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `ServiceProfiler`, [models.tsp:19:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi/models.tsp#L19); semantic target `195`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi/swagger/preview/2020-03-01-preview/componentLinkedStorageAccounts_API.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/linkedStorageAccounts/{storageType}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 10
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components` / selected version `2025-01-23-preview`.
-
-- **Raw accounting:** 9 - 14 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 9 original rule/project/JSON-path groups; 14 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/9`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `web`, [models.tsp:25:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components/models.tsp#L25); semantic target `273`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components/swagger/preview/2025-01-23-preview/components_API.json`, exact JSON path `["definitions", "ApplicationInsightsComponentProperties", "properties", "Application_Type", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 11
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi` / selected version `2024-02-01-preview`.
-
-- **Raw accounting:** 5 - 9 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 9 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/10`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `shared`, [../common/main.tsp:54:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/common/main.tsp#L54); semantic target `135`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi/swagger/preview/2024-02-01-preview/deletedWorkbooks_API.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/providers/Microsoft.Insights/deletedWorkbooks", "get", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 12
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites` / selected version `2015-05-01`.
-
-- **Raw accounting:** 12 - 10 - 0 - 0 = 2.
-- **Name/emission residual:** 2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 12 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/11`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `shared`, [models.tsp:65:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites/models.tsp#L65); semantic target `189`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites/swagger/stable/2015-05-01/favorites_API.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Insights/components/{resourceName}/favorites", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 13
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi` / selected version `2021-10-14`.
-
-- **Raw accounting:** 0 - 5 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 5 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/12`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `workbook`, [../common/main.tsp:27:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/common/main.tsp#L27); semantic target `134`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:100`. This is an exact source witness, not a cross-engine match.
-
-## Project 14
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi` / selected version `2022-06-15`.
-
-- **Raw accounting:** 6 - 8 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 6 original rule/project/JSON-path groups; 8 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/13`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `ping`, [models.tsp:20:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi/models.tsp#L20); semantic target `235`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi/swagger/stable/2022-06-15/webTests_API.json`, exact JSON path `["definitions", "WebTest", "properties", "kind", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 15
-
-`specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi` / selected version `2020-11-20`.
-
-- **Raw accounting:** 0 - 4 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 4 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/14`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi/models.tsp#L23); semantic target `212`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 16
-
-`specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces` / selected version `2025-12-01-preview`.
-
-- **Raw accounting:** 0 - 5 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 5 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/15`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [../Common/main.tsp:47:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Common/main.tsp#L47); semantic target `81`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:13`. This is an exact source witness, not a cross-engine match.
-
-## Project 17
-
-`specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment` / selected version `2024-07-01-preview`.
-
-- **Raw accounting:** 2 - 6 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 2 original rule/project/JSON-path groups; 6 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/16`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `enforced`, [models.tsp:55:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment/models.tsp#L55); semantic target `161`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment/swagger/preview/2024-07-01-preview/authorization-DenyAssignmentCalls.json`, exact JSON path `["definitions", "DenyAssignmentEffect", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 18
-
-`specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment` / selected version `2022-04-01`.
-
-- **Raw accounting:** 5 - 10 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/17`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:155:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment/models.tsp#L155); semantic target `187`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment/swagger/stable/2022-04-01/authorization-RoleAssignmentsCalls.json`, exact JSON path `["definitions", "RoleAssignmentProperties", "properties", "principalType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 19
-
-`specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts` / selected version `2022-08-01-preview`.
-
-- **Raw accounting:** 3 - 8 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 8 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/18`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Low`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts/models.tsp#L24); semantic target `265`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts/swagger/preview/2022-08-01-preview/RoleManagementAlerts.json`, exact JSON path `["definitions", "SeverityLevel", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 20
-
-`specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto` / selected version `2025-02-14`.
-
-- **Raw accounting:** 244 - 236 - 1 - 0 = 7.
-- **Name/emission residual:** 8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 244 original rule/project/JSON-path groups; 237 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/19`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Dev(No SLA)_Standard_D11_v2`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto/models.tsp#L23); semantic target `1761`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:0`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `operationResultResponseType`, [routes.tsp:104:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto/routes.tsp#L104); semantic target `1742`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:294`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto/swagger/stable/2025-02-14/kusto.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Kusto/clusters/{clusterName}/databases/{databaseName}", "put", "parameters", 5, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 21
-
-`specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData` / selected version `2026-03-01-preview`.
-
-- **Raw accounting:** 179 - 183 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 179 original rule/project/JSON-path groups; 183 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/20`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:212:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData/models.tsp#L212); semantic target `1860`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData/swagger/preview/2026-03-01-preview/openapi.json`, exact JSON path `["definitions", "ActivationState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 22
-
-`specification/billing/resource-manager/Microsoft.Billing/Billing` / selected version `2024-04-01`.
-
-- **Raw accounting:** 489 - 487 - 1 - 0 = 1.
-- **Name/emission residual:** 2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 489 original rule/project/JSON-path groups; 488 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/21`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Other`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/billing/resource-manager/Microsoft.Billing/Billing/models.tsp#L23); semantic target `3816`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `contentType`, [BillingAccount.tsp:102:15](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/billing/resource-manager/Microsoft.Billing/Billing/BillingAccount.tsp#L102); semantic target `681`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:534`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/billing/resource-manager/Microsoft.Billing/Billing/swagger/stable/2024-04-01/openapi.json`, exact JSON path `["paths", "/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/customers/{customerName}/policies/{policyName}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 23
-
-`specification/botservice/resource-manager/Microsoft.BotService/BotService` / selected version `2023-09-15-preview`.
-
-- **Raw accounting:** 0 - 0 - 17 - 0 = -17.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 17 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 17 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/22`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `resourceName`, [client.tsp:423:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/botservice/resource-manager/Microsoft.BotService/BotService/client.tsp#L423); semantic target `700`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:183`. This is an exact source witness, not a cross-engine match.
-
-## Project 24
-
-`specification/cdn/resource-manager/Microsoft.Cdn/Cdn` / selected version `2026-10-01`.
-
-- **Raw accounting:** 0 - 0 - 29 - 0 = -29.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 29 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 29 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/23`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `metrics`, [Profile.tsp:168:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/cdn/resource-manager/Microsoft.Cdn/Cdn/Profile.tsp#L168); semantic target `447`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:679`. This is an exact source witness, not a cross-engine match.
-
-## Project 25
-
-`specification/chaos/resource-manager/Microsoft.Chaos/Chaos` / selected version `2026-11-01`.
-
-- **Raw accounting:** 0 - 0 - 15 - 0 = -15.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 15 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/24`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `body`, [lro-helpers.tsp:78:13](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/chaos/resource-manager/Microsoft.Chaos/Chaos/lro-helpers.tsp#L78); semantic target `904`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:47`. This is an exact source witness, not a cross-engine match.
-
-## Project 26
-
-`specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices` / selected version `2026-11-15-preview`.
-
-- **Raw accounting:** 0 - 0 - 11 - 0 = -11.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 11 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 11 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/25`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `accountName`, [client.tsp:148:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices/client.tsp#L148); semantic target `4433`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 27
-
-`specification/commerce/resource-manager/Microsoft.Commerce/Commerce` / selected version `2015-06-01-preview`.
-
-- **Raw accounting:** 4 - 2 - 0 - 0 = 2.
-- **Name/emission residual:** 2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/26`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Daily`, [models.tsp:18:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/commerce/resource-manager/Microsoft.Commerce/Commerce/models.tsp#L18); semantic target `101`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/commerce/resource-manager/Microsoft.Commerce/Commerce/swagger/preview/2015-06-01-preview/commerce.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/providers/Microsoft.Commerce/usageAggregates", "get", "parameters", 5, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 28
-
-`specification/communication/resource-manager/Microsoft.Communication/Communication` / selected version `2026-03-18`.
-
-- **Raw accounting:** 54 - 64 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 54 original rule/project/JSON-path groups; 64 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/27`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Unknown`, [models.tsp:73:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/communication/resource-manager/Microsoft.Communication/Communication/models.tsp#L73); semantic target `818`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/communication/resource-manager/Microsoft.Communication/Communication/swagger/stable/2026-03-18/openapi.json`, exact JSON path `["definitions", "CommunicationServices_ProvisioningState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 29
-
-`specification/compute/resource-manager/Microsoft.Compute/Compute/Compute` / selected version `2026-04-01`.
-
-- **Raw accounting:** 0 - 0 - 12 - 0 = -12.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 12 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 8 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/28`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `publisherName`, [VirtualMachineExtensionImage.tsp:34:32](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/compute/resource-manager/Microsoft.Compute/Compute/Compute/VirtualMachineExtensionImage.tsp#L34); semantic target `2355`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:560`. This is an exact source witness, not a cross-engine match.
-
-## Project 30
-
-`specification/confluent/resource-manager/Microsoft.Confluent/Confluent` / selected version `2026-06-02-preview`.
-
-- **Raw accounting:** 0 - 0 - 2 - 0 = -2.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 2 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/29`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `access`, [OrganizationResource.tsp:108:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/confluent/resource-manager/Microsoft.Confluent/Confluent/OrganizationResource.tsp#L108); semantic target `1341`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:56`. This is an exact source witness, not a cross-engine match.
-
-## Project 31
-
-`specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance` / selected version `2026-09-01-preview`.
-
-- **Raw accounting:** 66 - 70 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 66 original rule/project/JSON-path groups; 70 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/30`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:352:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance/models.tsp#L352); semantic target `1068`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance/swagger/preview/2026-09-01-preview/containerInstance.json`, exact JSON path `["definitions", "AzureFileShareAccessType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 32
-
-`specification/containerservice/resource-manager/Microsoft.ContainerService/fleet` / selected version `2026-11-02-preview`.
-
-- **Raw accounting:** 0 - 3 - 0 - 0 = -3.
-- **Name/emission residual:** -3; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 3 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/31`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** Model `ClusterSelector`, [kubefleet/apis/placement/v1/types.tsp:91:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/containerservice/resource-manager/Microsoft.ContainerService/fleet/kubefleet/apis/placement/v1/types.tsp#L91); semantic target `1218`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 33
-
-`specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB` / selected version `2026-07-15`.
-
-- **Raw accounting:** 0 - 7 - 28 - 0 = -35.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 28 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 35 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/32`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Creating`, [models.tsp:154:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB/models.tsp#L154); semantic target `6821`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:63`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `roleDefinitionId`, [client.tsp:532:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB/client.tsp#L532); semantic target `9449`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:660`. This is an exact source witness, not a cross-engine match.
-
-## Project 34
-
-`specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement` / selected version `2026-06-01`.
-
-- **Raw accounting:** 0 - 0 - 8 - 0 = -8.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 8 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 8 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/33`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `extensionProvider`, [client.tsp:97:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement/client.tsp#L97); semantic target `1228`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:38`. This is an exact source witness, not a cross-engine match.
-
-## Project 35
-
-`specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge` / selected version `2023-12-01`.
-
-- **Raw accounting:** 0 - 0 - 159 - 0 = -159.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 159 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 159 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/34`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `deviceName`, [client.tsp:1627:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge/client.tsp#L1627); semantic target `1683`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 36
-
-`specification/databricks/resource-manager/Microsoft.Databricks/Databricks` / selected version `2026-01-01`.
-
-- **Raw accounting:** 60 - 56 - 0 - 0 = 4.
-- **Name/emission residual:** 4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 60 original rule/project/JSON-path groups; 56 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/35`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Serverless`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/databricks/resource-manager/Microsoft.Databricks/Databricks/models.tsp#L22); semantic target `546`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/databricks/resource-manager/Microsoft.Databricks/Databricks/swagger/stable/2026-01-01/openapi.json`, exact JSON path `["definitions", "AutomaticClusterUpdateValue", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 37
-
-`specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory` / selected version `2018-06-01`.
-
-- **Raw accounting:** 455 - 452 - 15 - 0 = -12.
-- **Name/emission residual:** 3; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 15 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 455 original rule/project/JSON-path groups; 457 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/36`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Object`, [models.tsp:71:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/models.tsp#L71); semantic target `2119`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:15`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `factoryName`, [Factory.tsp:59:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/Factory.tsp#L59); semantic target `224`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:492`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory/swagger/stable/2018-06-01/openapi.json`, exact JSON path `["definitions", "ActivityOnInactiveMarkAs", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 38
-
-`specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration` / selected version `2025-09-01-preview`.
-
-- **Raw accounting:** 319 - 332 - 0 - 0 = -13.
-- **Name/emission residual:** -13; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 319 original rule/project/JSON-path groups; 332 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/37`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `user`, [models.tsp:141:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration/models.tsp#L141); semantic target `1692`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:22`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration/swagger/preview/2025-09-01-preview/openapi.json`, exact JSON path `["definitions", "AuthenticationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 39
-
-`specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection` / selected version `2026-08-31-preview`.
-
-- **Raw accounting:** 0 - 0 - 12 - 1 = -13.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 12 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** 1 raw: Swagger truthy-selector false negative
-- **Grouped units:** 0 original rule/project/JSON-path groups; 13 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/38`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `x-ms-authorization-auxiliary`, [BackupVaultResource.tsp:105:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection/BackupVaultResource.tsp#L105); semantic target `191`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:246`. This is an exact source witness, not a cross-engine match.
-- **Source example — Explicit blank source checks:** Operation `find`, [BackupInstanceResource.tsp:291:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection/BackupInstanceResource.tsp#L291); semantic target `759`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:282`. This is an exact source witness, not a cross-engine match.
-
-## Project 40
-
-`specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization` / selected version `2026-09-01-preview`.
-
-- **Raw accounting:** 0 - 7 - 0 - 0 = -7.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 7 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/39`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Monday`, [models.tsp:1319:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization/models.tsp#L1319); semantic target `2217`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 41
-
-`specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub` / selected version `2025-03-01-preview`.
-
-- **Raw accounting:** 0 - 8 - 1 - 0 = -9.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 9 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/40`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:99:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/models.tsp#L99); semantic target `608`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:36`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `parameters`, [routes.tsp:29:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp#L29); semantic target `12`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:35`. This is an exact source witness, not a cross-engine match.
-
-## Project 42
-
-`specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices` / selected version `2026-11-01`.
-
-- **Raw accounting:** 0 - 0 - 29 - 0 = -29.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 29 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 29 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/41`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `certificateName`, [client.tsp:626:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices/client.tsp#L626); semantic target `581`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 43
-
-`specification/domainservices/resource-manager/Microsoft.AAD/DomainServices` / selected version `2026-08-31-preview`.
-
-- **Raw accounting:** 38 - 42 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 38 original rule/project/JSON-path groups; 42 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/42`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Enabled`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/models.tsp#L21); semantic target `328`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:13`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/domainservices/resource-manager/Microsoft.AAD/DomainServices/swagger/preview/2026-08-31-preview/openapi.json`, exact JSON path `["definitions", "ConfigDiagnosticsValidatorResult", "properties", "status", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 44
-
-`specification/education/resource-manager/Microsoft.Education/Education` / selected version `2021-12-01-preview`.
-
-- **Raw accounting:** 16 - 24 - 0 - 0 = -8.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 16 original rule/project/JSON-path groups; 24 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/43`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Student`, [models.tsp:56:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/education/resource-manager/Microsoft.Education/Education/models.tsp#L56); semantic target `413`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/education/resource-manager/Microsoft.Education/Education/swagger/preview/2021-12-01-preview/education.json`, exact JSON path `["definitions", "GrantStatus", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 45
-
-`specification/elastic/resource-manager/Microsoft.Elastic/Elastic` / selected version `2026-03-15-preview`.
-
-- **Raw accounting:** 0 - 0 - 2 - 0 = -2.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 2 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/44`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `monitorName`, [ElasticMonitorResource.tsp:68:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/elastic/resource-manager/Microsoft.Elastic/Elastic/ElasticMonitorResource.tsp#L68); semantic target `87`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:60`. This is an exact source witness, not a cross-engine match.
-
-## Project 46
-
-`specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid` / selected version `2026-06-15-preview`.
-
-- **Raw accounting:** 365 - 329 - 0 - 0 = 36.
-- **Name/emission residual:** 36; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 365 original rule/project/JSON-path groups; 329 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/45`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `PartnerTopic`, [models.tsp:206:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid/models.tsp#L206); semantic target `3505`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid/swagger/preview/2026-06-15-preview/EventGrid.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/{resourceType}/{resourceName}/networkSecurityPerimeterConfigurations", "get", "parameters", 3, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 47
-
-`specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub` / selected version `2026-07-01-preview`.
-
-- **Raw accounting:** 0 - 9 - 0 - 0 = -9.
-- **Name/emission residual:** -9; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 9 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/46`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Unknown`, [client.tsp:607:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub/client.tsp#L607); semantic target `2186`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:169`. This is an exact source witness, not a cross-engine match.
-
-## Project 48
-
-`specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations` / selected version `2021-08-31-preview`.
-
-- **Raw accounting:** 3 - 7 - 7 - 0 = -11.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 7 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 14 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/47`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `SystemAssigned`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/models.tsp#L21); semantic target `311`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:4`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `provider`, [client.tsp:112:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp#L112); semantic target `306`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/swagger/preview/2021-08-31-preview/customlocations.json`, exact JSON path `["definitions", "HostType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 49
-
-`specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor` / selected version `2026-04-01`.
-
-- **Raw accounting:** 216 - 215 - 2 - 0 = -1.
-- **Name/emission residual:** 1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 2 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 216 original rule/project/JSON-path groups; 217 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/48`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Disabled`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/models.tsp#L24); semantic target `835`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `profileName`, [client.tsp:90:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/client.tsp#L90); semantic target `1467`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:354`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/swagger/stable/2026-04-01/openapi.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/NetworkExperimentProfiles/{profileName}/Experiments/{experimentName}/latencyScorecard", "get", "parameters", 7, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 50
-
-`specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments` / selected version `2024-04-05`.
-
-- **Raw accounting:** 0 - 0 - 4 - 0 = -4.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 4 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 4 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/49`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `body`, [client.tsp:365:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments/client.tsp#L365); semantic target `540`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:21`. This is an exact source witness, not a cross-engine match.
-
-## Project 51
-
-`specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight` / selected version `2025-01-15-preview`.
-
-- **Raw accounting:** 58 - 59 - 0 - 0 = -1.
-- **Name/emission residual:** -1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 58 original rule/project/JSON-path groups; 59 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/50`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Monday`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/models.tsp#L21); semantic target `1155`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:13`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/swagger/preview/2025-01-15-preview/openapi.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HDInsight/clusters/{clusterName}/roles/{roleName}/autoscale", "post", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 52
-
-`specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis` / selected version `2025-04-01-preview`.
-
-- **Raw accounting:** 43 - 47 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 43 original rule/project/JSON-path groups; 47 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/51`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Internal`, [models.tsp:273:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis/models.tsp#L273); semantic target `976`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis/swagger/preview/2025-04-01-preview/healthcare-apis.json`, exact JSON path `["definitions", "ActionType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 53
-
-`specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute` / selected version `2026-09-01`.
-
-- **Raw accounting:** 128 - 129 - 0 - 0 = -1.
-- **Name/emission residual:** -1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 128 original rule/project/JSON-path groups; 129 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/52`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Creating`, [models.tsp:36:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute/models.tsp#L36); semantic target `1599`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute/swagger/stable/2026-09-01/openapi.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 54
-
-`specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder` / selected version `2025-10-01`.
-
-- **Raw accounting:** 44 - 46 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 44 original rule/project/JSON-path groups; 46 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/53`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Enabled`, [models.tsp:186:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder/models.tsp#L186); semantic target `350`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder/swagger/stable/2025-10-01/imagebuilder.json`, exact JSON path `["definitions", "ImageTemplatePropertiesErrorHandling", "properties", "onCustomizerError", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 55
-
-`specification/iothub/resource-manager/Microsoft.Devices/IoTHub` / selected version `2026-11-01`.
-
-- **Raw accounting:** 88 - 99 - 11 - 0 = -22.
-- **Name/emission residual:** -11; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 11 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 88 original rule/project/JSON-path groups; 107 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/54`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Invalid`, [models.tsp:149:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/iothub/resource-manager/Microsoft.Devices/IoTHub/models.tsp#L149); semantic target `875`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:2`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `iotHubName`, [client.tsp:399:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/iothub/resource-manager/Microsoft.Devices/IoTHub/client.tsp#L399); semantic target `864`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:0`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/iothub/resource-manager/Microsoft.Devices/IoTHub/swagger/stable/2026-11-01/iothub.json`, exact JSON path `["definitions", "AccessRights", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 56
-
-`specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations` / selected version `2026-11-01-preview`.
-
-- **Raw accounting:** 0 - 3 - 0 - 0 = -3.
-- **Name/emission residual:** -3; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 3 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/55`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `2025-07-01-preview`, [main.tsp:53:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations/main.tsp#L53); semantic target `3036`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:77`. This is an exact source witness, not a cross-engine match.
-
-## Project 57
-
-`specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault` / selected version `2026-10-01-preview`.
-
-- **Raw accounting:** 0 - 6 - 18 - 0 = -24.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 18 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 24 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/56`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `default`, [client.tsp:390:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/client.tsp#L390); semantic target `1697`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:283`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `apiVersion`, [back-compatible.tsp:222:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault/back-compatible.tsp#L222); semantic target `1089`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 58
-
-`specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions` / selected version `2025-03-01`.
-
-- **Raw accounting:** 0 - 0 - 1 - 0 = -1.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/57`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `operationId`, [Extension.tsp:121:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions/Extension.tsp#L121); semantic target `203`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 59
-
-`specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations` / selected version `2025-04-01`.
-
-- **Raw accounting:** 42 - 26 - 1 - 0 = 15.
-- **Name/emission residual:** 16; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 42 original rule/project/JSON-path groups; 27 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/58`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `cluster`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations/models.tsp#L22); semantic target `338`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `operationId`, [FluxConfiguration.tsp:103:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations/FluxConfiguration.tsp#L103); semantic target `300`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:38`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations/swagger/stable/2025-04-01/fluxconfiguration.json`, exact JSON path `["definitions", "CreatedByType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 60
-
-`specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations` / selected version `2026-07-01-preview`.
-
-- **Raw accounting:** 0 - 0 - 1 - 0 = -1.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/59`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `providers`, [routes.tsp:49:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations/routes.tsp#L49); semantic target `51`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 61
-
-`specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes` / selected version `2024-11-01-preview`.
-
-- **Raw accounting:** 6 - 10 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 6 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/60`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Succeeded`, [models.tsp:38:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes/models.tsp#L38); semantic target `253`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes/swagger/preview/2024-11-01-preview/privateLinkScopes.json`, exact JSON path `["definitions", "ProvisioningState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 62
-
-`specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices` / selected version `2026-09-15-preview`.
-
-- **Raw accounting:** 0 - 1 - 5 - 0 = -6.
-- **Name/emission residual:** -1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 5 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 6 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/61`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** Operation `backfill`, [FeaturesetVersion.tsp:149:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/FeaturesetVersion.tsp#L149); semantic target `3569`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1006`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `aiCapabilities`, [Workspace.tsp:116:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices/Workspace.tsp#L116); semantic target `629`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:964`. This is an exact source witness, not a cross-engine match.
-
-## Project 63
-
-`specification/management/resource-manager/Microsoft.Management/ServiceGroups` / selected version `2026-08-01`.
-
-- **Raw accounting:** 5 - 9 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 9 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/62`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `NotStarted`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/management/resource-manager/Microsoft.Management/ServiceGroups/models.tsp#L24); semantic target `155`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/management/resource-manager/Microsoft.Management/ServiceGroups/swagger/stable/2026-08-01/serviceGroups.json`, exact JSON path `["definitions", "ProvisioningState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 64
-
-`specification/manufacturingplatform/Manufacturingplatform.Management` / selected version `2025-03-01`.
-
-- **Raw accounting:** 0 - 1 - 0 - 0 = -1.
-- **Name/emission residual:** -1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/63`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** ModelProperty `name`, [main.tsp:36:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/manufacturingplatform/Manufacturingplatform.Management/main.tsp#L36); semantic target `74`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 65
-
-`specification/maps/resource-manager/Microsoft.Maps/Maps` / selected version `2025-10-01-preview`.
-
-- **Raw accounting:** 9 - 22 - 0 - 0 = -13.
-- **Name/emission residual:** -13; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 9 original rule/project/JSON-path groups; 22 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/64`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `G2`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/maps/resource-manager/Microsoft.Maps/Maps/models.tsp#L22); semantic target `473`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/maps/resource-manager/Microsoft.Maps/Maps/swagger/preview/2025-10-01-preview/maps-management.json`, exact JSON path `["definitions", "KeyType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 66
-
-`specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace` / selected version `2025-01-01`.
-
-- **Raw accounting:** 0 - 0 - 2 - 0 = -2.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 2 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/65`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `payload`, [routes.tsp:44:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace/routes.tsp#L44); semantic target `676`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:96`. This is an exact source witness, not a cross-engine match.
-
-## Project 67
-
-`specification/migrate/resource-manager/Microsoft.Migrate/Waves` / selected version `2026-06-01-preview`.
-
-- **Raw accounting:** 0 - 2 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/66`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `ServerAssessmentV1`, [Common/ArmModels/MigrateProject.tsp:115:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/migrate/resource-manager/Microsoft.Migrate/Waves/Common/ArmModels/MigrateProject.tsp#L115); semantic target `576`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 68
-
-`specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure` / selected version `2024-12-01-preview`.
-
-- **Raw accounting:** 0 - 7 - 11 - 0 = -18.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 11 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/67`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:45:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/models.tsp#L45); semantic target `4471`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:14`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `siteName`, [MasterSite.tsp:39:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure/MasterSite.tsp#L39); semantic target `312`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:32`. This is an exact source witness, not a cross-engine match.
-
-## Project 69
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi` / selected version `2024-10-01-preview`.
-
-- **Raw accounting:** 4 - 11 - 0 - 0 = -7.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 11 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/68`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `NotSpecified`, [../Common/main.tsp:149:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L149); semantic target `310`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi/swagger/preview/2024-10-01-preview/actionGroups.json`, exact JSON path `["definitions", "IncidentManagementService", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 70
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi` / selected version `2023-01-01-preview`.
-
-- **Raw accounting:** 0 - 10 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/69`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `SystemAssigned`, [../Common/main.tsp:38:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L38); semantic target `279`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:102`. This is an exact source witness, not a cross-engine match.
-
-## Project 71
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi` / selected version `2015-04-01`.
-
-- **Raw accounting:** 5 - 15 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/70`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Critical`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi/models.tsp#L23); semantic target `151`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi/swagger/stable/2015-04-01/activityLogs.json`, exact JSON path `["definitions", "EventLevel", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 72
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi` / selected version `2016-03-01`.
-
-- **Raw accounting:** 0 - 10 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/71`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `SystemAssigned`, [../Common/main.tsp:38:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L38); semantic target `166`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-
-## Project 73
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi` / selected version `2025-09-01-preview`.
-
-- **Raw accounting:** 38 - 42 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 38 original rule/project/JSON-path groups; 42 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/72`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Average`, [models.tsp:67:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi/models.tsp#L67); semantic target `267`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi/swagger/preview/2025-09-01-preview/autoScale.json`, exact JSON path `["definitions", "ComparisonOperationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 74
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings` / selected version `2021-05-01-preview`.
-
-- **Raw accounting:** 2 - 16 - 0 - 0 = -14.
-- **Name/emission residual:** -14; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 2 original rule/project/JSON-path groups; 16 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/73`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Metrics`, [models.tsp:50:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings/models.tsp#L50); semantic target `216`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings/swagger/preview/2021-05-01-preview/openapi.json`, exact JSON path `["definitions", "CategoryType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 75
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi` / selected version `2016-03-01`.
-
-- **Raw accounting:** 0 - 10 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/74`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `SystemAssigned`, [../Common/main.tsp:38:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L38); semantic target `239`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:101`. This is an exact source witness, not a cross-engine match.
-
-## Project 76
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi` / selected version `2026-01-01`.
-
-- **Raw accounting:** 25 - 30 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 25 original rule/project/JSON-path groups; 30 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/75`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi/models.tsp#L24); semantic target `289`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi/swagger/stable/2026-01-01/metricAlert.json`, exact JSON path `["definitions", "AggregationTypeEnum", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 77
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi` / selected version `2019-03-01`.
-
-- **Raw accounting:** 5 - 13 - 0 - 0 = -8.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 13 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/76`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Low`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi/models.tsp#L24); semantic target `147`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi/swagger/stable/2019-03-01/metricBaselines.json`, exact JSON path `["paths", "/{resourceUri}/providers/Microsoft.Insights/metricBaselines", "get", "parameters", 9, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 78
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi` / selected version `2024-02-01`.
-
-- **Raw accounting:** 28 - 32 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 28 original rule/project/JSON-path groups; 32 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/77`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Availability`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi/models.tsp#L24); semantic target `286`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi/swagger/stable/2024-02-01/metrics.json`, exact JSON path `["paths", "/{resourceUri}/providers/Microsoft.Insights/metrics", "get", "parameters", 9, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 79
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi` / selected version `2021-10-01`.
-
-- **Raw accounting:** 0 - 6 - 0 - 0 = -6.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 6 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/78`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Warning`, [models.tsp:48:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi/models.tsp#L48); semantic target `305`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:100`. This is an exact source witness, not a cross-engine match.
-
-## Project 80
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi` / selected version `2023-06-01-preview`.
-
-- **Raw accounting:** 12 - 16 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 12 original rule/project/JSON-path groups; 16 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/79`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Succeeded`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi/models.tsp#L21); semantic target `452`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi/swagger/preview/2023-06-01-preview/privateLinkScopes.json`, exact JSON path `["definitions", "AccessMode", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 81
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi` / selected version `2025-01-01-preview`.
-
-- **Raw accounting:** 26 - 35 - 0 - 0 = -9.
-- **Name/emission residual:** -9; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 26 original rule/project/JSON-path groups; 35 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/80`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `0`, [models.tsp:73:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi/models.tsp#L73); semantic target `249`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi/swagger/preview/2025-01-01-preview/scheduledQueryRule.json`, exact JSON path `["definitions", "AlertSeverity", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 82
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi` / selected version `2016-09-01`.
-
-- **Raw accounting:** 0 - 10 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/81`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `SystemAssigned`, [../Common/main.tsp:38:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L38); semantic target `205`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:110`. This is an exact source witness, not a cross-engine match.
-
-## Project 83
-
-`specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups` / selected version `2023-05-01-preview`.
-
-- **Raw accounting:** 3 - 10 - 0 - 0 = -7.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/82`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `NotSpecified`, [../Common/main.tsp:149:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/monitor/resource-manager/Microsoft.Insights/Insights/Common/main.tsp#L149); semantic target `273`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups/swagger/preview/2023-05-01-preview/tenantActionGroups.json`, exact JSON path `["definitions", "Microsoft.Common.ReceiverStatus", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 84
-
-`specification/network/resource-manager/Microsoft.Network/Network/Network` / selected version `2026-03-01`.
-
-- **Raw accounting:** 17221 - 936 - 23 - 27 = 16235.
-- **Name/emission residual:** 16285; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 23 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** 27 raw: Valid blank source check; instance-to-emission attribution Not assessed
-- **Grouped units:** 912 original rule/project/JSON-path groups; 956 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/83`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Standard_Small`, [models.tsp:29:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/network/resource-manager/Microsoft.Network/Network/Network/models.tsp#L29); semantic target `16614`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `providerName`, [NetworkInterface.tsp:25:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/network/resource-manager/Microsoft.Network/Network/Network/NetworkInterface.tsp#L25); semantic target `18062`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1044`. This is an exact source witness, not a cross-engine match.
-- **Source example — Explicit blank source checks:** ModelProperty `name`, [ApplicationGatewayWafDynamicManifestResult.tsp:50:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/network/resource-manager/Microsoft.Network/Network/Network/ApplicationGatewayWafDynamicManifestResult.tsp#L50); semantic target `535`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:217`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/network/resource-manager/Microsoft.Network/Network/Network/swagger/stable/2026-03-01/applicationGateway.json`, exact JSON path `["definitions", "Access", "x-ms-enum", "values", 0, "description"]`; 19 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 85
-
-`specification/network/resource-manager/Microsoft.Network/Network/Vmss` / selected version `2018-10-01`.
-
-- **Raw accounting:** 116 - 116 - 21 - 0 = -21.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 21 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 116 original rule/project/JSON-path groups; 137 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/84`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Tcp`, [../Common/main.tsp:2538:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/network/resource-manager/Microsoft.Network/Network/Common/main.tsp#L2538); semantic target `435`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:16`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `virtualMachineScaleSetName`, [NetworkInterface.tsp:42:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/network/resource-manager/Microsoft.Network/Network/Vmss/NetworkInterface.tsp#L42); semantic target `13`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/network/resource-manager/Microsoft.Network/Network/Vmss/swagger/stable/2018-10-01/vmssNetwork.json`, exact JSON path `["definitions", "DdosSettingsProtectionMode", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 86
-
-`specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector` / selected version `2022-11-01`.
-
-- **Raw accounting:** 8 - 15 - 0 - 0 = -7.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 8 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/85`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Succeeded`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector/models.tsp#L22); semantic target `237`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector/swagger/stable/2022-11-01/AzureTrafficCollector.json`, exact JSON path `["definitions", "DestinationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 87
-
-`specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights` / selected version `2026-03-01`.
-
-- **Raw accounting:** 132 - 123 - 0 - 0 = 9.
-- **Name/emission residual:** 9; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 132 original rule/project/JSON-path groups; 123 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/86`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Free`, [models.tsp:25:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/models.tsp#L25); semantic target `1700`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/swagger/stable/2026-03-01/openapi.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/linkedStorageAccounts/{dataSourceType}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 88
-
-`specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw` / selected version `2026-09-25-preview`.
-
-- **Raw accounting:** 7 - 7 - 37 - 0 = -37.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 37 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 7 original rule/project/JSON-path groups; 44 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/87`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** ModelProperty `title`, [models.tsp:1156:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/models.tsp#L1156); semantic target `2031`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:49`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `skip`, [GlobalRulestackResource.tsp:130:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/GlobalRulestackResource.tsp#L130); semantic target `152`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:123`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/swagger/preview/2026-09-25-preview/PaloAltoNetworks.Cloudngfw.json`, exact JSON path `["definitions", "AppSeenInfo", "properties", "title", "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 89
-
-`specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi` / selected version `2024-10-01`.
-
-- **Raw accounting:** 38 - 9 - 0 - 0 = 29.
-- **Name/emission residual:** 29; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 38 original rule/project/JSON-path groups; 9 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/88`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:63:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/models.tsp#L63); semantic target `1243`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi/swagger/stable/2024-10-01/openapi.json`, exact JSON path `["paths", "/{resourceId}/providers/Microsoft.PolicyInsights/componentPolicyStates/{componentPolicyStatesResource}/queryResults", "post", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 90
-
-`specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi` / selected version `2018-07-01-preview`.
-
-- **Raw accounting:** 4 - 1 - 0 - 0 = 3.
-- **Name/emission residual:** 3; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/89`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `default`, [models.tsp:20:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi/models.tsp#L20); semantic target `168`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi/swagger/preview/2018-07-01-preview/policyTrackedResources.json`, exact JSON path `["paths", "/{resourceId}/providers/Microsoft.PolicyInsights/policyTrackedResources/{policyTrackedResourcesResource}/queryResults", "post", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 91
-
-`specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform` / selected version `2020-10-30-preview`.
-
-- **Raw accounting:** 14 - 22 - 0 - 0 = -8.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 14 original rule/project/JSON-path groups; 22 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/90`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Enabled`, [models.tsp:82:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform/models.tsp#L82); semantic target `382`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:5`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform/swagger/preview/2020-10-30-preview/openapi.json`, exact JSON path `["definitions", "EnterprisePolicyKind", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 92
-
-`specification/purview/resource-manager/Microsoft.Purview/Purview` / selected version `2024-04-01-preview`.
-
-- **Raw accounting:** 92 - 77 - 0 - 0 = 15.
-- **Name/emission residual:** 15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 92 original rule/project/JSON-path groups; 77 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/91`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Unknown`, [models.tsp:39:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/purview/resource-manager/Microsoft.Purview/Purview/models.tsp#L39); semantic target `558`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/purview/resource-manager/Microsoft.Purview/Purview/swagger/preview/2024-04-01-preview/purview.json`, exact JSON path `["paths", "/providers/Microsoft.Purview/getDefaultAccount", "get", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 93
-
-`specification/quota/resource-manager/Microsoft.Quota/Quota` / selected version `2026-09-01-preview`.
-
-- **Raw accounting:** 2 - 1 - 17 - 0 = -16.
-- **Name/emission residual:** 1; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 17 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 2 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/92`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** ModelProperty `properties`, [models.tsp:213:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/quota/resource-manager/Microsoft.Quota/Quota/models.tsp#L213); semantic target `62`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:48`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `extensionProvider`, [client.tsp:246:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/quota/resource-manager/Microsoft.Quota/Quota/client.tsp#L246); semantic target `900`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/quota/resource-manager/Microsoft.Quota/Quota/swagger/preview/2026-09-01-preview/openapi.json`, exact JSON path `["definitions", "GroupQuotasEntity", "properties", "properties", "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 94
-
-`specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices` / selected version `2026-11-01`.
-
-- **Raw accounting:** 0 - 0 - 4 - 0 = -4.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 4 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 4 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/93`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `operationId`, [Vault.tsp:123:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices/Vault.tsp#L123); semantic target `15`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:132`. This is an exact source witness, not a cross-engine match.
-
-## Project 95
-
-`specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup` / selected version `2026-11-01`.
-
-- **Raw accounting:** 0 - 6 - 207 - 3 = -216.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 207 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** 3 raw: Swagger truthy-selector false negative
-- **Grouped units:** 0 original rule/project/JSON-path groups; 213 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/94`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** ModelProperty `backupStorageConfigName`, [BackupResourceConfigResource.tsp:117:9](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup/BackupResourceConfigResource.tsp#L117); semantic target `3607`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:669`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `vaultName`, [client.tsp:667:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup/client.tsp#L667); semantic target `2382`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-- **Source example — Explicit blank source checks:** Model `BackupResourceEncryptionConfigExtendedResource`, [BackupResourceEncryptionConfigExtendedResource.tsp:17:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup/BackupResourceEncryptionConfigExtendedResource.tsp#L17); semantic target `303`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:101`. This is an exact source witness, not a cross-engine match.
-
-## Project 96
-
-`specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication` / selected version `2026-05-01`.
-
-- **Raw accounting:** 0 - 2 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/95`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `VMWare`, [models.tsp:808:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication/models.tsp#L808); semantic target `1111`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-
-## Project 97
-
-`specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery` / selected version `2026-11-01`.
-
-- **Raw accounting:** 229 - 221 - 0 - 0 = 8.
-- **Name/emission residual:** 8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 229 original rule/project/JSON-path groups; 221 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/96`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Allowed`, [models.tsp:30:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery/models.tsp#L30); semantic target `3877`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:13`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery/swagger/stable/2026-11-01/service.json`, exact JSON path `["definitions", "A2AContainerMappingInput", "properties", "automationAccountAuthenticationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 98
-
-`specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters` / selected version `2025-07-25`.
-
-- **Raw accounting:** 17 - 21 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 17 original rule/project/JSON-path groups; 21 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/97`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `AdminUpdating`, [models.tsp:49:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters/models.tsp#L49); semantic target `284`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters/swagger/stable/2025-07-25/redhatopenshift.json`, exact JSON path `["definitions", "EncryptionAtHost", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 99
-
-`specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise` / selected version `2026-10-01-preview`.
-
-- **Raw accounting:** 53 - 58 - 0 - 0 = -5.
-- **Name/emission residual:** -5; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 53 original rule/project/JSON-path groups; 58 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/98`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Enabled`, [models.tsp:375:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise/models.tsp#L375); semantic target `832`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise/swagger/preview/2026-10-01-preview/redisenterprise.json`, exact JSON path `["definitions", "AccessKeyType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 100
-
-`specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations` / selected version `2022-11-01`.
-
-- **Raw accounting:** 138 - 185 - 0 - 0 = -47.
-- **Name/emission residual:** -47; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 138 original rule/project/JSON-path groups; 185 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/99`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `NotSpecified`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations/models.tsp#L22); semantic target `669`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:104`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations/swagger/stable/2022-11-01/reservations.json`, exact JSON path `["definitions", "AppliedScopeType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 101
-
-`specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi` / selected version `2024-04-01`.
-
-- **Raw accounting:** 1 - 5 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 1 original rule/project/JSON-path groups; 5 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/100`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `basic`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi/models.tsp#L21); semantic target `222`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi/swagger/stable/2024-04-01/graphquery.json`, exact JSON path `["definitions", "ResultKind", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 102
-
-`specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges` / selected version `2020-09-01-preview`.
-
-- **Raw accounting:** 8 - 10 - 0 - 0 = -2.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 8 original rule/project/JSON-path groups; 10 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/101`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Create`, [models.tsp:21:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges/models.tsp#L21); semantic target `144`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges/swagger/preview/2020-09-01-preview/resourcechanges.json`, exact JSON path `["definitions", "ChangeCategory", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 103
-
-`specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi` / selected version `2024-04-01`.
-
-- **Raw accounting:** 10 - 16 - 0 - 0 = -6.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 10 original rule/project/JSON-path groups; 16 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/102`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `table`, [../common/main.tsp:72:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/common/main.tsp#L72); semantic target `139`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi/swagger/stable/2024-04-01/resourcegraph.json`, exact JSON path `["definitions", "FacetRequestOptions", "properties", "sortOrder", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 104
-
-`specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth` / selected version `2026-07-01`.
-
-- **Raw accounting:** 41 - 48 - 0 - 1 = -8.
-- **Name/emission residual:** -7; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** 1 raw: Source-only ResourceHealth augmentation
-- **Grouped units:** 41 original rule/project/JSON-path groups; 49 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/103`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Available`, [models.tsp:25:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth/models.tsp#L25); semantic target `407`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Explicit blank source checks:** ModelProperty `name`, [models.tsp:1489:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth/models.tsp#L1489); semantic target `50`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:56`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth/swagger/stable/2026-07-01/ResourceHealth.json`, exact JSON path `["paths", "/providers/Microsoft.ResourceHealth/emergingIssues/{issueName}", "get", "parameters", 1, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 105
-
-`specification/resources/resource-manager/Microsoft.Authorization/policy` / selected version `2026-07-01`.
-
-- **Raw accounting:** 0 - 4 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 4 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/104`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `User`, [models.tsp:134:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resources/resource-manager/Microsoft.Authorization/policy/models.tsp#L134); semantic target `1317`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:13`. This is an exact source witness, not a cross-engine match.
-
-## Project 106
-
-`specification/resources/resource-manager/Microsoft.Resources/databoundaries` / selected version `2024-08-01`.
-
-- **Raw accounting:** 13 - 19 - 0 - 0 = -6.
-- **Name/emission residual:** -6; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 13 original rule/project/JSON-path groups; 19 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/105`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `NotDefined`, [models.tsp:65:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resources/resource-manager/Microsoft.Resources/databoundaries/models.tsp#L65); semantic target `80`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resources/resource-manager/Microsoft.Resources/databoundaries/swagger/stable/2024-08-01/dataBoundaries.json`, exact JSON path `["paths", "/{scope}/providers/Microsoft.Resources/dataBoundaries/{default}", "get", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 107
-
-`specification/resources/resource-manager/Microsoft.Resources/resources` / selected version `2025-04-01`.
-
-- **Raw accounting:** 11 - 11 - 6 - 0 = -6.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 6 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 11 original rule/project/JSON-path groups; 13 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/106`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `SystemAssigned`, [models.tsp:202:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resources/resource-manager/Microsoft.Resources/resources/models.tsp#L202); semantic target `620`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `resourceId`, [GenericResource.tsp:80:42](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resources/resource-manager/Microsoft.Resources/resources/GenericResource.tsp#L80); semantic target `266`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:56`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resources/resource-manager/Microsoft.Resources/resources/swagger/stable/2025-04-01/resources.json`, exact JSON path `["definitions", "ExportTemplateOutputFormat", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 108
-
-`specification/resources/resource-manager/Microsoft.Resources/subscriptions` / selected version `2022-12-01`.
-
-- **Raw accounting:** 20 - 24 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 20 original rule/project/JSON-path groups; 24 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/107`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Region`, [models.tsp:112:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/resources/resource-manager/Microsoft.Resources/subscriptions/models.tsp#L112); semantic target `115`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/resources/resource-manager/Microsoft.Resources/subscriptions/swagger/stable/2022-12-01/subscriptions.json`, exact JSON path `["definitions", "LocationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 109
-
-`specification/search/resource-manager/Microsoft.Search/Search` / selected version `2026-11-01`.
-
-- **Raw accounting:** 0 - 0 - 31 - 0 = -31.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 31 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 31 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/108`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `params`, [client.tsp:181:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/search/resource-manager/Microsoft.Search/Search/client.tsp#L181); semantic target `1016`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:131`. This is an exact source witness, not a cross-engine match.
-
-## Project 110
-
-`specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI` / selected version `2022-01-01`.
-
-- **Raw accounting:** 16 - 31 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 16 original rule/project/JSON-path groups; 31 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/109`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Informational`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI/models.tsp#L24); semantic target `359`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI/swagger/stable/2022-01-01/alerts.json`, exact JSON path `["definitions", "AlertSeverity", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 111
-
-`specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI` / selected version `2019-01-01-preview`.
-
-- **Raw accounting:** 3 - 18 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/110`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `Enabled`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI/models.tsp#L23); semantic target `190`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI/swagger/preview/2019-01-01-preview/alertsSuppressionRules.json`, exact JSON path `["definitions", "RuleState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 112
-
-`specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI` / selected version `2023-11-15`.
-
-- **Raw accounting:** 1 - 15 - 0 - 0 = -14.
-- **Name/emission residual:** -14; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 1 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/111`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `InProgress`, [../Common/main.tsp:208:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L208); semantic target `232`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI/swagger/stable/2023-11-15/apiCollections.json`, exact JSON path `["definitions", "Common.ProvisioningState", "x-ms-enum", "values", 6, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 113
-
-`specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI` / selected version `2022-07-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/112`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `240`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 114
-
-`specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI` / selected version `2025-05-04`.
-
-- **Raw accounting:** 150 - 159 - 0 - 0 = -9.
-- **Name/emission residual:** -9; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 150 original rule/project/JSON-path groups; 159 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/113`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Reconnaissance`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI/models.tsp#L24); semantic target `299`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:105`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI/swagger/stable/2025-05-04/security-Assessment.json`, exact JSON path `["definitions", "Categories", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 115
-
-`specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI` / selected version `2019-01-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/114`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `153`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-
-## Project 116
-
-`specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI` / selected version `2023-12-01-preview`.
-
-- **Raw accounting:** 23 - 34 - 0 - 0 = -11.
-- **Name/emission residual:** -11; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 23 original rule/project/JSON-path groups; 34 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/115`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Assessments`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI/models.tsp#L24); semantic target `304`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI/swagger/preview/2023-12-01-preview/security-Automations.json`, exact JSON path `["definitions", "Common.ActionType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 117
-
-`specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI` / selected version `2026-07-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/116`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `171`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 118
-
-`specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI` / selected version `2017-08-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/117`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `165`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-
-## Project 119
-
-`specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI` / selected version `2026-08-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/118`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `187`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 120
-
-`specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI` / selected version `2026-03-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/119`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `263`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-
-## Project 121
-
-`specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI` / selected version `2022-01-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/120`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `351`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:100`. This is an exact source witness, not a cross-engine match.
-
-## Project 122
-
-`specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI` / selected version `2023-05-01-preview`.
-
-- **Raw accounting:** 5 - 18 - 0 - 0 = -13.
-- **Name/emission residual:** -13; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 5 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/121`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `183`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI/swagger/preview/2023-05-01-preview/healthReports.json`, exact JSON path `["definitions", "Common.Source", "x-ms-enum", "values", 3, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 123
-
-`specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI` / selected version `2019-08-01`.
-
-- **Raw accounting:** 11 - 26 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 11 original rule/project/JSON-path groups; 26 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/122`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Informational`, [models.tsp:43:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI/models.tsp#L43); semantic target `478`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI/swagger/stable/2019-08-01/security-IoTSecurity.json`, exact JSON path `["definitions", "AdditionalWorkspaceDataType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 124
-
-`specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI` / selected version `2017-08-01-preview`.
-
-- **Raw accounting:** 9 - 22 - 0 - 0 = -13.
-- **Name/emission residual:** -13; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 9 original rule/project/JSON-path groups; 22 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/123`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `None`, [models.tsp:55:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI/models.tsp#L55); semantic target `316`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI/swagger/preview/2017-08-01-preview/security-LegacySettings.json`, exact JSON path `["paths", "/{scope}/providers/Microsoft.Security/informationProtectionPolicies/{informationProtectionPolicyName}", "get", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 125
-
-`specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI` / selected version `2015-06-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/124`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `175`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:99`. This is an exact source witness, not a cross-engine match.
-
-## Project 126
-
-`specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI` / selected version `2021-10-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/125`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `176`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:103`. This is an exact source witness, not a cross-engine match.
-
-## Project 127
-
-`specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI` / selected version `2025-10-01-preview`.
-
-- **Raw accounting:** 0 - 18 - 0 - 0 = -18.
-- **Name/emission residual:** -18; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/126`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `user`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI/models.tsp#L23); semantic target `156`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 128
-
-`specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI` / selected version `2026-07-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/127`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `198`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 129
-
-`specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI` / selected version `2026-01-01`.
-
-- **Raw accounting:** 3 - 17 - 0 - 0 = -14.
-- **Name/emission residual:** -14; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 17 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/128`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `InProgress`, [../Common/main.tsp:208:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L208); semantic target `362`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI/swagger/stable/2026-01-01/privateLinks.json`, exact JSON path `["definitions", "Common.ProvisioningState", "x-ms-enum", "values", 6, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 130
-
-`specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI` / selected version `2019-01-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/129`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `323`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:103`. This is an exact source witness, not a cross-engine match.
-
-## Project 131
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI` / selected version `2020-01-01`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/130`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `247`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:103`. This is an exact source witness, not a cross-engine match.
-
-## Project 132
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI` / selected version `2026-08-01-preview`.
-
-- **Raw accounting:** 42 - 57 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 42 original rule/project/JSON-path groups; 57 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/131`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Azure`, [models.tsp:32:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI/models.tsp#L32); semantic target `255`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI/swagger/preview/2026-08-01-preview/securityConnectors.json`, exact JSON path `["definitions", "AuthenticationType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 133
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI` / selected version `2025-11-01-preview`.
-
-- **Raw accounting:** 37 - 54 - 63 - 0 = -80.
-- **Name/emission residual:** -17; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 63 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 37 original rule/project/JSON-path groups; 76 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/132`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Succeeded`, [models.tsp:32:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI/models.tsp#L32); semantic target `808`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `devop`, [AzureDevOpsOrg.tsp:52:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI/AzureDevOpsOrg.tsp#L52); semantic target `847`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:137`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI/swagger/preview/2025-11-01-preview/securityConnectorsDevOps.json`, exact JSON path `["definitions", "ActionableRemediationState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 134
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI` / selected version `2023-01-01-preview`.
-
-- **Raw accounting:** 0 - 15 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 15 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/133`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Aws`, [../Common/main.tsp:297:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L297); semantic target `193`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-
-## Project 135
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI` / selected version `2020-01-01`.
-
-- **Raw accounting:** 25 - 39 - 0 - 0 = -14.
-- **Name/emission residual:** -14; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 25 original rule/project/JSON-path groups; 39 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/134`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Internal`, [models.tsp:27:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI/models.tsp#L27); semantic target `598`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:99`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI/swagger/stable/2020-01-01/security-SecuritySolutions.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Security/locations/{ascLocation}/allowedConnections/{connectionType}", "get", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 136
-
-`specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI` / selected version `2024-08-01`.
-
-- **Raw accounting:** 26 - 41 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 26 original rule/project/JSON-path groups; 41 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/135`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Custom`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI/models.tsp#L24); semantic target `331`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI/swagger/stable/2024-08-01/security-SecurityStandards.json`, exact JSON path `["definitions", "CustomRecommendationProperties", "properties", "severity", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 137
-
-`specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI` / selected version `2023-02-15-preview`.
-
-- **Raw accounting:** 4 - 19 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 19 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/136`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Ok`, [models.tsp:25:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI/models.tsp#L25); semantic target `168`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI/swagger/preview/2023-02-15-preview/sensitivitySettings.json`, exact JSON path `["definitions", "MipIntegrationStatus", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 138
-
-`specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI` / selected version `2023-05-01`.
-
-- **Raw accounting:** 4 - 2 - 0 - 0 = 2.
-- **Name/emission residual:** 2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 2 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/137`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `AzureServersSetting`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI/models.tsp#L22); semantic target `185`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI/swagger/stable/2023-05-01/ServerVulnerabilityAssessmentsSettings.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/providers/Microsoft.Security/serverVulnerabilityAssessmentsSettings/{settingKind}", "get", "parameters", 2, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 139
-
-`specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI` / selected version `2022-05-01`.
-
-- **Raw accounting:** 3 - 18 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 3 original rule/project/JSON-path groups; 18 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/138`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `DataExportSettings`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI/models.tsp#L24); semantic target `169`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI/swagger/stable/2022-05-01/settings.json`, exact JSON path `["definitions", "SettingKind", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 140
-
-`specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI` / selected version `2026-04-01-preview`.
-
-- **Raw accounting:** 12 - 27 - 11 - 0 = -26.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 11 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 12 original rule/project/JSON-path groups; 38 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/139`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Enabled`, [models.tsp:181:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/models.tsp#L181); semantic target `394`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `resourceId`, [SqlVulnerabilityAssessmentSettings.tsp:37:5](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/SqlVulnerabilityAssessmentSettings.tsp#L37); semantic target `144`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:114`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI/swagger/preview/2026-04-01-preview/security-SqlVulnerabilityAssessments.json`, exact JSON path `["definitions", "RuleType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 141
-
-`specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI` / selected version `2021-08-01-preview`.
-
-- **Raw accounting:** 2 - 17 - 0 - 0 = -15.
-- **Name/emission residual:** -15; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 2 original rule/project/JSON-path groups; 17 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/140`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `AWS`, [models.tsp:23:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI/models.tsp#L23); semantic target `295`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI/swagger/preview/2021-08-01-preview/security-Standards.json`, exact JSON path `["definitions", "StandardSupportedClouds", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 142
-
-`specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI` / selected version `2019-01-01-preview`.
-
-- **Raw accounting:** 10 - 19 - 0 - 0 = -9.
-- **Name/emission residual:** -9; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 10 original rule/project/JSON-path groups; 19 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/141`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Low`, [../Common/main.tsp:339:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/Common/main.tsp#L339); semantic target `186`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:97`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI/swagger/preview/2019-01-01-preview/subAssessments.json`, exact JSON path `["definitions", "AssessedResourceType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 143
-
-`specification/security/resource-manager/Microsoft.Security/Security/TasksAPI` / selected version `2015-06-01-preview`.
-
-- **Raw accounting:** 10 - 20 - 0 - 0 = -10.
-- **Name/emission residual:** -10; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 10 original rule/project/JSON-path groups; 20 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/142`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Activate`, [models.tsp:22:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/security/resource-manager/Microsoft.Security/Security/TasksAPI/models.tsp#L22); semantic target `239`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:98`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/security/resource-manager/Microsoft.Security/Security/TasksAPI/swagger/preview/2015-06-01-preview/tasks.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/providers/Microsoft.Security/locations/{ascLocation}/tasks/{taskName}/{taskUpdateActionType}", "post", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 144
-
-`specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights` / selected version `2025-10-01-preview`.
-
-- **Raw accounting:** 333 - 305 - 0 - 0 = 28.
-- **Name/emission residual:** 28; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 333 original rule/project/JSON-path groups; 304 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/143`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Scheduled`, [models.tsp:24:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/models.tsp#L24); semantic target `3967`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights/swagger/preview/2025-10-01-preview/openapi.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/providers/Microsoft.SecurityInsights/enrichment/{enrichmentType}/listGeodataByIp", "post", "parameters", 4, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 145
-
-`specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole` / selected version `2024-07-01`.
-
-- **Raw accounting:** 4 - 8 - 0 - 0 = -4.
-- **Name/emission residual:** -4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 4 original rule/project/JSON-path groups; 8 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/144`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** EnumMember `enabled`, [models.tsp:49:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole/models.tsp#L49); semantic target `204`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:28`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole/swagger/stable/2024-07-01/openapi.json`, exact JSON path `["definitions", "SerialPortConnectionState", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 146
-
-`specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker` / selected version `2024-07-01-preview`.
-
-- **Raw accounting:** 0 - 0 - 28 - 0 = -28.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 28 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 28 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/145`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `subscriptionId`, [client.tsp:198:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker/client.tsp#L198); semantic target `475`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 147
-
-`specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService` / selected version `2025-01-01-preview`.
-
-- **Raw accounting:** 0 - 0 - 32 - 0 = -32.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 32 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 32 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/146`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `apiVersion`, [client.tsp:39:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService/client.tsp#L39); semantic target `814`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:173`. This is an exact source witness, not a cross-engine match.
-
-## Project 148
-
-`specification/solutions/resource-manager/Microsoft.Solutions/Solutions` / selected version `2023-12-01-preview`.
-
-- **Raw accounting:** 58 - 66 - 0 - 0 = -8.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 58 original rule/project/JSON-path groups; 66 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/147`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `NotSpecified`, [models.tsp:57:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/solutions/resource-manager/Microsoft.Solutions/Solutions/models.tsp#L57); semantic target `580`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/solutions/resource-manager/Microsoft.Solutions/Solutions/swagger/preview/2023-12-01-preview/managedapplications.json`, exact JSON path `["definitions", "ApplicationArtifactName", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 149
-
-`specification/sql/resource-manager/Microsoft.Sql/SQL` / selected version `2026-08-01-preview`.
-
-- **Raw accounting:** 65199 - 613 - 32 - 0 = 64554.
-- **Name/emission residual:** 64586; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 32 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 849 original rule/project/JSON-path groups; 634 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/148`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `user`, [models.tsp:2738:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/sql/resource-manager/Microsoft.Sql/SQL/models.tsp#L2738); semantic target `11954`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `$skipToken`, [Database.tsp:176:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/sql/resource-manager/Microsoft.Sql/SQL/Database.tsp#L176); semantic target `562`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:747`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/sql/resource-manager/Microsoft.Sql/SQL/swagger/preview/2026-08-01-preview/backupShortTermRetentionPolicies.json`, exact JSON path `["paths", "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Sql/servers/{serverName}/databases/{databaseName}/backupShortTermRetentionPolicies/{policyName}", "get", "parameters", 5, "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 150
-
-`specification/storage/resource-manager/Microsoft.Storage/Storage` / selected version `2026-09-01`.
-
-- **Raw accounting:** 0 - 2 - 11 - 0 = -13.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 11 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 12 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/149`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Default`, [client.tsp:308:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/storage/resource-manager/Microsoft.Storage/Storage/client.tsp#L308); semantic target `4848`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:564`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `deletedAccountName`, [client.tsp:513:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/storage/resource-manager/Microsoft.Storage/Storage/client.tsp#L513); semantic target `3197`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:0`. This is an exact source witness, not a cross-engine match.
-
-## Project 151
-
-`specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions` / selected version `2026-03-01`.
-
-- **Raw accounting:** 0 - 0 - 1 - 0 = -1.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 1 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/150`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `location`, [routes.tsp:34:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions/routes.tsp#L34); semantic target `209`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:42`. This is an exact source witness, not a cross-engine match.
-
-## Project 152
-
-`specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache` / selected version `2026-08-01`.
-
-- **Raw accounting:** 159 - 155 - 0 - 0 = 4.
-- **Name/emission residual:** 4; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 159 original rule/project/JSON-path groups; 155 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/151`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `NotSpecified`, [models.tsp:806:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/models.tsp#L806); semantic target `1474`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache/swagger/stable/2026-08-01/openapi.json`, exact JSON path `["definitions", "AmlFilesystemHealthStateType", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 153
-
-`specification/subscription/resource-manager/Microsoft.Subscription/Subscription` / selected version `2025-11-01-preview`.
-
-- **Raw accounting:** 11 - 19 - 0 - 0 = -8.
-- **Name/emission residual:** -8; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 0 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 11 original rule/project/JSON-path groups; 19 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/152`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `Accepted`, [models.tsp:113:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/models.tsp#L113); semantic target `325`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:12`. This is an exact source witness, not a cross-engine match.
-- **Swagger example:** retained `projects/specification/subscription/resource-manager/Microsoft.Subscription/Subscription/swagger/preview/2025-11-01-preview/subscriptions.json`, exact JSON path `["definitions", "AcceptOwnership", "x-ms-enum", "values", 0, "description"]`; 1 raw observations in this location group. The source-document attribution fields remain explicit in the ledger.
-
-## Project 154
-
-`specification/web/resource-manager/Microsoft.Web/AppService` / selected version `2026-09-01`.
-
-- **Raw accounting:** 0 - 2 - 441 - 0 = -443.
-- **Name/emission residual:** -2; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 441 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 428 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/153`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Uninformative name / emitted-identity residual:** UnionVariant `ClientSecretPost`, [client.tsp:5861:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/web/resource-manager/Microsoft.Web/AppService/client.tsp#L5861); semantic target `16845`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1402`. This is an exact source witness, not a cross-engine match.
-- **Source example — Additional missing-parameter source check:** ModelProperty `diagnosticsName`, [AppServiceEnvironmentResource.tsp:199:7](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/web/resource-manager/Microsoft.Web/AppService/AppServiceEnvironmentResource.tsp#L199); semantic target `633`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:448`. This is an exact source witness, not a cross-engine match.
-
-## Project 155
-
-`specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService` / selected version `2025-12-01-preview`.
-
-- **Raw accounting:** 0 - 0 - 21 - 0 = -21.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 21 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 21 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/154`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `hubName`, [client.tsp:275:3](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService/client.tsp#L275); semantic target `960`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:1`. This is an exact source witness, not a cross-engine match.
-
-## Project 156
-
-`specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance` / selected version `2024-09-01`.
-
-- **Raw accounting:** 0 - 0 - 8 - 0 = -8.
-- **Name/emission residual:** 0; attribution remains Not assessed. Original independently valid Swagger targets and actual uninformative source checks are retained, not paired by common names, text or totals.
-- **Parameter cause:** 8 additional default events have actual receiving/sourceProperty/template/operation owners; selected-operation joins do not prove emitted-parameter identity.
-- **Blank causes:** No blank contribution
-- **Grouped units:** 0 original rule/project/JSON-path groups; 1 TypeSpec source/check-location groups. These do not collapse distinct semantic receiving instances in the raw inventory.
-- **Exact complete targets:** [ledger](documentation-cause-ledger.json), JSON pointer `/rows/155`; source indices resolve through `/sourceTargets`, Swagger keys through `/swaggerTargetsByProject`.
-- **Source example — Additional missing-parameter source check:** ModelProperty `body`, [custom.tsp:39:13](https://github.com/Azure/azure-rest-api-specs/blob/6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc/specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance/custom.tsp#L39); semantic target `807`, event `@azure-tools/typespec-azure-core/documentation-required:family-c-event:18`. This is an exact source witness, not a cross-engine match.
-
-## Member and overall reconciliation
-
-Member slices have the same source targets and check families. Parameter member combines default parameter events with only the actual parameter-owned blank instances; it does not add all instances at those blank locations. Name member retains `S-U` as an unassessed emitted-identity residual. Blank member retains each known/pending blank disposition. Each member signed row links to its exact cause component.
-
-All main raw differences reconcile to `78,708 = 81,077 - 2,369`, with 334 equal projects. This bounded causal ledger does not certify remaining name/emission or blank-instance correspondence, approve policy, or require another corpus.
+# Documentation signed causal and member accounting
+
+## Count basis
+
+All 490 projects, including positive equal-count projects, are retained. 156 main projects have nonzero raw differences. Exact common overlap is 7840 original groups with 7200 source/check endpoints. Raw source instances and emitted reference multiplicity remain distinct. [Full JSON ledger](documentation-cause-ledger.json) retains every original target and source case index.
+
+## Complete project reconciliation
+
+For each project, `S` is Swagger scoped raw diagnostics and `T` is TypeSpec scoped raw diagnostics. Signed difference is `S-T`; absolute difference is `abs(S-T)`. Relative difference is `(S-T)/S`, shown below as a percentage. Its denominator is **Swagger scoped raw diagnostics in the same project/member**, not source groups, matches or TypeSpec counts. Positive values mean Swagger is higher; negative values mean TypeSpec is higher.
+
+When `S=0`, relative difference is **Not applicable**, whether both engines report zero or TypeSpec reports a positive count. The JSON retains those two zero-denominator cases separately with measured operands and absolute counts. No project is dropped, no undefined percentage is replaced with 0%/100%, and no project percentages or incompatible raw/grouped units are averaged.
+
+| Project                                                                                                                      | Swagger raw | TypeSpec scoped raw | Difference | Absolute difference | Relative difference (%) | Matched original groups | Matched source groups |
+| ---------------------------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: | ------------------: | ----------------------: | ----------------------: | --------------------: |
+| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |           0 |                   6 |         -6 |                   6 |          Not applicable |                       0 |                     0 |
+| `specification/agricultureplatform/AgriculturePlatform.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/aiinfraoptimization/resource-manager/Microsoft.AIInfraOptimization/AIInfraOptimization`                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules`                            |          31 |                  31 |          0 |                   0 |                0.000000 |                      31 |                    31 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |           0 |                  40 |        -40 |                  40 |          Not applicable |                       0 |                     0 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |         200 |                  85 |        115 |                 115 |               57.500000 |                     200 |                    76 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |          28 |                  30 |         -2 |                   2 |               -7.142857 |                      28 |                    28 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |           0 |                   4 |         -4 |                   4 |          Not applicable |                       0 |                     0 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts`                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/anyscale/resource-manager/Anyscale.Platform/platform`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/AIGateway`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |           0 |                   5 |         -5 |                   5 |          Not applicable |                       0 |                     0 |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |         192 |                 255 |        -63 |                  63 |              -32.812500 |                     192 |                   192 |
+| `specification/app/resource-manager/Microsoft.App/SreAgent`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/appcomplianceautomation/resource-manager/Microsoft.AppComplianceAutomation/AppComplianceAutomation`           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration`                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |          21 |                  13 |          8 |                   8 |               38.095238 |                      21 |                    13 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |           4 |                   6 |         -2 |                   2 |              -50.000000 |                       4 |                     1 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |           9 |                  14 |         -5 |                   5 |              -55.555556 |                       9 |                     9 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |           5 |                   9 |         -4 |                   4 |              -80.000000 |                       5 |                     5 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |          12 |                  10 |          2 |                   2 |               16.666667 |                      12 |                    10 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |           0 |                   5 |         -5 |                   5 |          Not applicable |                       0 |                     0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestLocation`                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |           6 |                   8 |         -2 |                   2 |              -33.333333 |                       6 |                     3 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkBookOperations`               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi`                     |          10 |                  10 |          0 |                   0 |                0.000000 |                      10 |                     6 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |           0 |                   4 |         -4 |                   4 |          Not applicable |                       0 |                     0 |
+| `specification/applink/AppLink.Management`                                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/attestation/resource-manager/Microsoft.Attestation/Attestation`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview`                            |          73 |                  73 |          0 |                   0 |                0.000000 |                      73 |                    73 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |           0 |                   5 |         -5 |                   5 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization`                           |          74 |                  74 |          0 |                   0 |                0.000000 |                      74 |                    74 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin`                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |           2 |                   6 |         -4 |                   4 |             -200.000000 |                       2 |                     2 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/PrivilegedAccess`                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ProviderOperations`                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |           5 |                  10 |         -5 |                   5 |             -100.000000 |                       5 |                     5 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions`                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |           3 |                   8 |         -5 |                   5 |             -166.666667 |                       3 |                     3 |
+| `specification/automation/resource-manager/Microsoft.Automation/Automation`                                                  |         193 |                 193 |          0 |                   0 |                0.000000 |                     193 |                   191 |
+| `specification/awsconnector/AccessAnalyzerAnalyzer.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/AcmCertificateSummary.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ApiGatewayRestApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ApiGatewayStage.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/AppSyncGraphqlApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/AutoScalingAutoScalingGroup.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Awsconnector.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CloudFormationStack.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CloudFormationStackSet.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CloudFrontDistribution.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CloudTrailTrail.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CloudWatchAlarm.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CodeBuildProject.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/CodeBuildSourceCredentialsInfo.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ConfigServiceConfigurationRecorder.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ConfigServiceConfigurationRecorderStatus.Management`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ConfigServiceDeliveryChannel.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/DatabaseMigrationServiceReplicationInstance.Management`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/DaxCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/DynamoDBContinuousBackupsDescription.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/DynamoDBTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2AccountAttribute.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Address.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2FlowLog.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Image.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Instance.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2InstanceStatus.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Ipam.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2KeyPair.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2NetworkAcl.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2NetworkInterface.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2RouteTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2SecurityGroup.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Snapshot.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Subnet.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Volume.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2Vpc.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2VPCEndpoint.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Ec2VPCPeeringConnection.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EcrImageDetail.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EcrRepository.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EcsCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EcsService.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EcsTaskDefinition.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EfsFileSystem.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EfsMountTarget.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EksCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EksNodegroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticBeanstalkApplication.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticBeanstalkConfigurationTemplate.Management`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticBeanstalkEnvironment.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticLoadBalancingV2Listener.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticLoadBalancingV2LoadBalancer.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticLoadBalancingV2TargetGroup.Management`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/ElasticLoadBalancingv2TargetHealthDescription.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/EmrCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/GuardDutyDetector.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamAccessKeyLastUsed.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamAccessKeyMetadata.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamGroup.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamInstanceProfile.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamMFADevice.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamPasswordPolicy.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamPolicyVersion.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamRole.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamServerCertificate.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/IamVirtualMFADevice.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/KmsAlias.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/KmsKey.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LambdaFunction.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LambdaFunctionCodeLocation.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LightsailBucket.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LightsailInstance.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LogsLogGroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LogsLogStream.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LogsMetricFilter.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/LogsSubscriptionFilter.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Macie2JobSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/MacieAllowList.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/NetworkFirewallFirewall.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/NetworkFirewallFirewallPolicy.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/NetworkFirewallRuleGroup.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/OpenSearchDomainStatus.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/OrganizationsAccount.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/OrganizationsOrganization.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsDBCluster.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsDBInstance.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsDBSnapshot.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsDBSnapshotAttributesResult.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsEventSubscription.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RdsExportTask.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RedshiftCluster.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/RedshiftClusterParameterGroup.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Route53DomainsDomainSummary.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Route53HostedZone.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Route53ResourceRecordSet.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/S3AccessControlPolicy.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/S3AccessPoint.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/S3Bucket.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/S3BucketPolicy.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/S3ControlMultiRegionAccessPointPolicyDocument.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SageMakerApp.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SageMakerNotebookInstanceSummary.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SecretsManagerResourcePolicy.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SecretsManagerSecret.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SnsSubscription.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SnsTopic.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SqsQueue.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SsmInstanceInformation.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SsmParameter.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/SsmResourceComplianceSummaryItem.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/Wafv2LoggingConfiguration.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/awsconnector/WafWebACLSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |         244 |                 237 |          7 |                   7 |                2.868852 |                     244 |                   232 |
+| `specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |         179 |                 183 |         -4 |                   4 |               -2.234637 |                     179 |                   179 |
+| `specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azurefleet/resource-manager/Microsoft.AzureFleet/AzureFleet`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azurelargeinstance/resource-manager/Microsoft.AzureLargeInstance/AzureLargeInstance`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement`     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/batch/resource-manager/Microsoft.Batch/Batch`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |         489 |                 488 |          1 |                   1 |                0.204499 |                     489 |                   483 |
+| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                                  |           0 |                  17 |        -17 |                  17 |          Not applicable |                       0 |                     0 |
+| `specification/carbon/resource-manager/Microsoft.Carbon/Carbon`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                                       |           0 |                  29 |        -29 |                  29 |          Not applicable |                       0 |                     0 |
+| `specification/cdn/resource-manager/Microsoft.Cdn/EdgeActions`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration`           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                                 |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/cloudhealth/resource-manager/Microsoft.CloudHealth/CloudHealth`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/codesigning/resource-manager/Microsoft.CodeSigning/CodeSigning`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                             |           0 |                  11 |        -11 |                  11 |          Not applicable |                       0 |                     0 |
+| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |           4 |                   2 |          2 |                   2 |               50.000000 |                       4 |                     2 |
+| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |          54 |                  64 |        -10 |                  10 |              -18.518519 |                      54 |                    54 |
+| `specification/communitytraining/resource-manager/Microsoft.Community/Community`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                                   |           0 |                  12 |        -12 |                  12 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeSku`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/Recommender`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/compute/resource-manager/Microsoft.Compute/WorkloadManager`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/computebulkactions/ComputeBulkActions.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/computelimit/resource-manager/Microsoft.ComputeLimit/ComputeLimit`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/confidentialledger/resource-manager/Microsoft.ConfidentialLedger/ConfidentialLedger`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                                     |           0 |                   2 |         -2 |                   2 |          Not applicable |                       0 |                     0 |
+| `specification/connectedcache/resource-manager/Microsoft.ConnectedCache/ConnectedCache`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |          66 |                  70 |         -4 |                   4 |               -6.060606 |                      66 |                    66 |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aimanager`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/deploymentsafeguards`                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |           0 |                   3 |         -3 |                   3 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/nodecustomization`                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/preparedimagespecification`                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage`                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/contosowidgetmanager/Contoso.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |           0 |                  35 |        -35 |                  35 |          Not applicable |                       0 |                     0 |
+| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                                     |           0 |                   8 |         -8 |                   8 |          Not applicable |                       0 |                     0 |
+| `specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/databasewatcher/resource-manager/Microsoft.DatabaseWatcher/DatabaseWatcher`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/databox/resource-manager/Microsoft.DataBox/DataBox`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                               |           0 |                 159 |       -159 |                 159 |          Not applicable |                       0 |                     0 |
+| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |          60 |                  56 |          4 |                   4 |                6.666667 |                      60 |                    56 |
+| `specification/datadog/resource-manager/Microsoft.Datadog/Datadog`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |         455 |                 467 |        -12 |                  12 |               -2.637363 |                     455 |                   452 |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |         319 |                 332 |        -13 |                  13 |               -4.075235 |                     319 |                   319 |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                                      |           0 |                  13 |        -13 |                  13 |          Not applicable |                       0 |                     0 |
+| `specification/dell/resource-manager/Dell.Storage/DellStorage`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |           0 |                   7 |         -7 |                   7 |          Not applicable |                       0 |                     0 |
+| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter`                                                     |           8 |                   8 |          0 |                   0 |                0.000000 |                       8 |                     8 |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |           0 |                   9 |         -9 |                   9 |          Not applicable |                       0 |                     0 |
+| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`                     |           0 |                  29 |        -29 |                  29 |          Not applicable |                       0 |                     0 |
+| `specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/discovery/Discovery.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/dns/resource-manager/Microsoft.Network/Dns`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |          38 |                  42 |         -4 |                   4 |              -10.526316 |                      38 |                    38 |
+| `specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edge/resource-manager/Microsoft.Edge/configurations`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edge/resource-manager/Microsoft.Edge/disconnectedOperations`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edge/resource-manager/Microsoft.Edge/edge`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edge/resource-manager/Microsoft.Edge/sites`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgemarketplace/resource-manager/Microsoft.EdgeMarketplace/EdgeMarketplace`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/ObservabilityConfiguration`                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemConfiguration`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemReadiness`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/edgezones/resource-manager/Microsoft.EdgeZones/EdgeZones`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |          16 |                  24 |         -8 |                   8 |              -50.000000 |                      16 |                    16 |
+| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                           |           0 |                   2 |         -2 |                   2 |          Not applicable |                       0 |                     0 |
+| `specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |         365 |                 329 |         36 |                  36 |                9.863014 |                     365 |                   322 |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |           0 |                   9 |         -9 |                   9 |          Not applicable |                       0 |                     0 |
+| `specification/ews/resource-manager/Microsoft.SecretSyncController/SecretSyncController`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |           3 |                  14 |        -11 |                  11 |             -366.666667 |                       3 |                     3 |
+| `specification/fabric/resource-manager/Microsoft.Fabric/Fabric`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/fileshares/resource-manager/Microsoft.FileShares/FileShares`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/fist/resource-manager/Microsoft.IoTFirmwareDefense/IoTFirmwareDefense`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |         216 |                 217 |         -1 |                   1 |               -0.462963 |                     216 |                   212 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/BigQueryDataset`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/CloudFunction`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ComputeInstance`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/GcpConnector`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/github-network/resource-manager/GitHub.Network/GitHubNetwork`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                                 |           0 |                   4 |         -4 |                   4 |          Not applicable |                       0 |                     0 |
+| `specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure`                                               |           7 |                   7 |          0 |                   0 |                0.000000 |                       7 |                     7 |
+| `specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules`           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |          58 |                  59 |         -1 |                   1 |               -1.724138 |                      58 |                    55 |
+| `specification/healthbot/resource-manager/Microsoft.HealthBot/HealthBot`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |          43 |                  47 |         -4 |                   4 |               -9.302326 |                      43 |                    43 |
+| `specification/healthdataaiservices/resource-manager/Microsoft.HealthDataAIServices/HealthDataAIServices`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/help/resource-manager/Microsoft.Help/Help`                                                                    |           1 |                   1 |          0 |                   0 |                0.000000 |                       1 |                     1 |
+| `specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService`                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |         128 |                 129 |         -1 |                   1 |               -0.781250 |                     128 |                   125 |
+| `specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/hybridkubernetes/resource-manager/Microsoft.Kubernetes/HybridKubernetes`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |          44 |                  46 |         -2 |                   2 |               -4.545455 |                      44 |                    42 |
+| `specification/impact/resource-manager/Microsoft.Impact/Impact`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/informatica/resource-manager/Informatica.DataManagement/Informatica`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |          88 |                 110 |        -22 |                  22 |              -25.000000 |                      88 |                    88 |
+| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |           0 |                   3 |         -3 |                   3 |          Not applicable |                       0 |                     0 |
+| `specification/iotoperationsdataprocessor/resource-manager/Microsoft.IoTOperationsDataProcessor/IoTOperationsDataProcessor`  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/iotoperationsmq/resource-manager/Microsoft.IoTOperationsMQ/IoTOperationsMQ`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/iotoperationsorchestrator/resource-manager/Microsoft.IoTOperationsOrchestrator/IoTOperationsOrchestrator`     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |           0 |                  24 |        -24 |                  24 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`                        |           0 |                   1 |         -1 |                   1 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |          42 |                  27 |         15 |                  15 |               35.714286 |                      42 |                    26 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/kubernetesResources`               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`                        |           0 |                   1 |         -1 |                   1 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |           6 |                  10 |         -4 |                   4 |              -66.666667 |                       6 |                     6 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/upgradeAssessments`                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/kubernetesruntime/resource-manager/Microsoft.KubernetesRuntime/KubernetesRuntime`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrarize/resource-manager/ArizeAi.ObservabilityEval/ObservabilityEval`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrcommvault/Commvault.ContentStore.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrhyperexecute/resource-manager/LambdaTest.HyperExecute/HyperExecute`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrmongodb/resource-manager/MongoDB.Atlas/MongoDBAtlas`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrpinecone/resource-manager/Pinecone.VectorDb/PineconeVectorDb`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrqumulo/resource-manager/Qumulo.Storage/QumuloStorage`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/liftrweightsandbiases/resource-manager/Microsoft.WeightsAndBiases/WeightsAndBiases`                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/playwright`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/logic/resource-manager/Microsoft.Logic/Logic`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |           0 |                   6 |         -6 |                   6 |          Not applicable |                       0 |                     0 |
+| `specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/managednetworkfabric/resource-manager/Microsoft.ManagedNetworkFabric/ManagedNetworkFabric`                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/managedoperations/ManagedOps.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/management/resource-manager/Microsoft.Management/ManagementGroups`                                            |          26 |                  26 |          0 |                   0 |                0.000000 |                      26 |                    26 |
+| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |           5 |                   9 |         -4 |                   4 |              -80.000000 |                       5 |                     5 |
+| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |           0 |                   1 |         -1 |                   1 |          Not applicable |                       0 |                     0 |
+| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |           9 |                  22 |        -13 |                  13 |             -144.444444 |                       9 |                     9 |
+| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                               |           0 |                   2 |         -2 |                   2 |          Not applicable |                       0 |                     0 |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Reviews`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AKSAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AvsAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/BusinessCases`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Collectors`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/HeterogenousAssessments`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/MachineAssessments`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/SqlAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |           0 |                   2 |         -2 |                   2 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppAssessments`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppCompoundAssessments`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |           0 |                  18 |        -18 |                  18 |          Not applicable |                       0 |                     0 |
+| `specification/mission/resource-manager/Microsoft.Mission/Mission`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/DataCollectionRuleConfigurationMetadata`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |           4 |                  11 |         -7 |                   7 |             -175.000000 |                       4 |                     4 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |           0 |                  10 |        -10 |                  10 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |           5 |                  15 |        -10 |                  10 |             -200.000000 |                       5 |                     5 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |           0 |                  10 |        -10 |                  10 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |          38 |                  42 |         -4 |                   4 |              -10.526316 |                      38 |                    38 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi`                                       |         127 |                 127 |          0 |                   0 |                0.000000 |                     127 |                   127 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |           2 |                  16 |        -14 |                  14 |             -700.000000 |                       2 |                     2 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |           0 |                  10 |        -10 |                  10 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |          25 |                  30 |         -5 |                   5 |              -20.000000 |                      25 |                    25 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |           5 |                  13 |         -8 |                   8 |             -160.000000 |                       5 |                     5 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |          28 |                  32 |         -4 |                   4 |              -14.285714 |                      28 |                    24 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |           0 |                   6 |         -6 |                   6 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |          12 |                  16 |         -4 |                   4 |              -33.333333 |                      12 |                    12 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |          26 |                  35 |         -9 |                   9 |              -34.615385 |                      26 |                    26 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |           0 |                  10 |        -10 |                  10 |          Not applicable |                       0 |                     0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |           3 |                  10 |         -7 |                   7 |             -233.333333 |                       3 |                     3 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding`                                    |           5 |                   5 |          0 |                   0 |                0.000000 |                       5 |                     5 |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Accounts`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/PipelineGroups`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Slis`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/msi/resource-manager/Microsoft.ManagedIdentity/ManagedIdentity`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/napster/Napster.CompanionAPI.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/netapp/resource-manager/Microsoft.NetApp/NetApp`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |       17221 |                 986 |      16235 |               16235 |               94.274432 |                     912 |                   912 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |         116 |                 137 |        -21 |                  21 |              -18.103448 |                     116 |                   116 |
+| `specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |           8 |                  15 |         -7 |                   7 |              -87.500000 |                       8 |                     8 |
+| `specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/notificationhubs/resource-manager/Microsoft.NotificationHubs/NotificationHubs`                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation`                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |         132 |                 123 |          9 |                   9 |                6.818182 |                     132 |                   117 |
+| `specification/oracle/resource-manager/Oracle.Database/OracleDatabase`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/orbitalplanetarycomputer/Orbital.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |           7 |                  44 |        -37 |                  37 |             -528.571429 |                       7 |                     7 |
+| `specification/peering/resource-manager/Microsoft.Peering/Peering`                                                           |           2 |                   2 |          0 |                   0 |                0.000000 |                       2 |                     2 |
+| `specification/platformvalidation/resource-manager/Microsoft.PlatformValidation/PlatformValidation`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/playwrighttesting/PlaywrightTesting.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |          38 |                   9 |         29 |                  29 |               76.315789 |                      38 |                     5 |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |           4 |                   1 |          3 |                   3 |               75.000000 |                       4 |                     1 |
+| `specification/portal/resource-manager/Microsoft.Portal/Portal`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/extensions`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated`                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |          14 |                  22 |         -8 |                   8 |              -57.142857 |                      14 |                    14 |
+| `specification/privatedns/resource-manager/Microsoft.Network/PrivateDns`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/programmableconnectivity/ProgrammableConnectivity.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |          92 |                  77 |         15 |                  15 |               16.304348 |                      92 |                    74 |
+| `specification/purviewpolicy/resource-manager/Microsoft.Purview/PurviewPolicy`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/quantum/resource-manager/Microsoft.Quantum/Quantum`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |           2 |                  18 |        -16 |                  16 |             -800.000000 |                       1 |                     1 |
+| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                                |           0 |                   4 |         -4 |                   4 |          Not applicable |                       0 |                     0 |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |           0 |                 216 |       -216 |                 216 |          Not applicable |                       0 |                     0 |
+| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |           0 |                   2 |         -2 |                   2 |          Not applicable |                       0 |                     0 |
+| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |         229 |                 221 |          8 |                   8 |                3.493450 |                     229 |                   221 |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters`                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |          17 |                  21 |         -4 |                   4 |              -23.529412 |                      17 |                    17 |
+| `specification/redis/resource-manager/Microsoft.Cache/Redis`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |          53 |                  58 |         -5 |                   5 |               -9.433962 |                      53 |                    51 |
+| `specification/relationships/resource-manager/Microsoft.Relationships/Relationships`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/relay/resource-manager/Microsoft.Relay/Relay`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota`                                          |          10 |                  10 |          0 |                   0 |                0.000000 |                      10 |                    10 |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |         138 |                 185 |        -47 |                  47 |              -34.057971 |                     138 |                   138 |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |           1 |                   5 |         -4 |                   4 |             -400.000000 |                       1 |                     1 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/OnboardingApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |           8 |                  10 |         -2 |                   2 |              -25.000000 |                       8 |                     8 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |          10 |                  16 |         -6 |                   6 |              -60.000000 |                      10 |                    10 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory`                         |           2 |                   2 |          0 |                   0 |                0.000000 |                       2 |                     2 |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |          41 |                  49 |         -8 |                   8 |              -19.512195 |                      41 |                    41 |
+| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |           0 |                   4 |         -4 |                   4 |          Not applicable |                       0 |                     0 |
+| `specification/resources/resource-manager/Microsoft.Resources/bicep`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |          13 |                  19 |         -6 |                   6 |              -46.153846 |                      13 |                    11 |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                                                   |          30 |                  30 |          0 |                   0 |                0.000000 |                      30 |                    30 |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentScripts`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |          11 |                  17 |         -6 |                   6 |              -54.545455 |                      11 |                    11 |
+| `specification/resources/resource-manager/Microsoft.Resources/resourceValidator`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |          20 |                  24 |         -4 |                   4 |              -20.000000 |                      20 |                    20 |
+| `specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/search/resource-manager/Microsoft.Search/Search`                                                              |           0 |                  31 |        -31 |                  31 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |          16 |                  31 |        -15 |                  15 |              -93.750000 |                      16 |                    16 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |           3 |                  18 |        -15 |                  15 |             -500.000000 |                       3 |                     3 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |           1 |                  15 |        -14 |                  14 |            -1400.000000 |                       1 |                     1 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |         150 |                 159 |         -9 |                   9 |               -6.000000 |                     150 |                   150 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |          23 |                  34 |        -11 |                  11 |              -47.826087 |                      23 |                    23 |
+| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |           5 |                  18 |        -13 |                  13 |             -260.000000 |                       5 |                     5 |
+| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |          11 |                  26 |        -15 |                  15 |             -136.363636 |                      11 |                    11 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |           9 |                  22 |        -13 |                  13 |             -144.444444 |                       9 |                     7 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |           0 |                  18 |        -18 |                  18 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |           3 |                  17 |        -14 |                  14 |             -466.666667 |                       3 |                     3 |
+| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |          42 |                  57 |        -15 |                  15 |              -35.714286 |                      42 |                    42 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |          37 |                 117 |        -80 |                  80 |             -216.216216 |                      37 |                    37 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |           0 |                  15 |        -15 |                  15 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |          25 |                  39 |        -14 |                  14 |              -56.000000 |                      25 |                    25 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |          26 |                  41 |        -15 |                  15 |              -57.692308 |                      26 |                    26 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |           4 |                  19 |        -15 |                  15 |             -375.000000 |                       4 |                     4 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |           4 |                   2 |          2 |                   2 |               50.000000 |                       4 |                     2 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementSettingsAPI`                          |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |           3 |                  18 |        -15 |                  15 |             -500.000000 |                       3 |                     3 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |          12 |                  38 |        -26 |                  26 |             -216.666667 |                      12 |                    12 |
+| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |           2 |                  17 |        -15 |                  15 |             -750.000000 |                       2 |                     2 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |          10 |                  19 |         -9 |                   9 |              -90.000000 |                      10 |                    10 |
+| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |          10 |                  20 |        -10 |                  10 |             -100.000000 |                      10 |                     5 |
+| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |         333 |                 305 |         28 |                  28 |                8.408408 |                     333 |                   303 |
+| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |           4 |                   8 |         -4 |                   4 |             -100.000000 |                       4 |                     4 |
+| `specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters`           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                                         |           0 |                  28 |        -28 |                  28 |          Not applicable |                       0 |                     0 |
+| `specification/servicenetworking/resource-manager/Microsoft.ServiceNetworking/ServiceNetworking`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                             |           0 |                  32 |        -32 |                  32 |          Not applicable |                       0 |                     0 |
+| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |          58 |                  66 |         -8 |                   8 |              -13.793103 |                      58 |                    58 |
+| `specification/sovereign/resource-manager/Microsoft.Sovereign/Sovereign`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/splitio/SplitIO.Experimentation.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |       65199 |                 645 |      64554 |               64554 |               99.010721 |                     849 |                   585 |
+| `specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine`                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/standbypool/resource-manager/Microsoft.StandbyPool/StandbyPool`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |           0 |                  13 |        -13 |                  13 |          Not applicable |                       0 |                     0 |
+| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                                      |           0 |                   1 |         -1 |                   1 |          Not applicable |                       0 |                     0 |
+| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |         159 |                 155 |          4 |                   4 |                2.515723 |                     159 |                   151 |
+| `specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery`                                |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |          11 |                  19 |         -8 |                   8 |              -72.727273 |                      11 |                    11 |
+| `specification/support/resource-manager/Microsoft.Support/Support`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/verifiedid/resource-manager/Microsoft.VerifiedId/VerifiedId`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/vmware/resource-manager/Microsoft.AVS/AVS`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |           0 |                 443 |       -443 |                 443 |          Not applicable |                       0 |                     0 |
+| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                           |           0 |                  21 |        -21 |                  21 |          Not applicable |                       0 |                     0 |
+| `specification/widget/resource-manager/Microsoft.Widget/Widget`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/workloads/resource-manager/Microsoft.Workloads/monitors`                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |                       0 |                     0 |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                            |           0 |                   8 |         -8 |                   8 |          Not applicable |                       0 |                     0 |
+
+## Gap analysis and decision
+
+The signed equation is input/root fallback observations + explicitly reported same-check groups minus their retained source events + confirmed library-filtered original groups + producer-identity-pending explicitly reported enum groups - unpaired source name events - four proven additional source-name scope events - default parameter events - blank events. The 80659 fallback raw observations retain their precise input-attribution limit; they are not globally certified duplicate owners merely because a group has a proven edge. Each member uses only its own corresponding components, and blank parameter events count once in the main union. This is full signed raw accounting, not an inferred raw-owner bijection or defect partition.
+
+[Concrete source/schema examples](refresh-assessment.md) preserve the four Swagger truthy-selector defects, six additional/replaced source blanks, source parameter ownership, original enum definition/inline-copy contexts and generated documentation. [Completed recovery](numeric-resolution/recovery-request.json) retains the authorized captures and hash-basis correction. All original groups are decided; unpaired source endpoints do not become approved policy differences or functional issues.
+
+## DescriptionMustNotBeNodeName
+
+| Project                                                                                                                      | Swagger raw | TypeSpec member raw | Difference |
+| ---------------------------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: |
+| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |           0 |                   6 |         -6 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules`                            |          31 |                  31 |          0 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |           0 |                  40 |        -40 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |         200 |                  85 |        115 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |          28 |                  28 |          0 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |           0 |                   4 |         -4 |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |           0 |                   1 |         -1 |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |         192 |                 255 |        -63 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |          21 |                  13 |          8 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |           4 |                   6 |         -2 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |           9 |                  14 |         -5 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |           5 |                   9 |         -4 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |          12 |                  10 |          2 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |           0 |                   5 |         -5 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |           6 |                   8 |         -2 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi`                     |          10 |                  10 |          0 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |           0 |                   4 |         -4 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview`                            |          73 |                  73 |          0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |           0 |                   5 |         -5 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization`                           |          74 |                  74 |          0 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |           2 |                   6 |         -4 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |           5 |                  10 |         -5 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |           3 |                   8 |         -5 |
+| `specification/automation/resource-manager/Microsoft.Automation/Automation`                                                  |         193 |                 193 |          0 |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |         244 |                 236 |          8 |
+| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |         179 |                 183 |         -4 |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |         489 |                 487 |          2 |
+| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |           4 |                   2 |          2 |
+| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |          54 |                  64 |        -10 |
+| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |          66 |                  70 |         -4 |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |           0 |                   3 |         -3 |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |           0 |                   7 |         -7 |
+| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |          60 |                  56 |          4 |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |         455 |                 452 |          3 |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |         319 |                 332 |        -13 |
+| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |           0 |                   7 |         -7 |
+| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter`                                                     |           8 |                   8 |          0 |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |           0 |                   8 |         -8 |
+| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |          38 |                  42 |         -4 |
+| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |          16 |                  24 |         -8 |
+| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |         365 |                 329 |         36 |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |           0 |                   9 |         -9 |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |           3 |                   7 |         -4 |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |         216 |                 215 |          1 |
+| `specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure`                                               |           7 |                   7 |          0 |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |          58 |                  59 |         -1 |
+| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |          43 |                  47 |         -4 |
+| `specification/help/resource-manager/Microsoft.Help/Help`                                                                    |           1 |                   1 |          0 |
+| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |         128 |                 129 |         -1 |
+| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |          44 |                  46 |         -2 |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |          88 |                  99 |        -11 |
+| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |           0 |                   3 |         -3 |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |           0 |                   6 |         -6 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |          42 |                  26 |         16 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |           6 |                  10 |         -4 |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |           0 |                   1 |         -1 |
+| `specification/management/resource-manager/Microsoft.Management/ManagementGroups`                                            |          26 |                  26 |          0 |
+| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |           5 |                   9 |         -4 |
+| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |           0 |                   1 |         -1 |
+| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |           9 |                  22 |        -13 |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |           0 |                   2 |         -2 |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |           0 |                   7 |         -7 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |           4 |                  11 |         -7 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |           0 |                  10 |        -10 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |           5 |                  15 |        -10 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |           0 |                  10 |        -10 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |          38 |                  42 |         -4 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi`                                       |         127 |                 127 |          0 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |           2 |                  16 |        -14 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |           0 |                  10 |        -10 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |          25 |                  30 |         -5 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |           5 |                  13 |         -8 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |          28 |                  32 |         -4 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |           0 |                   6 |         -6 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |          12 |                  16 |         -4 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |          26 |                  35 |         -9 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |           0 |                  10 |        -10 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |           3 |                  10 |         -7 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding`                                    |           5 |                   5 |          0 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |       17221 |                 936 |      16285 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |         116 |                 116 |          0 |
+| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |           8 |                  15 |         -7 |
+| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |         132 |                 123 |          9 |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |           7 |                   7 |          0 |
+| `specification/peering/resource-manager/Microsoft.Peering/Peering`                                                           |           2 |                   2 |          0 |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |          38 |                   9 |         29 |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |           4 |                   1 |          3 |
+| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |          14 |                  22 |         -8 |
+| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |          92 |                  77 |         15 |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |           2 |                   1 |          1 |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |           0 |                   6 |         -6 |
+| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |           0 |                   2 |         -2 |
+| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |         229 |                 221 |          8 |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |          17 |                  21 |         -4 |
+| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |          53 |                  58 |         -5 |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota`                                          |          10 |                  10 |          0 |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |         138 |                 185 |        -47 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |           1 |                   5 |         -4 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |           8 |                  10 |         -2 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |          10 |                  16 |         -6 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory`                         |           2 |                   2 |          0 |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |          41 |                  48 |         -7 |
+| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |           0 |                   4 |         -4 |
+| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |          13 |                  19 |         -6 |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                                                   |          30 |                  30 |          0 |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |          11 |                  11 |          0 |
+| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |          20 |                  24 |         -4 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |          16 |                  31 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |           3 |                  18 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |           1 |                  15 |        -14 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |         150 |                 159 |         -9 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |          23 |                  34 |        -11 |
+| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |           5 |                  18 |        -13 |
+| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |          11 |                  26 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |           9 |                  22 |        -13 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |           0 |                  18 |        -18 |
+| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |           3 |                  17 |        -14 |
+| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |          42 |                  57 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |          37 |                  54 |        -17 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |           0 |                  15 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |          25 |                  39 |        -14 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |          26 |                  41 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |           4 |                  19 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |           4 |                   2 |          2 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |           3 |                  18 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |          12 |                  27 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |           2 |                  17 |        -15 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |          10 |                  19 |         -9 |
+| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |          10 |                  20 |        -10 |
+| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |         333 |                 305 |         28 |
+| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |           4 |                   8 |         -4 |
+| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |          58 |                  66 |         -8 |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |       65199 |                 613 |      64586 |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |           0 |                   2 |         -2 |
+| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |         159 |                 155 |          4 |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |          11 |                  19 |         -8 |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |           0 |                   2 |         -2 |
+
+## DescriptiveDescriptionRequired
+
+| Project                                                                                                   | Swagger raw | TypeSpec member raw | Difference |
+| --------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                   |           0 |                   1 |         -1 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                |           0 |                  27 |        -27 |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup` |           0 |                   3 |         -3 |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                   |           0 |                   1 |         -1 |
+
+## ParameterDescriptionRequired
+
+| Project                                                                                                            | Swagger raw | TypeSpec member raw | Difference |
+| ------------------------------------------------------------------------------------------------------------------ | ----------: | ------------------: | ---------: |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                      |           0 |                   2 |         -2 |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                               |           0 |                   4 |         -4 |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                 |           0 |                   1 |         -1 |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                 |           0 |                   1 |         -1 |
+| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                        |           0 |                  17 |        -17 |
+| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                             |           0 |                  29 |        -29 |
+| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                       |           0 |                  15 |        -15 |
+| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                   |           0 |                  11 |        -11 |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                         |           0 |                  12 |        -12 |
+| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                           |           0 |                   2 |         -2 |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                         |           0 |                  28 |        -28 |
+| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                           |           0 |                   8 |         -8 |
+| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                     |           0 |                 159 |       -159 |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                     |           0 |                  15 |        -15 |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                            |           0 |                  12 |        -12 |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                        |           0 |                   1 |         -1 |
+| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`           |           0 |                  29 |        -29 |
+| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                 |           0 |                   2 |         -2 |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                       |           0 |                   7 |         -7 |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                             |           0 |                   2 |         -2 |
+| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                       |           0 |                   4 |         -4 |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                   |           0 |                  11 |        -11 |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                              |           0 |                  18 |        -18 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`              |           0 |                   1 |         -1 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`      |           0 |                   1 |         -1 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`              |           0 |                   1 |         -1 |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices` |           0 |                   5 |         -5 |
+| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                     |           0 |                   2 |         -2 |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                               |           0 |                  11 |        -11 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                         |           0 |                  45 |        -45 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                            |           0 |                  21 |        -21 |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                             |           0 |                  37 |        -37 |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                       |           0 |                  17 |        -17 |
+| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                      |           0 |                   4 |         -4 |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`          |           0 |                 207 |       -207 |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                           |           0 |                   6 |         -6 |
+| `specification/search/resource-manager/Microsoft.Search/Search`                                                    |           0 |                  31 |        -31 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                  |           0 |                  63 |        -63 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`               |           0 |                  11 |        -11 |
+| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                               |           0 |                  28 |        -28 |
+| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                   |           0 |                  32 |        -32 |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                             |           0 |                  32 |        -32 |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                 |           0 |                  11 |        -11 |
+| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                            |           0 |                   1 |         -1 |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                      |           0 |                 441 |       -441 |
+| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                 |           0 |                  21 |        -21 |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                  |           0 |                   8 |         -8 |
+
+## Member scoped raw comparison measurements
+
+The same signed/absolute/relative formula and Swagger-raw denominator apply independently to every member. These are raw observations, not member recall percentages. Complete member rows follow; zero-denominator relative measurements remain Not applicable.
+
+| Scope                          | Swagger directional excess | TypeSpec directional excess | Signed sum | Sum of project absolute differences |
+| ------------------------------ | -------------------------: | --------------------------: | ---------: | ----------------------------------: |
+| Combined main                  |                      81077 |                        2369 |      78708 |                               83446 |
+| DescriptionMustNotBeNodeName   |                      81167 |                        1022 |      80145 |                               82189 |
+| DescriptiveDescriptionRequired |                          0 |                          32 |        -32 |                                  32 |
+| ParameterDescriptionRequired   |                          0 |                        1427 |      -1427 |                                1427 |
+
+### DescriptionMustNotBeNodeName
+
+| Project                                                                                                                      | Swagger raw | TypeSpec scoped raw | Difference | Absolute difference | Relative difference (%) |
+| ---------------------------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: | ------------------: | ----------------------: |
+| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |           0 |                   6 |         -6 |                   6 |          Not applicable |
+| `specification/agricultureplatform/AgriculturePlatform.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/aiinfraoptimization/resource-manager/Microsoft.AIInfraOptimization/AIInfraOptimization`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules`                            |          31 |                  31 |          0 |                   0 |                0.000000 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |           0 |                  40 |        -40 |                  40 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |         200 |                  85 |        115 |                 115 |               57.500000 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |          28 |                  28 |          0 |                   0 |                0.000000 |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/anyscale/resource-manager/Anyscale.Platform/platform`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/AIGateway`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |         192 |                 255 |        -63 |                  63 |              -32.812500 |
+| `specification/app/resource-manager/Microsoft.App/SreAgent`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appcomplianceautomation/resource-manager/Microsoft.AppComplianceAutomation/AppComplianceAutomation`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |          21 |                  13 |          8 |                   8 |               38.095238 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |           4 |                   6 |         -2 |                   2 |              -50.000000 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |           9 |                  14 |         -5 |                   5 |              -55.555556 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |           5 |                   9 |         -4 |                   4 |              -80.000000 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |          12 |                  10 |          2 |                   2 |               16.666667 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |           0 |                   5 |         -5 |                   5 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestLocation`                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |           6 |                   8 |         -2 |                   2 |              -33.333333 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkBookOperations`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi`                     |          10 |                  10 |          0 |                   0 |                0.000000 |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/applink/AppLink.Management`                                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/attestation/resource-manager/Microsoft.Attestation/Attestation`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview`                            |          73 |                  73 |          0 |                   0 |                0.000000 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |           0 |                   5 |         -5 |                   5 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization`                           |          74 |                  74 |          0 |                   0 |                0.000000 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |           2 |                   6 |         -4 |                   4 |             -200.000000 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/PrivilegedAccess`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ProviderOperations`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |           5 |                  10 |         -5 |                   5 |             -100.000000 |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |           3 |                   8 |         -5 |                   5 |             -166.666667 |
+| `specification/automation/resource-manager/Microsoft.Automation/Automation`                                                  |         193 |                 193 |          0 |                   0 |                0.000000 |
+| `specification/awsconnector/AccessAnalyzerAnalyzer.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AcmCertificateSummary.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayRestApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayStage.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AppSyncGraphqlApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AutoScalingAutoScalingGroup.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Awsconnector.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStack.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStackSet.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFrontDistribution.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudTrailTrail.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudWatchAlarm.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildProject.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildSourceCredentialsInfo.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorder.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorderStatus.Management`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceDeliveryChannel.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DatabaseMigrationServiceReplicationInstance.Management`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DaxCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBContinuousBackupsDescription.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2AccountAttribute.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Address.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2FlowLog.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Image.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Instance.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2InstanceStatus.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Ipam.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2KeyPair.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkAcl.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkInterface.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2RouteTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2SecurityGroup.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Snapshot.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Subnet.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Volume.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Vpc.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCEndpoint.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCPeeringConnection.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrImageDetail.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrRepository.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsService.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsTaskDefinition.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsFileSystem.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsMountTarget.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksNodegroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkApplication.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkConfigurationTemplate.Management`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkEnvironment.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2Listener.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2LoadBalancer.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2TargetGroup.Management`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingv2TargetHealthDescription.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EmrCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/GuardDutyDetector.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyLastUsed.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyMetadata.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamGroup.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamInstanceProfile.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamMFADevice.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPasswordPolicy.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPolicyVersion.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamRole.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamServerCertificate.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamVirtualMFADevice.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsAlias.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsKey.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunction.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunctionCodeLocation.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailBucket.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailInstance.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogGroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogStream.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsMetricFilter.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsSubscriptionFilter.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Macie2JobSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/MacieAllowList.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewall.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewallPolicy.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallRuleGroup.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OpenSearchDomainStatus.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsAccount.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsOrganization.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBCluster.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBInstance.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshot.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshotAttributesResult.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsEventSubscription.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsExportTask.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftCluster.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftClusterParameterGroup.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53DomainsDomainSummary.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53HostedZone.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53ResourceRecordSet.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessControlPolicy.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessPoint.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3Bucket.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3BucketPolicy.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3ControlMultiRegionAccessPointPolicyDocument.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerApp.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerNotebookInstanceSummary.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerResourcePolicy.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerSecret.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsSubscription.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsTopic.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SqsQueue.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmInstanceInformation.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmParameter.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmResourceComplianceSummaryItem.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Wafv2LoggingConfiguration.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/WafWebACLSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |         244 |                 236 |          8 |                   8 |                3.278689 |
+| `specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |         179 |                 183 |         -4 |                   4 |               -2.234637 |
+| `specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurefleet/resource-manager/Microsoft.AzureFleet/AzureFleet`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurelargeinstance/resource-manager/Microsoft.AzureLargeInstance/AzureLargeInstance`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/batch/resource-manager/Microsoft.Batch/Batch`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |         489 |                 487 |          2 |                   2 |                0.408998 |
+| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/carbon/resource-manager/Microsoft.Carbon/Carbon`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/EdgeActions`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cloudhealth/resource-manager/Microsoft.CloudHealth/CloudHealth`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/codesigning/resource-manager/Microsoft.CodeSigning/CodeSigning`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |           4 |                   2 |          2 |                   2 |               50.000000 |
+| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |          54 |                  64 |        -10 |                  10 |              -18.518519 |
+| `specification/communitytraining/resource-manager/Microsoft.Community/Community`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeSku`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Recommender`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/WorkloadManager`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computebulkactions/ComputeBulkActions.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computelimit/resource-manager/Microsoft.ComputeLimit/ComputeLimit`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confidentialledger/resource-manager/Microsoft.ConfidentialLedger/ConfidentialLedger`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/connectedcache/resource-manager/Microsoft.ConnectedCache/ConnectedCache`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |          66 |                  70 |         -4 |                   4 |               -6.060606 |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aimanager`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/deploymentsafeguards`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |           0 |                   3 |         -3 |                   3 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/nodecustomization`                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/preparedimagespecification`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/contosowidgetmanager/Contoso.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |           0 |                   7 |         -7 |                   7 |          Not applicable |
+| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasewatcher/resource-manager/Microsoft.DatabaseWatcher/DatabaseWatcher`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databox/resource-manager/Microsoft.DataBox/DataBox`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |          60 |                  56 |          4 |                   4 |                6.666667 |
+| `specification/datadog/resource-manager/Microsoft.Datadog/Datadog`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |         455 |                 452 |          3 |                   3 |                0.659341 |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |         319 |                 332 |        -13 |                  13 |               -4.075235 |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dell/resource-manager/Dell.Storage/DellStorage`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |           0 |                   7 |         -7 |                   7 |          Not applicable |
+| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter`                                                     |           8 |                   8 |          0 |                   0 |                0.000000 |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |           0 |                   8 |         -8 |                   8 |          Not applicable |
+| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/discovery/Discovery.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dns/resource-manager/Microsoft.Network/Dns`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |          38 |                  42 |         -4 |                   4 |              -10.526316 |
+| `specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurations`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/disconnectedOperations`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/edge`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/sites`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgemarketplace/resource-manager/Microsoft.EdgeMarketplace/EdgeMarketplace`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/ObservabilityConfiguration`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemConfiguration`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemReadiness`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgezones/resource-manager/Microsoft.EdgeZones/EdgeZones`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |          16 |                  24 |         -8 |                   8 |              -50.000000 |
+| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |         365 |                 329 |         36 |                  36 |                9.863014 |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |           0 |                   9 |         -9 |                   9 |          Not applicable |
+| `specification/ews/resource-manager/Microsoft.SecretSyncController/SecretSyncController`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |           3 |                   7 |         -4 |                   4 |             -133.333333 |
+| `specification/fabric/resource-manager/Microsoft.Fabric/Fabric`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fileshares/resource-manager/Microsoft.FileShares/FileShares`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fist/resource-manager/Microsoft.IoTFirmwareDefense/IoTFirmwareDefense`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |         216 |                 215 |          1 |                   1 |                0.462963 |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/BigQueryDataset`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/CloudFunction`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ComputeInstance`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/GcpConnector`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/github-network/resource-manager/GitHub.Network/GitHubNetwork`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure`                                               |           7 |                   7 |          0 |                   0 |                0.000000 |
+| `specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |          58 |                  59 |         -1 |                   1 |               -1.724138 |
+| `specification/healthbot/resource-manager/Microsoft.HealthBot/HealthBot`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |          43 |                  47 |         -4 |                   4 |               -9.302326 |
+| `specification/healthdataaiservices/resource-manager/Microsoft.HealthDataAIServices/HealthDataAIServices`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/help/resource-manager/Microsoft.Help/Help`                                                                    |           1 |                   1 |          0 |                   0 |                0.000000 |
+| `specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |         128 |                 129 |         -1 |                   1 |               -0.781250 |
+| `specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridkubernetes/resource-manager/Microsoft.Kubernetes/HybridKubernetes`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |          44 |                  46 |         -2 |                   2 |               -4.545455 |
+| `specification/impact/resource-manager/Microsoft.Impact/Impact`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/informatica/resource-manager/Informatica.DataManagement/Informatica`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |          88 |                  99 |        -11 |                  11 |              -12.500000 |
+| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |           0 |                   3 |         -3 |                   3 |          Not applicable |
+| `specification/iotoperationsdataprocessor/resource-manager/Microsoft.IoTOperationsDataProcessor/IoTOperationsDataProcessor`  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsmq/resource-manager/Microsoft.IoTOperationsMQ/IoTOperationsMQ`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsorchestrator/resource-manager/Microsoft.IoTOperationsOrchestrator/IoTOperationsOrchestrator`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |           0 |                   6 |         -6 |                   6 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |          42 |                  26 |         16 |                  16 |               38.095238 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/kubernetesResources`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |           6 |                  10 |         -4 |                   4 |              -66.666667 |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/upgradeAssessments`                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesruntime/resource-manager/Microsoft.KubernetesRuntime/KubernetesRuntime`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrarize/resource-manager/ArizeAi.ObservabilityEval/ObservabilityEval`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrcommvault/Commvault.ContentStore.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrhyperexecute/resource-manager/LambdaTest.HyperExecute/HyperExecute`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrmongodb/resource-manager/MongoDB.Atlas/MongoDBAtlas`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrpinecone/resource-manager/Pinecone.VectorDb/PineconeVectorDb`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrqumulo/resource-manager/Qumulo.Storage/QumuloStorage`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrweightsandbiases/resource-manager/Microsoft.WeightsAndBiases/WeightsAndBiases`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/playwright`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/logic/resource-manager/Microsoft.Logic/Logic`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managednetworkfabric/resource-manager/Microsoft.ManagedNetworkFabric/ManagedNetworkFabric`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managedoperations/ManagedOps.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/management/resource-manager/Microsoft.Management/ManagementGroups`                                            |          26 |                  26 |          0 |                   0 |                0.000000 |
+| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |           5 |                   9 |         -4 |                   4 |              -80.000000 |
+| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |           9 |                  22 |        -13 |                  13 |             -144.444444 |
+| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Reviews`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AKSAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AvsAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/BusinessCases`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Collectors`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/HeterogenousAssessments`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/MachineAssessments`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/SqlAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppAssessments`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppCompoundAssessments`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |           0 |                   7 |         -7 |                   7 |          Not applicable |
+| `specification/mission/resource-manager/Microsoft.Mission/Mission`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/DataCollectionRuleConfigurationMetadata`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |           4 |                  11 |         -7 |                   7 |             -175.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |           0 |                  10 |        -10 |                  10 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |           5 |                  15 |        -10 |                  10 |             -200.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |           0 |                  10 |        -10 |                  10 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |          38 |                  42 |         -4 |                   4 |              -10.526316 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi`                                       |         127 |                 127 |          0 |                   0 |                0.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |           2 |                  16 |        -14 |                  14 |             -700.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |           0 |                  10 |        -10 |                  10 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |          25 |                  30 |         -5 |                   5 |              -20.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |           5 |                  13 |         -8 |                   8 |             -160.000000 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |          28 |                  32 |         -4 |                   4 |              -14.285714 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |           0 |                   6 |         -6 |                   6 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |          12 |                  16 |         -4 |                   4 |              -33.333333 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |          26 |                  35 |         -9 |                   9 |              -34.615385 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |           0 |                  10 |        -10 |                  10 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |           3 |                  10 |         -7 |                   7 |             -233.333333 |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding`                                    |           5 |                   5 |          0 |                   0 |                0.000000 |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Accounts`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/PipelineGroups`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Slis`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/msi/resource-manager/Microsoft.ManagedIdentity/ManagedIdentity`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/napster/Napster.CompanionAPI.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/netapp/resource-manager/Microsoft.NetApp/NetApp`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |       17221 |                 936 |      16285 |               16285 |               94.564776 |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |         116 |                 116 |          0 |                   0 |                0.000000 |
+| `specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |           8 |                  15 |         -7 |                   7 |              -87.500000 |
+| `specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/notificationhubs/resource-manager/Microsoft.NotificationHubs/NotificationHubs`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |         132 |                 123 |          9 |                   9 |                6.818182 |
+| `specification/oracle/resource-manager/Oracle.Database/OracleDatabase`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/orbitalplanetarycomputer/Orbital.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |           7 |                   7 |          0 |                   0 |                0.000000 |
+| `specification/peering/resource-manager/Microsoft.Peering/Peering`                                                           |           2 |                   2 |          0 |                   0 |                0.000000 |
+| `specification/platformvalidation/resource-manager/Microsoft.PlatformValidation/PlatformValidation`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/playwrighttesting/PlaywrightTesting.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |          38 |                   9 |         29 |                  29 |               76.315789 |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |           4 |                   1 |          3 |                   3 |               75.000000 |
+| `specification/portal/resource-manager/Microsoft.Portal/Portal`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/extensions`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |          14 |                  22 |         -8 |                   8 |              -57.142857 |
+| `specification/privatedns/resource-manager/Microsoft.Network/PrivateDns`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programmableconnectivity/ProgrammableConnectivity.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |          92 |                  77 |         15 |                  15 |               16.304348 |
+| `specification/purviewpolicy/resource-manager/Microsoft.Purview/PurviewPolicy`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quantum/resource-manager/Microsoft.Quantum/Quantum`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |           2 |                   1 |          1 |                   1 |               50.000000 |
+| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |           0 |                   6 |         -6 |                   6 |          Not applicable |
+| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |         229 |                 221 |          8 |                   8 |                3.493450 |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |          17 |                  21 |         -4 |                   4 |              -23.529412 |
+| `specification/redis/resource-manager/Microsoft.Cache/Redis`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |          53 |                  58 |         -5 |                   5 |               -9.433962 |
+| `specification/relationships/resource-manager/Microsoft.Relationships/Relationships`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/relay/resource-manager/Microsoft.Relay/Relay`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota`                                          |          10 |                  10 |          0 |                   0 |                0.000000 |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |         138 |                 185 |        -47 |                  47 |              -34.057971 |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |           1 |                   5 |         -4 |                   4 |             -400.000000 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/OnboardingApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |           8 |                  10 |         -2 |                   2 |              -25.000000 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |          10 |                  16 |         -6 |                   6 |              -60.000000 |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory`                         |           2 |                   2 |          0 |                   0 |                0.000000 |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |          41 |                  48 |         -7 |                   7 |              -17.073171 |
+| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/bicep`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |          13 |                  19 |         -6 |                   6 |              -46.153846 |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                                                   |          30 |                  30 |          0 |                   0 |                0.000000 |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentScripts`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |          11 |                  11 |          0 |                   0 |                0.000000 |
+| `specification/resources/resource-manager/Microsoft.Resources/resourceValidator`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |          20 |                  24 |         -4 |                   4 |              -20.000000 |
+| `specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/search/resource-manager/Microsoft.Search/Search`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |          16 |                  31 |        -15 |                  15 |              -93.750000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |           3 |                  18 |        -15 |                  15 |             -500.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |           1 |                  15 |        -14 |                  14 |            -1400.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |         150 |                 159 |         -9 |                   9 |               -6.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |          23 |                  34 |        -11 |                  11 |              -47.826087 |
+| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |           5 |                  18 |        -13 |                  13 |             -260.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |          11 |                  26 |        -15 |                  15 |             -136.363636 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |           9 |                  22 |        -13 |                  13 |             -144.444444 |
+| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |           0 |                  18 |        -18 |                  18 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |           3 |                  17 |        -14 |                  14 |             -466.666667 |
+| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |          42 |                  57 |        -15 |                  15 |              -35.714286 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |          37 |                  54 |        -17 |                  17 |              -45.945946 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |          25 |                  39 |        -14 |                  14 |              -56.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |          26 |                  41 |        -15 |                  15 |              -57.692308 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |           4 |                  19 |        -15 |                  15 |             -375.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |           4 |                   2 |          2 |                   2 |               50.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementSettingsAPI`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |           3 |                  18 |        -15 |                  15 |             -500.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |          12 |                  27 |        -15 |                  15 |             -125.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |           2 |                  17 |        -15 |                  15 |             -750.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |          10 |                  19 |         -9 |                   9 |              -90.000000 |
+| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |          10 |                  20 |        -10 |                  10 |             -100.000000 |
+| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |         333 |                 305 |         28 |                  28 |                8.408408 |
+| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |           4 |                   8 |         -4 |                   4 |             -100.000000 |
+| `specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicenetworking/resource-manager/Microsoft.ServiceNetworking/ServiceNetworking`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |          58 |                  66 |         -8 |                   8 |              -13.793103 |
+| `specification/sovereign/resource-manager/Microsoft.Sovereign/Sovereign`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/splitio/SplitIO.Experimentation.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |       65199 |                 613 |      64586 |               64586 |               99.059802 |
+| `specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/standbypool/resource-manager/Microsoft.StandbyPool/StandbyPool`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |         159 |                 155 |          4 |                   4 |                2.515723 |
+| `specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |          11 |                  19 |         -8 |                   8 |              -72.727273 |
+| `specification/support/resource-manager/Microsoft.Support/Support`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/verifiedid/resource-manager/Microsoft.VerifiedId/VerifiedId`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/vmware/resource-manager/Microsoft.AVS/AVS`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/widget/resource-manager/Microsoft.Widget/Widget`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/monitors`                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+
+### DescriptiveDescriptionRequired
+
+| Project                                                                                                                      | Swagger raw | TypeSpec scoped raw | Difference | Absolute difference | Relative difference (%) |
+| ---------------------------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: | ------------------: | ----------------------: |
+| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/agricultureplatform/AgriculturePlatform.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/aiinfraoptimization/resource-manager/Microsoft.AIInfraOptimization/AIInfraOptimization`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/anyscale/resource-manager/Anyscale.Platform/platform`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/AIGateway`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/app/resource-manager/Microsoft.App/SreAgent`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appcomplianceautomation/resource-manager/Microsoft.AppComplianceAutomation/AppComplianceAutomation`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestLocation`                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkBookOperations`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applink/AppLink.Management`                                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/attestation/resource-manager/Microsoft.Attestation/Attestation`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/PrivilegedAccess`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ProviderOperations`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/automation/resource-manager/Microsoft.Automation/Automation`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AccessAnalyzerAnalyzer.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AcmCertificateSummary.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayRestApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayStage.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AppSyncGraphqlApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AutoScalingAutoScalingGroup.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Awsconnector.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStack.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStackSet.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFrontDistribution.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudTrailTrail.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudWatchAlarm.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildProject.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildSourceCredentialsInfo.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorder.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorderStatus.Management`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceDeliveryChannel.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DatabaseMigrationServiceReplicationInstance.Management`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DaxCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBContinuousBackupsDescription.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2AccountAttribute.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Address.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2FlowLog.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Image.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Instance.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2InstanceStatus.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Ipam.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2KeyPair.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkAcl.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkInterface.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2RouteTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2SecurityGroup.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Snapshot.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Subnet.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Volume.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Vpc.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCEndpoint.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCPeeringConnection.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrImageDetail.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrRepository.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsService.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsTaskDefinition.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsFileSystem.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsMountTarget.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksNodegroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkApplication.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkConfigurationTemplate.Management`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkEnvironment.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2Listener.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2LoadBalancer.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2TargetGroup.Management`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingv2TargetHealthDescription.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EmrCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/GuardDutyDetector.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyLastUsed.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyMetadata.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamGroup.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamInstanceProfile.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamMFADevice.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPasswordPolicy.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPolicyVersion.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamRole.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamServerCertificate.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamVirtualMFADevice.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsAlias.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsKey.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunction.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunctionCodeLocation.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailBucket.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailInstance.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogGroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogStream.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsMetricFilter.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsSubscriptionFilter.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Macie2JobSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/MacieAllowList.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewall.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewallPolicy.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallRuleGroup.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OpenSearchDomainStatus.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsAccount.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsOrganization.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBCluster.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBInstance.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshot.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshotAttributesResult.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsEventSubscription.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsExportTask.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftCluster.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftClusterParameterGroup.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53DomainsDomainSummary.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53HostedZone.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53ResourceRecordSet.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessControlPolicy.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessPoint.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3Bucket.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3BucketPolicy.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3ControlMultiRegionAccessPointPolicyDocument.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerApp.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerNotebookInstanceSummary.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerResourcePolicy.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerSecret.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsSubscription.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsTopic.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SqsQueue.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmInstanceInformation.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmParameter.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmResourceComplianceSummaryItem.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Wafv2LoggingConfiguration.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/WafWebACLSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurefleet/resource-manager/Microsoft.AzureFleet/AzureFleet`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurelargeinstance/resource-manager/Microsoft.AzureLargeInstance/AzureLargeInstance`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/batch/resource-manager/Microsoft.Batch/Batch`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/carbon/resource-manager/Microsoft.Carbon/Carbon`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/EdgeActions`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cloudhealth/resource-manager/Microsoft.CloudHealth/CloudHealth`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/codesigning/resource-manager/Microsoft.CodeSigning/CodeSigning`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/communitytraining/resource-manager/Microsoft.Community/Community`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeSku`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Recommender`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/WorkloadManager`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computebulkactions/ComputeBulkActions.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computelimit/resource-manager/Microsoft.ComputeLimit/ComputeLimit`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confidentialledger/resource-manager/Microsoft.ConfidentialLedger/ConfidentialLedger`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/connectedcache/resource-manager/Microsoft.ConnectedCache/ConnectedCache`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aimanager`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/deploymentsafeguards`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/nodecustomization`                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/preparedimagespecification`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/contosowidgetmanager/Contoso.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasewatcher/resource-manager/Microsoft.DatabaseWatcher/DatabaseWatcher`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databox/resource-manager/Microsoft.DataBox/DataBox`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datadog/resource-manager/Microsoft.Datadog/Datadog`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                                      |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/dell/resource-manager/Dell.Storage/DellStorage`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/discovery/Discovery.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dns/resource-manager/Microsoft.Network/Dns`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurations`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/disconnectedOperations`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/edge`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/sites`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgemarketplace/resource-manager/Microsoft.EdgeMarketplace/EdgeMarketplace`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/ObservabilityConfiguration`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemConfiguration`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemReadiness`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgezones/resource-manager/Microsoft.EdgeZones/EdgeZones`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/ews/resource-manager/Microsoft.SecretSyncController/SecretSyncController`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fabric/resource-manager/Microsoft.Fabric/Fabric`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fileshares/resource-manager/Microsoft.FileShares/FileShares`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fist/resource-manager/Microsoft.IoTFirmwareDefense/IoTFirmwareDefense`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/BigQueryDataset`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/CloudFunction`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ComputeInstance`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/GcpConnector`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/github-network/resource-manager/GitHub.Network/GitHubNetwork`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthbot/resource-manager/Microsoft.HealthBot/HealthBot`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthdataaiservices/resource-manager/Microsoft.HealthDataAIServices/HealthDataAIServices`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/help/resource-manager/Microsoft.Help/Help`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridkubernetes/resource-manager/Microsoft.Kubernetes/HybridKubernetes`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/impact/resource-manager/Microsoft.Impact/Impact`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/informatica/resource-manager/Informatica.DataManagement/Informatica`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsdataprocessor/resource-manager/Microsoft.IoTOperationsDataProcessor/IoTOperationsDataProcessor`  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsmq/resource-manager/Microsoft.IoTOperationsMQ/IoTOperationsMQ`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsorchestrator/resource-manager/Microsoft.IoTOperationsOrchestrator/IoTOperationsOrchestrator`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/kubernetesResources`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/upgradeAssessments`                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesruntime/resource-manager/Microsoft.KubernetesRuntime/KubernetesRuntime`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrarize/resource-manager/ArizeAi.ObservabilityEval/ObservabilityEval`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrcommvault/Commvault.ContentStore.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrhyperexecute/resource-manager/LambdaTest.HyperExecute/HyperExecute`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrmongodb/resource-manager/MongoDB.Atlas/MongoDBAtlas`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrpinecone/resource-manager/Pinecone.VectorDb/PineconeVectorDb`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrqumulo/resource-manager/Qumulo.Storage/QumuloStorage`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrweightsandbiases/resource-manager/Microsoft.WeightsAndBiases/WeightsAndBiases`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/playwright`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/logic/resource-manager/Microsoft.Logic/Logic`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managednetworkfabric/resource-manager/Microsoft.ManagedNetworkFabric/ManagedNetworkFabric`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managedoperations/ManagedOps.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/management/resource-manager/Microsoft.Management/ManagementGroups`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Reviews`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AKSAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AvsAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/BusinessCases`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Collectors`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/HeterogenousAssessments`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/MachineAssessments`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/SqlAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppAssessments`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppCompoundAssessments`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mission/resource-manager/Microsoft.Mission/Mission`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/DataCollectionRuleConfigurationMetadata`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Accounts`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/PipelineGroups`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Slis`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/msi/resource-manager/Microsoft.ManagedIdentity/ManagedIdentity`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/napster/Napster.CompanionAPI.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/netapp/resource-manager/Microsoft.NetApp/NetApp`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |           0 |                  27 |        -27 |                  27 |          Not applicable |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/notificationhubs/resource-manager/Microsoft.NotificationHubs/NotificationHubs`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/oracle/resource-manager/Oracle.Database/OracleDatabase`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/orbitalplanetarycomputer/Orbital.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/peering/resource-manager/Microsoft.Peering/Peering`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/platformvalidation/resource-manager/Microsoft.PlatformValidation/PlatformValidation`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/playwrighttesting/PlaywrightTesting.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portal/resource-manager/Microsoft.Portal/Portal`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/extensions`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/privatedns/resource-manager/Microsoft.Network/PrivateDns`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programmableconnectivity/ProgrammableConnectivity.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purviewpolicy/resource-manager/Microsoft.Purview/PurviewPolicy`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quantum/resource-manager/Microsoft.Quantum/Quantum`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |           0 |                   3 |         -3 |                   3 |          Not applicable |
+| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redis/resource-manager/Microsoft.Cache/Redis`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/relationships/resource-manager/Microsoft.Relationships/Relationships`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/relay/resource-manager/Microsoft.Relay/Relay`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/OnboardingApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/bicep`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentScripts`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/resourceValidator`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/search/resource-manager/Microsoft.Search/Search`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementSettingsAPI`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicenetworking/resource-manager/Microsoft.ServiceNetworking/ServiceNetworking`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sovereign/resource-manager/Microsoft.Sovereign/Sovereign`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/splitio/SplitIO.Experimentation.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/standbypool/resource-manager/Microsoft.StandbyPool/StandbyPool`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/support/resource-manager/Microsoft.Support/Support`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/verifiedid/resource-manager/Microsoft.VerifiedId/VerifiedId`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/vmware/resource-manager/Microsoft.AVS/AVS`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/widget/resource-manager/Microsoft.Widget/Widget`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/monitors`                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+
+### ParameterDescriptionRequired
+
+| Project                                                                                                                      | Swagger raw | TypeSpec scoped raw | Difference | Absolute difference | Relative difference (%) |
+| ---------------------------------------------------------------------------------------------------------------------------- | ----------: | ------------------: | ---------: | ------------------: | ----------------------: |
+| `specification/advisor/resource-manager/Microsoft.Advisor/Advisor`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/agricultureplatform/AgriculturePlatform.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/aiinfraoptimization/resource-manager/Microsoft.AIInfraOptimization/AIInfraOptimization`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertProcessingRules`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertRuleRecommendations`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/AlertsManagement`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PreviewAlertRule`                                |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/PrometheusRuleGroups`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/alertsmanagement/resource-manager/Microsoft.AlertsManagement/TenantActivityLogAlerts`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/anyscale/resource-manager/Anyscale.Platform/platform`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apicenter/resource-manager/Microsoft.ApiCenter/ApiCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/AIGateway`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement`                                         |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/app/resource-manager/Microsoft.App/ContainerApps`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/app/resource-manager/Microsoft.App/SreAgent`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appcomplianceautomation/resource-manager/Microsoft.AppComplianceAutomation/AppComplianceAutomation`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/appconfiguration/resource-manager/Microsoft.AppConfiguration/AppConfiguration`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/AnalyticsItems`                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentAPIs`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/ComponentLinkedStorageAccountApi` |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Components`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/DeletedWorkbookApi`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/Favorites`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/LiveTokenApi`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestLocation`                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WebTestsApi`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkBookOperations`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbooksApi`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights/WorkbookTemplatesApi`             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/applink/AppLink.Management`                                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/attestation/resource-manager/Microsoft.Attestation/Attestation`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AccessReview`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/AttributeNamespaces`                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/Authorization`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ClassicAdmin`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/DenyAssignment`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/PrivilegedAccess`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/ProviderOperations`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleAssignment`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleDefinitions`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/authorization/resource-manager/Microsoft.Authorization/Authorization/RoleManagementAlerts`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/automation/resource-manager/Microsoft.Automation/Automation`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AccessAnalyzerAnalyzer.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AcmCertificateSummary.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayRestApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ApiGatewayStage.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AppSyncGraphqlApi.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/AutoScalingAutoScalingGroup.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Awsconnector.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStack.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFormationStackSet.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudFrontDistribution.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudTrailTrail.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CloudWatchAlarm.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildProject.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/CodeBuildSourceCredentialsInfo.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorder.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceConfigurationRecorderStatus.Management`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ConfigServiceDeliveryChannel.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DatabaseMigrationServiceReplicationInstance.Management`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DaxCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBContinuousBackupsDescription.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/DynamoDBTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2AccountAttribute.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Address.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2FlowLog.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Image.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Instance.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2InstanceStatus.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Ipam.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2KeyPair.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkAcl.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2NetworkInterface.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2RouteTable.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2SecurityGroup.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Snapshot.Management`                                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Subnet.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Volume.Management`                                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2Vpc.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCEndpoint.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Ec2VPCPeeringConnection.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrImageDetail.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcrRepository.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsService.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EcsTaskDefinition.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsFileSystem.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EfsMountTarget.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EksNodegroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkApplication.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkConfigurationTemplate.Management`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticBeanstalkEnvironment.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2Listener.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2LoadBalancer.Management`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingV2TargetGroup.Management`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/ElasticLoadBalancingv2TargetHealthDescription.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/EmrCluster.Management`                                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/GuardDutyDetector.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyLastUsed.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamAccessKeyMetadata.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamGroup.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamInstanceProfile.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamMFADevice.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPasswordPolicy.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamPolicyVersion.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamRole.Management`                                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamServerCertificate.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/IamVirtualMFADevice.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsAlias.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/KmsKey.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunction.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LambdaFunctionCodeLocation.Management`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailBucket.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LightsailInstance.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogGroup.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsLogStream.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsMetricFilter.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/LogsSubscriptionFilter.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Macie2JobSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/MacieAllowList.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewall.Management`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallFirewallPolicy.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/NetworkFirewallRuleGroup.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OpenSearchDomainStatus.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsAccount.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/OrganizationsOrganization.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBCluster.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBInstance.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshot.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsDBSnapshotAttributesResult.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsEventSubscription.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RdsExportTask.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftCluster.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/RedshiftClusterParameterGroup.Management`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53DomainsDomainSummary.Management`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53HostedZone.Management`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Route53ResourceRecordSet.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessControlPolicy.Management`                                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3AccessPoint.Management`                                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3Bucket.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3BucketPolicy.Management`                                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/S3ControlMultiRegionAccessPointPolicyDocument.Management`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerApp.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SageMakerNotebookInstanceSummary.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerResourcePolicy.Management`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SecretsManagerSecret.Management`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsSubscription.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SnsTopic.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SqsQueue.Management`                                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmInstanceInformation.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmParameter.Management`                                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/SsmResourceComplianceSummaryItem.Management`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/Wafv2LoggingConfiguration.Management`                                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/awsconnector/WafWebACLSummary.Management`                                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azure-kusto/resource-manager/Microsoft.Kusto/Kusto`                                                           |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/azure-native-integrations/resource-manager/Kore.AgentPlatform/AgentPlatform`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurearcdata/resource-manager/Microsoft.AzureArcData/AzureArcData`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azuredependencymap/resource-manager/Microsoft.DependencyMap/DependencyMap`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurefleet/resource-manager/Microsoft.AzureFleet/AzureFleet`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurelargeinstance/resource-manager/Microsoft.AzureLargeInstance/AzureLargeInstance`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCIVM`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/batch/resource-manager/Microsoft.Batch/Batch`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billing/resource-manager/Microsoft.Billing/Billing`                                                           |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/billingbenefits/resource-manager/Microsoft.BillingBenefits/BillingBenefits`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/botservice/resource-manager/Microsoft.BotService/BotService`                                                  |           0 |                  17 |        -17 |                  17 |          Not applicable |
+| `specification/carbon/resource-manager/Microsoft.Carbon/Carbon`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/Cdn`                                                                       |           0 |                  29 |        -29 |                  29 |          Not applicable |
+| `specification/cdn/resource-manager/Microsoft.Cdn/EdgeActions`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/certificateregistration/resource-manager/Microsoft.CertificateRegistration/CertificateRegistration`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/chaos/resource-manager/Microsoft.Chaos/Chaos`                                                                 |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/cloudhealth/resource-manager/Microsoft.CloudHealth/CloudHealth`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/codesigning/resource-manager/Microsoft.CodeSigning/CodeSigning`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cognitiveservices/resource-manager/Microsoft.CognitiveServices/CognitiveServices`                             |           0 |                  11 |        -11 |                  11 |          Not applicable |
+| `specification/commerce/resource-manager/Microsoft.Commerce/Commerce`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/communication/resource-manager/Microsoft.Communication/Communication`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/communitytraining/resource-manager/Microsoft.Community/Community`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Bulkactions`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/Compute`                                                   |           0 |                  12 |        -12 |                  12 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeDisk`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeGallery`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Compute/ComputeSku`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/Recommender`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/compute/resource-manager/Microsoft.Compute/WorkloadManager`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computebulkactions/ComputeBulkActions.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computelimit/resource-manager/Microsoft.ComputeLimit/ComputeLimit`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/computeschedule/resource-manager/Microsoft.ComputeSchedule/ComputeSchedule`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confidentialledger/resource-manager/Microsoft.ConfidentialLedger/ConfidentialLedger`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/confluent/resource-manager/Microsoft.Confluent/Confluent`                                                     |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/connectedcache/resource-manager/Microsoft.ConnectedCache/ConnectedCache`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/consumption/resource-manager/Microsoft.Consumption/Consumption`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerinstance/resource-manager/Microsoft.ContainerInstance/ContainerInstance`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/Registry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerregistry/resource-manager/Microsoft.ContainerRegistry/RegistryTasks`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aimanager`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/aks`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/deploymentsafeguards`                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/fleet`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/nodecustomization`                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerservice/resource-manager/Microsoft.ContainerService/preparedimagespecification`                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/containerstorage/resource-manager/Microsoft.ContainerStorage/ContainerStorage`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/contosowidgetmanager/Contoso.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB`                                                   |           0 |                  28 |        -28 |                  28 |          Not applicable |
+| `specification/cost-management/resource-manager/Microsoft.CostManagement/CostManagement`                                     |           0 |                   8 |         -8 |                   8 |          Not applicable |
+| `specification/dashboard/resource-manager/Microsoft.Dashboard/Dashboard`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasefleetmanager/resource-manager/Microsoft.DatabaseFleetManager/DatabaseFleetManager`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databasewatcher/resource-manager/Microsoft.DatabaseWatcher/DatabaseWatcher`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databox/resource-manager/Microsoft.DataBox/DataBox`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/databoxedge/resource-manager/Microsoft.DataBoxEdge/DataBoxEdge`                                               |           0 |                 159 |       -159 |                 159 |          Not applicable |
+| `specification/databricks/resource-manager/Microsoft.Databricks/Databricks`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datadog/resource-manager/Microsoft.Datadog/Datadog`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory`                                               |           0 |                  15 |        -15 |                  15 |          Not applicable |
+| `specification/datamigration/resource-manager/Microsoft.DataMigration/DataMigration`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection`                                      |           0 |                  12 |        -12 |                  12 |          Not applicable |
+| `specification/dell/resource-manager/Dell.Storage/DellStorage`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devcenter/resource-manager/Microsoft.DevCenter/DevCenter`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub`                                                  |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices`                     |           0 |                  29 |        -29 |                  29 |          Not applicable |
+| `specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devopsinfrastructure/resource-manager/Microsoft.DevOpsInfrastructure/DevOpsInfrastructure`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/discovery/Discovery.Management`                                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dns/resource-manager/Microsoft.Network/Dns`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainregistration/resource-manager/Microsoft.DomainRegistration/DomainRegistration`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/domainservices/resource-manager/Microsoft.AAD/DomainServices`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/durabletask/resource-manager/Microsoft.DurableTask/DurableTask`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/dynatrace/resource-manager/Dynatrace.Observability/DynatraceObservability`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurationmanager`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/configurations`                                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/disconnectedOperations`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/edge`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edge/resource-manager/Microsoft.Edge/sites`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgemarketplace/resource-manager/Microsoft.EdgeMarketplace/EdgeMarketplace`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/ObservabilityConfiguration`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemConfiguration`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeoperator/resource-manager/Microsoft.EdgeOperator/SystemReadiness`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgeorder/resource-manager/Microsoft.EdgeOrder/EdgeOrder`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/edgezones/resource-manager/Microsoft.EdgeZones/EdgeZones`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/education/resource-manager/Microsoft.Education/Education`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/elastic/resource-manager/Microsoft.Elastic/Elastic`                                                           |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/elasticsan/resource-manager/Microsoft.ElasticSan/ElasticSan`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/eventhub/resource-manager/Microsoft.EventHub/Eventhub`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/ews/resource-manager/Microsoft.SecretSyncController/SecretSyncController`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations`                                 |           0 |                   7 |         -7 |                   7 |          Not applicable |
+| `specification/fabric/resource-manager/Microsoft.Fabric/Fabric`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fileshares/resource-manager/Microsoft.FileShares/FileShares`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/fist/resource-manager/Microsoft.IoTFirmwareDefense/IoTFirmwareDefense`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor`                                                       |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/BigQueryDataset`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/CloudFunction`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ComputeInstance`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/GcpConnector`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/github-network/resource-manager/GitHub.Network/GitHubNetwork`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments`                                 |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/hanaonazure/resource-manager/Microsoft.HanaOnAzure/HanaOnAzure`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthbot/resource-manager/Microsoft.HealthBot/HealthBot`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthcareapis/resource-manager/Microsoft.HealthcareApis/HealthcareApis`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/healthdataaiservices/resource-manager/Microsoft.HealthDataAIServices/HealthDataAIServices`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/help/resource-manager/Microsoft.Help/Help`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/horizondb/resource-manager/Microsoft.HorizonDb/HorizonDb`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridaks/resource-manager/Microsoft.HybridContainerService/HybridContainerService`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridconnectivity/resource-manager/Microsoft.HybridConnectivity/HybridConnectivity`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/hybridkubernetes/resource-manager/Microsoft.Kubernetes/HybridKubernetes`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/imagebuilder/resource-manager/Microsoft.VirtualMachineImages/ImageBuilder`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/impact/resource-manager/Microsoft.Impact/Impact`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/informatica/resource-manager/Informatica.DataManagement/Informatica`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iothub/resource-manager/Microsoft.Devices/IoTHub`                                                             |           0 |                  11 |        -11 |                  11 |          Not applicable |
+| `specification/iotoperations/resource-manager/Microsoft.IoTOperations/IoTOperations`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsdataprocessor/resource-manager/Microsoft.IoTOperationsDataProcessor/IoTOperationsDataProcessor`  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsmq/resource-manager/Microsoft.IoTOperationsMQ/IoTOperationsMQ`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/iotoperationsorchestrator/resource-manager/Microsoft.IoTOperationsOrchestrator/IoTOperationsOrchestrator`     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault`                                                        |           0 |                  18 |        -18 |                  18 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensions`                        |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations`                |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/kubernetesResources`               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/operations`                        |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/privateLinkScopes`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/upgradeAssessments`                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/kubernetesruntime/resource-manager/Microsoft.KubernetesRuntime/KubernetesRuntime`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrarize/resource-manager/ArizeAi.ObservabilityEval/ObservabilityEval`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrcommvault/Commvault.ContentStore.Management`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrhyperexecute/resource-manager/LambdaTest.HyperExecute/HyperExecute`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrmongodb/resource-manager/MongoDB.Atlas/MongoDBAtlas`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrpinecone/resource-manager/Pinecone.VectorDb/PineconeVectorDb`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrqumulo/resource-manager/Qumulo.Storage/QumuloStorage`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/liftrweightsandbiases/resource-manager/Microsoft.WeightsAndBiases/WeightsAndBiases`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/loadtesting`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/loadtestservice/resource-manager/Microsoft.LoadTestService/playwright`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/logic/resource-manager/Microsoft.Logic/Logic`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/machinelearningservices/resource-manager/Microsoft.MachineLearningServices/MachineLearningServices`           |           0 |                   5 |         -5 |                   5 |          Not applicable |
+| `specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managednetworkfabric/resource-manager/Microsoft.ManagedNetworkFabric/ManagedNetworkFabric`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/managedoperations/ManagedOps.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/management/resource-manager/Microsoft.Management/ManagementGroups`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/management/resource-manager/Microsoft.Management/ServiceGroups`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/manufacturingplatform/Manufacturingplatform.Management`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/maps/resource-manager/Microsoft.Maps/Maps`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplace/resource-manager/Microsoft.Marketplace/Marketplace`                                               |           0 |                   2 |         -2 |                   2 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Products`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Reviews`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/marketplacecatalog/resource-manager/Microsoft.Marketplace/Skus`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AKSAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/AvsAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/BusinessCases`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Collectors`                                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/HeterogenousAssessments`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/MachineAssessments`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/SqlAssessments`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/Waves`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppAssessments`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.Migrate/WebAppCompoundAssessments`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/migrate/resource-manager/Microsoft.OffAzure/OffAzure`                                                         |           0 |                  11 |        -11 |                  11 |          Not applicable |
+| `specification/mission/resource-manager/Microsoft.Mission/Mission`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/DataCollectionRuleConfigurationMetadata`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActionGroupsApi`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogAlertsApi`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ActivityLogsApi`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AlertRulesIncidentsApi`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/AutoScaleApi`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DataCollectionApi`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/DiagnosticsSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/LogProfilesApi`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricAlertApi`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricBaselinesApi`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/MetricsApi`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/NetworkSecurityPerimeterApi`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/PrivateLinkScopesApi`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ScheduledQueryRuleApi`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/ServiceDiagnosticsSettingsApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/TenantActionGroups`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitor/resource-manager/Microsoft.Insights/Insights/VmInsightsOnboarding`                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Accounts`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Agents`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/PipelineGroups`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/monitoringservice/resource-manager/Microsoft.Monitor/Slis`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/msi/resource-manager/Microsoft.ManagedIdentity/ManagedIdentity`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/napster/Napster.CompanionAPI.Management`                                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/netapp/resource-manager/Microsoft.NetApp/NetApp`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/network/resource-manager/Microsoft.Network/Network/Network`                                                   |           0 |                  45 |        -45 |                  45 |          Not applicable |
+| `specification/network/resource-manager/Microsoft.Network/Network/Vmss`                                                      |           0 |                  21 |        -21 |                  21 |          Not applicable |
+| `specification/networkcloud/resource-manager/Microsoft.NetworkCloud/NetworkCloud`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networkfunction/resource-manager/Microsoft.NetworkFunction/TrafficCollector`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus`                                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/notificationhubs/resource-manager/Microsoft.NotificationHubs/NotificationHubs`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation`                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights`                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/oracle/resource-manager/Oracle.Database/OracleDatabase`                                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/orbitalplanetarycomputer/Orbital.Management`                                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw`                                       |           0 |                  37 |        -37 |                  37 |          Not applicable |
+| `specification/peering/resource-manager/Microsoft.Peering/Peering`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/platformvalidation/resource-manager/Microsoft.PlatformValidation/PlatformValidation`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/playwrighttesting/PlaywrightTesting.Management`                                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyInsightsApi`                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/policyinsights/resource-manager/Microsoft.PolicyInsights/PolicyInsights/PolicyTrackedResourcesApi`            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portal/resource-manager/Microsoft.Portal/Portal`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings`                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/portalservices/resource-manager/Microsoft.PortalServices/extensions`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/postgresqlhsc/resource-manager/Microsoft.DBforPostgreSQL/PostgresqlHsc`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/privatedns/resource-manager/Microsoft.Network/PrivateDns`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/programmableconnectivity/ProgrammableConnectivity.Management`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/providerhub/resource-manager/Microsoft.ProviderHub/ProviderHub`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purview/resource-manager/Microsoft.Purview/Purview`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/purviewpolicy/resource-manager/Microsoft.Purview/PurviewPolicy`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quantum/resource-manager/Microsoft.Quantum/Quantum`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/quota/resource-manager/Microsoft.Quota/Quota`                                                                 |           0 |                  17 |        -17 |                  17 |          Not applicable |
+| `specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices`                                |           0 |                   4 |         -4 |                   4 |          Not applicable |
+| `specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup`                    |           0 |                 207 |       -207 |                 207 |          Not applicable |
+| `specification/recoveryservicesdatareplication/resource-manager/Microsoft.DataReplication/DataReplication`                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/recoveryservicessiterecovery/resource-manager/Microsoft.RecoveryServices/SiteRecovery`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/hcpopenshiftclusters`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redhatopenshift/resource-manager/Microsoft.RedHatOpenShift/OpenShiftClusters`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redis/resource-manager/Microsoft.Cache/Redis`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/relationships/resource-manager/Microsoft.Relationships/Relationships`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/relay/resource-manager/Microsoft.Relay/Relay`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Quota`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/reservations/resource-manager/Microsoft.Capacity/Reservations/Reservations`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/GraphQueryApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/OnboardingApi`                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceChanges`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceGraphApi`                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcegraph/resource-manager/Microsoft.ResourceGraph/ResourceGraph/ResourceHistory`                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Authorization/policy`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/bicep`                                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/databoundaries`                                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deployments`                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentScripts`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/deploymentStacks`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/resources`                                                     |           0 |                   6 |         -6 |                   6 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/resourceValidator`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/resources/resource-manager/Microsoft.Resources/subscriptions`                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/scvmm/resource-manager/Microsoft.ScVmm/ScVmm`                                                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/search/resource-manager/Microsoft.Search/Search`                                                              |           0 |                  31 |        -31 |                  31 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsAPI`                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AlertsSuppressionRulesAPI`                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApiCollectionsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ApplicationsAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AssessmentAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ATPSettingsAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/AutomationsAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ComplianceResultsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DataScannersAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/DefenderForStorageAPI`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/GovernanceAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/HealthReportsAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/IoTSecurityAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/LegacySettingsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/LocationsAPI`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/MdeOnboardingAPI`                                       |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/OperationsAPI`                                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/PrivateLinksAPI`                                        |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/RegulatoryComplianceAPI`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecureScoreAPI`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsAPI`                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityConnectorsDevOpsAPI`                            |           0 |                  63 |        -63 |                  63 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecuritySolutionsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SecurityStandardsAPI`                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SensitivitySettingsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServerVulnerabilityAssessmentsSettingsAPI`              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementsAPI`                                 |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/ServiceEntitlementSettingsAPI`                          |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SettingsAPI`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SqlVulnerabilityAssessmentsAPI`                         |           0 |                  11 |        -11 |                  11 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/StandardsAPI`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/SubAssessmentsAPI`                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/security/resource-manager/Microsoft.Security/Security/TasksAPI`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/serialconsole/resource-manager/Microsoft.SerialConsole/SerialConsole`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric`                                         |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicefabricmanagedclusters/resource-manager/Microsoft.ServiceFabric/ServiceFabricManagedClusters`           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/servicelinker/resource-manager/Microsoft.ServiceLinker/ServiceLinker`                                         |           0 |                  28 |        -28 |                  28 |          Not applicable |
+| `specification/servicenetworking/resource-manager/Microsoft.ServiceNetworking/ServiceNetworking`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/signalr/resource-manager/Microsoft.SignalRService/SignalRService`                                             |           0 |                  32 |        -32 |                  32 |          Not applicable |
+| `specification/solutions/resource-manager/Microsoft.Solutions/Solutions`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sovereign/resource-manager/Microsoft.Sovereign/Sovereign`                                                     |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sphere/resource-manager/Microsoft.AzureSphere/AzureSphere`                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/splitio/SplitIO.Experimentation.Management`                                                                   |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/sql/resource-manager/Microsoft.Sql/SQL`                                                                       |           0 |                  32 |        -32 |                  32 |          Not applicable |
+| `specification/sqlvirtualmachine/resource-manager/Microsoft.SqlVirtualMachine/SqlVirtualMachine`                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/standbypool/resource-manager/Microsoft.StandbyPool/StandbyPool`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storage/resource-manager/Microsoft.Storage/Storage`                                                           |           0 |                  11 |        -11 |                  11 |          Not applicable |
+| `specification/storageactions/resource-manager/Microsoft.StorageActions/StorageActions`                                      |           0 |                   1 |         -1 |                   1 |          Not applicable |
+| `specification/storagecache/resource-manager/Microsoft.StorageCache/StorageCache`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagediscovery/resource-manager/Microsoft.StorageDiscovery/StorageDiscovery`                                |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/storagesync/resource-manager/Microsoft.StorageSync/StorageSync`                                               |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/subscription/resource-manager/Microsoft.Subscription/Subscription`                                            |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/support/resource-manager/Microsoft.Support/Support`                                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform`                                           |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/trafficmanager/resource-manager/Microsoft.Network/TrafficManager`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/verifiedid/resource-manager/Microsoft.VerifiedId/VerifiedId`                                                  |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/vmware/resource-manager/Microsoft.AVS/AVS`                                                                    |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/web/resource-manager/Microsoft.Web/AppService`                                                                |           0 |                 441 |       -441 |                 441 |          Not applicable |
+| `specification/webpubsub/resource-manager/Microsoft.SignalRService/SignalRService`                                           |           0 |                  21 |        -21 |                  21 |          Not applicable |
+| `specification/widget/resource-manager/Microsoft.Widget/Widget`                                                              |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/monitors`                                                      |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites`                                             |           0 |                   0 |          0 |                   0 |          Not applicable |
+| `specification/workloads/resource-manager/Microsoft.Workloads/SAPVirtualInstance`                                            |           0 |                   8 |         -8 |                   8 |          Not applicable |
