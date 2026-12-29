@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`ApiVersionParameterRequired`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/api-version-parameter-required.md).
 - **TypeSpec rules:** Primary [`use-api-version`](https://github.com/Azure/typespec-azure/blob/bbc1bf77bfaf1c7eddd390b981c31b6c48620b84/packages/typespec-azure-resource-manager/src/rules/use-api-version.ts); separately assessed [`operation-missing-api-version`](https://github.com/Azure/typespec-azure/blob/3d9ae7c2415615c9e7bf568088bc3d9bec42d906/packages/typespec-azure-core/src/rules/operation-missing-api-version.ts).
@@ -15,9 +15,9 @@ plus one Core diagnostic, not a combined 64-warning candidate.
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |        14 confirmed; 17 pending | Not applicable |                          6 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |        14 confirmed; 17 pending | Not applicable |                          6 |                            8 |
 
 ## Why diagnostic counts differ
 
@@ -95,7 +95,8 @@ decisions in the [separate Core assessment](core-assessment.md).
 ## Notes
 
 - **Count basis:** Primary ARM owner at PR6488: 31 distinct source operation groups, 14 confirmed applicable API common-origin violations and 17 applicability-pending source-only groups. The packet's one Core warning overlaps one ARM operation and is not added to primary groups. [Primary ledger](runs/refresh-20261228-pr6488/analysis.json).
-- **TypeSpec impact and files:** Six primary observed impacted projects out of 490; only Resources and KeyVault contain the 14 retained API groups. Count **4,342 actual spec-owned `.tsp` compiler inputs**, including shared imports; installed libraries/escaping inputs excluded. The **4,338 project snapshots** use another basis, not four simple extra inputs. [Primary input inventory](runs/refresh-20261228-pr6488/input-files.json).
+- **TypeSpec impact and files:** 6 compiling projects have scoped observed configured or captured suppressed diagnostics; 8 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Not applicable: zero observed valid Swagger baseline findings. Executed positive/compliant controls establish bounded source behavior, not corpus recall.
 - **Difference:** Valid primary grouped bounds `0 - 31 .. 0 - 14 = -31 .. -14`; not 32 combined source defects or an API missing-query count.
 - **Raw difference:** Comparable API ARM slice `0 - 14 = -14`; unfiltered ARM source `0 - 31 = -31`. The primary packet's 32 diagnostics are 31 ARM plus one separate Core warning. The independent Core-head packet also has 32; these totals are never summed. [Head slices](head-slices.json).
