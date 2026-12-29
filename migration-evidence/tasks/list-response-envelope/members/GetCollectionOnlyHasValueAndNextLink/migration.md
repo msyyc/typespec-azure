@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`GetCollectionOnlyHasValueAndNextLink`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/get-collection-only-has-value-and-next-link.md).
 - **TypeSpec rules:** [`list-response-envelope`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/list-response-envelope.ts), `invalidEnvelope` family.
@@ -14,9 +14,9 @@ This member admits one original sibling-reference check through the measured sam
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ------------------: |
-|                            283 |                             322 |    100.00% |                         67 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ---------------------------: |
+|                            283 |                             322 |    100.00% |                         67 |                           80 |
 
 ## Why diagnostic counts differ
 
@@ -61,7 +61,8 @@ There are no unresolved valid original identities. Broader source checks overlap
 ## Notes
 
 - **Count basis:**283 independently valid original checks;283 detected. Original false positives:28; confirmed required gaps:0; pending original decisions:0.
-- **TypeSpec impact and files:**67 projects with this scoped diagnostic slice, including captured suppressions.4342 full compiler input files remain provenance; distinct project-qualified diagnostic source files are retained separately for the later requested column change.
+- **TypeSpec impact and files:** 67 compiling projects have scoped observed configured or captured suppressed diagnostics; 80 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:**283/283 = 100.00%, exact frozen-baseline original-finding recall with one measured same-rule reference-owner check. It is not a lower bound or a TypeSpec-total/Swagger-total ratio. Broader rule-policy parity is not claimed.
 - **Difference:**Same Coverage operands:283 - 322 = -39; absolute difference39; relative absolute difference13.780919% with Swagger-valid denominator283. This is valid-group bookkeeping, not recall or missed-defect count.
 - **Raw difference:**436 - 322 = +114; absolute net difference114; relative absolute net difference26.146789% with Swagger-raw denominator436. Project-wise absolute sum194; Swagger-higher excess154, TypeSpec-higher excess40. Project/member rows use their own Swagger denominator; zero gives Not applicable. [Full same-scope metrics](../../signed-cause-ledger.json).
