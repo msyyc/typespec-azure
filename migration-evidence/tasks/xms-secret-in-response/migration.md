@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [XMSSecretInResponse / RPC-Put-V1-13](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/az-arm.ts#L689-L699).
 - **TypeSpec rules:** [@azure-tools/typespec-azure-resource-manager/secret-prop](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-resource-manager/src/rules/secret-prop.ts).
@@ -11,9 +11,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ------------------: |
-|                            417 |                             431 |     96.64% |                        118 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ---------------------------: |
+|                            417 |                             431 |     96.64% |                        118 |                          132 |
 
 ## Why diagnostic counts differ
 
@@ -60,7 +60,8 @@ There are no unresolved valid original identities. Source-only limits do not wai
 ## Notes
 
 - **Count basis:**417 independently valid original checks;403 detected. Original false positives:79; confirmed required gaps:14; pending original decisions:0.
-- **TypeSpec impact and files:**118 projects with this scoped diagnostic slice, including captured suppressions.4342 full compiler input files remain provenance; distinct project-qualified diagnostic source files are retained separately for the later requested column change.
+- **TypeSpec impact and files:** 118 compiling projects have scoped observed configured or captured suppressed diagnostics; 132 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:**403/417 = 96.64%, exact frozen-baseline original-finding recall. It is not a lower bound or a TypeSpec-total/Swagger-total ratio. Broader rule-policy parity is not claimed.
 - **Difference:**Same Coverage operands:417 - 431 = -14; absolute14; relative3.357314149% using Swagger valid417. This is signed valid-group bookkeeping, not the count of missed original defects.
 - **Raw difference:**1496 - 431 = +1065; absolute1065; relative71.189839572% using Swagger raw1496. Swagger-higher1133, TypeSpec-higher68; sum of absolute project gaps1201. Every differing project's signed causes remain in [the complete ledger](signed-cause-ledger.md).
