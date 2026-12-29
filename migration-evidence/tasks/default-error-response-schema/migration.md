@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [DefaultErrorResponseSchema / R4007](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/native/legacyRules/DefaultErrorResponseSchema.ts), [LroErrorContent](https://github.com/Azure/azure-openapi-validator/blob/405e6f094fa8280e05af23327845f6202a8edc65/packages/rulesets/src/spectral/az-arm.ts).
 - **TypeSpec rules:** [use-standard-error](https://github.com/Azure/typespec-azure/blob/c162e34ba4f2f9550a4c0c9dbd213bd96194b264/packages/typespec-azure-resource-manager/src/rules/use-standard-error.ts).
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ------------------: |
-|                          1,272 |                           4,674 | 99.3% (proposed Swagger baseline context recall) |                        130 |               4,338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                       Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -----------------------------------------------: | -------------------------: | ---------------------------: |
+|                          1,272 |                           4,674 | 99.3% (proposed Swagger baseline context recall) |                        130 |                          830 |
 
 Swagger groups retain **original rule + project/path/method/response-status**; distinct member checks are not merged merely because their locations coincide. TypeSpec groups are distinct captured operation/owner warning targets for its marked-error policy. These are different key domains, not independent-defect counts. Independent predicate witnesses establish validity before correspondence. [Member matrix and limits](evidence-details.md#assessment-boundaries-and-member-matrix).
 
@@ -71,7 +71,8 @@ _Comparison limits (non-additive):_ HEAD/unmarked responses, any-version TypeSpe
 ## Notes
 
 - **Count basis:** 1,272 independently valid original member/context groups and 4,674 distinct independently valid scoped TypeSpec warning-target groups. The full member source profiles overlap by 1,017 warnings: 4,671 + 1,020 − 1,017 = 4,674. The 65 intersection is only the matched-warning subset (273 + 991 − 65 = 1,199), not the full profile overlap. These populations/key domains are not independent-defect totals.
-- **TypeSpec impact and files:** 130 projects emit scoped observations out of 490 assessed. The shared baseline `_meta.json` inventory contains 4,338 unique project-source snapshot `.tsp` paths across all 490 inputs, independently verified against retained files. Shared spec imports count only if copied into snapshots; installed/generated library inputs are excluded. This is not a transitive compiler closure; 145 observation-bearing metadata captures are a different inventory.
+- **TypeSpec impact and files:** 130 compiling projects have scoped observed configured or captured suppressed diagnostics; 830 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4,338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** proposed Swagger baseline **context** recall = 1,263 / (1,263 + 9) × 100 = 99.3%, only for the original captured member/check contexts. This is not full semantic equivalence, a warning-total ratio or acceptance.
 - **Difference:** 1,272 − 4,674 = −3,402 valid grouped keys across explicitly different engine key domains; not 3,402 missing Swagger defects.
 - **Raw difference:** 4,940 − 4,674 = (4,931 − 1,199) + 9 − 3,359 − 47 − 67 − 2 = +266. Repetition +3,668, shared-member warnings +65 and extra authored warning −1 reconcile the matched subtotal. Swagger-higher excess 3,256; TypeSpec-higher 2,990; absolute difference 6,246. [Full differing-project ledger](runs/issue-6446-20261221/difference-groups.md).
