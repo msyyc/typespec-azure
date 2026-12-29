@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "review": "d7f76038-9bf3-459f-81b7-56b2bcd8fcff",
+  "dedicatedImmutablePaths": {
+    "root": [
+      "id",
+      "name",
+      "type",
+      "location"
+    ],
+    "bag": [
+      "properties.provisioningState"
+    ]
+  },
+  "dedicatedSystemDataPredicate": false,
+  "genericLifecyclePredicate": "state.safety && resourceProperty !== undefined && !getVisibilityForClass(program, resourceProperty, lifecycle).has(update)",
+  "genericLimit": "Requires an actual matched resource counterpart and enabled safety traversal; not inferred solely from field name or another owning rule.",
+  "sources": [
+    {
+      "sha": "216ccf8e69c96faa956791399edc4fe648bd70d9",
+      "file": "packages/typespec-azure-resource-manager/src/rules/no-unsafe-patch-body-properties.ts",
+      "sha256": "8f71f2b14863d3fa53aac872daf94e8d14fafdd9cfb966de1ae775110c6245d6",
+      "exactIsImmutablePath": "function isImmutablePath(path: string[]): boolean {\n  return (\n    (path.length === 1 && [\"id\", \"name\", \"type\", \"location\"].includes(path[0])) ||\n    (path.length === 2 && path[0] === \"properties\" && path[1] === \"provisioningState\")\n  );\n}\n"
+    },
+    {
+      "sha": "e8d3f5585b94d6ae05f0c16f0a7a8b2d0f3a3ce8",
+      "file": "packages/typespec-azure-resource-manager/src/rules/no-unsafe-patch-body-properties.ts",
+      "sha256": "8f71f2b14863d3fa53aac872daf94e8d14fafdd9cfb966de1ae775110c6245d6",
+      "exactIsImmutablePath": "function isImmutablePath(path: string[]): boolean {\n  return (\n    (path.length === 1 && [\"id\", \"name\", \"type\", \"location\"].includes(path[0])) ||\n    (path.length === 2 && path[0] === \"properties\" && path[1] === \"provisioningState\")\n  );\n}\n"
+    }
+  ]
+}
