@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [UniqueXmsEnumName / R4005](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/native/legacyRules/UniqueXmsEnumName.ts).
 - **TypeSpec rules:** [@azure-tools/typespec-client-generator-core/duplicate-client-name](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-client-generator-core/src/validations/types.ts), a library validation diagnostic, alongside compiler `duplicate-symbol` prevention; neither is a `$linter.rules` rule.
@@ -10,9 +10,9 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ------------------: |
-|                              0 |                               0 | Not applicable |                          0 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |     Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | -------------: | -------------------------: | ---------------------------: |
+|                              0 |                               0 | Not applicable |                          0 |                            0 |
 
 Zero corpus findings support no positive recall claim. Missing case-insensitive, cross-namespace and activation behavior remains material despite the empty corpus.
 
@@ -63,7 +63,8 @@ _Comparison limit (overlapping, not additional cases):_ an empty corpus cannot s
 ## Notes
 
 - **Count basis:** independently recounted 490 zero-finding receipts. Empty observed/valid groups must not be presented as 100% recall.
-- **TypeSpec impact and files:** zero diagnostic-bearing projects; source-owner versus importing-entrypoint attribution is vacuous here. The shared metadata recovers 4,338 unique spec-owned `.tsp` files in all 490 frozen project-source snapshots; all exist, and physical/logical source unions agree. JSON/assets and unlisted shared/compiler/library imports are excluded. This is a snapshot inventory, not exhaustive compiler inputs. [Recovered basis](baseline-recovery.json).
+- **TypeSpec impact and files:** 0 compiling projects have scoped observed configured or captured suppressed diagnostics; 0 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Not applicable: `M + S = 0`.
 - **Difference:** valid groups `0 - 0 = 0`; only an empty-corpus bookkeeping result.
 - **Raw difference:** `0 - 0 = 0`, 490 equal projects and zero directional excesses. [Recount](refresh-recount.json).
