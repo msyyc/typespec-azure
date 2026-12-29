@@ -10,66 +10,71 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                             41 |                            1-14 | Not assessed |                          5 |               4,338 |
-
-The numeric TypeSpec slice is the selected rule's recorded 14 direct findings, not a complete delegated union. Advisor's exact endpoint is confirmed; the remaining selected target events and delegated same-check attribution are incomplete.
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                                      Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ----------------------------------------------: | -------------------------: | ------------------: |
+|                             41 |                              14 | 34.15% (Swagger valid-key counterpart coverage) |                          5 |               4,342 |
 
 ## Why diagnostic counts differ
 
-Groups retain project/path/method/202-marker checks. Exact correspondence is distinct from project hits.
+Grouped findings use actual original member/check and TypeSpec semantic-operation/check
+identities. Equivalent cases count proven same-check relation components once on each
+side; their original and warning endpoint counts are retained separately. Raw occurrences
+and conservative source-location summaries are not substituted for these groups.
 
-| Comparison                       | Swagger |     TypeSpec | Explanation                                                                                                                                    |
-| -------------------------------- | ------: | -----------: | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |       1 |            1 | Confirmed subtotal: Advisor `POST .../generateRecommendations`; 13 other claimed direct matches lack a retained per-event source/check ledger. |
-| Swagger False positives          |       0 |            - | All 41 retained 202-without-truthy-marker checks were independently verified against saved documents.                                          |
-| TypeSpec False Positives         |       - | Not assessed | Advisor valid; remaining selected target validity is not fully recovered.                                                                      |
-| Functional issues                |       1 |            0 | Confirmed custom Components purge ownership gap; other 26 selected-only checks need actual delegated attribution.                              |
-| TypeSpec Improvements            |       - |            0 | No independently established additional finding in this selected member slice.                                                                 |
-| Grouped cases (all observations) |      41 |           14 | Complete original check keys; recorded selected-rule distinct direct-target subtotal, not a combined four-owner grouping.                      |
-| Raw diagnostics                  |      41 |           14 | Selected-rule member slice: 13 PATCH 202 + one provider POST 202 claimed direct matches; zero captured suppressed.                             |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                                                  |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Equivalent cases                 |      14 |       14 | 14 original check keys reach 14 distinct warnings; actual type IDs, selected-source mapping and exact check witnesses establish the relations. [Ledger](../../full-case-assessment.md#same-check-relations). |
+| Swagger False positives          |       0 |        - | Every counted original key has an independent retained-document predicate witness; input/file repetitions remain raw observations.                                                                           |
+| TypeSpec False Positives         |       - |        0 | All scoped source checks have actual target and documented predicate witnesses; source-only checks are not automatically invalid.                                                                            |
+| Functional issues                |       8 |        0 | Confirmed affected original cases with missing current owning warnings; status-policy decisions remain separate. [Causes](../../full-case-assessment.md#one-sided-causes).                                   |
+| TypeSpec Improvements            |       - |        0 | Additional valid original-scope enforcement; this row can overlap shared groups and does not inflate the counterpart fraction. [Causes](../../full-case-assessment.md#one-sided-causes).                     |
+| Grouped cases (all observations) |      41 |       14 | Original keys are 14 matched plus 27 unpaired; TypeSpec checks are 14 matched plus 0 unpaired.                                                                                                               |
+| Raw diagnostics                  |      41 |       14 | TypeSpec qualified-rule total 20; 6 unrelated checks excluded with the full ledger retained. No raw occurrence is deleted for sharing a location.                                                            |
 
-Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
+Matching grouped totals do not imply individual diagnostics pair, and shared keys
+do not establish operation-level, path-level, or API-version-level parity.
 
 ## One-sided cases
 
-Recorded selected-rule disposition: **27 Swagger-only**, **0 TypeSpec-only**; 14 direct matches are claimed but only the Advisor subtotal has complete retained same-check evidence.
+The complete typed ledger has **27 Swagger-only** and
+**0 TypeSpec-only** observed check keys. Parent rows are
+additive; children explain those rows. Observation side does not determine responsibility.
 
-| Disposition                                                                                                                                   | Swagger-only | TypeSpec-only |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
-| **Swagger False positives**                                                                                                                   |            0 |             0 |
-| **TypeSpec False Positives**                                                                                                                  |            0 |             0 |
-| **Functional issues - Swagger**                                                                                                               |            0 |             0 |
-| **Functional issues - TypeSpec**                                                                                                              |            1 |             0 |
-| &nbsp;&nbsp;Custom Components purge has 202 but escapes current owners; [example](../../report-refresh-assessment.md#custom-components-purge) |            1 |             0 |
-| **TypeSpec Improvements**                                                                                                                     |            0 |             0 |
-| **Needs investigation**                                                                                                                       |           26 |             0 |
-| &nbsp;&nbsp;PUT/DELETE/non-collection POST need actual delegated same-check attribution                                                       |           26 |             0 |
-| **Outside comparison scope**                                                                                                                  |            0 |             0 |
-| **Total (unique observed cases)**                                                                                                             |       **27** |         **0** |
+| Disposition                                                                                                                                                                                                                                                                                                                                                  | Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -----------: | ------------: |
+| **Swagger False positives**                                                                                                                                                                                                                                                                                                                                  |            0 |             0 |
+| **TypeSpec False Positives**                                                                                                                                                                                                                                                                                                                                 |            0 |             0 |
+| **Functional issues - Swagger**                                                                                                                                                                                                                                                                                                                              |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                                                                                                                                                                                                                                                             |            8 |             0 |
+| &nbsp;&nbsp;Three unregistered and five list-registered202 operations escape the applicable trigger/root traversal; [cases](../../full-case-assessment.md#one-sided-causes), [Azure/typespec-azure#6395](https://github.com/Azure/typespec-azure/issues/6395), related with [Azure/typespec-azure#6444](https://github.com/Azure/typespec-azure/issues/6444) |            8 |             0 |
+| **TypeSpec Improvements**                                                                                                                                                                                                                                                                                                                                    |            0 |             0 |
+| **Needs investigation**                                                                                                                                                                                                                                                                                                                                      |           19 |             0 |
+| &nbsp;&nbsp;Captured-suppressed status contracts need approval as original-marker substitutes, not another capture; [actual contexts](../../full-case-assessment.md#one-sided-causes)                                                                                                                                                                        |           19 |             0 |
+| **Outside comparison scope**                                                                                                                                                                                                                                                                                                                                 |            0 |             0 |
+| **Total (unique observed cases)**                                                                                                                                                                                                                                                                                                                            |       **27** |         **0** |
 
-The 27 checks are 7 PUT, 6 DELETE and 14 POST cases across 14 projects. The old 14/15 project and 211-warning delegated probe is not proof that these exact 27 operations/checks were detected. ApiManagement reconnect also carries a source suppression; absence without captured callback attribution is pending, not automatically a confirmed gap. For [Azure/typespec-azure#6395](https://github.com/Azure/typespec-azure/issues/6395), related with [Azure/typespec-azure#6444](https://github.com/Azure/typespec-azure/issues/6444).
-
-_Comparison limits (non-additive):_ source metadata is not a literal emitted marker; delegated `getArmResources` traversal excludes custom/legacy routes. Data-plane and general many-to-many scope remain deferred.
+_Comparison limits (overlapping, not additional cases):_ source-program versus
+selected emitted-version linting, actual SDK-only ownership and policy alignment remain
+explicit. No M:M combined score or migration acceptance is inferred.
 
 ## Function-level coverage
 
-| Swagger behavior                                           | TypeSpec outcome and limit                                                                                                                                                                |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| PATCH 202 and marked provider/collection POST 202          | **Selected source predicate implemented** — violating and compliant semantic-header controls exist; source/tests inspected, not rerun. Only exact retained cases receive matching credit. |
-| Registered PUT/DELETE/POST 202 without headers             | **Delegated same-check coverage not established** — status/body policy is not the literal marker predicate; source traversal and observed project hits remain separate.                   |
-| Custom purge/reconnect routes                              | **Partial/missing ownership** — Components is confirmed; reconnect suppression/traversal attribution remains pending.                                                                     |
-| GET excluded, paths selection, template/service boundaries | **Explicit limits** — actual original selector and selected source guards retained.                                                                                                       |
+| Swagger behavior                                     | TypeSpec outcome and limit                                                                                                                                                                                                                                                                                                      |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 202 operations without a required LRO flag           | **Observed direct subset covered** —14 exact selected-rule counterparts among41 original checks; eight uncovered and19 status-policy decisions remain separate. [Evidence](../../full-case-assessment.md).                                                                                                                      |
+| Unregistered and list-registered accepted operations | **Confirmed missing ownership** —three unregistered and five list-registered concrete selected202 cases have no retained warning from the selected or three inspected status owners; include Components purge, ApiManagement reconnect and custom backup/security/AppService routes. [Evidence](../../full-case-assessment.md). |
+| Registered PUT/DELETE/POST status contracts          | **Policy decision, not missing data** —19 original residuals have actual captured-suppressed status warnings. Their stricter status/semantic-LRO policies are not automatically approved literal-marker substitutes. [Evidence](../../full-case-assessment.md).                                                                 |
+| Header-only sibling boundary                         | **Excluded from this numeric202 member** —HorizonDb belongs only to [XMSLongRunningOperationProperty](../XMSLongRunningOperationProperty/migration.md). This member retains14 warnings and zero extra findings; no sibling warning is allocated here.                                                                           |
 
 ## Notes
 
-- **Count basis:** 41 independent valid original check keys; selected TypeSpec valid target groups bounded 1–14. Advisor is confirmed, others require actual target events. Delegated totals are not added.
-- **TypeSpec impact and files:** five recorded selected-slice projects out of 490; 15 original-bearing projects. The 4,338 unique project-source snapshot `.tsp` paths cover all inputs, not installed/generated or exhaustive compiler closure.
-- **Percentage:** not assessed; 14/41 direct-hit or 14/15 project ratios are not independently proved baseline recall.
-- **Difference:** selected valid grouped bookkeeping difference bounded 41 − 14 through 41 − 1 = +27 to +40, not a combined-owner gap total.
-- **Raw difference:** recorded selected member 41 − 14 = +27; group project directions are in [the main report](../../migration.md).
-- **Population scope:** selected capture completed 490/490 ARM production projects, zero failures/exclusions/suppressed findings; no combined delegated capture receipt.
-- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; no new run.
-- **Validation:** saved selected-rule tests/reconciliation remain at documented scope. Named selected-rule caches lack completed driver/worker-option and full payload binding to the reported target-only profile, so unknown-profile events are not imported. Delegated callback/control/retention gates remain separately unestablished; project hits do not close them.
-- **Evidence:** [owner matrix and verified examples](../../report-refresh-assessment.md), [source project table](../../evidence-details.md), [recount](../../report-refresh-counts.json), [main report](../../migration.md).
+- **Count basis:** 41 independently valid original keys and 14 independently valid source semantic-check groups. The 14 source-location/message keys are a separate conservative summary. Distinct source operations sharing a location remain distinct checks.
+- **TypeSpec impact and files:** 5 diagnostic-bearing compiling projects in this scoped rule/member slice, including source-only observations;4,342 unique spec-owned actual compiler input paths across all490 projects, excluding installed libraries. The older4,338 snapshot inventory is retained but is not relabeled as this compiler-input union.
+- **Percentage:** 14 / 41 = 34.15% (Swagger valid-key counterpart coverage); observed valid original keys with exact counterparts, not raw-count similarity, source-location overlap or full semantic equivalence.
+- **Difference:** 41 - 14 = 27 using the declared semantic-check keys. One combined TypeSpec warning may cover several distinct original checks; this is not a bug count.
+- **Raw difference:** 41 - 14 = 27; per-project opposing excesses +27 - 0, absolute27, 476 equal-count projects. [Complete signed ledger](../../full-case-assessment.md#member-lroextension-signed-accounting).
+- **Population scope:**490/490 source-program and metadata executions succeeded, with zero metadata failures. All original baseline99960 files were verified before and after; no Swagger regeneration occurred.
+- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; source/target-only/frozen-reference/capture-suppressed. Actual canonical configured and suppressed arrays are preserved. Current receipts replace unsupported historical target attribution, not older evidence identities.
+- **Validation:** all-file/package/source/channel audit passed; combined ARM328/10-files and TCGC45/2-files controls retain their joint scopes. The66 selected compiled controls and41 applicable portable controls passed; six future-rule fixtures remain not applicable. Public saved-file audit and representative downloaded shared controls passed, not full regeneration. [Source packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip) / [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native).
+- **Member ledger:** [Separately filtered keys, events, exclusions and signed causes](full-case-ledger.json).
+- **Evidence:** [Complete rule/member case ledger and source-backed examples](../../full-case-assessment.md). Production code, default activation, enablement, CI approval, general policy retirement and migration acceptance remain separate decisions.

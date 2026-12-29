@@ -1,5 +1,12 @@
 # Polling metadata: retained ownership and case audit
 
+> **Historical pre-backfill assessment.** This file preserves the earlier recorded
+> profile, counts and named-cache investigation. Its missing-event/package-binding
+> conclusions are superseded by the [complete current-source assessment](full-case-assessment.md).
+> The completed full-3 ledger establishes20 matched original keys/19 warnings,
+> eight uncovered cases and19 distinct status-policy decisions. Old cache data is
+> not relabeled as this completed capture; genuine policy and behavior gaps remain.
+
 ## Difference-group summary
 
 | Group                              | Swagger raw | Selected TypeSpec raw | Coverage status, exact cause and proposed action                                                                                                                                                      |
