@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "metric": "TypeSpec impacted spec files",
+  "reportPath": "migration-evidence/tasks/avoid-anonymous-types/migration.md",
+  "frozenReportHead": "88fb97b560a1403c20e4b050ef1c118faa584468",
+  "frozenReportSha256": "f6ab0bbafb9484626c946ab4622aebe1b21dcb0ad20983796fc4c130182703da",
+  "canonicalIdentity": "Frozen specs-root-relative physical authored file path, normalized before deduplication",
+  "observedScope": "Complete selected Core source naming observations, configured plus suppressed; parameter slice has no owning warning in the complete captured set.",
+  "count": 23,
+  "files": [
+    "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp",
+    "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/models/drill/drill.models.tsp",
+    "specification/containerservice/resource-manager/Microsoft.ContainerService/aks/CommonModels.tsp",
+    "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp",
+    "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices/models.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp",
+    "specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp",
+    "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters/main.tsp",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances/main.tsp",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket/main.tsp",
+    "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments/models.tsp",
+    "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+    "specification/liftrcommvault/Commvault.ContentStore.Management/main.tsp",
+    "specification/network/resource-manager/Microsoft.Network/Network/Network/BgpConnection.tsp",
+    "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation/OnlineExperimentationWorkspace.tsp",
+    "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated/models.tsp",
+    "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover/models.tsp"
+  ],
+  "compilingProjectCount": 18,
+  "compilingProjects": [
+    "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+    "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement",
+    "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+    "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+    "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+    "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+    "specification/edge/resource-manager/Microsoft.Edge/configurations",
+    "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances",
+    "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+    "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+    "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+    "specification/liftrcommvault/Commvault.ContentStore.Management",
+    "specification/network/resource-manager/Microsoft.Network/Network/Network",
+    "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation",
+    "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+    "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover"
+  ],
+  "historicalInputInventoryFigure": "4342",
+  "sourceEvidence": {
+    "reportId": "avoid-anonymous-types",
+    "reportPath": "migration-evidence/tasks/avoid-anonymous-types/migration.md",
+    "member": null,
+    "files": [
+      "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp",
+      "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/models/drill/drill.models.tsp",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/aks/CommonModels.tsp",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp",
+      "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices/models.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp",
+      "specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp",
+      "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters/main.tsp",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances/main.tsp",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket/main.tsp",
+      "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments/models.tsp",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+      "specification/liftrcommvault/Commvault.ContentStore.Management/main.tsp",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network/BgpConnection.tsp",
+      "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation/OnlineExperimentationWorkspace.tsp",
+      "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated/models.tsp",
+      "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover/models.tsp"
+    ],
+    "count": 23,
+    "projects": [
+      "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+      "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement",
+      "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+      "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+      "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+      "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+      "specification/edge/resource-manager/Microsoft.Edge/configurations",
+      "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances",
+      "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+      "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+      "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+      "specification/liftrcommvault/Commvault.ContentStore.Management",
+      "specification/network/resource-manager/Microsoft.Network/Network/Network",
+      "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation",
+      "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+      "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover"
+    ],
+    "projectCount": 18,
+    "projectFileObservationCount": 23,
+    "source": {
+      "path": "migration-evidence/tasks/avoid-anonymous-types/numeric-correspondence.json",
+      "sha256": "1a7d4e028b84e0d476a87f1c6a87dd5a4f1e392048c679f414c3cd15379616ce",
+      "url": "https://github.com/msyyc/typespec-azure/blob/88fb97b560a1403c20e4b050ef1c118faa584468/migration-evidence/tasks/avoid-anonymous-types/numeric-correspondence.json",
+      "head": "88fb97b560a1403c20e4b050ef1c118faa584468"
+    },
+    "policy": "Complete selected Core source naming observations, configured plus suppressed; parameter slice has no owning warning in the complete captured set.",
+    "missingLocations": 0,
+    "conflictingPhysicalFileHashes": [],
+    "fileWitnesses": [
+      {
+        "file": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/GatewayContract.tsp",
+        "observations": [
+          {
+            "project": "specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement",
+            "file": "GatewayContract.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+            "messageId": "response",
+            "line": 255,
+            "column": 3,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/models/drill/drill.models.tsp",
+        "observations": [
+          {
+            "project": "specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement",
+            "file": "models/drill/drill.models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 744,
+            "column": 23,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks/CommonModels.tsp",
+        "observations": [
+          {
+            "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+            "file": "CommonModels.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 2995,
+            "column": 24,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/containerservice/resource-manager/Microsoft.ContainerService/aks",
+            "file": "CommonModels.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:9",
+            "messageId": "default",
+            "line": 3013,
+            "column": 17,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub/routes.tsp",
+        "observations": [
+          {
+            "project": "specification/developerhub/resource-manager/Microsoft.DevHub/DeveloperHub",
+            "file": "routes.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+            "messageId": "response",
+            "line": 24,
+            "column": 4,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices/models.tsp",
+        "observations": [
+          {
+            "project": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+            "file": "models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 49,
+            "column": 13,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateSchema.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "ConfigTemplateSchema.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 28,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/ConfigTemplateVersion.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "ConfigTemplateVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:6",
+            "messageId": "default",
+            "line": 24,
+            "column": 19,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SchemaVersion.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "SchemaVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:2",
+            "messageId": "default",
+            "line": 25,
+            "column": 10,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionSchema.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "SolutionSchema.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:7",
+            "messageId": "default",
+            "line": 28,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionTemplateVersion.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "SolutionTemplateVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:5",
+            "messageId": "default",
+            "line": 33,
+            "column": 20,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager/SolutionVersion.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "SolutionVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:3",
+            "messageId": "default",
+            "line": 40,
+            "column": 19,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurationmanager",
+            "file": "SolutionVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:4",
+            "messageId": "default",
+            "line": 47,
+            "column": 30,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/edge/resource-manager/Microsoft.Edge/configurations/DynamicConfigurationVersion.tsp",
+        "observations": [
+          {
+            "project": "specification/edge/resource-manager/Microsoft.Edge/configurations",
+            "file": "DynamicConfigurationVersion.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:2",
+            "messageId": "default",
+            "line": 26,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations/client.tsp",
+        "observations": [
+          {
+            "project": "specification/extendedlocation/resource-manager/Microsoft.ExtendedLocation/CustomLocations",
+            "file": "client.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 158,
+            "column": 5,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters/main.tsp",
+        "observations": [
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/ContainerClusters",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:10",
+            "messageId": "default",
+            "line": 2603,
+            "column": 19,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances/main.tsp",
+        "observations": [
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/SQLAdminInstances",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:10",
+            "messageId": "default",
+            "line": 103,
+            "column": 21,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket/main.tsp",
+        "observations": [
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:10",
+            "messageId": "default",
+            "line": 462,
+            "column": 17,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:11",
+            "messageId": "default",
+            "line": 73,
+            "column": 15,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:12",
+            "messageId": "default",
+            "line": 91,
+            "column": 13,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:13",
+            "messageId": "default",
+            "line": 118,
+            "column": 27,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:14",
+            "messageId": "default",
+            "line": 550,
+            "column": 17,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:15",
+            "messageId": "default",
+            "line": 137,
+            "column": 16,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:16",
+            "messageId": "default",
+            "line": 151,
+            "column": 27,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:17",
+            "messageId": "default",
+            "line": 160,
+            "column": 22,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:18",
+            "messageId": "default",
+            "line": 163,
+            "column": 24,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:19",
+            "messageId": "default",
+            "line": 176,
+            "column": 32,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:20",
+            "messageId": "default",
+            "line": 210,
+            "column": 15,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:21",
+            "messageId": "default",
+            "line": 216,
+            "column": 16,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:22",
+            "messageId": "default",
+            "line": 226,
+            "column": 19,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:23",
+            "messageId": "default",
+            "line": 280,
+            "column": 13,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:24",
+            "messageId": "default",
+            "line": 302,
+            "column": 21,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:25",
+            "messageId": "default",
+            "line": 311,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:26",
+            "messageId": "default",
+            "line": 328,
+            "column": 21,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:27",
+            "messageId": "default",
+            "line": 358,
+            "column": 22,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:28",
+            "messageId": "default",
+            "line": 385,
+            "column": 16,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/gcpconnector/resource-manager/Microsoft.GcpConnector/StorageBucket",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:29",
+            "messageId": "default",
+            "line": 394,
+            "column": 13,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments/models.tsp",
+        "observations": [
+          {
+            "project": "specification/guestconfiguration/resource-manager/Microsoft.GuestConfiguration/Assignments",
+            "file": "models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 21,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight/routes.tsp",
+        "observations": [
+          {
+            "project": "specification/hdinsight/resource-manager/Microsoft.HDInsight/HDInsight",
+            "file": "routes.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+            "messageId": "response",
+            "line": 136,
+            "column": 3,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/liftrcommvault/Commvault.ContentStore.Management/main.tsp",
+        "observations": [
+          {
+            "project": "specification/liftrcommvault/Commvault.ContentStore.Management",
+            "file": "main.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 898,
+            "column": 16,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/network/resource-manager/Microsoft.Network/Network/Network/BgpConnection.tsp",
+        "observations": [
+          {
+            "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+            "file": "BgpConnection.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:0",
+            "messageId": "response",
+            "line": 108,
+            "column": 3,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          },
+          {
+            "project": "specification/network/resource-manager/Microsoft.Network/Network/Network",
+            "file": "BgpConnection.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:1",
+            "messageId": "response",
+            "line": 123,
+            "column": 3,
+            "channels": {
+              "configured": 1,
+              "suppressed": 0
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation/OnlineExperimentationWorkspace.tsp",
+        "observations": [
+          {
+            "project": "specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation",
+            "file": "OnlineExperimentationWorkspace.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 51,
+            "column": 16,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated/models.tsp",
+        "observations": [
+          {
+            "project": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+            "file": "models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 576,
+            "column": 13,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          },
+          {
+            "project": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+            "file": "models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:9",
+            "messageId": "default",
+            "line": 220,
+            "column": 11,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      },
+      {
+        "file": "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover/models.tsp",
+        "observations": [
+          {
+            "project": "specification/storagemover/resource-manager/Microsoft.StorageMover/StorageMover",
+            "file": "models.tsp",
+            "eventId": "@azure-tools/typespec-azure-core/no-unnamed-types:8",
+            "messageId": "default",
+            "line": 816,
+            "column": 21,
+            "channels": {
+              "configured": 0,
+              "suppressed": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "summaryRawSha256": "340a997eb1b25ae2fe3cc51974cefd0090b58fde985c524fb756889ea62720e8",
+  "noNewCompilation": true,
+  "noSwaggerGeneration": true,
+  "publicationAliases": {
+    "SESSION_FILES": "caller-selected retained source/capture artifact root",
+    "WORKTREES_ROOT": "caller-selected verified source/runtime checkout boundary"
+  }
+}

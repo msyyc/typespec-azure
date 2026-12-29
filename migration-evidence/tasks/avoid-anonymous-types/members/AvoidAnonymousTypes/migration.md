@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/bbe5b341e4a63ad7b58ec29729b995795b9f060e/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`AvoidAnonymousTypes`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/packages/rulesets/src/spectral/functions/avoid-anonymous-schema.ts).
 - **TypeSpec rules:** [`no-unnamed-types`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-unnamed-types.ts).
@@ -13,9 +13,9 @@ belong to the other member and do not enter this denominator.
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ------------------: |
-|                             14 |                              46 |     35.71% |                         18 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ---------------------------: |
+|                             14 |                              46 |     35.71% |                         18 |                           23 |
 
 ## Why diagnostic counts differ
 
@@ -67,7 +67,8 @@ un-emitted types. The comparison remains selected-Core and ARM-scoped.
 ## Notes
 
 - **Count basis:** Member + project + original canonical schema target; TypeSpec check + semantic owner/callback context. Do not add the other member's five missing parameter groups.
-- **TypeSpec impact and files:** 18 scoped diagnostic-bearing projects; 4,342 unique compiler input paths under the existing input-inventory metric.
+- **TypeSpec impact and files:** 18 compiling projects have scoped observed configured or captured suppressed diagnostics; 23 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4342` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Proposed member Swagger baseline recall, `5 / (5 + 9) = 35.71%`.
 - **Difference:** Same Coverage operands: `14 - 46 = -32`; different grouping domains outside the common subset make this bookkeeping, not an exact defect subtraction.
 - **Raw difference:** `32 - 46 = -14 = 18 repeated response-input occurrences + 9 uncovered properties - 41 additional source checks`.

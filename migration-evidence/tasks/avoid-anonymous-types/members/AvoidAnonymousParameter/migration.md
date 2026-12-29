@@ -2,7 +2,7 @@
 
 ## Scope
 
-_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/9e03f00be50eb31a81c14cd9a86315883698bde5/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
+_If any terminology in this report is unfamiliar, refer to the [shared glossary](https://github.com/Azure/typespec-azure/blob/6c2713a2c536b3eb31fb8a385cb01a6b11076965/.github/skills/analyze-swagger-typespec-lint-gap/report-authoring/GUIDANCE.md#terminology) for definitions._
 
 - **Swagger rules:** [`AvoidAnonymousParameter`](https://github.com/Azure/azure-openapi-validator/blob/6243cb01c16c7535cd3b8df6f45fbeb3c095ed7f/docs/anonymous-body-parameter.md).
 - **TypeSpec rules:** [`no-unnamed-types`](https://github.com/Azure/typespec-azure/blob/216ccf8e69c96faa956791399edc4fe648bd70d9/packages/typespec-azure-core/src/rules/no-unnamed-types.ts), request-body subset.
@@ -12,9 +12,9 @@ Member of the [anonymous group](../../migration.md); ARM Record ownership is sup
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ------------------: |
-|                              5 |                               0 | 0% (selected Core parameter-key recall) |                          0 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings |                              Percentage | TypeSpec impacted projects | TypeSpec impacted spec files |
+| -----------------------------: | ------------------------------: | --------------------------------------: | -------------------------: | ---------------------------: |
+|                              5 |                               0 | 0% (selected Core parameter-key recall) |                          0 |                            0 |
 
 ## Why diagnostic counts differ
 
@@ -63,7 +63,8 @@ that no ARM linter can warn.
 ## Notes
 
 - **Count basis:** Five independently valid request dictionary keys; zero selected Core parameter keys.
-- **TypeSpec impact and files:** Zero selected-slice impacted projects; shared rule impacts 18. [4,338 snapshot `.tsp` inputs](../../report-recount.json) across the 490-project population, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
+- **TypeSpec impact and files:** 0 compiling projects have scoped observed configured or captured suppressed diagnostics; 0 unique canonical authored spec files bear those same observations. Validity does not narrow the impact set. Shared physical imports count once across projects; project-relative paths are normalized before deduplication. See the [scoped file inventory](impacted-spec-files.json).
+- **Historical input inventory:** The previous Coverage input-file figure `4338` is retained only as historical assessment provenance, not as an impacted-file count.
 - **Percentage:** Selected Core parameter-key recall `0 / (0 + 5) = 0%`; not whole-library recall.
 - **Difference:** `5 - 0 = +5` selected-owner valid groups.
 - **Raw difference:** `5 - 0 = +5`; ARM-related totals remain unallocated.
