@@ -10,65 +10,62 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 Member of the [list envelope group](../../migration.md).
 
+This array member has no foreign Pricing check and does not depend on reference-owner admission. Its strict and inclusive original recall are both3/3 (100%). The main group's560/560 cross-check is not this member's denominator.
+
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |                        Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | --------------------------------: | -------------------------: | ------------------: |
-|                              3 |                               7 | 100% (array-check context recall) |                          4 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ------------------: |
+|                              3 |                               7 |    100.00% |                          4 |                4342 |
 
 ## Why diagnostic counts differ
 
-The common unit is `(project, operation, 200 value-array check)`, preserving two
-AppService operations even when they share a source property location.
+The metric isexact frozen-baseline original-finding recall: detected original valid findings divided by all valid original findings. The TypeSpec column measures its independent source-check slice, not the numerator.
+Repeated Swagger invocations, source-to-wire multiplicity and broader source selectors preserve separate counting domains.
 
-| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                    |
-| -------------------------------- | ------: | -------: | -------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 |       3 |        3 | Compute_ListNodes and both AppService expression-trace operations have the same invalid array-value check.     |
-| Swagger False positives          |       0 |        - | No invalid baseline check identified.                                                                          |
-| TypeSpec False Positives         |       - |        0 | All seven documented operation/check contexts have invalid array value.                                        |
-| Functional issues                |       0 |        0 | No required baseline check missing in these contexts.                                                          |
-| TypeSpec Improvements            |       - |        4 | AzureArcData and Bulkactions each add two actual list-operation checks outside Swagger's operationId selector. |
-| Grouped cases (all observations) |       3 |        7 | Exact operation/check groups, not source-location deduplication.                                               |
-| Raw diagnostics                  |       3 |        7 | Same-family subset only; other 605 owner warnings are excluded.                                                |
-
-Matching grouped totals do not imply parity beyond the proven operation/check scope.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                   |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |       3 |        3 | One proven common original-check overlap unit in both cells; [exact identities](../../numeric-coverage.json). |
+| Swagger False positives          |       0 |        - | Independently excluded original selector/response cases, not unmatched-valid estimates.                       |
+| TypeSpec False Positives         |       - |        0 | No false-positive claim is inferred from unpaired source targets; visibility/policy limits stay separate.     |
+| Functional issues                |       0 |        0 | Confirmed required original predicate gaps; no attribution uncertainty counted as a defect.                   |
+| TypeSpec Improvements            |       - |        4 | Independently broader source checks; policy intent/acceptance is not inferred.                                |
+| Grouped cases (all observations) |       3 |        7 | Original check groups versus source targets; 3 paired source targets and 4 unpaired.                          |
+| Raw diagnostics                  |       3 |        7 | Original raw and captured configured/suppressed scoped observations; unfiltered channels remain in evidence.  |
 
 ## One-sided cases
 
-| Disposition                                                                     | Swagger-only |                           TypeSpec-only |
-| ------------------------------------------------------------------------------- | -----------: | --------------------------------------: |
-| **Swagger False positives**                                                     |            0 |                                       0 |
-| **TypeSpec False Positives**                                                    |            0 |                                       0 |
-| **Functional issues - Swagger**                                                 |            0 |                                       0 |
-| **Functional issues - TypeSpec**                                                |            0 |                                       0 |
-| **TypeSpec Improvements**                                                       |            0 |                                       4 |
-| &nbsp;&nbsp;Source @list operations do not match the Swagger operationId suffix |            0 | [4](../../migration.md#one-sided-cases) |
-| **Needs investigation**                                                         |            0 |                                       0 |
-| **Outside comparison scope**                                                    |            0 |                                       0 |
-| **Total (unique observed cases)**                                               |        **0** |                                   **4** |
+| Disposition                                                                                                               | Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                               |            0 |             0 |
+| **TypeSpec False Positives**                                                                                              |            0 |             0 |
+| **Functional issues - Swagger**                                                                                           |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                          |            0 |             0 |
+| &nbsp;&nbsp;No confirmed required original gap in this denominator                                                        |            0 |             0 |
+| **TypeSpec Improvements**                                                                                                 |            0 |             0 |
+| **Needs investigation**                                                                                                   |            0 |             4 |
+| &nbsp;&nbsp;Concrete source targets' selector/version relationship; [exact remaining fields](../../numeric-coverage.json) |            0 |             4 |
+| **Outside comparison scope**                                                                                              |            0 |             0 |
+| **Total (unique observed cases)**                                                                                         |        **0** |         **4** |
 
-MachineLearningServices `models.tsp:4571` supplies Compute_ListNodes. AppService
-`models.tsp:14838` is used by WorkflowRunActions_ListExpressionTraces and
-WorkflowRunActionRepetitions_ListExpressionTraces. They are three checks, not two
-locations. AzureArcData `models.tsp:4068,4135` and Bulkactions
-`models.tsp:934`/`bulkCreate.tsp:198` supply the four broader checks.
+There are no unresolved valid original identities. Broader source checks overlap source-only targets; do not add them again.
 
 ## Function-level coverage
 
-| Swagger behavior                        | TypeSpec outcome and limit                                                                                                                                       |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pageable GET/POST 200 value is an array | **Covered in the documented contexts.** Source `valueArray` requires a model array at the JSON `value` field; canonical violating/compliant list controls exist. |
-| OperationId ending in _List suffix      | **Broader TypeSpec selector.** Actual `@list` supplies semantic list identity, so four valid additional checks do not satisfy the original name regex.           |
-| Missing/non-model bodies and variants   | **Source controls exist.** Not added as extra corpus cases without observed evidence.                                                                            |
+| Swagger behavior                 | TypeSpec outcome and limit                                                                                                                                           |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pageable GET/POST200 value array | **3/3 original checks detected.** Exact operation/body/property identity retains the original array predicate.                                                       |
+| OperationId List selector        | **Four separately measured broader source checks.** @list permits contexts outside the original _List selector. These are not extra original recall credit.          |
+| Body and variant controls        | **Pinned violating/compliant controls retained.** Missing/non-model bodies and variants do not create additional original findings without actual baseline evidence. |
 
 ## Notes
 
-- **Count basis:** Three valid baseline and seven valid source operation/check groups; no location-only collapse.
-- **TypeSpec impact and files:** Four impacted family projects; [4,338 snapshot `.tsp` inputs](../../report-recount.json) across all 490 assessed programs, under the group's project-owned snapshot basis; not diagnostic files or exhaustive compiler inputs.
-- **Percentage:** Proposed array-check recall `3 / (3 + 0) = 100%`, not whole three-member group recall. With fewer than five baseline cases, canonical violating/compliant controls remain necessary.
-- **Difference:** Valid groups `3 - 7 = -4`.
-- **Raw difference:** `3 - 7 = -4`; all four additions are independently documented.
-- **Population scope:** Same 490 successful ARM programs and selected-version/source limits as the group.
-- **Revisions and run policy:** Same frozen candidate/core/specs; seven configured plus zero suppressed valueArray warnings.
-- **Validation:** Source/tests and published exact contexts inspected, not rerun. The [named-cache check](../../named-cache-audit.json) does not add source-current or better-attested raw evidence; potential local rows lack complete producer binding and were not imported. The published three/seven check subtotal remains unchanged, with no blanket acceptance.
-- **Evidence:** [Group receipts/source/family ledger](../../migration.md#notes); separate [Azure/typespec-azure#6044](https://github.com/Azure/typespec-azure/pull/6044) is not included.
+- **Count basis:**3 independently valid original checks;3 detected. Original false positives:0; confirmed required gaps:0; pending original decisions:0.
+- **TypeSpec impact and files:**4 projects with this scoped diagnostic slice, including captured suppressions.4342 full compiler input files remain provenance; distinct project-qualified diagnostic source files are retained separately for the later requested column change.
+- **Percentage:**3/3 = 100.00%, exact frozen-baseline original-finding recall. It is not a lower bound or a TypeSpec-total/Swagger-total ratio. Broader rule-policy parity is not claimed.
+- **Difference:**Same Coverage operands:3 - 7 = -4; absolute difference4; relative absolute difference133.333333% with Swagger-valid denominator3. This is valid-group bookkeeping, not recall or missed-defect count.
+- **Raw difference:**3 - 7 = -4; absolute net difference4; relative absolute net difference133.333333% with Swagger-raw denominator3. Project-wise absolute sum4; Swagger-higher excess0, TypeSpec-higher excess4. Project/member rows use their own Swagger denominator; zero gives Not applicable. [Full same-scope metrics](../../signed-cause-ledger.json).
+- **Population scope:**490/490 complete canonical and metadata projects,0 failures. Each match aligns its own original version and selected/source owner; global all-version source projection parity is not assumed.
+- **Revisions and run policy:**Source`216ccf8e69c96faa956791399edc4fe648bd70d9`, core`c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs`6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; baseline identity`7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`. Saved-evidence reanalysis only; no new corpus, install, production change or Swagger generation.
+- **Suppression scope:**612 configured,0 suppressed in the main group; member slices retain their actual families.
+- **Evidence:**[Complete numerical assessment](../../numeric-coverage.md), [all identities](../../numeric-coverage.json), pinned capture/control and recovery receipts. Focused collision controls and report contract checks are separate from policy acceptance.

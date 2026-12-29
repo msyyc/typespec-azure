@@ -10,66 +10,62 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 Member of the [list envelope group](../../migration.md).
 
+This member admits one original sibling-reference check through the measured same-rule PricingsAPI owner. Its strict same-input-project recall is282/282 (100%). The inclusive headline remains283/283. The main group's separate cross-check is560/560; that is not this member's denominator. No new TypeSpec rule or warning is added.
+
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                            283 |                             322 | Not assessed |                         67 |                4342 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| -----------------------------: | ------------------------------: | ---------: | -------------------------: | ------------------: |
+|                            283 |                             322 |    100.00% |                         67 |                4342 |
 
 ## Why diagnostic counts differ
 
-All322 source invalidEnvelope checks are valid; inherited nextLink Swagger false positives and two sibling-document applicability questions remain separate.
+The metric isexact frozen-baseline original-finding recall with one measured same-rule reference-owner check: detected original valid findings divided by all valid original findings. The TypeSpec column measures its independent source-check slice, not the numerator.
+Repeated Swagger invocations, source-to-wire multiplicity and broader source selectors preserve separate counting domains.
 
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                            |
-| -------------------------------- | -----------: | -----------: | ---------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 | Not assessed | Not assessed | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| Swagger False positives          |           28 |            - | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| TypeSpec False Positives         |            - |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| Functional issues                |            0 |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| TypeSpec Improvements            |            - |            0 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| Grouped cases (all observations) |          311 |          322 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
-| Raw diagnostics                  |          436 |          322 | Complete same-family source slice independently adjudicated; exact original-instance/policy matching remains separate. |
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                   |
+| -------------------------------- | ------: | -------: | ------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 |     283 |      283 | One proven common original-check overlap unit in both cells; [exact identities](../../numeric-coverage.json). |
+| Swagger False positives          |      28 |        - | Independently excluded original selector/response cases, not unmatched-valid estimates.                       |
+| TypeSpec False Positives         |       - |        0 | No false-positive claim is inferred from unpaired source targets; visibility/policy limits stay separate.     |
+| Functional issues                |       0 |        0 | Confirmed required original predicate gaps; no attribution uncertainty counted as a defect.                   |
+| TypeSpec Improvements            |       - |        0 | Independently broader source checks; policy intent/acceptance is not inferred.                                |
+| Grouped cases (all observations) |     311 |      322 | Original check groups versus source targets; 282 paired source targets and 40 unpaired.                       |
+| Raw diagnostics                  |     436 |      322 | Original raw and captured configured/suppressed scoped observations; unfiltered channels remain in evidence.  |
 
 ## One-sided cases
 
-All322 source invalidEnvelope checks are valid; inherited nextLink Swagger false positives and two sibling-document applicability questions remain separate. Original member predicates, controls, exemptions and representative cases remain in the directly linked [shared evidence](../../complete-assessment.md) and [retained differences](../../evidence-details.md). Exact unmatched counts remain Not assessed; independently valid source totals do not depend on that matching.
+| Disposition                                                                                                               | Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
+| **Swagger False positives**                                                                                               |           28 |             0 |
+| **TypeSpec False Positives**                                                                                              |            0 |             0 |
+| **Functional issues - Swagger**                                                                                           |            0 |             0 |
+| **Functional issues - TypeSpec**                                                                                          |            0 |             0 |
+| &nbsp;&nbsp;No confirmed required original gap in this denominator                                                        |            0 |             0 |
+| **TypeSpec Improvements**                                                                                                 |            0 |             0 |
+| **Needs investigation**                                                                                                   |            0 |            40 |
+| &nbsp;&nbsp;Concrete source targets' selector/version relationship; [exact remaining fields](../../numeric-coverage.json) |            0 |            40 |
+| **Outside comparison scope**                                                                                              |            0 |             0 |
+| **Total (unique observed cases)**                                                                                         |       **28** |        **40** |
 
-| Disposition                                                                            |                             Swagger-only |    TypeSpec-only |
-| -------------------------------------------------------------------------------------- | ---------------------------------------: | ---------------: |
-| **Swagger False positives**                                                            |                                       28 |                0 |
-| &nbsp;&nbsp;Required nextLink inherited through allOf                                  | [28](../../migration.md#one-sided-cases) |                0 |
-| **TypeSpec False Positives**                                                           |                                        0 |                0 |
-| **Functional issues - Swagger**                                                        |                                        0 |                0 |
-| **Functional issues - TypeSpec**                                                       |                                        0 |                0 |
-| **TypeSpec Improvements**                                                              |                                        0 |                0 |
-| **Needs investigation**                                                                |                             Not assessed |     Not assessed |
-| &nbsp;&nbsp;Valid PricingList sibling check needs comparison-applicability attribution |         [1](../../sibling-validity.json) |                0 |
-| &nbsp;&nbsp;Exact member pairing, source grouping and selector boundaries              |                             Not assessed |     Not assessed |
-| **Outside comparison scope**                                                           |                                        0 |                0 |
-| **Total (unique observed cases)**                                                      |                         **Not assessed** | **Not assessed** |
+There are no unresolved valid original identities. Broader source checks overlap source-only targets; do not add them again.
 
 ## Function-level coverage
 
-| Swagger behavior                                         | TypeSpec outcome and limit                                                                                                                            |
-| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Collection GET 200 has exactly value and nextLink        | **Predicate covered; grouped validity partial.** `invalidEnvelope` checks inherited Read payload, absent fields, extras and indexers.                 |
-| Collection path exemptions                               | **Different boundary.** `/operations` and terminal-default tests do not use identical selectors. Retain the decision rather than approve equivalence. |
-| Inherited, encoded, explicit/implicit and variant bodies | **Canonical controls exist.** Source inspection confirms these paths; complete 490-project pairing is not supplied by test counts.                    |
+| Swagger behavior                   | TypeSpec outcome and limit                                                                                                                                                              |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GET200 envelope properties         | **283/283 original checks detected.** Actual inherited Read-payload bodies retain receiving JSON names and common missing/extra-property predicates.                                    |
+| Inheritance and metadata           | **28 original false positives excluded.** Direct-property-only selection misses inherited nextLink. Unrelated name metadata omission does not erase a shared required-property failure. |
+| Source selector and external owner | **Fixed original recall complete.** Explicit Pricing reference owner is measured; /operations/default/client source additions are not credited as original matches.                     |
 
 ## Notes
 
-- **Count basis:** Shared group context, not per-member attribution: actual semantic check targets and callback/source owner contexts; valid TypeSpec group bounds [612, 612]. Retain same-location distinct semantic instances and all original raw member occurrences.
-- **TypeSpec impact and files:** Shared group context, not per-member attribution: 82 original-check diagnostic projects; 4,342 actual unique compiler input paths. Member-specific impacted projects are stated in Coverage.
-- **Percentage:** Not assessed where exact retained source-to-selected-wire matching or an original-policy decision is unsupported. Independent source validity is not held unknown for this reason.
-- **Difference:** Coverage bookkeeping: `283 - 322 = -39`. Different linter grouping domains require this arithmetic to remain bookkeeping, not exact matched defects or recall.
-- **Raw difference:** Shared group context, not per-member attribution: `900 - 612 = 288 = 340 - 52`; 473 equal-count projects. Preserve both directions and excluded mixed-owner checks.
-- **Population scope:** 490/490 source programs and metadata packets succeeded, with zero partial projects. Source-program and selected-version Swagger scopes remain distinct; this is not inferred projection parity.
-- **Revisions and run policy:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; frozen original Swagger baseline; configured plus captured suppressed checks. Exact installed package/control/audit closure is retained in the public packet.
-- **Evidence:** complete case ledger and source/semantic graph; exact source/property/HTTP witnesses, remaining policy/instance limits and original representative source/schema cases are linked below. No production code change or policy acceptance is inferred.
-
-- **Complete capture:** 490/490 projects, zero source/metadata failures; 277 projects with B-family diagnostics were fully indexed and analyzed, with the other213 zero-warning projects retained. Canonical totals across all16 selected owners are10,797 configured and18,268 suppressed; these are not B-family contribution counts.
-- **Closure and population:** source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, Azure packages0.74.0, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source-program capture is not a projected same-version proof.
-- **Inputs and integrity:** 4,342 actual compiler `.tsp` inputs. Original baseline before/after verification passed99,960 files/490 projects with unchanged identity and no Swagger generation. All15 installed payloads/2,965 members and all-file TypeSpec linter audit passed; 66 compatible controls passed.
-- **Public packet:** [release](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [shared source-program asset](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); 540,826,899 bytes, SHA256 `1423644705b71c7248f5907bd3a95e5a88eb34403f8f8f797c394d07af88b8c3`. Fresh download, safe extraction, all1,637 indexed shared files and all490 project channels passed audit. Twenty downloaded shared canonical/instrumented controls passed. This is verified saved-evidence recovery and representative replay, not another full corpus regeneration.
-- **Attribution and policy:** independent validity does not require complete Swagger correspondence. Source Type IDs, callback owners, concrete template/sourceProperty owners and selected HTTP root contexts are retained. Equal property names, locations or JSON paths do not prove semantic-instance identity. Percentage remains Not assessed where exact same-check pairing or an original-policy decision is unsupported.
-- **Detailed evidence:** [complete whole-population assessment](../../complete-assessment.md), [case/signed-count ledger](../../complete-cases.json) and retained original [evidence details](../../evidence-details.md). Existing historical reports/controls keep their original identities. Migration acceptance and any policy retirement remain reviewer decisions.
+- **Count basis:**283 independently valid original checks;283 detected. Original false positives:28; confirmed required gaps:0; pending original decisions:0.
+- **TypeSpec impact and files:**67 projects with this scoped diagnostic slice, including captured suppressions.4342 full compiler input files remain provenance; distinct project-qualified diagnostic source files are retained separately for the later requested column change.
+- **Percentage:**283/283 = 100.00%, exact frozen-baseline original-finding recall with one measured same-rule reference-owner check. It is not a lower bound or a TypeSpec-total/Swagger-total ratio. Broader rule-policy parity is not claimed.
+- **Difference:**Same Coverage operands:283 - 322 = -39; absolute difference39; relative absolute difference13.780919% with Swagger-valid denominator283. This is valid-group bookkeeping, not recall or missed-defect count.
+- **Raw difference:**436 - 322 = +114; absolute net difference114; relative absolute net difference26.146789% with Swagger-raw denominator436. Project-wise absolute sum194; Swagger-higher excess154, TypeSpec-higher excess40. Project/member rows use their own Swagger denominator; zero gives Not applicable. [Full same-scope metrics](../../signed-cause-ledger.json).
+- **Population scope:**490/490 complete canonical and metadata projects,0 failures. Each match aligns its own original version and selected/source owner; global all-version source projection parity is not assumed.
+- **Revisions and run policy:**Source`216ccf8e69c96faa956791399edc4fe648bd70d9`, core`c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler1.18.1, specs`6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`; baseline identity`7eebd1aed4f40d8305c29be3ecbf6b4ee4585db2f4b3b1b4fe5c800fac7583d8`. Saved-evidence reanalysis only; no new corpus, install, production change or Swagger generation.
+- **Suppression scope:**612 configured,0 suppressed in the main group; member slices retain their actual families.
+- **Evidence:**[Complete numerical assessment](../../numeric-coverage.md), [all identities](../../numeric-coverage.json), pinned capture/control and recovery receipts. Focused collision controls and report contract checks are separate from policy acceptance.

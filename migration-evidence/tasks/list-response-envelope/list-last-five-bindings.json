@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "receipts": [
+    {
+      "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+        "get"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+    },
+    {
+      "project": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/privateLinkResources",
+        "get"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:1"
+    },
+    {
+      "project": "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Security/pricings/{pricingName}/securityOperators",
+        "get"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+    },
+    {
+      "originalProject": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/{scopeId}/providers/Microsoft.Security/pricings",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:1"
+    },
+    {
+      "originalProject": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/{scopeId}/providers/Microsoft.Security/pricings",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:1"
+    },
+    {
+      "originalProject": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "paths",
+        "/{scopeId}/providers/Microsoft.Security/pricings",
+        "get"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+    },
+    {
+      "originalProject": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+      "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "paths",
+        "/{scopeId}/providers/Microsoft.Security/pricings",
+        "get"
+      ],
+      "event": "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+    }
+  ]
+}

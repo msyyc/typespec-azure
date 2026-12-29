@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 1,
+  "examples": [
+    {
+      "original": {
+        "rule": "GetCollectionOnlyHasValueAndNextLink",
+        "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+        "apiVersion": "2026-07-01",
+        "swaggerFile": "projects/specification/app/resource-manager/Microsoft.App/ContainerApps/swagger/stable/2026-07-01/openapi.json",
+        "pointer": [
+          "paths",
+          "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/detectorProperties/rootApi/",
+          "get",
+          "responses",
+          "200",
+          "schema",
+          "properties"
+        ],
+        "message": "Get endpoints for collections of resources must only have the `value` and `nextLink` properties in their model.",
+        "ordinal": 3,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:7"
+        ],
+        "witnesses": [
+          {
+            "check": "invalidEnvelope",
+            "selectedOperationId": 8616,
+            "sourceOperationId": 4051,
+            "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/detectorProperties/rootApi/",
+            "method": "get",
+            "status": 200,
+            "sourceModelId": 507,
+            "originalResponseProperties": [
+              "extendedLocation",
+              "id",
+              "identity",
+              "kind",
+              "location",
+              "managedBy",
+              "name",
+              "properties",
+              "systemData",
+              "tags",
+              "type"
+            ],
+            "sourceResponseProperties": [
+              "properties",
+              "extendedLocation",
+              "identity",
+              "managedBy",
+              "kind",
+              "tags",
+              "location",
+              "id",
+              "type",
+              "systemData"
+            ],
+            "commonMissingRequiredProperties": [
+              "value",
+              "nextLink"
+            ],
+            "commonUnexpectedProperties": [
+              "extendedLocation",
+              "id",
+              "identity",
+              "kind",
+              "location",
+              "managedBy",
+              "properties",
+              "systemData",
+              "tags",
+              "type"
+            ],
+            "sourcePayloadProperties": [
+              {
+                "propertyId": 606,
+                "jsonName": "properties",
+                "typeId": 9675
+              },
+              {
+                "propertyId": 610,
+                "jsonName": "extendedLocation",
+                "typeId": 10606
+              },
+              {
+                "propertyId": 611,
+                "jsonName": "identity",
+                "typeId": 10575
+              },
+              {
+                "propertyId": 612,
+                "jsonName": "managedBy",
+                "typeId": 4
+              },
+              {
+                "propertyId": 613,
+                "jsonName": "kind",
+                "typeId": 10607
+              },
+              {
+                "propertyId": 91,
+                "jsonName": "tags",
+                "typeId": 10303
+              },
+              {
+                "propertyId": 92,
+                "jsonName": "location",
+                "typeId": 4133
+              },
+              {
+                "propertyId": 93,
+                "jsonName": "id",
+                "typeId": 9960
+              },
+              {
+                "propertyId": 94,
+                "jsonName": "type",
+                "typeId": 10579
+              },
+              {
+                "propertyId": 101,
+                "jsonName": "systemData",
+                "typeId": 10580
+              }
+            ],
+            "retainedEventTargetId": 507
+          }
+        ],
+        "status": "matched-exact-root-common-envelope-subpredicate",
+        "missingFields": [],
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection response models must contain exactly `value` and `nextLink` properties.",
+        "sourceFile": "ContainerApp.tsp",
+        "line": 16,
+        "column": 7
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 4051,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/detectorProperties/rootApi/",
+        "verb": "get",
+        "list": false,
+        "collection": true,
+        "paging": {
+          "isList": false,
+          "metadata": null,
+          "pageItems": null,
+          "nextLink": null,
+          "probeDiagnostics": [
+            {
+              "code": "missing-paging-items",
+              "severity": "error",
+              "message": "Paged operation 'getRoot' return type must have a property annotated with @pageItems.",
+              "target": {
+                "semanticTargetId": 4051,
+                "callbackOwnerId": 4051,
+                "callbackContext": {
+                  "kind": "type",
+                  "semanticId": 4051,
+                  "programId": 0
+                },
+                "syntaxTarget": false
+              }
+            }
+          ],
+          "probeStatus": "diagnostics-returned"
+        },
+        "models": [
+          {
+            "typeId": 507,
+            "payloadNodeId": 19,
+            "properties": [
+              {
+                "propertyId": 606,
+                "jsonName": "properties",
+                "typeId": 9675
+              },
+              {
+                "propertyId": 610,
+                "jsonName": "extendedLocation",
+                "typeId": 10606
+              },
+              {
+                "propertyId": 611,
+                "jsonName": "identity",
+                "typeId": 10575
+              },
+              {
+                "propertyId": 612,
+                "jsonName": "managedBy",
+                "typeId": 4
+              },
+              {
+                "propertyId": 613,
+                "jsonName": "kind",
+                "typeId": 10607
+              },
+              {
+                "propertyId": 91,
+                "jsonName": "tags",
+                "typeId": 10303
+              },
+              {
+                "propertyId": 92,
+                "jsonName": "location",
+                "typeId": 4133
+              },
+              {
+                "propertyId": 93,
+                "jsonName": "id",
+                "typeId": 9960
+              },
+              {
+                "propertyId": 94,
+                "jsonName": "type",
+                "typeId": 10579
+              },
+              {
+                "propertyId": 101,
+                "jsonName": "systemData",
+                "typeId": 10580
+              }
+            ],
+            "indexer": false
+          }
+        ],
+        "selectedOperationTypeIds": [
+          8616
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/app/resource-manager/Microsoft.App/ContainerApps/ContainerApp.tsp",
+        "line": 16,
+        "excerptStart": 14,
+        "text": " * Container App.\n */\nmodel ContainerApp\n  is Azure.ResourceManager.TrackedResource<ContainerAppProperties> {\n  ...ResourceNameParameter<\n    Resource = ContainerApp,"
+      }
+    },
+    {
+      "original": {
+        "rule": "XmsPageableForListCalls",
+        "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+        "apiVersion": "2026-04-01",
+        "swaggerFile": "projects/specification/compute/resource-manager/Microsoft.Compute/Compute/Compute/swagger/stable/2026-04-01/ComputeRP.json",
+        "pointer": [
+          "x-ms-paths",
+          "/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers/{publisherName}/artifacttypes/vmimage/offers/{offer}/skus/{skus}/versions?$expand=Properties",
+          "get"
+        ],
+        "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+        "ordinal": 26,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:21"
+        ],
+        "witnesses": [
+          {
+            "check": "missingList",
+            "selectedOperationId": 10910,
+            "sourceOperationId": 4293,
+            "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers/{publisherName}/artifacttypes/vmimage/offers/{offer}/skus/{skus}/versions?$expand=Properties",
+            "method": "get",
+            "originalPathContainer": "x-ms-paths",
+            "fixedQueryPreserved": true
+          }
+        ],
+        "status": "matched-exact-root-common-envelope-subpredicate",
+        "missingFields": [],
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection GET operations must use `@list`.",
+        "sourceFile": "routes.tsp",
+        "line": 471,
+        "column": 3
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 4293,
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers/{publisherName}/artifacttypes/vmimage/offers/{offer}/skus/{skus}/versions?$expand=Properties",
+        "verb": "get",
+        "list": false,
+        "collection": true,
+        "paging": {
+          "isList": false,
+          "metadata": null,
+          "pageItems": null,
+          "nextLink": null,
+          "probeDiagnostics": [
+            {
+              "code": "missing-paging-items",
+              "severity": "error",
+              "message": "Paged operation 'listWithProperties' return type must have a property annotated with @pageItems.",
+              "target": {
+                "semanticTargetId": 4293,
+                "callbackOwnerId": 4293,
+                "callbackContext": {
+                  "kind": "type",
+                  "semanticId": 4293,
+                  "programId": 0
+                },
+                "syntaxTarget": false
+              }
+            }
+          ],
+          "probeStatus": "diagnostics-returned"
+        },
+        "models": [
+          {
+            "typeId": 4309,
+            "payloadNodeId": 120,
+            "properties": [],
+            "indexer": true
+          }
+        ],
+        "selectedOperationTypeIds": [
+          10910
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute/routes.tsp",
+        "line": 471,
+        "excerptStart": 469,
+        "text": "  @route(\"/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers/{publisherName}/artifacttypes/vmimage/offers/{offer}/skus/{skus}/versions?$expand=Properties\")\n  @get\n  listWithProperties(\n    ...Azure.ResourceManager.Foundations.DefaultBaseParameters<SubscriptionActionScope>,\n    ...LocationResourceParameter,\n"
+      }
+    },
+    {
+      "original": {
+        "rule": "XmsPageableForListCalls",
+        "project": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+        "apiVersion": "2026-10-01",
+        "swaggerFile": "projects/specification/advisor/resource-manager/Microsoft.Advisor/Advisor/swagger/stable/2026-10-01/openapi.json",
+        "pointer": [
+          "paths",
+          "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+          "get"
+        ],
+        "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+        "ordinal": 1,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+        ],
+        "witnesses": [
+          {
+            "check": "missingList",
+            "actualSourceCheck": "pagingMetadata",
+            "sourceOwnerProject": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
+            "apiVersion": "2026-10-01",
+            "selectedOperationId": 1435,
+            "sourceOperationId": 345,
+            "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+            "method": "get",
+            "status": 200,
+            "originalMissingLiteralExtension": true,
+            "sourceList": true,
+            "sourcePagingMetadata": {
+              "pageItems": {
+                "propertyId": 347,
+                "path": [
+                  {
+                    "typeId": 348
+                  },
+                  {
+                    "typeId": 347
+                  }
+                ]
+              },
+              "nextLink": null
+            },
+            "sourceResponseModels": [
+              {
+                "typeId": 356,
+                "payloadNodeId": 14,
+                "properties": [
+                  {
+                    "propertyId": 347,
+                    "jsonName": "value",
+                    "typeId": 2033
+                  }
+                ],
+                "indexer": false
+              }
+            ],
+            "sourcePredicate": "list && collection && !paging.output.nextLink",
+            "emissionPredicate": "resolveXmsPageable returns undefined when paging.output.nextLink is absent",
+            "emitterSource": "typespec-autorest/src/openapi.ts:528-544,668-672",
+            "ruleSource": "typespec-azure-resource-manager/src/rules/list-response-envelope.ts:73-75"
+          }
+        ],
+        "status": "matched-exact-source-paging-and-literal-extension-absence",
+        "missingFields": [],
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection responses must use JSON-named `value` and `nextLink` properties with `@pageItems` and `@nextLink` metadata.",
+        "sourceFile": "AdvisorScoreEntity.tsp",
+        "line": 43,
+        "column": 3
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 345,
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Advisor/advisorScore",
+        "verb": "get",
+        "list": true,
+        "collection": true,
+        "paging": {
+          "isList": true,
+          "metadata": {
+            "pageItems": {
+              "propertyId": 347,
+              "path": [
+                {
+                  "typeId": 348
+                },
+                {
+                  "typeId": 347
+                }
+              ]
+            },
+            "nextLink": null
+          },
+          "pageItems": {
+            "propertyId": 347,
+            "path": [
+              {
+                "typeId": 348
+              },
+              {
+                "typeId": 347
+              }
+            ]
+          },
+          "nextLink": null,
+          "probeDiagnostics": [],
+          "probeStatus": "metadata-returned"
+        },
+        "models": [
+          {
+            "typeId": 356,
+            "payloadNodeId": 14,
+            "properties": [
+              {
+                "propertyId": 347,
+                "jsonName": "value",
+                "typeId": 2033
+              }
+            ],
+            "indexer": false
+          }
+        ],
+        "selectedOperationTypeIds": [
+          1435
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor/AdvisorScoreEntity.tsp",
+        "line": 43,
+        "excerptStart": 41,
+        "text": "   */\n  #suppress \"@azure-tools/typespec-azure-core/response-schema-problem\" \"FIXME: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  list is ArmResourceListByParent<\n    AdvisorScoreEntity,\n    BaseParameters = Azure.ResourceManager.Foundations.SubscriptionBaseParameters,\n    Response = ArmResponse<AdvisorScoreResponse>,"
+      }
+    },
+    {
+      "original": {
+        "rule": "XmsPageableForListCalls",
+        "project": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+        "apiVersion": "2025-12-01-preview",
+        "swaggerFile": "projects/specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers/swagger/preview/2025-12-01-preview/openapi.json",
+        "pointer": [
+          "paths",
+          "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/privateLinkResources",
+          "get"
+        ],
+        "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+        "ordinal": 3,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:1"
+        ],
+        "witnesses": [
+          {
+            "check": "missingList",
+            "actualSourceCheck": "pagingMetadata",
+            "sourceOwnerProject": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers",
+            "apiVersion": "2025-12-01-preview",
+            "selectedOperationId": 3420,
+            "sourceOperationId": 1234,
+            "route": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/privateLinkResources",
+            "method": "get",
+            "status": 200,
+            "originalMissingLiteralExtension": true,
+            "sourceList": true,
+            "sourcePagingMetadata": {
+              "pageItems": {
+                "propertyId": 1236,
+                "path": [
+                  {
+                    "typeId": 1237
+                  },
+                  {
+                    "typeId": 1236
+                  }
+                ]
+              },
+              "nextLink": null
+            },
+            "sourceResponseModels": [
+              {
+                "typeId": 1249,
+                "payloadNodeId": 50,
+                "properties": [
+                  {
+                    "propertyId": 1236,
+                    "jsonName": "value",
+                    "typeId": 4473
+                  }
+                ],
+                "indexer": false
+              }
+            ],
+            "sourcePredicate": "list && collection && !paging.output.nextLink",
+            "emissionPredicate": "resolveXmsPageable returns undefined when paging.output.nextLink is absent",
+            "emitterSource": "typespec-autorest/src/openapi.ts:528-544,668-672",
+            "ruleSource": "typespec-azure-resource-manager/src/rules/list-response-envelope.ts:73-75"
+          }
+        ],
+        "status": "matched-exact-source-paging-and-literal-extension-absence",
+        "missingFields": [],
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection responses must use JSON-named `value` and `nextLink` properties with `@pageItems` and `@nextLink` metadata.",
+        "sourceFile": "PrivateLinkResource.tsp",
+        "line": 42,
+        "column": 3
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 1234,
+        "path": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DBforMySQL/flexibleServers/{serverName}/privateLinkResources",
+        "verb": "get",
+        "list": true,
+        "collection": true,
+        "paging": {
+          "isList": true,
+          "metadata": {
+            "pageItems": {
+              "propertyId": 1236,
+              "path": [
+                {
+                  "typeId": 1237
+                },
+                {
+                  "typeId": 1236
+                }
+              ]
+            },
+            "nextLink": null
+          },
+          "pageItems": {
+            "propertyId": 1236,
+            "path": [
+              {
+                "typeId": 1237
+              },
+              {
+                "typeId": 1236
+              }
+            ]
+          },
+          "nextLink": null,
+          "probeDiagnostics": [],
+          "probeStatus": "metadata-returned"
+        },
+        "models": [
+          {
+            "typeId": 1249,
+            "payloadNodeId": 50,
+            "properties": [
+              {
+                "propertyId": 1236,
+                "jsonName": "value",
+                "typeId": 4473
+              }
+            ],
+            "indexer": false
+          }
+        ],
+        "selectedOperationTypeIds": [
+          3420
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/mysql/resource-manager/Microsoft.DBforMySQL/FlexibleServers/PrivateLinkResource.tsp",
+        "line": 42,
+        "excerptStart": 40,
+        "text": "   */\n  #suppress \"deprecated\" \"Fixme: Update justification, follow aka.ms/tsp/conversion-fix for details\"\n  listByServer is ArmResourceListByParent<\n    PrivateLinkResource,\n    Response = ArmResponse<Azure.ResourceManager.CommonTypes.PrivateLinkResourceListResultV5>\n  >;"
+      }
+    },
+    {
+      "original": {
+        "rule": "XmsPageableForListCalls",
+        "project": "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+        "apiVersion": "2023-01-01-preview",
+        "swaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI/swagger/preview/2023-01-01-preview/securityOperators.json",
+        "pointer": [
+          "paths",
+          "/subscriptions/{subscriptionId}/providers/Microsoft.Security/pricings/{pricingName}/securityOperators",
+          "get"
+        ],
+        "message": "`x-ms-pageable` extension must be specified for LIST APIs.",
+        "ordinal": 1,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:0"
+        ],
+        "witnesses": [
+          {
+            "check": "missingList",
+            "actualSourceCheck": "pagingMetadata",
+            "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI",
+            "apiVersion": "2023-01-01-preview",
+            "selectedOperationId": 274,
+            "sourceOperationId": 72,
+            "route": "/subscriptions/{subscriptionId}/providers/Microsoft.Security/pricings/{pricingName}/securityOperators",
+            "method": "get",
+            "status": 200,
+            "originalMissingLiteralExtension": true,
+            "sourceList": true,
+            "sourcePagingMetadata": {
+              "pageItems": {
+                "propertyId": 74,
+                "path": [
+                  {
+                    "typeId": 75
+                  },
+                  {
+                    "typeId": 74
+                  }
+                ]
+              },
+              "nextLink": null
+            },
+            "sourceResponseModels": [
+              {
+                "typeId": 85,
+                "payloadNodeId": 3,
+                "properties": [
+                  {
+                    "propertyId": 74,
+                    "jsonName": "value",
+                    "typeId": 319
+                  }
+                ],
+                "indexer": false
+              }
+            ],
+            "sourcePredicate": "list && collection && !paging.output.nextLink",
+            "emissionPredicate": "resolveXmsPageable returns undefined when paging.output.nextLink is absent",
+            "emitterSource": "typespec-autorest/src/openapi.ts:528-544,668-672",
+            "ruleSource": "typespec-azure-resource-manager/src/rules/list-response-envelope.ts:73-75"
+          }
+        ],
+        "status": "matched-exact-source-paging-and-literal-extension-absence",
+        "missingFields": [],
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection responses must use JSON-named `value` and `nextLink` properties with `@pageItems` and `@nextLink` metadata.",
+        "sourceFile": "SecurityOperator.tsp",
+        "line": 92,
+        "column": 3
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 72,
+        "path": "/subscriptions/{subscriptionId}/providers/Microsoft.Security/pricings/{pricingName}/securityOperators",
+        "verb": "get",
+        "list": true,
+        "collection": true,
+        "paging": {
+          "isList": true,
+          "metadata": {
+            "pageItems": {
+              "propertyId": 74,
+              "path": [
+                {
+                  "typeId": 75
+                },
+                {
+                  "typeId": 74
+                }
+              ]
+            },
+            "nextLink": null
+          },
+          "pageItems": {
+            "propertyId": 74,
+            "path": [
+              {
+                "typeId": 75
+              },
+              {
+                "typeId": 74
+              }
+            ]
+          },
+          "nextLink": null,
+          "probeDiagnostics": [],
+          "probeStatus": "metadata-returned"
+        },
+        "models": [
+          {
+            "typeId": 85,
+            "payloadNodeId": 3,
+            "properties": [
+              {
+                "propertyId": 74,
+                "jsonName": "value",
+                "typeId": 319
+              }
+            ],
+            "indexer": false
+          }
+        ],
+        "selectedOperationTypeIds": [
+          274
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/security/resource-manager/Microsoft.Security/Security/SecurityOperatorsAPI/SecurityOperator.tsp",
+        "line": 92,
+        "excerptStart": 90,
+        "text": "   * Lists Microsoft Defender for Cloud securityOperators in the subscription.\n   */\n  list is SecurityOperatorOps.List<\n    SecurityOperator,\n    Response = ArmResponse<SecurityOperatorList>,\n    OverrideErrorType = CloudError"
+      }
+    },
+    {
+      "original": {
+        "rule": "GetCollectionOnlyHasValueAndNextLink",
+        "project": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+        "apiVersion": "2026-07-01",
+        "swaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/batchPricings.json",
+        "pointer": [
+          "paths",
+          "/{scopeId}/providers/Microsoft.Security/pricings",
+          "get",
+          "responses",
+          "200",
+          "schema",
+          "properties"
+        ],
+        "message": "Get endpoints for collections of resources must only have the `value` and `nextLink` properties in their model.",
+        "ordinal": 0,
+        "matches": [
+          "@azure-tools/typespec-azure-resource-manager/list-response-envelope:1"
+        ],
+        "witnesses": [
+          {
+            "check": "invalidEnvelope",
+            "sourceOwnerProject": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI",
+            "originalInputProject": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI",
+            "ownershipNormalization": "explicit sibling @useRef file, measured declaring service",
+            "foreignSwaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/pricings.json",
+            "ownerSwaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI/swagger/stable/2026-07-01/pricings.json",
+            "route": "/{scopeId}/providers/Microsoft.Security/pricings",
+            "method": "get",
+            "status": 200,
+            "apiVersion": "2026-07-01",
+            "sourceOperationId": 77,
+            "selectedOperationId": 285,
+            "sourceResponseModels": [
+              {
+                "typeId": 90,
+                "payloadNodeId": 3,
+                "properties": [
+                  {
+                    "propertyId": 79,
+                    "jsonName": "value",
+                    "typeId": 338
+                  }
+                ],
+                "indexer": false
+              }
+            ],
+            "originalResponse": {
+              "description": "Azure operation completed successfully.",
+              "schema": {
+                "$ref": "#/definitions/PricingList"
+              }
+            },
+            "originalResponseModel": {
+              "type": "object",
+              "description": "List of pricing configurations response.",
+              "properties": {
+                "value": {
+                  "type": "array",
+                  "description": "List of pricing configurations",
+                  "items": {
+                    "$ref": "#/definitions/Pricing"
+                  }
+                }
+              },
+              "required": [
+                "value"
+              ]
+            },
+            "sourceList": false,
+            "commonMissingRequiredProperties": [
+              "nextLink"
+            ],
+            "explicitForeignReference": "./pricings.json#/definitions/PricingProperties",
+            "owningSource": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI/Pricing.tsp:72-88",
+            "foreignReferenceSource": "specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/models.tsp:14-19",
+            "scopeLimit": "Only the measured owning service's same-version GET/200 envelope and missing-pageability checks; no foreign-program diagnostic is invented.",
+            "documentDifferences": "API-version parameter and ProxyResource/CloudError references have different physical relative depths. Response-200 PricingList and PricingProperties are byte-value-identical; full-document equality is not claimed."
+          }
+        ],
+        "status": "matched-explicit-reference-file-owner-measured-in-complete-population",
+        "missingFields": [],
+        "actualSwaggerFile": "projects/specification/security/resource-manager/Microsoft.Security/Security/BatchPricingsAPI/swagger/stable/2026-07-01/pricings.json",
+        "sourceAttribution": "unique actual retained project/version/exact operation-or-schema pointer; original invocation identity preserved",
+        "independentOriginalValidity": "valid",
+        "originalDisposition": "detected"
+      },
+      "sourceDiagnostic": {
+        "rule": "@azure-tools/typespec-azure-resource-manager/list-response-envelope",
+        "message": "Collection response models must contain exactly `value` and `nextLink` properties.",
+        "sourceFile": "models.tsp",
+        "line": 247,
+        "column": 7
+      },
+      "sourceSemanticEvidence": {
+        "operationTypeId": 77,
+        "path": "/{scopeId}/providers/Microsoft.Security/pricings",
+        "verb": "get",
+        "list": false,
+        "collection": true,
+        "paging": {
+          "isList": false,
+          "metadata": {
+            "pageItems": {
+              "propertyId": 79,
+              "path": [
+                {
+                  "typeId": 80
+                },
+                {
+                  "typeId": 79
+                }
+              ]
+            },
+            "nextLink": null
+          },
+          "pageItems": {
+            "propertyId": 79,
+            "path": [
+              {
+                "typeId": 80
+              },
+              {
+                "typeId": 79
+              }
+            ]
+          },
+          "nextLink": null,
+          "probeDiagnostics": [],
+          "probeStatus": "metadata-returned"
+        },
+        "models": [
+          {
+            "typeId": 90,
+            "payloadNodeId": 3,
+            "properties": [
+              {
+                "propertyId": 79,
+                "jsonName": "value",
+                "typeId": 338
+              }
+            ],
+            "indexer": false
+          }
+        ],
+        "selectedOperationTypeIds": [
+          285
+        ]
+      },
+      "sourceExcerpt": {
+        "file": "specification/security/resource-manager/Microsoft.Security/Security/PricingsAPI/models.tsp",
+        "line": 247,
+        "excerptStart": 245,
+        "text": " * List of pricing configurations response.\n */\nmodel PricingList {\n  /**\n   * List of pricing configurations\n   */"
+      }
+    }
+  ]
+}

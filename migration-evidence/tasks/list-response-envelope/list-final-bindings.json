@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "repaired": [
+    {
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/containerApps/{containerAppName}/detectorProperties/rootApi/",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:7"
+      ]
+    },
+    {
+      "project": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.App/managedEnvironments/{environmentName}/detectorProperties/rootApi/",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:9"
+      ]
+    },
+    {
+      "project": "specification/attestation/resource-manager/Microsoft.Attestation/Attestation",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Attestation/locations/{location}/defaultProvider",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:10"
+      ]
+    },
+    {
+      "project": "specification/compute/resource-manager/Microsoft.Compute/Compute/Compute",
+      "rule": "XmsPageableForListCalls",
+      "pointer": [
+        "x-ms-paths",
+        "/subscriptions/{subscriptionId}/providers/Microsoft.Compute/locations/{location}/publishers/{publisherName}/artifacttypes/vmimage/offers/{offer}/skus/{skus}/versions?$expand=Properties",
+        "get"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:21"
+      ]
+    },
+    {
+      "project": "specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.HybridCompute/machines/{machineName}/applications/{applicationName}/instanceView",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:3"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/config/authsettingsV2/list",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:44"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/deployments/{id}/log",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:48"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/hybridconnection",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:34"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/hybridConnectionRelays",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:32"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/premieraddons",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:38"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/config/authsettingsV2/list",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:46"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/deployments/{id}/log",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:50"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/hybridconnection",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:14"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/hybridConnectionRelays",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:12"
+      ]
+    },
+    {
+      "project": "specification/web/resource-manager/Microsoft.Web/AppService",
+      "rule": "GetCollectionOnlyHasValueAndNextLink",
+      "pointer": [
+        "paths",
+        "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/slots/{slot}/premieraddons",
+        "get",
+        "responses",
+        "200",
+        "schema",
+        "properties"
+      ],
+      "matches": [
+        "@azure-tools/typespec-azure-resource-manager/list-response-envelope:18"
+      ]
+    }
+  ]
+}
