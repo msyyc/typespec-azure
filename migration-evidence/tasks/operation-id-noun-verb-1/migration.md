@@ -10,55 +10,45 @@ _If any terminology in this report is unfamiliar, refer to the [shared glossary]
 
 ## Coverage
 
-| Swagger valid grouped findings | TypeSpec valid grouped findings |   Percentage | TypeSpec impacted projects | TypeSpec spec files |
-| -----------------------------: | ------------------------------: | -----------: | -------------------------: | ------------------: |
-|                            121 |                           0-123 | Not assessed |                         37 |                4338 |
+| Swagger valid grouped findings | TypeSpec valid grouped findings | Percentage | TypeSpec impacted projects | TypeSpec spec files |
+| ------------------------------ | ------------------------------- | ---------- | -------------------------- | ------------------- |
+| 121                            | 123                             | 96.69%     | 37                         | 4342                |
 
-The complete shared baseline recovers all 264 Swagger observations at 121 file-independent keys. Actual retained operation IDs independently satisfy the case-sensitive Swagger noun/verb predicate at every key. The named local run-7 cache contains 123 individual naming records, but their exact recorded-run source/core/profile/build binding is not recovered; they are not admitted as this report's evidence. Thus the TypeSpec raw upper bound is not a confirmed grouped total. Older 487-project source/correspondence evidence remains useful but cannot be relabeled as this latest capture.
+All 121 Swagger groups independently satisfy the serialized-ID predicate. All 123 TypeSpec warnings independently satisfy the immediate common-SDK client/method predicate. A tested exact route/verb and pinned serializer bridge establishes 117 corresponding checks. The percentage is observed original-rule recall `117/121`, not policy equivalence; four serialized-contract cases remain outside the common-SDK predicate.
 
 ## Why diagnostic counts differ
 
-Swagger groups use project + exact JSON path, independent of input file. TypeSpec groups require actual owning subclient + source operation identity. The old exact route/verb and explicit-rename bridges are narrower than a new full-population correspondence.
-
-| Comparison                       |      Swagger |     TypeSpec | Explanation                                                                                                                                                                                                                                         |
-| -------------------------------- | -----------: | -----------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Equivalent cases                 | Not assessed | Not assessed | An accepted latest TypeSpec diagnostic/semantic-owner inventory is not recovered. The local 123 records lack exact run binding. Recovered Swagger validity, 34/34 project overlap and older Network matches do not supply latest same-check recall. |
-| Swagger False positives          |            0 |            - | Actual retained IDs independently satisfy the assessed Swagger predicate at all 121 keys. Serialized method casing and AutoRest relocation remain contract differences, not automatically false positives.                                          |
-| TypeSpec False Positives         |            - | Not assessed | Explicit IDs/source-only cases need actual latest owning-client/method validity.                                                                                                                                                                    |
-| Functional issues                |            0 |            0 | Confirmed latest affected-case subtotal only; no latest missing predicate is proven. This is not a blanket equivalence or approved-boundary conclusion.                                                                                             |
-| TypeSpec Improvements            |            - | Not assessed | Older explicit-ID examples prove their older common-client requirement, not every latest unmatched source finding.                                                                                                                                  |
-| Grouped cases (all observations) |          121 | Not assessed | Latest Swagger file-independent count is measured; latest TypeSpec source-group count is not retained.                                                                                                                                              |
-| Raw diagnostics                  |          264 |          123 | Latest manifest reports 123 configured, zero suppressed and zero unmatched configured TypeSpec diagnostics. All emitted occurrences remain counted.                                                                                                 |
-
-Matching grouped totals do not imply individual diagnostics pair, and shared keys do not establish operation-level, path-level, or API-version-level parity.
+| Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                       |
+| -------------------------------- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Equivalent cases                 | 117     | 117      | Exact operation/selected version, common owner/name and pinned operationId capitalization; no fuzzy case or placeholder matching. |
+| Swagger False positives          | 0       | -        | All retained serialized IDs satisfy the actual original predicate.                                                                |
+| TypeSpec False Positives         | -       | 0        | Actual AllScopes name and immediate parent-client ownership establish all 123 source warnings.                                    |
+| Functional issues                | 0       | 0        | No approved required-policy defect count; the four known contract differences require an owning-policy decision.                  |
+| TypeSpec Improvements            | -       | 5        | Five explicit wire IDs hide repetitions in the actual common SDK names.                                                           |
+| Grouped cases (all observations) | 121     | 123      | Four Swagger-only contract cases; five extra common-SDK cases and one source-only case.                                           |
+| Raw diagnostics                  | 264     | 123      | Repeated emitted occurrences remain counted; source warning count includes its source-only operation.                             |
 
 ## One-sided cases
 
-Latest population guards report zero Swagger-only projects, three TypeSpec-only projects and 34 overlapping projects. They do not establish per-operation pairing. The unpaired latest keys therefore retain a pending disposition.
+| Disposition                                                                                      | Swagger-only | TypeSpec-only |
+| ------------------------------------------------------------------------------------------------ | ------------ | ------------- |
+| **Swagger False positives**                                                                      | 0            | 0             |
+| **TypeSpec False Positives**                                                                     | 0            | 0             |
+| **Functional issues - Swagger**                                                                  | 0            | 0             |
+| **Functional issues - TypeSpec**                                                                 | 0            | 0             |
+| **TypeSpec Improvements**                                                                        | 0            | 5             |
+| &nbsp;&nbsp;Explicit operationId hides common SDK method/client repetition                       | 0            | 5             |
+| **Needs investigation**                                                                          | 4            | 0             |
+| &nbsp;&nbsp;Known capitalization/AutoRest ownership difference; required wire-ID policy decision | 4            | 0             |
+| **Outside comparison scope**                                                                     | 0            | 1             |
+| &nbsp;&nbsp;DocumentDB GraphResources.deleteGraphResource has no selected operation              | 0            | 1             |
+| **Total (unique observed cases)**                                                                | 4            | 6             |
 
-| Disposition                                                                                                                                                                           | Swagger-only | TypeSpec-only |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | ------------: |
-| **Swagger False positives**                                                                                                                                                           |            0 |             0 |
-| **TypeSpec False Positives**                                                                                                                                                          |            0 |             0 |
-| **Functional issues - Swagger**                                                                                                                                                       |            0 |             0 |
-| **Functional issues - TypeSpec**                                                                                                                                                      |            0 |             0 |
-| **TypeSpec Improvements**                                                                                                                                                             |            0 |             0 |
-| **Needs investigation**                                                                                                                                                               | Not assessed |  Not assessed |
-| &nbsp;&nbsp;Recover latest TypeSpec semantic-owner events and join them to the now-recovered Swagger operation IDs/route/verb targets before converting project overlap into matching | Not assessed |  Not assessed |
-| **Outside comparison scope**                                                                                                                                                          |            0 |             0 |
-| **Total (unique observed cases)**                                                                                                                                                     | Not assessed |  Not assessed |
+Billing `Transactions_TransactionsDownloadByInvoice` and Resources `Providers_ProviderPermissions` acquire an initial capital from serialization; common methods start lowercase. Vmss NetworkInterfaces/PublicIPAddresses use AutoRest-only `@clientLocation(..., "autorest")`, while the common SDK retains `OperationGroup`. These four causes are known; the unresolved question is whether a wire-ID policy should be separately enforced.
 
-Zeros above are confirmed latest disposition subtotals, not totals of all pending cases.
+DesktopVirtualization explicitly uses `SessionHosts_ListSingleRegistrationTokens` while its common method is `listSingleSessionHostRegistrationTokens`. FileShares explicitly uses `FileShareSnapshot_Get`, `_CreateOrUpdate`, `_Update`, and `_Delete`, while four common methods retain `FileShareSnapshot`. These five source checks are valid additional behavior, not Swagger false negatives under its serialized-input contract.
 
-_Comparison limit (overlapping, not additional cases):_ latest report records Network 154 raw / 11 file-independent / 11 TypeSpec, Vmss/Billing/resources 14/10, and FileShares/DesktopVirtualization/DocumentDB 0/6. These summarize seven differing projects, not a complete independent case-validity ledger. Preserve the older concrete mechanisms:
-
-- [Billing casing](evidence-details.md#gap-example-method-casing-introduced-by-serialization): `Transactions_TransactionsDownloadByInvoice` versus common `transactionsDownloadByInvoice`.
-- [Vmss AutoRest-only relocation](evidence-details.md#gap-example-autorest-only-operation-group-relocation): the common owner retains `OperationGroup`; the wire owner does not.
-- [DesktopVirtualization explicit ID](evidence-details.md#gap-example-explicit-operation-id-hides-a-common-sdk-repetition) and [four FileShares methods](evidence-details.md#same-cause-fileshares-explicit-operation-ids) hide repetitions that remain in common client names.
-- [Resources casing and two explicit rename bridges](evidence-details.md#gap-example-resources-casing-and-explicit-route-bridges) must not become generic case-insensitive or placeholder matching.
-- [Network](evidence-details.md#network-reference-and-attribution-evidence): older 154 observations have 11 defining targets, 19 Swagger files and 143 callback input-fallback occurrences. Exact candidate-definition joins explain repetition but do not restore callback source attribution.
-
-All these appendix examples are pinned to specs `2cd3c5dd6d00a5f53214fe594afd2aef3f44d3f9`, not newly executed latest-version controls.
+All seven raw differing projects and all ten unmatched groups appear in [current ledger](current-case-ledger.json); retained [code-backed examples](evidence-details.md) stay pinned to their original snapshots.
 
 ## Function-level coverage
 
@@ -72,13 +62,16 @@ All these appendix examples are pinned to specs `2cd3c5dd6d00a5f53214fe594afd2ae
 
 ## Notes
 
-- **Count basis:** latest Swagger validity is complete: 121 captured project/path keys have actual retained operation-ID witnesses, checked against the real underscore split, case-sensitive regex and terminal-s behavior. Latest TypeSpec occurrences are 123 according to the frozen compact receipt. A local 123-record cache was found, but its valid source groups and exact pairing cannot be credited without an exact source/core/profile/build binding to that recorded run.
-- **TypeSpec impact and files:** 37 diagnostic-bearing compiling projects, including three TypeSpec-only projects; source-owning/import entrypoint attribution is not retained. The same-6eee/490 shared metadata supplies 4,338 unique spec-owned `.tsp` frozen project-snapshot files, excluding JSON/assets and unlisted library/shared compiler imports. This is not exhaustive compiler inputs. Older 487-project inventories remain separate and do not supply this latest metric.
-- **Percentage:** Not assessed; 34/34 = 100% is project overlap only.
-- **Difference:** valid-group bound `121 - 123 .. 121 - 0 = -2 .. 121`; different key domains make it bookkeeping, not missing-check cardinality.
-- **Raw difference:** latest `264 - 123 = 141 = 147 - 6`, with 483 equal-count projects according to the saved report. Its partition is `(154 - 11) + (14 - 10) + (0 - 6) = 141`. The older 487-project capture is separately `265 - 123 = 142 = 147 - 5`; do not mix its directional or equality totals.
-- **Population scope:** latest 490/490 assessed ARM projects, zero recorded failures; source TypeSpec versus selected-version saved Swagger, not projected parity.
-- **Revisions and run policy:** latest candidate `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`, baseline `swagger-arm-20261117-6eeeaa99`, `frozen-reference`. Older tested `79a4247adc0e09e1c2b0f5e411b53410780d5f41` and published `54cc4d9ddb386ee4d7ce1f09d25ea13963d6150a` share the older source tree, not this compiler/helper closure.
-- **Validation:** current assessed source/tests inspected, no controls newly executed. Retain older seven installed controls, 37 applicable portable controls, canonical and registration tests, recovery and non-green ExternalIntegration limitations in [validation](validation.json) and [appendix](evidence-details.md#validation-and-finite-recovery). The latest report's 45-test claim does not relabel the older focused 31-test receipt. Default activation remains separate from target-only capture; presets disable this opt-in rule.
-- **Bounded cached TypeSpec evidence:** `run-7-presupp` has 490 successful project receipts and 123 raw/configured naming records at 123 source keys, with compiler 1.18.1 and TCGC 0.74.0 index-entrypoint hashes. Its own completed exact source/core/build/profile manifest is absent. The run-8 manifests are failed/running preparation attempts, contain no TypeSpec project receipts, and record configured mode rather than the report's target-only mode; they cannot certify the earlier folder. Similar counts, populations and index hashes are insufficient. No raw unknown-scope records are imported and no published receipt is fabricated. [Admission audit](native-cache-audit.json). Recovery stops after the named-cache check.
-- **Evidence:** [latest manifest](runs/wave1-20261216/manifest.json), [recount and scope separation](refresh-recount.json), [actual retained Swagger IDs and snapshot recovery](baseline-recovery.json), [older grouped targets](grouped-targets.md), [older matching graph](semantic-correspondence.json), [older exact bridges](semantic-route-bridges.json), [older source snapshot](source-snapshot.json). Frozen report `831d29f2fc64e71f3beded92264cfede72b6fc6f`. **Gap analysis and decision:** preserve common-versus-serialized naming boundaries and existing examples; no production correction or unapproved full-parity claim follows from the latest totals.
+- **Population scope:** 490/490 successful ARM source programs; zero metadata failures. Source `216ccf8e69c96faa956791399edc4fe648bd70d9`, core `c2b1bf62972de761df5aefe4337d611dc5e25c34`, compiler 1.18.1, specs `6eeeaa99a3a7dea8eef4592a6a238fe2c6c129cc`. The source program is not a version projection; selected-version Swagger and source-only findings remain distinct.
+- **TypeSpec impact and files:** 4,342 actual unique spec/shared compiler input files in the complete capture, not 4,338 project-owned snapshot files or diagnostic-bearing files.
+- **Revisions and run policy:** completed historical-216 full-3 supplies these results. Canonical diagnostic multisets reconcile with observational metadata, including configured and suppressed channels. All fifteen package payloads/2,965 members and immutable baseline before/after passed. No production source changed and no Swagger was regenerated.
+- **Recovery:** [https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native](https://github.com/msyyc/typespec-azure/releases/tag/migration-unassessed-20261229-native) and [complete shared packet](https://github.com/msyyc/typespec-azure/releases/download/migration-unassessed-20261229-native/historical-216-native-semantic.zip); fresh download hash, safe extraction and all 1,637 indexed files/490 project channels passed. Twenty representative downloaded common controls passed; these are saved-packet audits and representative controls, not a regenerated corpus.
+- **Acceptance:** target-rule evidence does not establish default activation, green CI, approval of stronger policy, or migration acceptance.
+- **Raw difference:** `264 - 123 = 141 = 147 - 6`; 483 equal projects. Group counts `121 - 123 = -2` do not identify two missing predicates. Network repeats 154 occurrences over eleven defining groups; retained callback input-fallback labels are not fabricated provenance.
+- **Matching guard:** `standardizeOperationId` capitalizes only the first character of underscore components. Explicit-ID bridges need the actual pinned decorator; language-specific owners cannot be substituted for common owners. `duplicate-client-name` is a separate library `$onValidate` diagnostic, not this registered linter.
+- **Old caches:** unbound run-7 remains excluded. Full-3 is a new exact-source evidence backfill; another run's manifest never retroactively certifies that folder.
+- **Evidence:** [current assessment](current-assessment.json), [exact case ledger](current-case-ledger.json), [historical examples](evidence-details.md). Keep the common SDK policy distinct; do not modify casing/ownership merely to equalize totals. Four wire-policy cases remain visible for reviewer judgment.
+
+- **Count basis:**121Swagger/123TypeSpecindependentlyvalidgroups;117 exactmatchinggroups.
+- **Percentage:**96.69%=117/121observedoriginal-rule recall;fourknowncontractcasesremainpolicy-pending.
+- **Difference:**121-123=-2;differentcontracts,not missingpredicatecount.

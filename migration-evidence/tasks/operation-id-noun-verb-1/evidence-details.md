@@ -1,75 +1,37 @@
 # OperationIdNounVerb supporting evidence
 
-This appendix now binds the fresh S3/a43 full 487-project run. Parent review
-verified every current native project status/raw/aligned diagnostic against the
-historical accepted tuple and verified the retained Swagger member observations
-against the frozen baseline. Historical E1 remains immutable. Native C2 now
-publishes exact tree T3. Evidence E2/release3 and fresh mixed-release recovery
-are complete. Checkpoint A2 and independent checkpoint B are clean at exact C2.
-Closing metadata E3 remains unpublished. All C2 checks completed.
-ExternalIntegration is a disclosed non-green limitation: 394 of 605
-projects failed only the ARM common-types-version v6 versus v5 requirement, with
-no target naming-rule mentions and no matching-base rerun.
-
 ## Difference summary
 
-Only six projects have different raw counts:
+Only differing groups are listed below. The complete 490-project source/input receipts, 117 exact matches and all raw project rows remain in [current-case-ledger.json](current-case-ledger.json).
 
-| Project                                                                                   | Swagger / TypeSpec raw | Swagger exact file-independent keys / TypeSpec source keys | Cause / grouped evidence                               |
-| ----------------------------------------------------------------------------------------- | ---------------------- | ---------------------------------------------------------- | ------------------------------------------------------ |
-| [Billing](#gap-example-method-casing-introduced-by-serialization)                         | 5 / 4                  | 5 / 4                                                      | Common versus serialized casing                        |
-| [DesktopVirtualization](#gap-example-explicit-operation-id-hides-a-common-sdk-repetition) | 0 / 1                  | 0 / 1                                                      | Explicit operation ID hides repetition                 |
-| [FileShares](#same-cause-fileshares-explicit-operation-ids)                               | 0 / 4                  | 0 / 4                                                      | Four explicit operation IDs hide repetitions           |
-| [Network](#network-reference-and-attribution-evidence)                                    | 154 / 11               | 11 / 11                                                    | Repeated observations; callback attribution incomplete |
-| [Network/Vmss](#gap-example-autorest-only-operation-group-relocation)                     | 5 / 3                  | 5 / 3                                                      | AutoRest-only group relocation                         |
-| [Resources](#gap-example-resources-casing-and-explicit-route-bridges)                     | 4 / 3                  | 4 / 3                                                      | Common versus serialized casing                        |
+| Project                                                                                                    | Exact method/ID                                               | Swagger | TypeSpec | Cause                                                         | Disposition                                           |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ------- | -------- | ------------------------------------------------------------- | ----------------------------------------------------- |
+| specification/billing/resource-manager/Microsoft.Billing/Billing                                           | Transactions_TransactionsDownloadByInvoice                    | 1       | 0        | capitalize serializer introduces initial noun match           | Known contract difference; wire-policy owner decision |
+| specification/network/resource-manager/Microsoft.Network/Network/Vmss                                      | NetworkInterfaces_ListVirtualMachineScaleSetNetworkInterfaces | 1       | 0        | autorest-only clientLocation group                            | Known contract difference; wire-policy owner decision |
+| specification/network/resource-manager/Microsoft.Network/Network/Vmss                                      | PublicIPAddresses_ListVirtualMachineScaleSetPublicIPAddresses | 1       | 0        | autorest-only clientLocation group                            | Known contract difference; wire-policy owner decision |
+| specification/resources/resource-manager/Microsoft.Resources/resources                                     | Providers_ProviderPermissions                                 | 1       | 0        | capitalize serializer introduces initial noun match           | Known contract difference; wire-policy owner decision |
+| specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB                                   | deleteGraphResource                                           | 0       | 1        | Actual source SDK repetition; no selected operation mapping   | outside selected-version comparison                   |
+| specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization | listSingleSessionHostRegistrationTokens                       | 0       | 1        | Explicit wire ID hides actual common method/client repetition | confirmed additional common-SDK check                 |
+| specification/fileshares/resource-manager/Microsoft.FileShares/FileShares                                  | getFileShareSnapshot                                          | 0       | 1        | Explicit wire ID hides actual common method/client repetition | confirmed additional common-SDK check                 |
+| specification/fileshares/resource-manager/Microsoft.FileShares/FileShares                                  | createOrUpdateFileShareSnapshot                               | 0       | 1        | Explicit wire ID hides actual common method/client repetition | confirmed additional common-SDK check                 |
+| specification/fileshares/resource-manager/Microsoft.FileShares/FileShares                                  | updateFileShareSnapshot                                       | 0       | 1        | Explicit wire ID hides actual common method/client repetition | confirmed additional common-SDK check                 |
+| specification/fileshares/resource-manager/Microsoft.FileShares/FileShares                                  | deleteFileShareSnapshot                                       | 0       | 1        | Explicit wire ID hides actual common method/client repetition | confirmed additional common-SDK check                 |
 
-The location-key columns use different identities; they are not normalized
-actionable counts. [Complete grouped targets](grouped-targets.md) show both
-linters' counts for every target in these projects, including matching groups
-needed to account for each project's total. [Machine-readable groups](difference-groups.json)
-retain exact route/verb/source identities and the two explicit Resources bridges.
-All six groups have the disposition **no TypeSpec rule update required for the
-approved common-SDK contract**, not serialized-ID equivalence.
+## Current assessment
 
-Across all 487 assessable projects, Swagger/TypeSpec raw findings are 265/123.
-Swagger excess is 147, TypeSpec excess is 5, and absolute difference is 152.
-The signed TypeSpec-minus-Swagger difference is -142; opposite gaps do not cancel
-in the directional accounting. Six projects differ and 481 have equal raw counts.
-[counts.json](counts.json) retains signed (`rawDifference` uses Swagger minus
-TypeSpec), absolute and relative differences for every project.
+Independent valid groups are 121 Swagger /123 TypeSpec. Exact corresponding groups are 117/117. Four unmatched Swagger groups have known capitalization or AutoRest-only client ownership causes, not automatically false positives. Five selected TypeSpec-only warnings enforce actual common-SDK repetition hidden by explicit operationId; one DocumentDB source operation is not selected. Raw264/123: difference141=147-6,483 equal projects. No opposite differences are cancelled.
 
-## Policy and comparison boundaries
+The exact bridge reproduces the pinned underscore-component capitalization, actual client/method, selected route/verb/version and retained ID. It never lowercases names or replaces path parameter names. Installed canonical diagnostics are unchanged. A match requires both actual predicates to fail.
 
-- Swagger linter: [OperationIdNounVerb implementation](https://github.com/Azure/azure-openapi-validator/blob/e1b8b207a196cf2fc288593efec22e6e38ab98d5/packages/rulesets/src/spectral/functions/operation-id-noun-verb.ts).
-  It reads underscore-separated serialized operation-ID segments and uses a dynamic
-  regular expression, with an optional terminal `s`. The pinned upstream source
-  was inspected; this is not a claim that the newer upstream source was executed.
-- TypeSpec linter:
-  `@azure-tools/typespec-client-generator-core/no-repeated-client-name`.
-  It reads the actual immediate common SDK owning subclient and common method name.
-  It compares literal text, case-sensitively, after removing one terminal lowercase
-  `s` from the group. Root clients and unowned operations are exempt.
-- The frozen comparison assesses ARM source programs against saved latest-version
-  Swagger. It does not project TypeSpec to that API version or assess a real
-  data-plane corpus. Data-plane standard-template tests are separate evidence.
-- The analyzer explicitly activates only the mapped rule, preserves authored
-  suppressions and target options, and overrides configuration disablement.
-  Corpus default activation is not assessed; installed controls verify it separately.
-- Historical `coverage_old.md` and `coverage-breakdown.md` reconciliation is not
-  applicable. Neither historical report underpins this fresh artifact comparison.
-  The compared reports are the pinned saved member shard and this run's fresh
-  `coverage.json`, with their identities retained in `inputs.json`.
+## Gap analysis and decision
 
-## Common override precedence regression
+- **Coverage status:** 117 observed original checks correspond. Four original serialized-contract findings are outside the source common-SDK predicate. Five additional common-SDK warnings and one source-only warning are independently valid.
+- **Cause/evidence:** Billing and Resources initial capitalization; Vmss AutoRest-only clientLocation; DesktopVirtualization and FileShares explicit wire IDs; DocumentDB selected-operation absence. Every group has actual metadata/decorator witnesses in the current ledger.
+- **Analysis/action:** preserve common SDK semantics. An owner must decide whether separate serialized-ID enforcement is needed for the four original cases. Do not silently retire them, implement fuzzy matching, or change production casing/ownership to equalize totals.
 
-The accepted fix resolves the actual common client name with `AllScopes` before
-falling back to the explicit `@client({name: ...})` name. A separate installed
-fixture declares explicit name `Items` and common `@clientName("Paths")` on the
-same interface. `listPaths` reports exactly one warning at `main.tsp:8:30`;
-otherwise-equivalent `listItems` reports none. Language-scoped names remain
-outside the common policy. These controls distinguish the accepted precedence
-from the previous implementation without changing the serialized-ID boundary.
+## Retained code-backed examples
+
+The following excerpts remain pinned to their originally cited source snapshots. They explain the mechanisms, not a regenerated current corpus. The current ledger independently confirms each applicable mechanism and current selected-operation ownership.
 
 ## Gap example: method casing introduced by serialization
 
@@ -353,104 +315,6 @@ annotated operations are bridged; no generic placeholder normalization is used.
 **Disposition:** no TypeSpec rule update required. The group-name comparison is
 common-SDK policy, not exact serialized-ID parity.
 
-## Semantic conclusion and member coverage
-
-The singleton mapping is `OperationIdNounVerb` to
-`@azure-tools/typespec-client-generator-core/no-repeated-client-name`.
-The original policy audience is common ARM/data-plane SDK naming; this run
-assesses only the frozen ARM corpus. All 487 projects compiled and were assessed;
-no source/projection/worker failures were discarded.
-
-| Material upstream behavior / native boundary                                   | Evidence and result                                                                                                                       |
-| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Repeated noun after group / method separation, optional terminal lowercase `s` | Singular/plural violating fixtures and compliant `list` controls; covered through actual common SDK ownership                             |
-| Case-sensitive matching                                                        | Close compliant controls plus Billing and Resources real-service examples                                                                 |
-| One finding per operation-ID occurrence                                        | Native unit intentionally becomes one authored operation; repeated matches emit one warning                                               |
-| Empty/nonstring/no-underscore serialized IDs                                   | Not a native input shape: the rule does not parse serialized IDs; root/unowned and empty-normalized-group exemptions have direct controls |
-| Dynamic regex and underscore-segment interpretation                            | Intentionally replaced with literal full-name matching; punctuation and underscore controls discriminate the policies                     |
-| Explicit IDs and language-specific names                                       | Comparison-only explicit-ID fixture and language-scoped override controls prove independence                                              |
-| Actual group ownership and common name overrides                               | Interface/namespace, immediate owner, relocation, virtual group, inheritance, alias and friendly-name controls                            |
-| ARM/data-plane authoring                                                       | Standard-template violating/compliant cases; real data-plane corpus remains unassessed                                                    |
-
-No production rule or directly related fixture change is required by these
-investigations. The approved common-SDK rule is supported; exact functional
-equality with the serialized-ID Swagger rule is **not** claimed. The harness
-correctly retains `equivalence: not-determined`; this manual conclusion does
-not rewrite the immutable run.
-
-The native test file contains the canonical behavior suite. Focused
-rule/registration checks passed 31 cases; registration/ruleset tests separately
-cover automatic library `all`, recommended disablement and preset wiring.
-These fixture counts are not production prevalence or an exhaustive percentage.
-See [claim mapping](claim-map.json) and [validation](validation.json).
-
 ## Validation and finite recovery
 
-See [validation.json](validation.json) and its sanitized receipt views.
-The current full TCGC run passed 1,890 tests with the same two skips across
-109 files, using the authorized single-worker profile and unchanged timeouts.
-The original four-timeout attempt is preserved; its cause remains **UNPROVEN**.
-Rulesets tests passed 14 tests. Five exact published documentation controls,
-seven actual installed selected-rule controls and 37 applicable portable controls
-passed. Six predeclared unrelated portable cases were excluded, not passed.
-
-All 15 archives in current artifact set 3 were freshly rebuilt from the accepted
-S3/a43 source and have new archive hashes relative to E1. The current guard
-checked all 2,852 nonmanifest payload files and the independently resolved
-packed manifests against those archives. The accepted rule and test payloads
-match S3 exactly.
-Installed resolution follows actual dependency owners and loader export
-conditions; `manifest.main` is not used as a universal entrypoint.
-
-The E1/release1 figures—14 preserved archives, a TCGC-only repack and 2,836
-payload files—remain valid historical preparation evidence. They do not
-describe the current artifact set 3.
-
-Ordinary development corrections, coordinator reserve and the native timeout
-diagnostic are exhausted. The separately authorized YAML, artifact and installed
-helper corrections remain distinct, each used once. Historical failures were
-preserved and did not reset task-wide counters.
-
-The historical E1 saved-count/receipt correction passed once. It
-preserved the four original total checks, checked directional totals using
-`rawValidatorExcess` / `rawNativeExcess`, and bound the original completed-run
-log at its verified native-root location. The failing JS, both failure receipts
-and exact route-bridge bytes remain preserved locally; sanitized correction
-provenance is in [count-audit.json](count-audit.json). No linter, build, install
-or package operation was repeated for this correction.
-
-## Recovery boundaries
-
-`reanalyze.mjs` reproduces the prepared numerical results from compact saved
-observations without dependencies. That count audit does not execute either
-linter, restore a sealed baseline, regenerate Swagger or decide equivalence.
-
-The current local four-asset/member verification passed, retaining 15 candidate
-package archives, 1,488 sanitized run members and 79,756 exact committed tooling files.
-The large tooling member inventory is compressed in a separate asset, not Git.
-See [local-replay.json](local-replay.json) for exact executed scopes and receipt
-hashes. The failed current named-argument invocation and its successful
-positional correction remain preserved. The historical E1 asset-launch parser
-correction changed only `$code:` to `${code}:`; it is not current run3
-provenance. All earlier failed receipts remain preserved.
-
-Publication text uses UTF-8/LF with Git whitespace checks enabled.
-[Publication normalization](publication-normalization.json) distinguishes
-reading copies from exact executed inputs. All seven current control-source
-hashes were checked against the installed receipts; complete source/configuration
-bytes remain recoverable from [control-source-originals.json](control-source-originals.json).
-Raw receipts, immutable archives, the sealed baseline and the 13 native source
-files were not changed.
-
-Retained reviewer turn 8 accepted the corrected 60-file E2 packet. E2, release3,
-all four mixed-release downloads and fresh published-checkout recovery are
-complete. The recovery verified 113 task members, 15/1,488/79,756 archive
-members, C2/T3/core-a43, preserved specs `2cd3c5dd` and the complete 93,496-file
-sealed baseline. Saved reanalysis reproduced 487/487, 265 Swagger diagnostics
-and 123 native diagnostics without executing either linter or regenerating
-Swagger. Checkpoints A and B are clean at exact C2. Closing metadata E3 is a
-separate unpublished change and does not retarget release3 or modify assets.
-Any future full coverage regeneration must still recover the exact frozen
-specs source, candidate artifacts, tooling identities and baseline, then rerun
-controls, native diagnostics and semantic investigation. It must not regenerate
-Swagger or infer a new conclusion from count equality.
+Completed full-3 at216/corec2b/specs6eee provides all490 source-native/metadata successes, exact canonical-versus-observer multiset reconciliation, complete input closure and package/baseline audits. Fresh public packet recovery passed all1637indexedfiles and490 projectchannels, with20 representative downloaded common controls. This is saved evidence recovery, not emission/regeneration or whole CI/default/approval evidence. Old unbound run-7 remains excluded; another manifest never seals it.
