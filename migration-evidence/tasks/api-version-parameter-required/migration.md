@@ -30,6 +30,12 @@ Seventeen other source groups have no retained API operation and need
 applicability/selection review. Four of those appear in selected HTTP metadata,
 which alone does not prove Swagger emission.
 
+The actual Swagger function checks exact parameter name and `in: query`, with
+a path-level short circuit and first method-parameter match. It does not check
+requiredness, string type or common source origin. The 14 retained APIs happen
+to have required string queries; that witness is stronger than the original
+executable predicate, not an extra original check.
+
 | Comparison                       | Swagger | TypeSpec | Explanation                                                                                                                                                                            |
 | -------------------------------- | ------: | -------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Equivalent cases                 |       0 |        0 | No observed Swagger violations; no positive corpus recall denominator. Controls do not turn this into 100% recall.                                                                     |
